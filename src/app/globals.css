@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: var(--font-body), system-ui, sans-serif;
+  --background: 245 100% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 16 92% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 221 83% 57%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 168 69% 64%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 221 83% 57%;
+  --radius: 1.2rem;
+}
+
+body {
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: var(--font-body), system-ui, sans-serif;
+  background-image: radial-gradient(circle at top right, rgba(255, 234, 224, 0.7), transparent 45%),
+    radial-gradient(circle at 20% 20%, rgba(199, 214, 255, 0.6), transparent 40%),
+    linear-gradient(180deg, #ffffff 0%, #f2f5ff 100%);
+  min-height: 100vh;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+.dark body {
+  background-image: radial-gradient(circle at top right, rgba(55, 65, 81, 0.35), transparent 45%),
+    radial-gradient(circle at 20% 20%, rgba(30, 41, 59, 0.6), transparent 40%),
+    linear-gradient(180deg, #0b1120 0%, #111827 100%);
+}
+
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading), serif;
+}
+
+.bg-orb {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 999px;
+  filter: blur(0px);
+  opacity: 0.45;
+}
+
+.bg-noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.25'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+.section-shell {
+  position: relative;
+  z-index: 10;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+}
+
+.card-shadow {
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+.dark {
+  --background: 224 34% 11%;
+  --foreground: 0 0% 98%;
+  --card: 224 30% 14%;
+  --card-foreground: 0 0% 98%;
+  --popover: 224 30% 14%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 16 92% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 221 83% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 223 22% 20%;
+  --muted-foreground: 215 16% 70%;
+  --accent: 168 69% 64%;
+  --accent-foreground: 0 0% 100%;
+  --border: 223 22% 20%;
+  --input: 223 22% 20%;
+  --ring: 221 83% 60%;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease both;
+}
