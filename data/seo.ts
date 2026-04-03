@@ -140,6 +140,16 @@ export const internalLinkGroups = {
       href: "/ui-ux-design-services",
       description: "Explore wireframe, UI systems, and conversion-focused UX design scope."
     },
+    {
+      label: "Digital Marketing Agency Gurugram",
+      href: "/digital-marketing-agency-gurugram",
+      description: "Local growth services for Gurugram businesses across SEO, ads, and web funnels."
+    },
+    {
+      label: "Website Development Company Delhi NCR",
+      href: "/website-development-company-delhi-ncr",
+      description: "Conversion-focused website design and development for Delhi NCR businesses."
+    },
     { label: "See Portfolio", href: "/portfolio", description: "Browse projects and measurable growth outcomes." },
     { label: "Read Testimonials", href: "/testimonials", description: "Hear client feedback from multiple industries." },
     { label: "Book Strategy Call", href: "/contact#lead-form", description: "Request a custom growth roadmap for your goals." }

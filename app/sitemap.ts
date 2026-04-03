@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ai-agent-automation-services",
     "/ai-chatbot-crm-automation",
     "/ai-lead-qualification-follow-up-automation",
+    "/digital-marketing-agency-gurugram",
+    "/website-development-company-delhi-ncr",
     "/portfolio",
     "/about",
     "/gallery",
