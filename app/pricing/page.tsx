@@ -90,7 +90,7 @@ export default function PricingPage() {
             <p className="mt-2 text-xs text-slate-500">Switch currency view: USD or INR.</p>
           </div>
           <div className="mb-6 flex flex-wrap gap-2">
-            {seoKeywords.pricing.map((keyword) => (
+            {seoKeywords.pricing.slice(0, 10).map((keyword) => (
               <span
                 key={keyword}
                 className="rounded-full border border-slate-200 bg-slate-50/80 px-3 py-1 text-xs font-medium text-slate-600"

@@ -53,12 +53,15 @@ export default function ServicesPage() {
             We combine web development, SEO, social media, performance ads, email marketing, graphic design, and
             UI/UX execution to build predictable growth systems for businesses worldwide.
           </p>
+          <p className="mt-3 text-sm text-slate-300">
+            We actively serve businesses across Gurugram, Delhi, and Noida with local-market strategy and execution.
+          </p>
           <div className="mt-4">
             <CurrencyToggle />
             <p className="mt-2 text-xs text-slate-300">Switch pricing notes between USD and INR.</p>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
-            {seoKeywords.services.map((keyword) => (
+            {seoKeywords.services.slice(0, 12).map((keyword) => (
               <span
                 key={keyword}
                 className="rounded-full border border-slate-500/70 bg-white/5 px-3 py-1 text-xs font-medium text-slate-200"

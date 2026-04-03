@@ -18,6 +18,11 @@ export const homeFaqs: FAQItem[] = [
       "Yes. We work with startups, SMEs, and growth-stage brands across multiple regions and time zones."
   },
   {
+    question: "Do you provide digital marketing services in Gurugram, Delhi, and Noida?",
+    answer:
+      "Yes. We support brands across Gurugram, Delhi, Noida, and wider NCR with website development, SEO, paid ads, and automation."
+  },
+  {
     question: "What do you need from clients to begin?",
     answer:
       "We need business goals, product/service details, brand assets, and access to relevant tools (website CMS, ad accounts, analytics)."

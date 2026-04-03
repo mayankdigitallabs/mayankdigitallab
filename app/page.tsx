@@ -541,7 +541,7 @@ export default function HomePage() {
             description="These internal links are grouped to help visitors and search engines discover your key commercial pages."
           />
           <div className="mb-5 flex flex-wrap gap-2">
-            {seoKeywords.home.map((keyword) => (
+            {seoKeywords.home.slice(0, 14).map((keyword) => (
               <span
                 key={keyword}
                 className="rounded-full border border-slate-200 bg-slate-50/80 px-3 py-1 text-xs font-medium text-slate-600"
