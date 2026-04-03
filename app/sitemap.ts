@@ -17,10 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/gallery",
     "/testimonials",
     "/contact",
-    "/faqs",
-    "/privacy-policy",
-    "/terms",
-    "/blog"
+    "/faqs"
   ].map((route) => ({
     url: `${siteConfig.domain}${route}`,
     lastModified: new Date(),

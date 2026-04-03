@@ -4,11 +4,21 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { testimonials } from "@/data/testimonials";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Testimonials",
   description:
-    "Read client testimonials and success stories from businesses that scaled with Mayank Digital Labs websites, SEO, and paid ads services."
+    "Read client testimonials and success stories from businesses that scaled with Mayank Digital Labs websites, SEO, and paid ads services.",
+  alternates: {
+    canonical: "/testimonials"
+  },
+  openGraph: {
+    title: "Testimonials | Mayank Digital Labs",
+    description: "Real client feedback from growth engagements across websites, SEO, and paid ads.",
+    url: `${siteConfig.domain}/testimonials`,
+    type: "website"
+  }
 };
 
 export default function TestimonialsPage() {

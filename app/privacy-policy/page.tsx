@@ -1,9 +1,23 @@
 ﻿import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy for Mayank Digital Labs."
+  description: "Privacy policy for Mayank Digital Labs.",
+  alternates: {
+    canonical: "/privacy-policy"
+  },
+  robots: {
+    index: false,
+    follow: false
+  },
+  openGraph: {
+    title: "Privacy Policy | Mayank Digital Labs",
+    description: "Privacy policy and data handling information.",
+    url: `${siteConfig.domain}/privacy-policy`,
+    type: "website"
+  }
 };
 
 export default function PrivacyPolicyPage() {
@@ -19,4 +33,3 @@ export default function PrivacyPolicyPage() {
     </section>
   );
 }
-

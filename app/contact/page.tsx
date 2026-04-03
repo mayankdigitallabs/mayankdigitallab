@@ -10,7 +10,16 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Mayank Digital Labs to discuss website development, SEO, social media, Google Ads, Meta Ads, and custom digital growth plans."
+    "Contact Mayank Digital Labs to discuss website development, SEO, social media, Google Ads, Meta Ads, and custom digital growth plans.",
+  alternates: {
+    canonical: "/contact"
+  },
+  openGraph: {
+    title: "Contact | Mayank Digital Labs",
+    description: "Get in touch for a strategy call on websites, SEO, ads, and AI automation.",
+    url: `${siteConfig.domain}/contact`,
+    type: "website"
+  }
 };
 
 export default function ContactPage() {
@@ -70,7 +79,7 @@ export default function ContactPage() {
             <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-soft">
               <iframe
                 title="Mayank Digital Labs Office Map Placeholder"
-                src="https://maps.google.com/maps?q=koramangala%20bengaluru&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
                 className="h-72 w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

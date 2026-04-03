@@ -22,9 +22,6 @@ const body = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
-  alternates: {
-    canonical: "/"
-  },
   title: {
     default: "Mayank Digital Labs | Website Development & Marketing Agency Worldwide",
     template: "%s | Mayank Digital Labs"
@@ -84,6 +81,11 @@ export const metadata: Metadata = {
   }
 };
 
+const placeholderSocialPattern = /^https?:\/\/(www\.)?(instagram|linkedin|facebook|youtube)\.com\/?$/i;
+const validSocialLinks = siteConfig.socialLinks
+  .map((item) => item.href.trim())
+  .filter((href) => href.length > 0 && !placeholderSocialPattern.test(href));
+
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["ProfessionalService", "LocalBusiness"],
@@ -104,15 +106,22 @@ const organizationSchema = {
   ],
   telephone: siteConfig.phone,
   email: siteConfig.email,
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: siteConfig.phone,
+    contactType: "customer support",
+    areaServed: "IN",
+    availableLanguage: ["en", "hi"]
+  },
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Koramangala 5th Block",
-    addressLocality: "Bengaluru",
-    addressRegion: "Karnataka",
-    postalCode: "560095",
-    addressCountry: "IN"
+    streetAddress: siteConfig.address,
+    addressLocality: siteConfig.businessLocality,
+    addressRegion: siteConfig.businessRegion,
+    postalCode: siteConfig.postalCode,
+    addressCountry: siteConfig.countryCode
   },
-  sameAs: siteConfig.socialLinks.map((item) => item.href)
+  ...(validSocialLinks.length > 0 ? { sameAs: validSocialLinks } : {})
 };
 
 const websiteSchema = {

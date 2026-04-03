@@ -1,9 +1,23 @@
 ﻿import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Terms and conditions for Mayank Digital Labs."
+  description: "Terms and conditions for Mayank Digital Labs.",
+  alternates: {
+    canonical: "/terms"
+  },
+  robots: {
+    index: false,
+    follow: false
+  },
+  openGraph: {
+    title: "Terms & Conditions | Mayank Digital Labs",
+    description: "Terms and conditions for service delivery and engagement.",
+    url: `${siteConfig.domain}/terms`,
+    type: "website"
+  }
 };
 
 export default function TermsPage() {
@@ -19,4 +33,3 @@ export default function TermsPage() {
     </section>
   );
 }
-

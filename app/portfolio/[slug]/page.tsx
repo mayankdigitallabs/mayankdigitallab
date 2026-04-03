@@ -6,6 +6,7 @@ import { CheckCircle2 } from "lucide-react";
 import { projects } from "@/data/projects";
 import { Container } from "@/components/ui/Container";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
+import { siteConfig } from "@/data/site";
 
 type ProjectDetailPageProps = {
   params: Promise<{ slug: string }>;
@@ -27,7 +28,22 @@ export async function generateMetadata({ params }: ProjectDetailPageProps): Prom
 
   return {
     title: `${project.name} Case Study`,
-    description: `${project.name} (${project.industry}) case study: ${project.result}`
+    description: `${project.name} (${project.industry}) case study: ${project.result}`,
+    alternates: {
+      canonical: `/portfolio/${project.slug}`
+    },
+    openGraph: {
+      title: `${project.name} Case Study | Mayank Digital Labs`,
+      description: `${project.name} (${project.industry}) case study: ${project.result}`,
+      url: `${siteConfig.domain}/portfolio/${project.slug}`,
+      type: "article",
+      images: [
+        {
+          url: project.thumbnail,
+          alt: `${project.name} case study`
+        }
+      ]
+    }
   };
 }
 

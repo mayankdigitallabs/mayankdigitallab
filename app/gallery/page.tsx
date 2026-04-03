@@ -2,11 +2,21 @@
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "Browse Mayank Digital Labs gallery showcasing website designs, social media creatives, ad campaign snapshots, and branding assets."
+    "Browse Mayank Digital Labs gallery showcasing website designs, social media creatives, ad campaign snapshots, and branding assets.",
+  alternates: {
+    canonical: "/gallery"
+  },
+  openGraph: {
+    title: "Gallery | Mayank Digital Labs",
+    description: "Creative assets, ad snapshots, and brand visuals built for growth-focused brands.",
+    url: `${siteConfig.domain}/gallery`,
+    type: "website"
+  }
 };
 
 export default function GalleryPage() {

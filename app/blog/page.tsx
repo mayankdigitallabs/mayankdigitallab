@@ -1,10 +1,24 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Mayank Digital Labs blog placeholder page for future SEO, ads, and digital growth content."
+  description: "Mayank Digital Labs blog placeholder page for future SEO, ads, and digital growth content.",
+  alternates: {
+    canonical: "/blog"
+  },
+  robots: {
+    index: false,
+    follow: false
+  },
+  openGraph: {
+    title: "Blog | Mayank Digital Labs",
+    description: "Upcoming practical growth content on SEO, paid ads, and conversion systems.",
+    url: `${siteConfig.domain}/blog`,
+    type: "website"
+  }
 };
 
 export default function BlogPage() {
@@ -25,4 +39,3 @@ export default function BlogPage() {
     </section>
   );
 }
-

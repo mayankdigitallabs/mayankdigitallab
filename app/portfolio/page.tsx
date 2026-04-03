@@ -3,11 +3,21 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
+import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "Explore Mayank Digital Labs portfolio projects across e-commerce, coaching, real estate, healthcare, and local services with measurable growth outcomes."
+    "Explore Mayank Digital Labs portfolio projects across e-commerce, coaching, real estate, healthcare, and local services with measurable growth outcomes.",
+  alternates: {
+    canonical: "/portfolio"
+  },
+  openGraph: {
+    title: "Portfolio | Mayank Digital Labs",
+    description: "Case studies with measurable outcomes across websites, SEO, and paid media.",
+    url: `${siteConfig.domain}/portfolio`,
+    type: "website"
+  }
 };
 
 export default function PortfolioPage() {
