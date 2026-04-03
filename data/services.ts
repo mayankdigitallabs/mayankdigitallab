@@ -137,6 +137,23 @@ export const services: Service[] = [
       "CTA and form UX optimization",
       "Developer-ready design documentation"
     ]
+  },
+  {
+    slug: "ai-agent-automation",
+    title: "AI Agent Automation Services",
+    shortDescription:
+      "Custom AI agents that handle lead qualification, follow-ups, CRM updates, and repetitive workflows across your business.",
+    outcome: "Reduce manual work, improve response speed, and scale operations without adding headcount.",
+    icon: "LayoutGrid",
+    startingPrice: "USD $220/month | INR 17,999/month",
+    pricingNote: "Starting at USD $220/month | INR 17,999/month",
+    includeList: [
+      "Lead capture, qualification, and routing automation",
+      "CRM updates, tagging, and pipeline stage automation",
+      "WhatsApp, email, and web follow-up sequence orchestration",
+      "Knowledge-base powered AI responses with escalation logic",
+      "Performance monitoring and monthly optimization roadmap"
+    ]
   }
 ];
 
@@ -192,7 +209,8 @@ export const detailedServices: Service[] = [
     includeList: services[5].includeList
   },
   services[6],
-  services[7]
+  services[7],
+  services[8]
 ];
 
 export const highlightCards = [

@@ -6,9 +6,9 @@ export const siteConfig = {
   shortBrand: "Mayank Digital Labs",
   domain: "https://mayank-digital-labs.vercel.app",
   tagline: "Growth-focused websites, SEO, ads, and AI automation for ambitious brands worldwide.",
-  address: "4th Floor, Koramangala 5th Block, Bengaluru, Karnataka 560095",
-  phone: "+91 98765 43210",
-  email: "hello@mayankdigitallabs.in",
+  address: "Sector 39 Kanhai More, Gurugram, Haryana,122022 India",
+  phone: "+91 8882663340",
+  email: "mayankdigitallabs@gmail.com",
   workingHours: "Mon - Sat: 10:00 AM to 7:00 PM IST",
   socialLinks: [
     { label: "Instagram", href: "https://instagram.com" },

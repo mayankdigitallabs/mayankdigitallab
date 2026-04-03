@@ -38,7 +38,8 @@ export const seoKeywords = {
     "sales follow-up automation with ai"
   ],
   designServices: [
-    "graphic design services worldwide",
+    "graphic design services In Gurugram",
+    "graphic design services In Gurgaon",
     "ui ux design services agency",
     "brand identity and visual design services",
     "website and product ui ux design",
