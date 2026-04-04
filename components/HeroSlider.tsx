@@ -56,20 +56,18 @@ export function HeroSlider() {
       </div>
 
       <div className="relative mt-5 h-44 overflow-hidden rounded-2xl border border-slate-700/60 sm:h-52 md:h-56">
-        {heroSlides.map((slide, index) => (
-          <Image
-            key={`${slide.title}-image`}
-            src={slide.image}
-            alt={slide.imageAlt}
-            fill
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 42vw"
-            quality={72}
-            className={cn(
-              "object-cover transition duration-700",
-              current === index ? "scale-100 opacity-100" : "pointer-events-none scale-105 opacity-0"
-            )}
-          />
-        ))}
+        <Image
+          key={`${heroSlides[current].title}-image`}
+          src={heroSlides[current].image}
+          alt={heroSlides[current].imageAlt}
+          fill
+          priority={current === 0}
+          fetchPriority={current === 0 ? "high" : "auto"}
+          loading={current === 0 ? "eager" : "lazy"}
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 42vw"
+          quality={68}
+          className="object-cover transition duration-500"
+        />
       </div>
     </div>
   );

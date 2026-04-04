@@ -27,9 +27,18 @@ export function Header() {
   const isAIDropdownActive = aiAutomationNavItems.some((item) => isLinkActive(item.href));
 
   useEffect(() => {
-    const onScroll = () => setHasScrolled(window.scrollY > 10);
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        const next = window.scrollY > 10;
+        setHasScrolled((prev) => (prev === next ? prev : next));
+        ticking = false;
+      });
+    };
     onScroll();
-    window.addEventListener("scroll", onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
