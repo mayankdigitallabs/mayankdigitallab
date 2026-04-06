@@ -212,8 +212,9 @@ https://www.google.com/maps/search/dealer+YOUR+PRODUCT+CITY
 </footer>
 `;
 
-export default function BlogPost({ params }: { params: { slug: string } }) {
-  if (params.slug !== "ai-dealer-intelligence-system") {
+export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  if (slug !== "ai-dealer-intelligence-system") {
     notFound();
   }
 
