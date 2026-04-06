@@ -1,0 +1,52 @@
+export interface BlogPost {
+  slug: string;
+  title: string;
+  description: string;
+  date: string;
+  readTime: string;
+  featured?: boolean;
+  published: boolean;
+}
+
+export const blogPosts: BlogPost[] = [
+  {
+    slug: "what-is-mcp-model-context-protocol",
+    title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
+    description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.",
+    date: "2026-04-06",
+    readTime: "25 min read",
+    featured: true,
+    published: true,
+  },
+  {
+    slug: "ai-dealer-intelligence-system",
+    title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally",
+    description: "A complete technical guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for global B2B manufacturers.",
+    date: "2026-04-06",
+    readTime: "14 min read",
+    featured: false,
+    published: true,
+  },
+  // Add more blog posts here as you create them
+  // {
+  //   slug: "your-new-blog-slug",
+  //   title: "Your Blog Title",
+  //   description: "Brief description of your blog post",
+  //   date: "2026-04-06",
+  //   readTime: "10 min read",
+  //   featured: false,
+  //   published: true,
+  // },
+];
+
+export const getAllBlogPosts = () => {
+  return blogPosts.filter(post => post.published);
+};
+
+export const getFeaturedBlogPosts = () => {
+  return blogPosts.filter(post => post.published && post.featured);
+};
+
+export const getBlogPostBySlug = (slug: string) => {
+  return blogPosts.find(post => post.slug === slug && post.published);
+};
