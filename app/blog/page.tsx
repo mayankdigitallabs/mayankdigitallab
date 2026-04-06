@@ -51,6 +51,22 @@ export default function BlogPage() {
               </Link>
             </div>
           </article>
+
+          <article className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+            <p className="text-xs uppercase tracking-[0.22em] text-slate-500">Next up</p>
+            <h2 className="mt-3 text-2xl font-semibold text-ink-900">
+              More practical AI automation and B2B growth workflows
+            </h2>
+            <p className="mt-4 text-sm leading-6 text-slate-600">
+              More case-driven posts on automation, lead systems, and conversion strategy are coming soon. Subscribe to stay updated.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
+              <span className="text-xs uppercase tracking-[0.2em] text-slate-500">Coming soon</span>
+              <span className="inline-flex rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700">
+                Stay tuned
+              </span>
+            </div>
+          </article>
         </div>
       </Container>
     </section>
