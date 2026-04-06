@@ -1,45 +1,57 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import type { BlogPost } from "@/data/blogs";
+import { getBlogPostBySlug, getAllBlogPosts } from "@/data/blogs";
+import { siteConfig } from "@/data/site";
 
-export const metadata: Metadata = {
-  title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally | Mayank Digital Lab",
-  description: "A complete step-by-step guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline. Scrape any marketplace worldwide, score dealers 1–10, and automate outreach — for any B2B manufacturer or distributor.",
-  keywords: "AI dealer intelligence, B2B sales automation, dealer scoring system, WhatsApp automation, Google Apps Script, IndiaMart scraping, global lead generation, sales pipeline automation",
-  authors: [{ name: "Mayank Digital Lab" }],
-  alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/ai-dealer-intelligence-system"
-  },
-  openGraph: {
-    type: "article",
-    title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally",
-    description: "Scrape any marketplace, score dealers with AI, automate WhatsApp outreach, and sync everything to a live dashboard.",
-    url: "https://mayankdigitallab.vercel.app/blog/ai-dealer-intelligence-system",
-    siteName: "Mayank Digital Lab"
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally",
-    description: "Full guide: AI dealer scoring + WhatsApp automation + live dashboard. Any industry. Any country. Unlimited scale."
+export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+  const post = getBlogPostBySlug(params.slug);
+
+  if (!post) {
+    return {
+      title: "Blog post not found | Mayank Digital Lab",
+      description: "The requested blog post could not be found.",
+      robots: { index: false, follow: false }
+    };
   }
-};
+
+  return {
+    title: `${post.title} | Mayank Digital Lab`,
+    description: post.description,
+    keywords: post.keywords ?? [post.title, "Mayank Digital Lab", "AI blog"],
+    authors: [{ name: "Mayank Digital Lab" }],
+    alternates: {
+      canonical: `${siteConfig.domain}/blog/${post.slug}`
+    },
+    robots: {
+      index: true,
+      follow: true
+    },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.description,
+      url: `${siteConfig.domain}/blog/${post.slug}`,
+      siteName: "Mayank Digital Lab"
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.description,
+      creator: "@mayankdigitallab"
+    }
+  };
+}
+
+export function generateStaticParams() {
+  return getAllBlogPosts()
+    .filter((post) => post.slug !== "what-is-mcp-model-context-protocol")
+    .map((post) => ({ slug: post.slug }));
+}
 
 const blogHtml = `
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "How to Build an AI-Powered Dealer Intelligence System That Scales Globally",
-  "description": "A complete step-by-step guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline that works for any B2B manufacturer or distributor, in any country.",
-  "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://mayankdigitallab.vercel.app" },
-  "publisher": { "@type": "Organization", "name": "Mayank Digital Lab" },
-  "datePublished": "2026-04-06",
-  "articleSection": "AI & Automation",
-  "keywords": ["dealer intelligence", "B2B automation", "AI scoring", "WhatsApp automation", "global lead generation", "Google Apps Script"]
-}
-</script>
 
 <style>
   :root {
@@ -645,17 +657,51 @@ L: Next Action     M: Flag
 </footer>
 `;
 
-const mcpBlogHtml = `<section style="background: #1a1208; color: #faf6ee; text-align: center; padding: 200px 40px; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;"><h1 style="font-family: 'Fraunces', serif; font-size: 64px; font-weight: 900; margin-bottom: 20px; letter-spacing: -2px;">MCP Guide<br><span style="color: #f5b942; font-style: italic;">Coming Soon</span></h1><p style="font-size: 20px; color: rgba(250,246,238,0.65); max-width: 560px; margin: 0 auto;">The complete Model Context Protocol guide is being prepared. Check back very soon for a comprehensive walkthrough, code examples, and case studies!</p></section>`;
+function createStructuredData(post: BlogPost) {
+  return JSON.stringify(
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      headline: post.title,
+      description: post.description,
+      author: {
+        "@type": "Organization",
+        name: "Mayank Digital Lab",
+        url: siteConfig.domain
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Mayank Digital Lab",
+        url: siteConfig.domain
+      },
+      datePublished: post.date,
+      dateModified: post.date,
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": `${siteConfig.domain}/blog/${post.slug}`
+      },
+      keywords: post.keywords ?? [],
+      articleSection: "AI & Automation"
+    },
+    null,
+    2
+  ).replace(/</g, "\\u003c");
+}
 
-export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
+const blogHtmlBySlug: Record<string, string> = {
+  "ai-dealer-intelligence-system": blogHtml
+};
 
-  if (slug === "ai-dealer-intelligence-system") {
-    return <div dangerouslySetInnerHTML={{ __html: blogHtml }} />;
-  } else if (slug === "mcp-model-context-protocol") {
-    // MCP blog post will be rendered here
-    return <div dangerouslySetInnerHTML={{ __html: mcpBlogHtml }} />;
+export default async function BlogPost({ params }: { params: { slug: string } }) {
+  const { slug } = params;
+  const post = getBlogPostBySlug(slug);
+  const html = blogHtmlBySlug[slug];
+
+  if (!post || !html) {
+    notFound();
   }
 
-  notFound();
+  const jsonLd = `<script type="application/ld+json">${createStructuredData(post)}</script>`;
+
+  return <div dangerouslySetInnerHTML={{ __html: jsonLd + html }} />;
 }

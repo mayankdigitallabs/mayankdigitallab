@@ -4,6 +4,7 @@ export interface BlogPost {
   description: string;
   date: string;
   readTime: string;
+  keywords?: string[];
   featured?: boolean;
   published: boolean;
 }
@@ -15,6 +16,7 @@ export const blogPosts: BlogPost[] = [
     description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.",
     date: "2026-04-06",
     readTime: "25 min read",
+    keywords: ["MCP", "Model Context Protocol", "AI tools", "Claude", "Anthropic", "AI integration"],
     featured: true,
     published: true,
   },
@@ -24,6 +26,7 @@ export const blogPosts: BlogPost[] = [
     description: "A complete technical guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for global B2B manufacturers.",
     date: "2026-04-06",
     readTime: "14 min read",
+    keywords: ["AI dealer intelligence", "B2B sales automation", "WhatsApp automation", "Google Apps Script", "lead scoring"],
     featured: false,
     published: true,
   },

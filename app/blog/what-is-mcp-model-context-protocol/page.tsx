@@ -48,6 +48,33 @@ export default function MCPGuidePage() {
   return (
     <div dangerouslySetInnerHTML={{
       __html: `
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "TechArticle",
+          "headline": "What is MCP (Model Context Protocol)? Complete Guide 2026 — How AI Connects to Everything",
+          "description": "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams. Easy enough for beginners, deep enough for developers.",
+          "author": {
+            "@type": "Organization",
+            "name": "Mayank Digital Lab",
+            "url": "https://mayankdigitallab.vercel.app"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Mayank Digital Lab",
+            "url": "https://mayankdigitallab.vercel.app"
+          },
+          "datePublished": "2026-04-06",
+          "dateModified": "2026-04-06",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol"
+          },
+          "keywords": ["MCP", "Model Context Protocol", "MCP guide", "AI tools integration", "Claude MCP", "Anthropic MCP", "AI protocol", "LLM", "AI integration"],
+          "articleSection": "Technology",
+          "inLanguage": "en-US"
+        }
+        </script>
         <style>
           :root {
             --ink: #1a1208;
