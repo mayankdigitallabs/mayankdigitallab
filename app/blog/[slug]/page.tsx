@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 
 export const metadata: Metadata = {
   title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally | Mayank Digital Lab",
@@ -28,7 +29,12 @@ export const metadata: Metadata = {
   }
 };
 
-export default function BlogPost() {
+export default function BlogPost({ params }: { params: { slug: string } }) {
+  if (params.slug !== "ai-dealer-intelligence-system") {
+    notFound();
+  }
+
+  return (
   return (
     <div>
       {/* The HTML content goes here, but converted to JSX */}
