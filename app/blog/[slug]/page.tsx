@@ -645,11 +645,17 @@ L: Next Action     M: Flag
 </footer>
 `;
 
+const mcpBlogHtml = `<section style="background: #1a1208; color: #faf6ee; text-align: center; padding: 200px 40px; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;"><h1 style="font-family: 'Fraunces', serif; font-size: 64px; font-weight: 900; margin-bottom: 20px; letter-spacing: -2px;">MCP Guide<br><span style="color: #f5b942; font-style: italic;">Coming Soon</span></h1><p style="font-size: 20px; color: rgba(250,246,238,0.65); max-width: 560px; margin: 0 auto;">The complete Model Context Protocol guide is being prepared. Check back very soon for a comprehensive walkthrough, code examples, and case studies!</p></section>`;
+
 export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (slug !== "ai-dealer-intelligence-system") {
-    notFound();
+
+  if (slug === "ai-dealer-intelligence-system") {
+    return <div dangerouslySetInnerHTML={{ __html: blogHtml }} />;
+  } else if (slug === "mcp-model-context-protocol") {
+    // MCP blog post will be rendered here
+    return <div dangerouslySetInnerHTML={{ __html: mcpBlogHtml }} />;
   }
 
-  return <div dangerouslySetInnerHTML={{ __html: blogHtml }} />;
+  notFound();
 }
