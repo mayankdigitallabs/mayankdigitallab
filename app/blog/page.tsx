@@ -36,15 +36,15 @@ export default function BlogPage() {
           <article className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
             <p className="text-xs uppercase tracking-[0.22em] text-slate-500">Featured post</p>
             <h2 className="mt-3 text-2xl font-semibold text-ink-900">
-              How to Build an AI-Powered Dealer Intelligence System That Scales Globally
+              What is MCP (Model Context Protocol)? Complete Guide 2026
             </h2>
             <p className="mt-4 text-sm leading-6 text-slate-600">
-              A complete technical guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for global B2B manufacturers.
+              Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.
             </p>
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-              <span className="text-xs uppercase tracking-[0.2em] text-slate-500">April 6, 2026 · 14 min read</span>
+              <span className="text-xs uppercase tracking-[0.2em] text-slate-500">April 6, 2026 · 25 min read</span>
               <Link
-                href="/blog/ai-dealer-intelligence-system"
+                href="/blog/what-is-mcp-model-context-protocol"
                 className="inline-flex rounded-full bg-ink-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
               >
                 Read the post
