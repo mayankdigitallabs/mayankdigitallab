@@ -44,6 +44,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "n8n-vs-make-vs-zapier-complete-guide-2026",
+    title: "n8n vs Make vs Zapier vs Pabbly vs Power Automate: Ultimate Automation Tools Guide 2026",
+    description: "The world's most complete guide to automation tools in 2026. Compare n8n, Make, Zapier, Pabbly Connect, ActivePieces, Pipedream & Power Automate.",
+    date: "2026-04-07",
+    category: "AI & Automation",
+    readTime: "30 min read",
+    keywords: ["n8n", "Make.com", "Zapier", "Pabbly Connect", "workflow automation", "no-code tools"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
