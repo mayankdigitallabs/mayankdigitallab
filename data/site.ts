@@ -32,7 +32,8 @@ export const navItems: NavItem[] = [
   { label: "About", href: "/about" },
   { label: "Gallery", href: "/gallery" },
   { label: "Testimonials", href: "/testimonials" },
-  { label: "Contact", href: "/contact" }
+  { label: "Contact", href: "/contact" },
+  { label: "Blog", href: "/blog" }
 ];
 
 export const aiAutomationNavItems: NavItem[] = [

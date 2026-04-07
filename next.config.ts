@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   compress: true,
+  turbopack: {
+    root: process.cwd()
+  },
   images: {
     qualities: [72, 75],
     formats: ["image/avif", "image/webp"],

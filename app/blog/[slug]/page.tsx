@@ -4,8 +4,13 @@ import type { BlogPost } from "@/data/blogs";
 import { getBlogPostBySlug, getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
-  const post = getBlogPostBySlug(params.slug);
+type BlogPageParams = {
+  slug: string;
+};
+
+export async function generateMetadata({ params }: { params: Promise<BlogPageParams> }): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getBlogPostBySlug(slug);
 
   if (!post) {
     return {
@@ -692,8 +697,8 @@ const blogHtmlBySlug: Record<string, string> = {
   "ai-dealer-intelligence-system": blogHtml
 };
 
-export default async function BlogPost({ params }: { params: { slug: string } }) {
-  const { slug } = params;
+export default async function BlogPost({ params }: { params: Promise<BlogPageParams> }) {
+  const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   const html = blogHtmlBySlug[slug];
 
