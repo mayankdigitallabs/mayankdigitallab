@@ -33,6 +33,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "complete-seo-guide-2026",
+    title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step)",
+    description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO.",
+    date: "2026-04-07",
+    category: "SEO & Digital Marketing",
+    readTime: "20 min read",
+    keywords: ["SEO guide 2026", "how to rank #1 on Google", "technical SEO", "on-page SEO", "off-page SEO"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
