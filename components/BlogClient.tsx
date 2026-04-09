@@ -2,7 +2,6 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 import { type BlogPost } from "@/data/blogs";
 
@@ -10,336 +9,631 @@ interface BlogClientProps {
   initialBlogPosts: BlogPost[];
 }
 
+/* ── Cover image map (add new slugs here as blogs are published) ── */
+const coverImages: Record<string, string> = {
+  "what-is-mcp-model-context-protocol":
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-dealer-intelligence-system":
+    "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "complete-seo-guide-2026":
+    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "n8n-vs-make-vs-zapier-complete-guide-2026":
+    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "cloud-misconfiguration-cost-guide-2026":
+    "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800",
+};
+
+const DEFAULT_COVER =
+  "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800";
+
+function getCover(slug: string): string {
+  return coverImages[slug] ?? DEFAULT_COVER;
+}
+
+function formatDate(dateStr: string): string {
+  return new Date(dateStr).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  });
+}
+
+/* ── Brand tokens ── */
+const C = {
+  dark: "#1a1208",
+  orange: "#d4820a",
+  orangeHover: "#b86e08",
+  cream: "#faf6ee",
+  body: "#2a221a",
+  muted: "#72665a",
+  border: "#e8dfd4",
+  cardBg: "#ffffff",
+  orangeBadgeBg: "rgba(212,130,10,0.11)",
+} as const;
+
+const fontMono = "'DM Mono', 'Courier New', monospace";
+const fontSerif = "'Fraunces', Georgia, serif";
+const fontSans = "'Instrument Sans', system-ui, sans-serif";
+
+/* ── Shared sub-components ── */
+
+function CategoryBadge({ label, size = "md" }: { label: string; size?: "sm" | "md" }) {
+  return (
+    <span
+      style={{
+        fontFamily: fontMono,
+        fontSize: size === "sm" ? 9 : 10,
+        fontWeight: 600,
+        letterSpacing: "0.08em",
+        textTransform: "uppercase",
+        background: C.orangeBadgeBg,
+        color: C.orange,
+        borderRadius: 999,
+        padding: size === "sm" ? "2px 8px" : "3px 10px",
+        display: "inline-block",
+        lineHeight: 1.6,
+      }}
+    >
+      {label}
+    </span>
+  );
+}
+
+function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTime: string; showAuthor?: boolean }) {
+  return (
+    <div
+      style={{
+        display: "flex",
+        gap: 12,
+        fontSize: 11,
+        color: C.muted,
+        fontFamily: fontMono,
+        flexWrap: "wrap",
+        alignItems: "center",
+      }}
+    >
+      {showAuthor && <span>By Mayank Digital Lab</span>}
+      {showAuthor && <span style={{ opacity: 0.4 }}>·</span>}
+      <span>{formatDate(date)}</span>
+      <span style={{ opacity: 0.4 }}>·</span>
+      <span>{readTime}</span>
+    </div>
+  );
+}
+
+/* Latest Post — large card */
+function LatestPostCard({ post }: { post: BlogPost }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none", display: "block" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 14,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 2px 16px rgba(26,18,8,0.08)",
+          transition: "transform 0.2s, box-shadow 0.2s",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 8px 28px rgba(26,18,8,0.13)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(26,18,8,0.08)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={800}
+          height={420}
+          loading="eager"
+          style={{ width: "100%", height: 240, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "22px 24px 26px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} />
+          <h2
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "clamp(1.05rem,2vw,1.25rem)",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "10px 0 8px",
+              lineHeight: 1.35,
+            }}
+          >
+            {post.title}
+          </h2>
+          <p style={{ fontSize: 13, color: C.muted, lineHeight: 1.72, margin: "0 0 16px", flex: 1 }}>
+            {post.description}
+          </p>
+          <PostMeta date={post.date} readTime={post.readTime} />
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Editor's Pick small card */
+function PickCard({ post }: { post: BlogPost }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 10,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 1px 8px rgba(26,18,8,0.06)",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          transition: "transform 0.15s, box-shadow 0.15s",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-2px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 20px rgba(26,18,8,0.12)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 1px 8px rgba(26,18,8,0.06)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={400}
+          height={200}
+          loading="lazy"
+          style={{ width: "100%", height: 116, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "12px 14px 14px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} size="sm" />
+          <h3
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "0.82rem",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "7px 0 6px",
+              lineHeight: 1.42,
+              flex: 1,
+            }}
+          >
+            {post.title}
+          </h3>
+          <p style={{ fontSize: 10, color: C.muted, fontFamily: fontMono, margin: 0 }}>
+            {formatDate(post.date)}
+          </p>
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Grid post card */
+function GridCard({ post }: { post: BlogPost }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 12,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 2px 10px rgba(26,18,8,0.06)",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          transition: "transform 0.2s, box-shadow 0.2s",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 8px 24px rgba(26,18,8,0.12)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 10px rgba(26,18,8,0.06)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={400}
+          height={220}
+          loading="lazy"
+          style={{ width: "100%", height: 168, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "16px 18px 20px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} />
+          <h3
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "0.95rem",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "9px 0 7px",
+              lineHeight: 1.4,
+              flex: 1,
+            }}
+          >
+            {post.title}
+          </h3>
+          <p style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, margin: "0 0 14px" }}>
+            {post.description.length > 105 ? post.description.slice(0, 105) + "…" : post.description}
+          </p>
+          <PostMeta date={post.date} readTime={post.readTime} showAuthor={false} />
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Newsletter banner */
+function NewsletterBanner() {
+  return (
+    <div
+      style={{
+        background: C.dark,
+        borderRadius: 14,
+        padding: "36px 32px",
+        display: "flex",
+        flexWrap: "wrap",
+        alignItems: "center",
+        justifyContent: "space-between",
+        gap: 24,
+        margin: "48px 0",
+      }}
+    >
+      <div style={{ flex: "1 1 280px" }}>
+        <p
+          style={{
+            fontFamily: fontMono,
+            fontSize: 10,
+            letterSpacing: "0.22em",
+            textTransform: "uppercase",
+            color: C.orange,
+            margin: "0 0 6px",
+          }}
+        >
+          Stay Updated
+        </p>
+        <h2
+          style={{
+            fontFamily: fontSerif,
+            fontSize: "clamp(1.1rem,2.5vw,1.5rem)",
+            fontWeight: 700,
+            color: C.cream,
+            margin: "0 0 6px",
+          }}
+        >
+          Keep up to date with digital marketing!
+        </h2>
+        <p style={{ fontSize: 13, color: "#b5a89a", margin: 0, lineHeight: 1.65 }}>
+          Our newsletter covers the latest posts and news in AI, SEO &amp; automation.
+        </p>
+      </div>
+      <div
+        style={{
+          display: "flex",
+          gap: 10,
+          flex: "0 0 auto",
+          flexWrap: "wrap",
+        }}
+      >
+        <input
+          type="email"
+          placeholder="Your email address"
+          style={{
+            padding: "10px 16px",
+            borderRadius: 8,
+            border: "1px solid rgba(255,255,255,0.15)",
+            background: "rgba(255,255,255,0.08)",
+            color: C.cream,
+            fontSize: 13,
+            outline: "none",
+            minWidth: 200,
+            fontFamily: fontSans,
+          }}
+        />
+        <button
+          type="button"
+          style={{
+            background: C.orange,
+            color: "#fff",
+            border: "none",
+            borderRadius: 8,
+            padding: "10px 22px",
+            fontWeight: 700,
+            fontSize: 13,
+            cursor: "pointer",
+            fontFamily: fontSans,
+            whiteSpace: "nowrap",
+          }}
+        >
+          Sign up →
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/* ── Main component ── */
 export function BlogClient({ initialBlogPosts }: BlogClientProps) {
-  const [activeCategory, setActiveCategory] = useState<string>("All");
-  const [sortOption, setSortOption] = useState<string>("Newest");
-  const [searchTerm, setSearchTerm] = useState<string>("");
+  const [activeCategory, setActiveCategory] = useState("All");
+  const [searchTerm, setSearchTerm] = useState("");
+
   const categories = useMemo(
-    () => ["All", ...Array.from(new Set(initialBlogPosts.map((post) => post.category))).sort()],
+    () => ["All", ...Array.from(new Set(initialBlogPosts.map((p) => p.category))).sort()],
     [initialBlogPosts]
   );
+
   const filteredPosts = useMemo(() => {
-    const categoryFiltered =
+    let posts =
       activeCategory === "All"
         ? initialBlogPosts
-        : initialBlogPosts.filter((post) => post.category === activeCategory);
-
-    const normalizedSearchTerm = searchTerm.trim().toLowerCase();
-    if (!normalizedSearchTerm) {
-      return categoryFiltered;
-    }
-
-    return categoryFiltered.filter(
-      (post) =>
-        post.title.toLowerCase().includes(normalizedSearchTerm) ||
-        post.description.toLowerCase().includes(normalizedSearchTerm) ||
-        post.category.toLowerCase().includes(normalizedSearchTerm)
-    );
-  }, [activeCategory, initialBlogPosts, searchTerm]);
-  const sortedPosts = useMemo(() => {
-    const posts = [...filteredPosts];
-    if (sortOption === "Newest") {
-      return posts.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-    }
-    if (sortOption === "Oldest") {
-      return posts.sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
-    }
-    if (sortOption === "Featured") {
-      return [
-        ...posts.filter((post) => post.featured),
-        ...posts.filter((post) => !post.featured)
-      ];
+        : initialBlogPosts.filter((p) => p.category === activeCategory);
+    if (searchTerm.trim()) {
+      const q = searchTerm.toLowerCase();
+      posts = posts.filter(
+        (p) =>
+          p.title.toLowerCase().includes(q) ||
+          p.description.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q)
+      );
     }
     return posts;
-  }, [filteredPosts, sortOption]);
-  const featuredPosts = filteredPosts.filter((post) => post.featured);
-  const categoryStyles: Record<string, string> = {
-    "MCP & AI": "bg-violet-100 text-violet-700",
-    "B2B Automation": "bg-sky-100 text-sky-700",
-    "AI Strategy": "bg-emerald-100 text-emerald-700",
-    Growth: "bg-amber-100 text-amber-700",
-    All: "bg-slate-100 text-slate-900"
-  };
+  }, [activeCategory, initialBlogPosts, searchTerm]);
+
+  const sortedPosts = useMemo(
+    () =>
+      [...filteredPosts].sort(
+        (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+      ),
+    [filteredPosts]
+  );
+
+  const isDefaultView = activeCategory === "All" && !searchTerm.trim();
+  const latestPost = isDefaultView ? sortedPosts[0] ?? null : null;
+  const editorsPicks = isDefaultView ? sortedPosts.slice(1, 5) : [];
+  const gridPosts = isDefaultView ? sortedPosts.slice(5) : sortedPosts;
 
   const schema = {
     "@context": "https://schema.org",
     "@type": "Blog",
     url: `${siteConfig.domain}/blog`,
-    name: "Mayank Digital Labs Blog",
+    name: "Mayank Digital Lab Blog",
     description:
-      "Expert articles on AI automation, MCP integrations, B2B sales systems, SEO, and conversion-driven web strategy.",
-    blogPost: initialBlogPosts.map((post: BlogPost) => ({
+      "Expert articles on AI automation, MCP integrations, B2B growth, SEO, and digital marketing.",
+    blogPost: initialBlogPosts.map((post) => ({
       "@type": "BlogPosting",
       headline: post.title,
       description: post.description,
       articleSection: post.category,
       url: `${siteConfig.domain}/blog/${post.slug}`,
       datePublished: post.date,
-      author: {
-        "@type": "Organization",
-        name: "Mayank Digital Lab"
-      }
-    }))
+      author: { "@type": "Organization", name: "Mayank Digital Lab" },
+    })),
   };
 
   return (
-    <section className="bg-slate-950/5 py-20 sm:py-24" itemScope itemType="https://schema.org/Blog">
-      <Container className="space-y-10">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
+    <div style={{ background: C.cream, minHeight: "100vh", fontFamily: fontSans }}>
+      {/* Google Fonts for MCP brand typography */}
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');`,
+        }}
+      />
 
-        <div className="rounded-[2rem] border border-slate-200/80 bg-white/95 p-8 shadow-2xl shadow-slate-900/5 backdrop-blur-xl sm:p-10">
-          <div className="grid gap-8 lg:grid-cols-[1.8fr_1fr] lg:items-center">
-            <div className="space-y-6">
-              <p className="inline-flex rounded-full bg-ink-900/95 px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-white shadow-sm">
-                Blog hub
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+
+      {/* ── HERO HEADER ── */}
+      <div style={{ background: C.dark, padding: "52px 24px 44px" }}>
+        <div style={{ maxWidth: 1180, margin: "0 auto" }}>
+          <p
+            style={{
+              fontFamily: fontMono,
+              fontSize: 11,
+              letterSpacing: "0.22em",
+              textTransform: "uppercase",
+              color: C.orange,
+              margin: "0 0 10px",
+            }}
+          >
+            MAYANK DIGITAL LAB
+          </p>
+          <h1
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "clamp(1.8rem,4vw,2.8rem)",
+              fontWeight: 700,
+              color: C.cream,
+              margin: "0 0 10px",
+              lineHeight: 1.18,
+            }}
+          >
+            Mayank Digital Lab Blog
+          </h1>
+          <p style={{ color: "#b5a89a", fontSize: 15, margin: 0, maxWidth: 480, lineHeight: 1.68 }}>
+            Expert tips on AI automation, SEO, cloud security, and digital growth strategies worldwide.
+          </p>
+        </div>
+      </div>
+
+      {/* ── MAIN CONTENT ── */}
+      <div style={{ maxWidth: 1180, margin: "0 auto", padding: "36px 24px 64px" }}>
+
+        {/* TOP SECTION: Latest Post + Editor's Picks */}
+        {isDefaultView && latestPost && (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+            {/* Left: Latest Post */}
+            <div>
+              <p
+                style={{
+                  fontFamily: fontMono,
+                  fontSize: 11,
+                  letterSpacing: "0.18em",
+                  textTransform: "uppercase",
+                  color: C.muted,
+                  margin: "0 0 14px",
+                }}
+              >
+                Latest Post
               </p>
+              <LatestPostCard post={latestPost} />
+            </div>
+
+            {/* Right: Editor's Picks */}
+            {editorsPicks.length > 0 && (
               <div>
-                <h1 className="font-heading text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
-                  Mayank Digital Labs Blog
-                </h1>
-                <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-                  Discover action-oriented articles on AI automation, MCP integrations, B2B growth systems, SEO, and conversion-driven web strategy. Designed to attract visitors and turn them into leads.
-                </p>
-              </div>
-
-              <div className="grid gap-3 sm:grid-cols-2">
-                <div className="rounded-3xl border border-slate-200 bg-slate-50 p-5">
-                  <p className="text-xs uppercase tracking-[0.28em] text-slate-500">Articles</p>
-                  <p className="mt-3 text-3xl font-semibold text-slate-950">{initialBlogPosts.length}</p>
-                </div>
-                <div className="rounded-3xl border border-slate-200 bg-slate-50 p-5">
-                  <p className="text-xs uppercase tracking-[0.28em] text-slate-500">Categories</p>
-                  <p className="mt-3 text-3xl font-semibold text-slate-950">{Math.max(categories.length - 1, 0)}</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="rounded-[2rem] border border-slate-200 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 p-6 text-white shadow-xl shadow-slate-900/10">
-              <p className="text-xs uppercase tracking-[0.3em] text-slate-400">Featured insight</p>
-              <div className="mt-5 space-y-5">
-                {featuredPosts.length > 0 ? (
-                  featuredPosts.map((post) => (
-                    <div key={post.slug} className="rounded-3xl bg-white/10 p-5 shadow-lg shadow-slate-950/20">
-                      <p className="text-xs uppercase tracking-[0.25em] text-slate-300">{post.category}</p>
-                      <h2 className="mt-3 text-xl font-semibold text-white">{post.title}</h2>
-                      <p className="mt-3 text-sm leading-6 text-slate-300">{post.description}</p>
-                      <Link
-                        href={`/blog/${post.slug}`}
-                        className="mt-5 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/20"
-                      >
-                        Read featured article
-                      </Link>
-                    </div>
-                  ))
-                ) : (
-                  <div className="rounded-3xl bg-white/10 p-5 shadow-lg shadow-slate-950/20">
-                    <p className="text-xs uppercase tracking-[0.25em] text-slate-300">Top article</p>
-                    <h2 className="mt-3 text-xl font-semibold text-white">Browse our most valuable growth content</h2>
-                    <p className="mt-3 text-sm leading-6 text-slate-300">
-                      You can filter by category or search to find the posts that matter most to your business.
-                    </p>
-                    <div className="mt-5 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-white">
-                      {initialBlogPosts.length} posts ready
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="grid gap-8 lg:grid-cols-[2.1fr_0.9fr]">
-          <div className="space-y-6">
-            <div className="rounded-[2rem] border border-slate-200/80 bg-white p-6 shadow-lg shadow-slate-900/5">
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                <div>
-                  <p className="text-sm font-semibold uppercase tracking-[0.25em] text-slate-500">Latest posts</p>
-                  <h2 className="mt-2 text-3xl font-semibold text-slate-950">Read what your buyers need to know</h2>
-                </div>
-                <div className="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
-                  {sortedPosts.length} posts shown
-                </div>
-              </div>
-
-              <div className="mt-6 space-y-4">
-                <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-                  <label className="relative w-full max-w-xl">
-                    <span className="sr-only">Search blog posts</span>
-                    <input
-                      value={searchTerm}
-                      onChange={(event) => setSearchTerm(event.target.value)}
-                      placeholder="Search AI, automation, growth..."
-                      className="w-full rounded-full border border-slate-200 bg-slate-50 px-5 py-3 text-sm text-slate-900 shadow-sm outline-none transition focus:border-ink-900 focus:ring-2 focus:ring-ink-100"
-                    />
-                  </label>
-
-                  <div className="flex items-center gap-3 rounded-full border border-slate-200 bg-slate-50 px-4 py-3 shadow-sm">
-                    <span className="text-sm font-semibold uppercase tracking-[0.25em] text-slate-500">Sort</span>
-                    <select
-                      value={sortOption}
-                      onChange={(event) => setSortOption(event.target.value)}
-                      className="rounded-full border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-900 outline-none transition focus:border-ink-900"
-                    >
-                      <option value="Newest">Newest</option>
-                      <option value="Oldest">Oldest</option>
-                      <option value="Featured">Featured</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div className="flex flex-wrap gap-3">
-                  {categories.map((category) => (
-                    <button
-                      key={category}
-                      type="button"
-                      onClick={() => setActiveCategory(category)}
-                      className={
-                        `rounded-full border px-4 py-2 text-sm font-semibold transition ${
-                          activeCategory === category
-                            ? "border-ink-900 bg-ink-900 text-white shadow-sm"
-                            : "border-slate-300 bg-white text-slate-600 hover:border-slate-900 hover:text-slate-900"
-                        }`
-                      }
-                    >
-                      {category}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            <div className="grid gap-6">
-              {sortedPosts.map((post) => (
-                <article key={post.slug} className="group overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-lg shadow-slate-900/5 transition-transform duration-300 hover:-translate-y-1 hover:shadow-2xl">
-                  <div className="bg-gradient-to-r from-slate-950 via-slate-900 to-slate-950 p-6 text-white">
-                    <div className="flex flex-wrap items-center gap-3">
-                      <span className={`rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] ${categoryStyles[post.category] ?? 'bg-slate-800 text-white'}`}>
-                        {post.category}
-                      </span>
-                      <span className="rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] uppercase tracking-[0.25em] text-slate-200">
-                        {post.featured ? 'Featured' : 'Article'}
-                      </span>
-                    </div>
-                    <h3 className="mt-5 text-2xl font-semibold leading-tight text-white">{post.title}</h3>
-                    <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-300">{post.description}</p>
-                  </div>
-                  <div className="p-6">
-                    <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-slate-500">
-                      <span>{new Date(post.date).toLocaleDateString('en-US', {
-                        year: 'numeric',
-                        month: 'long',
-                        day: 'numeric'
-                      })}</span>
-                      <span>{post.readTime}</span>
-                    </div>
-                    <div className="mt-6 flex flex-wrap items-center gap-3">
-                      <Link
-                        href={`/blog/${post.slug}`}
-                        className="inline-flex items-center justify-center rounded-full bg-ink-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
-                      >
-                        Read the post
-                      </Link>
-                      <div className="rounded-full border border-slate-200 bg-slate-50 px-3 py-2 text-xs uppercase tracking-[0.2em] text-slate-500">
-                        {post.category}
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              ))}
-
-              {sortedPosts.length === 0 && (
-                <div className="rounded-[2rem] border border-dashed border-slate-300 bg-slate-50 p-8 text-center text-slate-600">
-                  <p className="text-sm font-semibold uppercase tracking-[0.25em] text-slate-500">No posts found</p>
-                  <p className="mt-4 text-base leading-7">
-                    There are no blog posts in this category yet. Try another category or view all posts.
-                  </p>
-                </div>
-              )}
-            </div>
-          </div>
-
-          <aside className="space-y-6 lg:sticky lg:top-24">
-            <div className="rounded-[2rem] border border-slate-200/80 bg-white p-6 shadow-lg shadow-slate-900/5">
-              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-slate-500">Categories</p>
-              <div className="mt-5 grid gap-3">
-                {categories.filter((category) => category !== "All").map((category) => (
-                  <div key={category} className="flex items-center justify-between rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3">
-                    <span className="text-sm font-medium text-slate-900">{category}</span>
-                    <span className="rounded-full bg-slate-900/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-slate-600">
-                      {initialBlogPosts.filter((post) => post.category === category).length}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="rounded-[2rem] border border-slate-200/80 bg-gradient-to-br from-emerald-50 to-emerald-100 p-6 shadow-lg shadow-slate-900/5">
-              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-emerald-700">Most popular</p>
-              <div className="mt-5 space-y-4">
-                {initialBlogPosts
-                  .filter((post) => post.featured)
-                  .slice(0, 3)
-                  .map((post) => (
-                    <div key={post.slug} className="rounded-xl bg-white/80 p-4 shadow-sm">
-                      <p className="text-xs uppercase tracking-[0.25em] text-emerald-600">{post.category}</p>
-                      <h3 className="mt-2 text-sm font-semibold text-slate-900 leading-tight">{post.title}</h3>
-                      <Link
-                        href={`/blog/${post.slug}`}
-                        className="mt-3 inline-flex text-xs font-semibold text-emerald-700 hover:text-emerald-800"
-                      >
-                        Read now →
-                      </Link>
-                    </div>
-                  ))}
-              </div>
-            </div>
-
-            <div className="rounded-[2rem] border border-slate-200/80 bg-ink-900 p-6 text-white shadow-lg shadow-slate-950/10">
-              <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">Stay updated</p>
-              <p className="mt-3 text-sm leading-6 text-slate-200">
-                Get the latest AI automation insights and growth strategies delivered to your inbox.
-              </p>
-              <div className="mt-5 space-y-3">
-                <input
-                  type="email"
-                  placeholder="Enter your email"
-                  className="w-full rounded-full border border-white/20 bg-white/10 px-4 py-3 text-sm text-white placeholder-slate-300 outline-none transition focus:border-white/40"
-                />
-                <button
-                  type="button"
-                  className="w-full rounded-full bg-white px-4 py-3 text-sm font-semibold text-ink-900 transition hover:bg-slate-100"
+                <p
+                  style={{
+                    fontFamily: fontMono,
+                    fontSize: 11,
+                    letterSpacing: "0.18em",
+                    textTransform: "uppercase",
+                    color: C.muted,
+                    margin: "0 0 14px",
+                  }}
                 >
-                  Subscribe to updates
-                </button>
+                  Editor&apos;s Picks
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  {editorsPicks.map((post) => (
+                    <PickCard key={post.slug} post={post} />
+                  ))}
+                </div>
               </div>
-              <p className="mt-3 text-xs text-slate-400">
-                No spam, unsubscribe anytime.
-              </p>
-            </div>
+            )}
+          </div>
+        )}
 
-            <div className="rounded-[2rem] border border-slate-200/80 bg-slate-950 p-6 text-white shadow-lg shadow-slate-950/10">
-              <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">What you'll learn</p>
-              <ul className="mt-5 space-y-4 text-sm leading-7 text-slate-200">
-                <li className="flex gap-3">
-                  <span className="mt-1 h-2.5 w-2.5 rounded-full bg-emerald-400" />
-                  Proven systems for AI-led B2B lead generation.
-                </li>
-                <li className="flex gap-3">
-                  <span className="mt-1 h-2.5 w-2.5 rounded-full bg-sky-400" />
-                  Practical MCP use cases and automation blueprints.
-                </li>
-                <li className="flex gap-3">
-                  <span className="mt-1 h-2.5 w-2.5 rounded-full bg-violet-400" />
-                  SEO, conversion, and growth workflows that convert.
-                </li>
-              </ul>
+        {/* ── FILTER BAR ── */}
+        <div
+          style={{
+            borderTop: `1px solid ${C.border}`,
+            paddingTop: 24,
+            marginBottom: 28,
+          }}
+        >
+          <div className="flex flex-wrap items-center gap-3">
+            <span
+              style={{
+                fontFamily: fontMono,
+                fontSize: 11,
+                color: C.muted,
+                letterSpacing: "0.12em",
+                textTransform: "uppercase",
+                marginRight: 4,
+              }}
+            >
+              Filters
+            </span>
+
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setActiveCategory(cat)}
+                style={{
+                  padding: "6px 16px",
+                  borderRadius: 999,
+                  border:
+                    activeCategory === cat
+                      ? `1.5px solid ${C.orange}`
+                      : `1.5px solid ${C.border}`,
+                  background: activeCategory === cat ? C.orange : C.cardBg,
+                  color: activeCategory === cat ? "#fff" : C.muted,
+                  fontSize: 12,
+                  fontWeight: 600,
+                  fontFamily: fontSans,
+                  cursor: "pointer",
+                  transition: "all 0.15s",
+                  lineHeight: 1,
+                }}
+              >
+                {cat}
+              </button>
+            ))}
+
+            <div style={{ marginLeft: "auto" }}>
+              <input
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                placeholder="Search..."
+                style={{
+                  padding: "8px 18px",
+                  borderRadius: 999,
+                  border: `1.5px solid ${C.border}`,
+                  background: C.cardBg,
+                  fontSize: 13,
+                  color: C.body,
+                  outline: "none",
+                  fontFamily: fontSans,
+                  width: 190,
+                  transition: "border-color 0.15s",
+                }}
+                onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
+                onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
+              />
             </div>
-          </aside>
+          </div>
         </div>
-      </Container>
-    </section>
+
+        {/* ── GRID POSTS ── */}
+        {sortedPosts.length === 0 ? (
+          <div style={{ textAlign: "center", padding: "60px 0 40px", color: C.muted }}>
+            <p style={{ fontSize: 15, marginBottom: 16 }}>No posts found. Try a different search or category.</p>
+            <button
+              type="button"
+              onClick={() => { setActiveCategory("All"); setSearchTerm(""); }}
+              style={{
+                padding: "9px 22px",
+                borderRadius: 999,
+                background: C.orange,
+                color: "#fff",
+                border: "none",
+                cursor: "pointer",
+                fontSize: 13,
+                fontWeight: 600,
+                fontFamily: fontSans,
+              }}
+            >
+              Clear filters
+            </button>
+          </div>
+        ) : gridPosts.length > 0 || !isDefaultView ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {(isDefaultView ? gridPosts : sortedPosts).map((post) => (
+              <GridCard key={post.slug} post={post} />
+            ))}
+          </div>
+        ) : null}
+
+        {/* Newsletter — always shown below content */}
+        <NewsletterBanner />
+
+        {/* Post count footer note */}
+        <p
+          style={{
+            textAlign: "center",
+            fontFamily: fontMono,
+            fontSize: 11,
+            color: C.muted,
+            letterSpacing: "0.1em",
+            opacity: 0.7,
+          }}
+        >
+          {initialBlogPosts.length} article{initialBlogPosts.length !== 1 ? "s" : ""} published &mdash; new posts added regularly
+        </p>
+      </div>
+    </div>
   );
 }
