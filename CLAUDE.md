@@ -108,7 +108,24 @@ Every blog must target a global audience, not just India or any single region:
 - Images: from Pexels (free), with descriptive `alt` text including keyword
 - Include at least 1 external link to a credible source (Wikipedia, Google, Moz, etc.)
 
-### 6a. Exact Keyword Title Rule (CRITICAL for fast ranking)
+### 6a. Slug Rule (MANDATORY)
+The URL slug must follow these rules — Google reads slugs as ranking signals:
+
+```
+✅ CORRECT: what-is-vibe-coding-guide-2026
+✅ CORRECT: n8n-vs-zapier-comparison-2026
+❌ WRONG:   whatIsVibeCoding (no camelCase)
+❌ WRONG:   what-is-vibe-coding-a-complete-guide-for-beginners-in-2026 (too long)
+❌ WRONG:   blog-post-1 (no keyword)
+```
+
+- Use lowercase letters and hyphens only — no underscores, no spaces
+- Include exact main keyword in the slug
+- Keep slug under 60 characters
+- Include year at the end: `-2026`
+- No stop words: remove "a", "an", "the", "and", "or", "but", "in", "on", "at"
+
+### 6b-i. Exact Keyword Title Rule (CRITICAL for fast ranking)
 The blog title MUST start with the exact main keyword — no exceptions:
 
 ```
@@ -122,7 +139,43 @@ The blog title MUST start with the exact main keyword — no exceptions:
 - Then add: year, "Guide", "Explained", "Examples", "vs", "How to"
 - Same rule applies to H1 and meta title
 
-### 6b. Internal Linking Strategy (MANDATORY)
+### 6b. Featured Snippet Optimization (Win Position 0 on Google)
+Google shows "featured snippets" — the answer box at the very top. Every blog must be structured to win it:
+
+**For "What is X" blogs:**
+```html
+<p><strong>[Main Keyword]</strong> is [one clear sentence definition in under 50 words].</p>
+```
+Place this in the first paragraph, immediately after H1.
+
+**For "How to" blogs — use numbered steps:**
+```html
+<ol>
+  <li><strong>Step 1:</strong> Do this first...</li>
+  <li><strong>Step 2:</strong> Then do this...</li>
+</ol>
+```
+
+**For "vs" comparison blogs — use a table:**
+```html
+<table>
+  <tr><th>Feature</th><th>Tool A</th><th>Tool B</th></tr>
+  <tr><td>Price</td><td>Free</td><td>$20/month</td></tr>
+</table>
+```
+
+**For "Best X" or list blogs — use a bullet list with bolded answers:**
+```html
+<ul>
+  <li><strong>Best for beginners:</strong> Tool A — because...</li>
+</ul>
+```
+
+- Always include a direct answer in the first 100 words
+- Use exact question phrases as H2/H3 headings (e.g. "What is Vibe Coding?", "How does Vibe Coding work?")
+- These match exactly what people type in Google → higher chance of snippet
+
+### 6b-ii. Internal Linking Strategy (MANDATORY)
 Every blog must include exactly:
 - **2–3 links to other MCP blog posts** — use relevant anchor text with keywords
 - **1 link to homepage or a service page** (e.g. `/services`, `/ai-agent-automation-services`, `/`)
@@ -133,12 +186,72 @@ Current blogs to link to:
 - `/blog/what-is-mcp-model-context-protocol` — for AI/MCP topics
 - `/blog/ai-dealer-intelligence-system` — for B2B/AI topics
 
-### 6c. Publishing Speed Rule
+### 6c. First 100 Words Rule (Strict)
+The first 100 words of every blog are the most important — Google reads them first.
+
+**Must include ALL of these in the first 100 words:**
+1. ✅ Exact main keyword (word-for-word, not paraphrased)
+2. ✅ One-sentence definition of the topic (plain English, under 50 words)
+3. ✅ Why it matters / who it helps (1 sentence)
+4. ✅ What the reader will learn (1 sentence promise)
+
+**Example (topic: "What is Vibe Coding"):**
+> Vibe Coding is a new way of writing software where you describe what you want in plain English, and AI writes the code for you. It helps non-developers build real apps without learning programming. In this guide, you will learn what vibe coding is, how it works, and the best tools to start today.
+
+- No filler phrases like "In today's fast-paced world..." or "Have you ever wondered..."
+- Start strong — first sentence must contain the keyword
+- Do NOT bury the definition in paragraph 3
+
+### 6d. Image SEO Rule (MANDATORY)
+Every image in the blog must be fully SEO-optimized — Google Images is a free traffic source:
+
+```html
+<img
+  src="https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200"
+  alt="[main keyword] — [what the image shows, 5–10 words]"
+  width="1200"
+  height="630"
+  loading="lazy"
+/>
+```
+
+**Rules:**
+- `alt` text MUST include the main keyword + a short description
+  - ✅ `alt="what is vibe coding — developer using AI to write code"`
+  - ❌ `alt="image1"` or `alt="photo"` or blank
+- Always use Pexels images with `?auto=compress&cs=tinysrgb&w=1200` for fast loading
+- Hero image: `loading="eager"` (above the fold, load immediately)
+- All other images: `loading="lazy"`
+- Add a caption below every image using a `<figcaption>` or styled `<p class="img-caption">`
+- Never use images wider than 1200px
+
+### 6e. Content Uniqueness Rule (No AI-Sounding Content)
+Google penalises generic, repetitive, AI-sounding content. Every blog must feel original:
+
+**Banned phrases — never use these:**
+- "In today's fast-paced world..."
+- "In this comprehensive guide..."
+- "Whether you're a beginner or expert..."
+- "Let's dive in"
+- "It's worth noting that..."
+- "As we can see..."
+- "In conclusion, it is clear that..."
+
+**What to do instead:**
+- Start with a surprising fact, a question, or a bold statement
+  - ✅ "Most people think you need to know Python to build an app. You don't anymore."
+  - ✅ "Google processed 8.5 billion searches today. Here's how to get your share."
+- Write like you're explaining to a friend — casual but knowledgeable
+- Add your own opinion or recommendation at least once per blog
+- Include 1 unique insight or data point not commonly found (cite it)
+- Vary sentence length — mix short punchy sentences with slightly longer ones
+
+### 6f. Publishing Speed Rule
 - **Minimum 1 blog per day** — publishing frequency is the biggest ranking factor
 - Never delay publishing — push to GitHub immediately after each blog is done
 - Speed of indexing depends on publishing frequency: more blogs = faster Google trust
 
-### 6d. Writing Clarity Rule — "Child to Elder" Standard
+### 6g. Writing Clarity Rule — "Child to Elder" Standard
 Every blog must be understood by ANYONE — a 10-year-old, a housewife, a retired person, OR a tech expert.
 
 **Rules:**
@@ -155,7 +268,7 @@ Every blog must be understood by ANYONE — a 10-year-old, a housewife, a retire
 - Examples must be relatable globally (not India-specific): reference USA, UK, global businesses
 - Show before/after comparisons where possible
 
-### 6e. Visual Aids — Images, Roadmaps & Diagrams
+### 6h. Visual Aids — Images, Roadmaps & Diagrams
 Every blog must include visual support:
 
 **Images:**
@@ -183,7 +296,7 @@ Example format:
 | n8n | Connects apps without code | Free (self-hosted) |
 | Zapier | Same but easier, cloud-based | Free tier available |
 
-### 6f. References Section (MANDATORY)
+### 6i. References Section (MANDATORY)
 Every blog must end with a References section before the company CTA:
 
 ```html
@@ -198,7 +311,7 @@ Every blog must end with a References section before the company CTA:
 - Sources: Google official docs, Wikipedia, Moz, Search Engine Journal, official tool websites
 - Opens in new tab (`target="_blank" rel="noopener"`)
 
-### 6g. Company CTA Section — Mayank Digital Lab (MANDATORY, LAST SECTION)
+### 6j. Company CTA Section — Mayank Digital Lab (MANDATORY, LAST SECTION)
 Every blog must end with a dedicated branded CTA section promoting Mayank Digital Lab services.
 Place this as the LAST section, after References and before FAQs:
 
