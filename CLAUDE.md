@@ -100,12 +100,40 @@ Every blog must target a global audience, not just India or any single region:
 
 ### 6. Content Rules
 - Word count: **1500–2000 words** per blog (optimized for fast ranking on low-competition keywords)
-- Primary keyword in: title, first 100 words, at least 2 headings, meta description
 - Keyword density: 1–2% (do not stuff)
 - Use H2 for main sections, H3 for subsections
-- Include internal links to other MCP blog posts and service pages
-- Include at least 1 external link to a credible source (Wikipedia, Google, Moz, etc.)
 - Images: from Pexels (free), with descriptive `alt` text including keyword
+- Include at least 1 external link to a credible source (Wikipedia, Google, Moz, etc.)
+
+### 6a. Exact Keyword Title Rule (CRITICAL for fast ranking)
+The blog title MUST start with the exact main keyword — no exceptions:
+
+```
+✅ CORRECT: "What is Vibe Coding? Beginner's Guide 2026"
+✅ CORRECT: "n8n vs Zapier: Complete Comparison Guide 2026"
+❌ WRONG:   "Understanding Vibe Coding Trends in 2026"
+❌ WRONG:   "A Complete Guide to Understanding n8n and Zapier"
+```
+
+- First word(s) of title = exact main keyword
+- Then add: year, "Guide", "Explained", "Examples", "vs", "How to"
+- Same rule applies to H1 and meta title
+
+### 6b. Internal Linking Strategy (MANDATORY)
+Every blog must include exactly:
+- **2–3 links to other MCP blog posts** — use relevant anchor text with keywords
+- **1 link to homepage or a service page** (e.g. `/services`, `/ai-agent-automation-services`, `/`)
+
+Current blogs to link to:
+- `/blog/complete-seo-guide-2026` — for SEO-related topics
+- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — for automation topics
+- `/blog/what-is-mcp-model-context-protocol` — for AI/MCP topics
+- `/blog/ai-dealer-intelligence-system` — for B2B/AI topics
+
+### 6c. Publishing Speed Rule
+- **Minimum 1 blog per day** — publishing frequency is the biggest ranking factor
+- Never delay publishing — push to GitHub immediately after each blog is done
+- Speed of indexing depends on publishing frequency: more blogs = faster Google trust
 
 ### 7. Styling Best Practices
 - Responsive: use `clamp()` for fluid font sizes, `max-width: 820px` for article
