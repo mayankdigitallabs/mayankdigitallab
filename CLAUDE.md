@@ -70,13 +70,174 @@ Once content is planned → convert it into full MCP HTML format following all r
 - Structure order: Google Fonts link → `<style>` → JSON-LD schema → breadcrumb → hero → TOC → intro → sections → CTA → FAQs
 
 ### 4. SEO Elements (every blog must have)
-- `<title>` meta tag — include primary keyword + year
 - `<meta name="description">` — 150–160 chars, compelling, includes keyword
 - `<meta name="keywords">` — 8–12 comma-separated keywords
-- JSON-LD schema: `Article` type with `author`, `datePublished`, `dateModified`, `publisher`
 - Canonical URL tag
-- Open Graph tags: `og:title`, `og:description`, `og:image`, `og:url`, `og:type`
+- Open Graph tags: `og:title`, `og:description`, `og:image`, `og:url`, `og:type`, `og:locale`
 - Twitter Card tags: `twitter:card`, `twitter:title`, `twitter:description`, `twitter:image`
+
+### 4a. Complete JSON-LD Schema Block (MANDATORY — paste into every blog)
+Place this full block at the top of the HTML file, before the breadcrumb HTML:
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://mayankdigitallab.vercel.app/blog/[slug]#article",
+      "headline": "[Full Blog Title — exact match to H1]",
+      "description": "[Meta description — 150–160 chars]",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Lab",
+        "url": "https://mayankdigitallab.vercel.app"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Lab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://mayankdigitallab.vercel.app/logo.svg"
+        }
+      },
+      "datePublished": "2026-04-09T08:00:00+00:00",
+      "dateModified": "2026-04-09T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://mayankdigitallab.vercel.app/blog/[slug]"
+      },
+      "inLanguage": "en",
+      "wordCount": 1500,
+      "timeRequired": "PT8M",
+      "articleSection": "[Category — e.g. SEO, AI & Automation, Web Development]",
+      "keywords": ["keyword1", "keyword2", "keyword3"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mayankdigitallab.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mayankdigitallab.vercel.app/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "[Blog Title Short]",
+          "item": "https://mayankdigitallab.vercel.app/blog/[slug]"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is [main keyword]?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plain English answer, under 50 words."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does [main keyword] work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple step-by-step answer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is [main keyword] free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer about pricing / free options."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should use [main keyword]?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Target audience description."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+```
+
+**Fill in for every blog:**
+- `[slug]` → URL slug (e.g. `what-is-vibe-coding-2026`)
+- `[Full Blog Title]` → exact H1 title
+- `[id]` → Pexels photo ID
+- `datePublished` + `dateModified` → today's date in ISO 8601
+- `wordCount` → actual word count
+- `timeRequired` → `PT5M` = 5 min, `PT8M` = 8 min, `PT12M` = 12 min
+- `articleSection` → match the blog category
+- `keywords` → same as meta keywords array
+
+### 4b. Breadcrumb HTML Markup (MANDATORY — place right after JSON-LD block)
+Every blog must show a visible breadcrumb navigation at the top of the content:
+
+```html
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>[Blog Title Short — current page]</span>
+</nav>
+```
+
+Add this CSS in the blog `<style>` block:
+```css
+.mdl-breadcrumb {
+  max-width: 820px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: #72665a;
+  letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a {
+  color: #d4820a;
+  text-decoration: none;
+}
+.mdl-breadcrumb a:hover {
+  text-decoration: underline;
+}
+.mdl-breadcrumb span[aria-hidden] {
+  margin: 0 6px;
+  opacity: 0.5;
+}
+```
+
+**Rules:**
+- Always 3 levels: Home › Blog › [Current Page Title]
+- Current page (last item) is NOT a link — it's just text
+- `aria-label="Breadcrumb"` on `<nav>` for accessibility
+- Breadcrumb matches the `BreadcrumbList` JSON-LD exactly
 
 ### 5. Global SEO (to get traffic from worldwide — MANDATORY)
 Every blog must target a global audience, not just India or any single region:
