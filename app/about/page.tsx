@@ -57,32 +57,6 @@ const values = [
   { title: "Ownership", text: "We treat your goals as our own and stay accountable through every milestone." }
 ];
 
-const team = [
-  {
-    name: "Aarav Mehta",
-    role: "Founder, Web Development & Growth Strategy",
-    image:
-      "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80"
-  },
-  {
-    name: "Neha Iyer",
-    role: "SEO & Content Lead",
-    image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80"
-  },
-  {
-    name: "Vikram Rao",
-    role: "Performance Marketing Lead",
-    image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
-  },
-  {
-    name: "Ria Kapoor",
-    role: "Branding & Social Creative Lead",
-    image:
-      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80"
-  }
-];
 
 export default function AboutPage() {
   return (
@@ -158,34 +132,6 @@ export default function AboutPage() {
               <article key={value.title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                 <h3 className="text-lg font-semibold text-ink-900">{value.title}</h3>
                 <p className="mt-2 text-sm text-slate-600">{value.text}</p>
-              </article>
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      <section className="bg-white py-16 sm:py-20">
-        <Container>
-          <SectionHeading
-            eyebrow="Team"
-            title="People behind Mayank Digital Labs"
-            description="A focused team covering web, SEO, performance marketing, and creative execution."
-          />
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {team.map((member) => (
-              <article key={member.name} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-                <div className="relative h-60 overflow-hidden rounded-xl">
-                  <Image
-                    src={member.image}
-                    alt={member.name}
-                    fill
-                    sizes="(max-width: 1024px) 50vw, 25vw"
-                    quality={70}
-                    className="object-cover"
-                  />
-                </div>
-                <h3 className="mt-4 text-lg font-semibold text-ink-900">{member.name}</h3>
-                <p className="text-sm text-slate-600">{member.role}</p>
               </article>
             ))}
           </div>
