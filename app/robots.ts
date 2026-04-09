@@ -1,15 +1,14 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/data/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: "*",
-        allow: "/"
-      }
+        allow: "/",
+        disallow: ["/api/", "/_next/"],
+      },
     ],
-    host: siteConfig.domain,
-    sitemap: `${siteConfig.domain}/sitemap.xml`
+    sitemap: "https://mayankdigitallab.vercel.app/sitemap.xml",
   };
 }
