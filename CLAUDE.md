@@ -90,3 +90,18 @@ git push origin main
 - **GitHub push triggers Vercel auto-deploy** — site goes live within ~1-2 minutes
 - Always tell the user: "Pushed to GitHub. Vercel will deploy in ~1-2 minutes."
 - Commit message should briefly describe what was added/changed
+
+### 11. Save HTML File to Local Music Folder (MANDATORY)
+After every blog is created or updated and pushed to GitHub, also save a copy of the blog `.html` file to:
+
+```
+C:\Users\Lenovo\Music\
+```
+
+Use Node.js to copy the file:
+```bash
+node -e "require('fs').copyFileSync('data/[blog-slug].html', 'C:/Users/Lenovo/Music/[blog-slug].html')"
+```
+
+- For blogs whose HTML lives in a TSX file (not in `/data/`), extract the HTML content and save it as `[blog-slug].html` in the Music folder
+- Always confirm to the user: "HTML file saved to C:\Users\Lenovo\Music\[blog-slug].html"
