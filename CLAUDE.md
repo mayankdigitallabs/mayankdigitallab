@@ -709,3 +709,27 @@ node -e "require('fs').copyFileSync('data/[blog-slug].html', 'C:/Users/Lenovo/Mu
 
 - For blogs whose HTML lives in a TSX file (not in `/data/`), extract the HTML content and save it as `[blog-slug].html` in the Music folder
 - Always confirm to the user: "HTML file saved to C:\Users\Lenovo\Music\[blog-slug].html"
+
+---
+
+## 12. Off-Page SEO — Backlink Checklist (One-Time Setup)
+
+Do these once to build high-authority backlinks. Each gives a dofollow link that Google trusts.
+Once completed, update `data/site.ts` with the real profile URLs.
+
+| Source | Priority | Status | Action |
+|---|---|---|---|
+| **Google Business Profile** | 🔴 Critical | ❌ Pending | business.google.com → create profile → add website URL |
+| **LinkedIn Company Page** | 🔴 Critical | ❌ Pending | linkedin.com/company → create page → add website URL → connect 50+ people |
+| **Clutch.co** | 🟠 High | ❌ Pending | clutch.co → free agency listing → add website URL (high-DA dofollow) |
+| **GoodFirms.co** | 🟠 High | ❌ Pending | goodfirms.co → free agency listing → high-DA backlink Google trusts |
+| **JustDial** | 🟡 Medium | ❌ Pending | justdial.com → list agency → add website URL |
+| **Sulekha** | 🟡 Medium | ❌ Pending | sulekha.com → list agency → add website URL |
+| **IndiaMART** | 🟡 Medium | ❌ Pending | indiamart.com → list agency → add website URL |
+
+**After completing each listing:**
+1. Get the real profile URL (e.g. `https://linkedin.com/company/mayankdigitallab`)
+2. Update `data/site.ts` → `socialLinks` array with the correct URLs
+3. Commit and push — Vercel deploys automatically
+
+**Why this matters:** Each of these platforms has a Domain Authority (DA) of 70–90+. A backlink from any of them tells Google your site is trusted — which boosts ALL your blog rankings, not just one page.
