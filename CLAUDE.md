@@ -20,7 +20,7 @@ IMPORTANT GOAL:
 - Keep it simple, clear, and beginner-friendly
 
 Requirements:
-1. Length: 1500–2000 words (optimized for quick ranking)
+1. Length: 1200–1800 words (sweet spot — strong authority without fluff)
 2. Keyword Strategy:
    - Use the EXACT main keyword in: Title, First 100 words, At least 3–5 headings
    - Add 5–8 related long-tail keywords naturally
@@ -99,7 +99,10 @@ Every blog must target a global audience, not just India or any single region:
 - **Avoid INR-only pricing** in blog content — use global currency context or USD where applicable
 
 ### 6. Content Rules
-- Word count: **1500–2000 words** per blog (optimized for fast ranking on low-competition keywords)
+- Word count: **1200–1800 words** per blog — the ideal sweet spot for fast ranking
+  - ❌ Under 800 words = weak authority, Google won't trust it
+  - ❌ Over 2500 words = slow ranking, becomes fluff-heavy
+  - ✅ 1200–1800 words = strong enough for authority, lean enough for fast indexing
 - Keyword density: 1–2% (do not stuff)
 - Use H2 for main sections, H3 for subsections
 - Images: from Pexels (free), with descriptive `alt` text including keyword
