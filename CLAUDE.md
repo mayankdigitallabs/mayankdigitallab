@@ -138,6 +138,107 @@ Current blogs to link to:
 - Never delay publishing — push to GitHub immediately after each blog is done
 - Speed of indexing depends on publishing frequency: more blogs = faster Google trust
 
+### 6d. Writing Clarity Rule — "Child to Elder" Standard
+Every blog must be understood by ANYONE — a 10-year-old, a housewife, a retired person, OR a tech expert.
+
+**Rules:**
+- No jargon without explanation. Every technical term must be explained in plain English immediately after
+- Use real-world analogies — compare tech concepts to everyday life:
+  - Example: "Think of an API like a waiter in a restaurant — you order food (request), the kitchen makes it (server), and the waiter brings it back (response)"
+  - Example: "n8n is like Lego blocks for software — you connect pieces together without needing to write code"
+- Short sentences — max 20 words per sentence
+- Every H2 section must start with a 1-line plain English summary before going deeper
+- Avoid: "leverage", "utilize", "paradigm", "robust", "scalable" — use simple words instead
+
+**Examples to always include:**
+- At least 2 real-world examples per major section
+- Examples must be relatable globally (not India-specific): reference USA, UK, global businesses
+- Show before/after comparisons where possible
+
+### 6e. Visual Aids — Images, Roadmaps & Diagrams
+Every blog must include visual support:
+
+**Images:**
+- Hero image: from Pexels — search `https://www.pexels.com/search/[topic]/` and use a relevant free image
+- Section images: 1 image per major H2 section (from Pexels)
+- Always include: `width`, `height`, `alt` (with keyword), `loading="lazy"`
+
+**Roadmaps / Flow Diagrams (use ASCII or HTML table):**
+- For "how it works" or "step-by-step" topics, always draw a simple flow:
+```
+User → Types question → AI reads tools → Fetches data → Returns answer
+```
+- Or use a simple HTML table as a comparison/roadmap grid
+
+**Tools Section (MANDATORY for technical blogs):**
+Include a "Tools You Need" or "Recommended Tools" section listing:
+- Tool name
+- What it does (1 line, plain English)
+- Free or Paid
+- Link (if applicable)
+
+Example format:
+| Tool | What It Does | Price |
+|---|---|---|
+| n8n | Connects apps without code | Free (self-hosted) |
+| Zapier | Same but easier, cloud-based | Free tier available |
+
+### 6f. References Section (MANDATORY)
+Every blog must end with a References section before the company CTA:
+
+```html
+<h2>References & Further Reading</h2>
+<ul>
+  <li><a href="[url]" target="_blank" rel="noopener">Source Name — what it covers</a></li>
+  <!-- 3–5 credible sources: Google, Wikipedia, official tool docs, Moz, Search Engine Journal -->
+</ul>
+```
+
+- Minimum 3 references
+- Sources: Google official docs, Wikipedia, Moz, Search Engine Journal, official tool websites
+- Opens in new tab (`target="_blank" rel="noopener"`)
+
+### 6g. Company CTA Section — Mayank Digital Lab (MANDATORY, LAST SECTION)
+Every blog must end with a dedicated branded CTA section promoting Mayank Digital Lab services.
+Place this as the LAST section, after References and before FAQs:
+
+```html
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+    <h2>Need Help with [Blog Topic Related Service]?</h2>
+    <p>
+      At <strong>Mayank Digital Lab</strong>, we help businesses worldwide grow faster with
+      expert SEO, AI automation, web development, and digital marketing services.
+      Whether you're a startup or an established brand — we build systems that get results.
+    </p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO & Content Marketing</span>
+      <span>✅ AI Automation & n8n Workflows</span>
+      <span>✅ Website Design & Development</span>
+      <span>✅ Performance Marketing (Google & Meta Ads)</span>
+      <span>✅ WhatsApp & CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+```
+
+Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
+```css
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+```
+
 ### 7. Styling Best Practices
 - Responsive: use `clamp()` for fluid font sizes, `max-width: 820px` for article
 - Reading progress bar at top (fixed, `z-index: 9999`)
