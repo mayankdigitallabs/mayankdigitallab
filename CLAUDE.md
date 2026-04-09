@@ -622,7 +622,7 @@ Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
 .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
 .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
 .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
-.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
 .mdl-cta-btn:hover { background: #b86e08; }
 .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 ```
