@@ -77,3 +77,16 @@ Every blog must target a global audience, not just India or any single region:
 - Blog HTML files live in `/data/` as raw HTML fragments
 - Rendered via `dangerouslySetInnerHTML` in the blog page component
 - `<style>` and JSON-LD `<script>` tags injected via `next/head`
+
+### 10. Deploy After Every Blog (MANDATORY)
+After creating or updating any blog, automatically commit and push to GitHub — do NOT wait for the user to ask:
+
+```bash
+git add data/[blog-slug].html CLAUDE.md   # or whichever files changed
+git commit -m "Add [blog title]: global SEO, MCP theme, all sections"
+git push origin main
+```
+
+- **GitHub push triggers Vercel auto-deploy** — site goes live within ~1-2 minutes
+- Always tell the user: "Pushed to GitHub. Vercel will deploy in ~1-2 minutes."
+- Commit message should briefly describe what was added/changed
