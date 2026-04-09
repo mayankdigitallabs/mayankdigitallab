@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { BlogPost } from "@/data/blogs";
 import { getBlogPostBySlug, getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
+import { BlogPostLayout } from "@/components/BlogPostLayout";
 
 type BlogPageParams = {
   slug: string;
@@ -686,5 +687,5 @@ export default async function BlogPost({ params }: { params: Promise<BlogPagePar
 
   const jsonLd = `<script type="application/ld+json">${createStructuredData(post)}</script>`;
 
-  return <div dangerouslySetInnerHTML={{ __html: jsonLd + html }} />;
+  return <BlogPostLayout post={post} html={jsonLd + html} />;
 }
