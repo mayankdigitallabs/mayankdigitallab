@@ -139,6 +139,46 @@ The blog title MUST start with the exact main keyword — no exceptions:
 - Then add: year, "Guide", "Explained", "Examples", "vs", "How to"
 - Same rule applies to H1 and meta title
 
+### 6b-ii. CTR Title Formula (More Clicks = Higher Rankings)
+A high CTR (Click-Through Rate) tells Google your result is popular → rankings go up automatically.
+
+**The Formula:**
+```
+[Main Keyword] + [Power Word] + [Number or Year] + [Benefit or Curiosity Hook]
+```
+
+**Power Words that boost clicks:**
+| Category | Words to Use |
+|---|---|
+| Speed | Fast, Quick, In 5 Minutes, Instantly |
+| Easy | Simple, Beginner-Friendly, Step-by-Step, No Experience Needed |
+| Value | Free, Without Paying, Best Free |
+| Trust | Proven, Works in 2026, Expert, Real |
+| Curiosity | You Didn't Know, Most People Miss, Secret, Hidden |
+| Size | Complete, Ultimate, Full, Everything You Need |
+
+**Title Templates that always get high CTR:**
+```
+✅ What is [Keyword]? Complete Beginner's Guide (2026)
+✅ [Keyword] Explained in 5 Minutes — With Real Examples
+✅ [Tool A] vs [Tool B]: Which One is Better in 2026?
+✅ How to [Keyword] Step-by-Step (Even If You're a Beginner)
+✅ 7 Best [Keyword] Tools in 2026 — Free & Paid
+✅ [Keyword]: What It Is, How It Works, and Why It Matters
+```
+
+**Bracket trick — adds extra info without making title long:**
+```
+✅ What is Vibe Coding? Beginner's Guide 2026 [With Examples]
+✅ n8n vs Zapier: Full Comparison 2026 [Free Tool Included]
+```
+
+**Rules:**
+- Always include a number if possible (numbers increase CTR by 36%)
+- Keep meta title under 60 characters — Google cuts it off after that
+- Never use ALL CAPS — it looks spammy and reduces trust
+- Test: read your title out loud — if it sounds boring, rewrite it
+
 ### 6b. Featured Snippet Optimization (Win Position 0 on Google)
 Google shows "featured snippets" — the answer box at the very top. Every blog must be structured to win it:
 
