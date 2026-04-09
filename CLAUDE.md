@@ -1,0 +1,79 @@
+# Blog Standards — MCP Education Portal
+
+## Blog HTML Rules (apply to ALL blogs in /data/)
+
+### 1. Typography System
+- Fonts: **Fraunces** (headings) · **Instrument Sans** (body) · **DM Mono** (mono/tags)
+- Load via Google Fonts preconnect links at top of each HTML file
+- Font sizes: `clamp(2rem, 5vw, 3.2rem)` for h1, scale down for h2/h3
+
+### 2. Color Scheme (MCP Brand)
+| Token | Hex |
+|---|---|
+| Primary orange | `#d4820a` |
+| Dark brown | `#1a1208` |
+| Cream background | `#faf6ee` |
+| Body text | `#2a221a` |
+| Muted text | `#72665a` |
+
+### 3. HTML Structure (no full doc tags)
+- NO `<html>`, `<head>`, `<body>`, `<nav>`, `<footer>` — Next.js layout provides these
+- Structure order: Google Fonts link → `<style>` → JSON-LD schema → breadcrumb → hero → TOC → intro → sections → CTA → FAQs
+
+### 4. SEO Elements (every blog must have)
+- `<title>` meta tag — include primary keyword + year
+- `<meta name="description">` — 150–160 chars, compelling, includes keyword
+- `<meta name="keywords">` — 8–12 comma-separated keywords
+- JSON-LD schema: `Article` type with `author`, `datePublished`, `dateModified`, `publisher`
+- Canonical URL tag
+- Open Graph tags: `og:title`, `og:description`, `og:image`, `og:url`, `og:type`
+- Twitter Card tags: `twitter:card`, `twitter:title`, `twitter:description`, `twitter:image`
+
+### 5. Global SEO (to get traffic from worldwide — MANDATORY)
+Every blog must target a global audience, not just India or any single region:
+
+- **`lang="en"`** on the wrapping article element (signals English to all global crawlers)
+- **hreflang `x-default`** meta tag — tells Google this page targets all English speakers globally
+  ```html
+  <link rel="alternate" hreflang="x-default" href="https://mcpdigital.in/blog/[slug]" />
+  ```
+- **Open Graph locale** set to `en_US` (globally understood):
+  ```html
+  <meta property="og:locale" content="en_US" />
+  ```
+- **International date format** in JSON-LD: ISO 8601 (`2026-04-09`) — no regional date formats
+- **Keywords must include global search intent** — use terms people search worldwide, not just Indian local terms. Include both US/UK spellings where relevant (e.g., "optimize" + "optimise")
+- **No geo-restricted content** — do not block or redirect based on country
+- **Core Web Vitals friendly** — images must have `width`/`height` attributes, use `loading="lazy"` on images below the fold
+- **Charset UTF-8** declared: `<meta charset="utf-8" />`
+- **Schema `inLanguage`**: set to `"en"` in JSON-LD Article schema
+- **Avoid INR-only pricing** in blog content — use global currency context or USD where applicable
+
+### 6. Content Rules
+- Word count: **2000–3500 words** per blog
+- Primary keyword in: title, first 100 words, at least 2 headings, meta description
+- Keyword density: 1–2% (do not stuff)
+- Use H2 for main sections, H3 for subsections
+- Include internal links to other MCP blog posts and service pages
+- Include at least 1 external link to a credible source (Wikipedia, Google, Moz, etc.)
+- Images: from Pexels (free), with descriptive `alt` text including keyword
+
+### 7. Styling Best Practices
+- Responsive: use `clamp()` for fluid font sizes, `max-width: 820px` for article
+- Reading progress bar at top (fixed, `z-index: 9999`)
+- Table of contents with jump links
+- Code blocks use DM Mono font
+- Callout boxes for tips/warnings
+- CTA section before FAQs
+
+### 8. Performance Checklist
+- [ ] All images have `width`, `height`, `alt`, `loading="lazy"`
+- [ ] Fonts loaded with `preconnect`
+- [ ] No render-blocking scripts
+- [ ] Mobile responsive verified
+- [ ] JSON-LD valid (test at schema.org/validator)
+
+### 9. Next.js Integration
+- Blog HTML files live in `/data/` as raw HTML fragments
+- Rendered via `dangerouslySetInnerHTML` in the blog page component
+- `<style>` and JSON-LD `<script>` tags injected via `next/head`
