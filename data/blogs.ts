@@ -66,6 +66,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "wordpress-shopify-future-ai-2026",
+    title: "WordPress and Shopify Future in AI Era — Will They Survive or Thrive? [2026 Guide]",
+    description: "WordPress and Shopify future in AI era — will they survive or die? Complete 2026 guide with AI tools, setup tips, and market analysis.",
+    date: "2026-04-09",
+    category: "Web Development",
+    readTime: "8 min read",
+    keywords: ["WordPress and Shopify future", "WordPress vs Shopify 2026", "will WordPress survive AI", "Shopify AI tools", "WordPress AI plugins", "ecommerce future AI"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
