@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { getBlogPostBySlug } from "@/data/blogs";
+import { BlogPostLayout } from "@/components/BlogPostLayout";
 
 export const metadata: Metadata = {
   title: "What is MCP (Model Context Protocol)? Complete Guide 2026 — How AI Connects to Everything",
@@ -45,9 +47,8 @@ export const metadata: Metadata = {
 };
 
 export default function MCPGuidePage() {
-  return (
-    <div dangerouslySetInnerHTML={{
-      __html: `
+  const post = getBlogPostBySlug("what-is-mcp-model-context-protocol")!;
+  const mcpHtml = `
         <script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -1872,8 +1873,6 @@ asyncio.run(main())</pre>
   });
 </script>
 
-      `,
-    }}
-  />
-);
-};
+  `;
+  return <BlogPostLayout post={post} html={mcpHtml} />;
+}
