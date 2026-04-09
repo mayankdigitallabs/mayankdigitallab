@@ -122,10 +122,45 @@ Every blog must target a global audience, not just India or any single region:
 - [ ] Mobile responsive verified
 - [ ] JSON-LD valid (test at schema.org/validator)
 
-### 9. Next.js Integration
-- Blog HTML files live in `/data/` as raw HTML fragments
-- Rendered via `dangerouslySetInnerHTML` in the blog page component
-- `<style>` and JSON-LD `<script>` tags injected via `next/head`
+### 9. Next.js Integration — 3 Files Required Per Blog (MANDATORY)
+
+Every new blog requires exactly 3 files. Do all 3 automatically:
+
+**File 1 — HTML content:** `data/[slug].html`
+The full blog HTML fragment (no html/head/body tags).
+
+**File 2 — Page route:** `app/blog/[slug]/page.tsx`
+Always use this exact pattern (copy for every new blog):
+```tsx
+import fs from "node:fs";
+import path from "node:path";
+
+export default function BlogSlugPage() {
+  const html = fs.readFileSync(
+    path.join(process.cwd(), "data", "[slug].html"),
+    "utf8"
+  );
+  return <div dangerouslySetInnerHTML={{ __html: html }} />;
+}
+```
+
+**File 3 — Blog registry:** `data/blogs.ts`
+Add a new entry to the `blogPosts` array:
+```ts
+{
+  slug: "[slug]",
+  title: "Full Blog Title Here",
+  description: "150–160 char description with primary keyword.",
+  date: "2026-04-09",          // ISO 8601 format
+  category: "Category Name",
+  readTime: "8 min read",      // estimate based on word count
+  keywords: ["keyword 1", "keyword 2", "keyword 3"],
+  featured: false,
+  published: true,
+},
+```
+Set `published: true` so it appears in the blog listing page.
+Never skip this — blog will be invisible on the site without it.
 
 ### 10. Deploy After Every Blog (MANDATORY)
 After creating or updating any blog, automatically commit and push to GitHub — do NOT wait for the user to ask:
