@@ -286,6 +286,80 @@ Google penalises generic, repetitive, AI-sounding content. Every blog must feel 
 - Include 1 unique insight or data point not commonly found (cite it)
 - Vary sentence length — mix short punchy sentences with slightly longer ones
 
+### 6e-i. FAQ Schema Rule (Get Rich Results on Google — MANDATORY)
+Every blog must have a FAQ section with proper JSON-LD schema — this gives you extra space in Google search results (people also ask + expandable answers).
+
+**FAQ Section HTML (place before References section):**
+```html
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item">
+    <h3>Question 1 — use exact Google search phrase?</h3>
+    <p>Direct answer in 2–3 sentences. Plain English. No jargon.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>Question 2?</h3>
+    <p>Answer...</p>
+  </div>
+</section>
+```
+
+**FAQ JSON-LD Schema (add inside existing JSON-LD `@graph` array):**
+```json
+{
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is [main keyword]?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Direct answer in plain English, under 50 words."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does [main keyword] work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Simple explanation..."
+      }
+    }
+  ]
+}
+```
+
+**FAQ Question Rules:**
+- Write questions EXACTLY as people type them in Google (use Google's "People Also Ask" for ideas)
+- Minimum 4 questions, maximum 6
+- Questions must cover: What is it? How does it work? Is it free? Who should use it? What are alternatives?
+- Each answer: 40–80 words — short enough for featured snippets, long enough to be useful
+- Never repeat the same info already in the blog body
+
+### 6e-ii. Content Refresh Rule (Keep Rankings Alive Long-Term)
+Old blogs lose rankings over time if not updated. Google rewards fresh, updated content.
+
+**When to refresh a blog:**
+- Every 3 months — update date, add new info, check broken links
+- When a new tool/version is released that's relevant to the blog topic
+- When the blog drops from page 1 to page 2 in Google Search Console
+
+**What to update during a refresh:**
+1. ✅ Change `dateModified` in JSON-LD to today's date (ISO 8601)
+2. ✅ Update year in title if needed (2025 → 2026)
+3. ✅ Add 1–2 new paragraphs with latest information
+4. ✅ Replace outdated stats or tool prices
+5. ✅ Add new FAQ questions based on current Google searches
+6. ✅ Update internal links — add any new blogs published since last refresh
+7. ✅ Check all external links still work (fix any 404s)
+
+**After refreshing — do all 3 steps automatically:**
+- Commit with message: `"Refresh [blog title]: updated date, added [what was added]"`
+- Push to GitHub → Vercel redeploys
+- Save updated HTML to `C:\Users\Lenovo\Music\`
+
+**Pro tip:** Refreshing an old blog is 5x faster than writing a new one and can recover lost rankings within 7–14 days.
+
 ### 6f. Publishing Speed Rule
 - **Minimum 1 blog per day** — publishing frequency is the biggest ranking factor
 - Never delay publishing — push to GitHub immediately after each blog is done
