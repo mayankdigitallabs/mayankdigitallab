@@ -1,5 +1,54 @@
 # Blog Standards — MCP Education Portal
 
+---
+
+## STEP 0 — Content Strategy (Do This FIRST Before Writing HTML)
+
+Before writing any blog HTML, use this prompt to plan the keyword strategy, title, meta, and content:
+
+```
+You are an expert SEO content writer focused on ranking blogs FAST on Google (within 3–7 days).
+
+Write a blog post targeting LOW-COMPETITION, LONG-TAIL keywords.
+
+Topic: "{{TOPIC}}"
+Main Keyword: "{{MAIN KEYWORD}}"
+
+IMPORTANT GOAL:
+- Rank this blog quickly on Google (fast indexing + low competition)
+- Target GLOBAL audience (USA, UK, worldwide)
+- Keep it simple, clear, and beginner-friendly
+
+Requirements:
+1. Length: 1500–2000 words (optimized for quick ranking)
+2. Keyword Strategy:
+   - Use the EXACT main keyword in: Title, First 100 words, At least 3–5 headings
+   - Add 5–8 related long-tail keywords naturally
+3. Title Rules:
+   - Must be highly clickable
+   - Include year (2025 or 2026)
+   - Use simple words like: "What is", "Guide", "Explained", "Examples"
+4. Structure:
+   - H1 Title
+   - Introduction (clear definition in first 2–3 lines)
+   - H2 + H3 headings
+   - Short paragraphs (2–3 lines max)
+   - Bullet points where possible
+   - Real examples (global, not India-specific)
+   - Simple explanations (easy English)
+5. SEO Optimization:
+   - Meta title (max 60 characters)
+   - Meta description (max 155 characters)
+   - Use keyword naturally (no stuffing)
+   - FAQ section (3–5 questions based on Google search intent)
+6. Writing Style: Human-like, engaging, no fluff, no complex jargon
+7. Output: Title · Meta Title · Meta Description · Full Blog Content
+```
+
+Once content is planned → convert it into full MCP HTML format following all rules below.
+
+---
+
 ## Blog HTML Rules (apply to ALL blogs in /data/)
 
 ### 1. Typography System
@@ -50,7 +99,7 @@ Every blog must target a global audience, not just India or any single region:
 - **Avoid INR-only pricing** in blog content — use global currency context or USD where applicable
 
 ### 6. Content Rules
-- Word count: **2000–3500 words** per blog
+- Word count: **1500–2000 words** per blog (optimized for fast ranking on low-competition keywords)
 - Primary keyword in: title, first 100 words, at least 2 headings, meta description
 - Keyword density: 1–2% (do not stuff)
 - Use H2 for main sections, H3 for subsections
