@@ -652,8 +652,39 @@ The full blog HTML fragment (no html/head/body tags).
 **File 2 — Page route:** `app/blog/[slug]/page.tsx`
 Always use this exact pattern (copy for every new blog):
 ```tsx
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
+
+export const metadata: Metadata = {
+  title: "Full Blog Title Here — Mayank Digital Lab",
+  description: "150–160 char meta description with primary keyword.",
+  alternates: {
+    canonical: "https://mayankdigitallab.vercel.app/blog/[slug]",
+  },
+  openGraph: {
+    title: "Full Blog Title Here",
+    description: "150–160 char meta description with primary keyword.",
+    url: "https://mayankdigitallab.vercel.app/blog/[slug]",
+    siteName: "Mayank Digital Lab",
+    type: "article",
+    locale: "en_US",
+    images: [
+      {
+        url: "https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200",
+        width: 1200,
+        height: 630,
+        alt: "Blog title keyword description",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Full Blog Title Here",
+    description: "150–160 char meta description.",
+    images: ["https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200"],
+  },
+};
 
 export default function BlogSlugPage() {
   const html = fs.readFileSync(
@@ -663,6 +694,9 @@ export default function BlogSlugPage() {
   return <div dangerouslySetInnerHTML={{ __html: html }} />;
 }
 ```
+
+Fill in for every blog: `[slug]`, `[id]` (Pexels photo ID), title, description.
+**Never skip `generateMetadata`** — a page.tsx without it is invisible to Google (no `<title>`, no canonical, no og tags in `<head>`).
 
 **File 3 — Blog registry:** `data/blogs.ts`
 Add a new entry to the `blogPosts` array:
@@ -681,6 +715,57 @@ Add a new entry to the `blogPosts` array:
 ```
 Set `published: true` so it appears in the blog listing page.
 Never skip this — blog will be invisible on the site without it.
+
+### 9a. generateMetadata Rule — MANDATORY for Every Blog page.tsx
+
+Every `app/blog/[slug]/page.tsx` MUST export a `generateMetadata` function or a `metadata` const. Never create a page.tsx with only `dangerouslySetInnerHTML` — without `generateMetadata`, Next.js never writes `<title>`, `<link rel="canonical">`, or any `<meta og:*>` tags into the HTML `<head>`. Google sees blank metadata and will not confidently index the page.
+
+### 9b. Domain Consistency Rule — MANDATORY, Check Before Every Push
+
+The **only allowed domain** across the entire site is: `mayankdigitallab.vercel.app`
+
+Never use `mcpdigital.in`, `mcpdigital.com`, or any other domain anywhere in blog files. Before every `git push`, do a find-and-replace search in your editor for `mcpdigital` — if any result appears, fix it before pushing.
+
+Every blog HTML file must use `mayankdigitallab.vercel.app` in ALL of these locations:
+- ✅ `<link rel="canonical" href="https://mayankdigitallab.vercel.app/blog/[slug]" />`
+- ✅ `<meta property="og:url" content="https://mayankdigitallab.vercel.app/blog/[slug]" />`
+- ✅ JSON-LD `"@id": "https://mayankdigitallab.vercel.app/blog/[slug]#article"`
+- ✅ JSON-LD `"mainEntityOfPage": "https://mayankdigitallab.vercel.app/blog/[slug]"`
+- ✅ JSON-LD `"author.url": "https://mayankdigitallab.vercel.app"`
+- ✅ JSON-LD `"publisher.name": "Mayank Digital Lab"`
+- ✅ JSON-LD breadcrumb `"item"` URLs — all 3 levels
+- ✅ `hreflang href="https://mayankdigitallab.vercel.app/blog/[slug]"`
+
+Two different domains on the same site causes Google to split ranking signals and stall indexing entirely.
+
+### 9c. Pre-Push 3-File Verification Checklist (MANDATORY)
+
+Before every `git push`, verify all 3 files are correct. Do not push until all boxes are checked:
+
+**File 1 — `data/[slug].html`**
+- [ ] Domain is `mayankdigitallab.vercel.app` in canonical, og:url, JSON-LD, breadcrumbs, hreflang
+- [ ] No mention of `mcpdigital.in` anywhere — search the file before pushing
+- [ ] Author name is `Mayank Digital Lab` in JSON-LD (not "MCP Digital" or any other name)
+- [ ] `datePublished` and `dateModified` are set to today's date in ISO 8601 format
+- [ ] Slug in all URLs matches the actual file name exactly
+
+**File 2 — `app/blog/[slug]/page.tsx`**
+- [ ] `generateMetadata` export exists — not just the default page function
+- [ ] Canonical URL in metadata says `mayankdigitallab.vercel.app/blog/[slug]`
+- [ ] `og:url` matches canonical exactly
+- [ ] Title is under 60 characters
+- [ ] Description is 150–160 characters
+
+**File 3 — `data/blogs.ts`**
+- [ ] New entry added to `blogPosts` array
+- [ ] `published: true` is set
+- [ ] `slug` matches the folder name and HTML file name exactly
+- [ ] `date` is today in `YYYY-MM-DD` format
+
+**After push — always do these 3 steps:**
+1. Open the live blog URL → right-click → View Page Source → confirm canonical says `mayankdigitallab.vercel.app`
+2. Go to Search Console → URL Inspection → paste URL → click "Request Indexing"
+3. Go to `search.google.com/test/rich-results` → paste URL → confirm JSON-LD has zero errors
 
 ### 10. Deploy After Every Blog (MANDATORY)
 After creating or updating any blog, automatically commit and push to GitHub — do NOT wait for the user to ask:
