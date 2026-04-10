@@ -245,7 +245,7 @@ Every blog must target a global audience, not just India or any single region:
 - **`lang="en"`** on the wrapping article element (signals English to all global crawlers)
 - **hreflang `x-default`** meta tag — tells Google this page targets all English speakers globally
   ```html
-  <link rel="alternate" hreflang="x-default" href="https://mcpdigital.in/blog/[slug]" />
+  <link rel="alternate" hreflang="x-default" href="https://mayankdigitallab.vercel.app/blog/[slug]" />
   ```
 - **Open Graph locale** set to `en_US` (globally understood):
   ```html
