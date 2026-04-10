@@ -19,9 +19,11 @@ export function generateMetadata(): Metadata {
       title: post.title,
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab"
+      siteName: "Mayank Digital Lab",
+      locale: "en_US",
+      images: [{ url: "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "WordPress and Shopify future in AI era 2026" }]
     },
-    twitter: { card: "summary_large_image", title: post.title, description: post.description }
+    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: ["https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200"] }
   };
 }
 
