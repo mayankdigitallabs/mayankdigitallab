@@ -117,6 +117,7 @@ export const homePricingSummary = [
     name: "Launch",
     audience: "Startups and solo founders",
     price: "From USD $300 | INR 24,999",
+    inHouseEquivalent: "$8,000/mo developer salary",
     points: [
       "Lead-focused business website",
       "Basic SEO setup",
@@ -128,6 +129,7 @@ export const homePricingSummary = [
     name: "Growth",
     audience: "Growing brands",
     price: "From USD $480/month | INR 39,999/month",
+    inHouseEquivalent: "$8,000/mo combined team cost",
     points: [
       "SEO + social media management",
       "Monthly strategy and reporting",
@@ -140,6 +142,7 @@ export const homePricingSummary = [
     name: "Performance",
     audience: "Scale-ready businesses",
     price: "From USD $720/month | INR 59,999/month",
+    inHouseEquivalent: "$12,000/mo marketing team",
     points: [
       "Google + Meta ads management",
       "Landing pages and funnel support",
@@ -151,6 +154,7 @@ export const homePricingSummary = [
     name: "Full Stack Partner",
     audience: "Established brands",
     price: "Custom from USD $1,085/month | INR 89,999/month",
+    inHouseEquivalent: "$25,000/mo in-house team",
     points: [
       "Website + SEO + ads + email stack",
       "Dedicated growth pod",

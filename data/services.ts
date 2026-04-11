@@ -11,6 +11,7 @@ export const services: Service[] = [
     icon: "Laptop",
     startingPrice: "USD $300 | INR 24,999",
     pricingNote: "Starting at USD $300/project | INR 24,999/project",
+    inHouseEquivalent: "$8,000/mo developer",
     includeList: [
       "UI/UX wireframes and custom visual design",
       "Responsive development for desktop, tablet, and mobile",
@@ -28,6 +29,7 @@ export const services: Service[] = [
     icon: "LineChart",
     startingPrice: "USD $120/month | INR 9,999/month",
     pricingNote: "Starting at USD $120/month | INR 9,999/month",
+    inHouseEquivalent: "$4,500/mo SEO manager",
     includeList: [
       "Keyword research and keyword-to-page mapping",
       "On-page SEO for service pages and blogs",
@@ -45,6 +47,7 @@ export const services: Service[] = [
     icon: "Megaphone",
     startingPrice: "USD $95/month | INR 7,999/month",
     pricingNote: "Starting at USD $95/month | INR 7,999/month",
+    inHouseEquivalent: "$3,500/mo social media manager",
     includeList: [
       "Monthly content themes and publishing plan",
       "Reels/carousel strategy with branded creatives",
@@ -62,6 +65,7 @@ export const services: Service[] = [
     icon: "Target",
     startingPrice: "USD $120/month | INR 9,999/month",
     pricingNote: "Management fee starts at USD $120/month | INR 9,999/month",
+    inHouseEquivalent: "$5,000/mo PPC specialist",
     includeList: [
       "Campaign architecture and pixel/tracking setup",
       "Keyword and audience research",
@@ -79,6 +83,7 @@ export const services: Service[] = [
     icon: "Mail",
     startingPrice: "USD $85/month | INR 6,999/month",
     pricingNote: "Starting at USD $85/month | INR 6,999/month",
+    inHouseEquivalent: "$3,000/mo email marketer",
     includeList: [
       "Campaign calendar and segmented list strategy",
       "Template design and persuasive copywriting",
@@ -96,6 +101,7 @@ export const services: Service[] = [
     icon: "Palette",
     startingPrice: "USD $180/project | INR 14,999/project",
     pricingNote: "Starting at USD $180/project | INR 14,999/project",
+    inHouseEquivalent: "$4,000/mo brand designer",
     includeList: [
       "Logo refinement and brand direction",
       "Color, typography, and visual guidelines",
@@ -113,6 +119,7 @@ export const services: Service[] = [
     icon: "Palette",
     startingPrice: "USD $180/project | INR 14,999/project",
     pricingNote: "Starting at USD $180/project | INR 14,999/project",
+    inHouseEquivalent: "$4,000/mo graphic designer",
     includeList: [
       "Social media and ad creative systems",
       "Campaign banners, deck graphics, and brand collaterals",
@@ -130,6 +137,7 @@ export const services: Service[] = [
     icon: "LayoutGrid",
     startingPrice: "USD $300/project | INR 24,999/project",
     pricingNote: "Starting at USD $300/project | INR 24,999/project",
+    inHouseEquivalent: "$7,000/mo UX designer",
     includeList: [
       "UX audit, flow mapping, and information architecture",
       "Wireframes and high-fidelity interface design",
@@ -147,6 +155,7 @@ export const services: Service[] = [
     icon: "LayoutGrid",
     startingPrice: "USD $220/month | INR 17,999/month",
     pricingNote: "Starting at USD $220/month | INR 17,999/month",
+    inHouseEquivalent: "$10,000/mo AI engineer",
     includeList: [
       "Lead capture, qualification, and routing automation",
       "CRM updates, tagging, and pipeline stage automation",

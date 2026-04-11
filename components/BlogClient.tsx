@@ -59,9 +59,39 @@ const fontSans = "'Instrument Sans', system-ui, sans-serif";
 
 /* ── Shared sub-components ── */
 
-function CategoryBadge({ label, size = "md" }: { label: string; size?: "sm" | "md" }) {
+function CategoryBadge({
+  label,
+  size = "md",
+  onClick,
+}: {
+  label: string;
+  size?: "sm" | "md";
+  onClick?: (cat: string) => void;
+}) {
   return (
     <span
+      onClick={(e) => {
+        if (onClick) {
+          e.preventDefault();
+          e.stopPropagation();
+          onClick(label);
+        }
+      }}
+      onMouseEnter={(e) => {
+        if (onClick) {
+          const el = e.currentTarget;
+          el.style.background = C.orange;
+          el.style.color = "#fff";
+          el.style.cursor = "pointer";
+        }
+      }}
+      onMouseLeave={(e) => {
+        if (onClick) {
+          const el = e.currentTarget;
+          el.style.background = C.orangeBadgeBg;
+          el.style.color = C.orange;
+        }
+      }}
       style={{
         fontFamily: fontMono,
         fontSize: size === "sm" ? 9 : 10,
@@ -74,6 +104,8 @@ function CategoryBadge({ label, size = "md" }: { label: string; size?: "sm" | "m
         padding: size === "sm" ? "2px 8px" : "3px 10px",
         display: "inline-block",
         lineHeight: 1.6,
+        transition: "background 0.15s, color 0.15s",
+        cursor: onClick ? "pointer" : "default",
       }}
     >
       {label}
@@ -104,7 +136,7 @@ function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTim
 }
 
 /* Latest Post — large card */
-function LatestPostCard({ post }: { post: BlogPost }) {
+function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none", display: "block" }}>
       <article
@@ -137,7 +169,7 @@ function LatestPostCard({ post }: { post: BlogPost }) {
           style={{ width: "100%", height: 240, objectFit: "cover", display: "block" }}
         />
         <div style={{ padding: "22px 24px 26px", flex: 1, display: "flex", flexDirection: "column" }}>
-          <CategoryBadge label={post.category} />
+          <CategoryBadge label={post.category} onClick={onCategoryClick} />
           <h2
             style={{
               fontFamily: fontSerif,
@@ -161,7 +193,7 @@ function LatestPostCard({ post }: { post: BlogPost }) {
 }
 
 /* Editor's Pick small card */
-function PickCard({ post }: { post: BlogPost }) {
+function PickCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
       <article
@@ -194,7 +226,7 @@ function PickCard({ post }: { post: BlogPost }) {
           style={{ width: "100%", height: 116, objectFit: "cover", display: "block" }}
         />
         <div style={{ padding: "12px 14px 14px", flex: 1, display: "flex", flexDirection: "column" }}>
-          <CategoryBadge label={post.category} size="sm" />
+          <CategoryBadge label={post.category} size="sm" onClick={onCategoryClick} />
           <h3
             style={{
               fontFamily: fontSerif,
@@ -218,7 +250,7 @@ function PickCard({ post }: { post: BlogPost }) {
 }
 
 /* Grid post card */
-function GridCard({ post }: { post: BlogPost }) {
+function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
       <article
@@ -251,7 +283,7 @@ function GridCard({ post }: { post: BlogPost }) {
           style={{ width: "100%", height: 168, objectFit: "cover", display: "block" }}
         />
         <div style={{ padding: "16px 18px 20px", flex: 1, display: "flex", flexDirection: "column" }}>
-          <CategoryBadge label={post.category} />
+          <CategoryBadge label={post.category} onClick={onCategoryClick} />
           <h3
             style={{
               fontFamily: fontSerif,
@@ -489,7 +521,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
               >
                 Latest Post
               </p>
-              <LatestPostCard post={latestPost} />
+              <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} />
             </div>
 
             {/* Right: Editor's Picks */}
@@ -509,7 +541,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                 </p>
                 <div className="grid grid-cols-2 gap-4">
                   {editorsPicks.map((post) => (
-                    <PickCard key={post.slug} post={post} />
+                    <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
                   ))}
                 </div>
               </div>
@@ -539,31 +571,47 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
               Filters
             </span>
 
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                type="button"
-                onClick={() => setActiveCategory(cat)}
-                style={{
-                  padding: "6px 16px",
-                  borderRadius: 999,
-                  border:
-                    activeCategory === cat
-                      ? `1.5px solid ${C.orange}`
-                      : `1.5px solid ${C.border}`,
-                  background: activeCategory === cat ? C.orange : C.cardBg,
-                  color: activeCategory === cat ? "#fff" : C.muted,
-                  fontSize: 12,
-                  fontWeight: 600,
-                  fontFamily: fontSans,
-                  cursor: "pointer",
-                  transition: "all 0.15s",
-                  lineHeight: 1,
-                }}
-              >
-                {cat}
-              </button>
-            ))}
+            {categories.map((cat) => {
+              const isActive = activeCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveCategory(cat)}
+                  style={{
+                    padding: "6px 16px",
+                    borderRadius: 999,
+                    border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
+                    background: isActive ? C.orange : C.cardBg,
+                    color: isActive ? "#fff" : C.muted,
+                    fontSize: 12,
+                    fontWeight: 600,
+                    fontFamily: fontSans,
+                    cursor: "pointer",
+                    transition: "all 0.15s",
+                    lineHeight: 1,
+                  }}
+                  onMouseEnter={(e) => {
+                    if (!isActive) {
+                      const btn = e.currentTarget;
+                      btn.style.background = C.orange;
+                      btn.style.borderColor = C.orange;
+                      btn.style.color = "#fff";
+                    }
+                  }}
+                  onMouseLeave={(e) => {
+                    if (!isActive) {
+                      const btn = e.currentTarget;
+                      btn.style.background = C.cardBg;
+                      btn.style.borderColor = C.border;
+                      btn.style.color = C.muted;
+                    }
+                  }}
+                >
+                  {cat}
+                </button>
+              );
+            })}
 
             <div style={{ marginLeft: "auto" }}>
               <input
@@ -614,7 +662,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
         ) : gridPosts.length > 0 || !isDefaultView ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {(isDefaultView ? gridPosts : sortedPosts).map((post) => (
-              <GridCard key={post.slug} post={post} />
+              <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
             ))}
           </div>
         ) : null}

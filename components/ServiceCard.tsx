@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Service } from "@/lib/types";
 import { IconResolver } from "@/components/IconResolver";
+import { PriceText } from "@/components/currency/PriceText";
 import { cn } from "@/lib/utils";
 
 type ServiceCardProps = {
@@ -68,6 +69,21 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
       <h3 className="mt-4 text-xl font-semibold text-white">{service.title}</h3>
       <p className="mt-3 text-sm leading-relaxed text-slate-200">{service.shortDescription}</p>
       <p className="mt-4 text-sm font-medium text-slate-100">{service.outcome}</p>
+      <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-white/50">
+        Starting from{" "}
+        <span className="text-amber-300">
+          <PriceText value={service.startingPrice} />
+        </span>
+      </p>
+      {service.inHouseEquivalent && (
+        <div className="mt-2.5 inline-flex items-center gap-2 rounded-lg border border-amber-300/20 bg-amber-400/10 px-3 py-1.5">
+          <span className="text-[10px] font-bold uppercase tracking-widest text-amber-400/60">vs</span>
+          <span className="text-xs font-semibold text-amber-300">{service.inHouseEquivalent}</span>
+          <span className="rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-amber-300">
+            save 97%+
+          </span>
+        </div>
+      )}
       <Link
         href={`/services#${service.slug}`}
         className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-white/90 transition group-hover:text-white"

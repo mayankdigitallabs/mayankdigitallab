@@ -132,6 +132,15 @@ export function PricingCard({ plan, href = "/contact" }: PricingCardProps) {
           <PriceText value={plan.timeline} />
         </p>
       ) : null}
+      {plan.inHouseEquivalent && (
+        <div className="mt-2 inline-flex items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5">
+          <span className="text-[10px] font-bold uppercase tracking-widest text-amber-500/60">vs</span>
+          <span className="text-xs font-semibold text-amber-700">{plan.inHouseEquivalent}</span>
+          <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-amber-600">
+            save 95%+
+          </span>
+        </div>
+      )}
 
       <div
         className={cn(

@@ -208,6 +208,14 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+            <p className="mt-5 text-xs text-slate-400">
+              Plans from{" "}
+              <span className="font-semibold text-amber-300">USD $85/month</span>
+              {" "}·{" "}
+              <Link href="/pricing" className="underline underline-offset-2 hover:text-white transition">
+                See full pricing →
+              </Link>
+            </p>
           </div>
 
           <HeroSlider />

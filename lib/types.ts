@@ -12,6 +12,7 @@ export type Service = {
   startingPrice: string;
   pricingNote: string;
   includeList: string[];
+  inHouseEquivalent?: string;
 };
 
 export type PricingPlan = {
@@ -22,6 +23,7 @@ export type PricingPlan = {
   featured?: boolean;
   points: string[];
   cta: string;
+  inHouseEquivalent?: string;
 };
 
 export type PricingSection = {
