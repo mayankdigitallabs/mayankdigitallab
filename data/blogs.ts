@@ -88,6 +88,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "claude-mcp-shopify-wordpress-connector-guide-2026",
+    title: "Claude MCP Connector for Shopify & WordPress: Full Setup Guide 2026",
+    description: "Claude MCP connectors for Shopify and WordPress explained: full setup guide, advantages, disadvantages, and real use cases. Start automating your store or site with AI in 2026.",
+    date: "2026-04-11",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: ["Claude MCP connector", "Shopify MCP setup", "WordPress MCP connector", "AI ecommerce automation", "Claude AI Shopify", "Model Context Protocol WordPress", "MCP setup guide 2026", "Claude connector advantages", "AI store automation", "Claude AI website automation"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
