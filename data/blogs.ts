@@ -77,6 +77,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "n8n-mcp-guide-2026",
+    title: "n8n-MCP: Complete Beginner's Guide 2026 [With Setup Steps]",
+    description: "n8n-MCP lets Claude and other AI tools build n8n workflows automatically. Learn what it is, how to set it up, and start automating in 5 minutes. Free guide 2026.",
+    date: "2026-04-11",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: ["n8n-mcp", "n8n mcp server", "n8n ai automation", "claude n8n", "mcp server n8n", "n8n workflow automation ai", "model context protocol n8n", "ai workflow builder", "n8n claude desktop", "n8n automation 2026"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",

@@ -1,0 +1,699 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- SEO Meta Tags -->
+<meta charset="utf-8" />
+<meta name="description" content="n8n-MCP lets Claude and other AI tools build n8n workflows automatically. Learn what it is, how to set it up, and start automating in 5 minutes. Free guide 2026." />
+<meta name="keywords" content="n8n-mcp, n8n mcp server, n8n ai automation, claude n8n, mcp server n8n, n8n workflow automation ai, model context protocol n8n, ai workflow builder, n8n claude desktop, n8n automation 2026" />
+<link rel="canonical" href="https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="n8n-MCP: Complete Beginner's Guide 2026 [With Setup Steps]" />
+<meta property="og:description" content="n8n-MCP lets Claude and other AI tools build n8n workflows automatically. Learn what it is, how to set it up, and start automating in 5 minutes." />
+<meta property="og:image" content="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Lab" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="n8n-MCP: Complete Beginner's Guide 2026 [With Setup Steps]" />
+<meta name="twitter:description" content="n8n-MCP lets Claude and other AI tools build n8n workflows automatically. Learn what it is, how to set it up, and start automating in 5 minutes." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  /* ── Reset & Base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .mdl-blog-wrap {
+    font-family: 'Instrument Sans', sans-serif;
+    color: #2a221a;
+    background: #faf6ee;
+    line-height: 1.75;
+  }
+
+  /* ── Reading Progress ── */
+  #mdl-progress {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    background: #d4820a;
+    width: 0%;
+    z-index: 9999;
+    transition: width 0.1s linear;
+  }
+
+  /* ── Breadcrumb ── */
+  .mdl-breadcrumb {
+    max-width: 820px;
+    margin: 28px auto 0;
+    padding: 0 24px;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: #72665a;
+    letter-spacing: 0.5px;
+  }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+
+  /* ── Hero ── */
+  .mdl-hero {
+    max-width: 820px;
+    margin: 32px auto 0;
+    padding: 0 24px;
+  }
+  .mdl-hero-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #d4820a;
+    display: inline-block;
+    margin-bottom: 14px;
+  }
+  .mdl-hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    color: #1a1208;
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+  .mdl-hero-meta {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: #72665a;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .mdl-hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  /* ── Article body ── */
+  .mdl-article {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+  }
+  .mdl-article p { margin-bottom: 20px; font-size: 17px; }
+  .mdl-article h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    color: #1a1208;
+    margin: 48px 0 16px;
+    line-height: 1.3;
+  }
+  .mdl-article h3 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: #2a221a;
+    margin: 32px 0 12px;
+  }
+  .mdl-article ul, .mdl-article ol {
+    padding-left: 22px;
+    margin-bottom: 20px;
+  }
+  .mdl-article li { margin-bottom: 8px; font-size: 17px; }
+  .mdl-article a { color: #d4820a; text-decoration: none; }
+  .mdl-article a:hover { text-decoration: underline; }
+  .mdl-article strong { color: #1a1208; }
+
+  /* ── TOC ── */
+  .mdl-toc {
+    background: #f0e9dd;
+    border-left: 3px solid #d4820a;
+    border-radius: 6px;
+    padding: 22px 26px;
+    margin-bottom: 40px;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #d4820a;
+    margin-bottom: 12px;
+  }
+  .mdl-toc ol { padding-left: 18px; margin: 0; }
+  .mdl-toc li { margin-bottom: 6px; }
+  .mdl-toc a { color: #2a221a; font-size: 15px; }
+  .mdl-toc a:hover { color: #d4820a; }
+
+  /* ── Callout ── */
+  .mdl-callout {
+    background: rgba(212, 130, 10, 0.08);
+    border: 1px solid rgba(212, 130, 10, 0.25);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 28px 0;
+  }
+  .mdl-callout-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #d4820a;
+    margin-bottom: 8px;
+  }
+  .mdl-callout p { margin: 0; font-size: 15px; }
+
+  /* ── Code ── */
+  .mdl-code {
+    background: #1a1208;
+    color: #f5c97a;
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    padding: 18px 22px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 20px 0;
+    line-height: 1.6;
+  }
+  code {
+    font-family: 'DM Mono', monospace;
+    background: #f0e9dd;
+    color: #1a1208;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  /* ── Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 24px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { background: #1a1208; color: #faf6ee; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; padding: 12px 16px; text-align: left; }
+  td { padding: 11px 16px; border-bottom: 1px solid #e8ddd0; }
+  tr:hover td { background: #f0e9dd; }
+
+  /* ── Section Image ── */
+  .mdl-section-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 28px 0 12px;
+  }
+  .img-caption {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: #72665a;
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  /* ── FAQ ── */
+  .mdl-faq { margin-top: 48px; }
+  .mdl-faq > h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item {
+    border-bottom: 1px solid #e8ddd0;
+    padding: 20px 0;
+  }
+  .mdl-faq-item h3 {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1208;
+    margin-bottom: 10px;
+  }
+  .mdl-faq-item p { margin: 0; font-size: 15px; color: #2a221a; }
+
+  /* ── Company CTA ── */
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+
+  @media (max-width: 600px) {
+    .mdl-article { padding: 0 16px 48px; }
+    .mdl-hero { padding: 0 16px; }
+    .mdl-breadcrumb { padding: 0 16px; }
+  }
+</style>
+
+<!-- ══ JSON-LD SCHEMA ══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026#article",
+      "headline": "n8n-MCP: Complete Beginner's Guide 2026 [With Setup Steps]",
+      "description": "n8n-MCP lets Claude and other AI tools build n8n workflows automatically. Learn what it is, how to set it up, and start automating in 5 minutes. Free guide 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Lab",
+        "url": "https://mayankdigitallab.vercel.app"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Lab",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://mayankdigitallab.vercel.app/logo.svg"
+        }
+      },
+      "datePublished": "2026-04-11T08:00:00+00:00",
+      "dateModified": "2026-04-11T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1550,
+      "timeRequired": "PT8M",
+      "articleSection": "AI & Automation",
+      "keywords": ["n8n-mcp", "n8n mcp server", "n8n ai automation", "claude n8n", "model context protocol n8n", "ai workflow builder", "n8n automation 2026", "n8n claude desktop"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mayankdigitallab.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mayankdigitallab.vercel.app/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "n8n-MCP Complete Guide 2026",
+          "item": "https://mayankdigitallab.vercel.app/blog/n8n-mcp-guide-2026"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is n8n-MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "n8n-MCP is a Model Context Protocol server that connects AI assistants like Claude to n8n's workflow automation platform. It gives AI tools full knowledge of 1,396 n8n nodes so they can build workflows for you automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does n8n-MCP work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "n8n-MCP runs as a local server (or cloud service) that Claude Desktop connects to. When you describe what you want, Claude queries n8n-MCP's database of nodes, validates the configuration, and builds the workflow — without you writing any code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is n8n-MCP free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. n8n-MCP is open-source (MIT license) and free to self-host via npx or Docker. A hosted version at dashboard.n8n-mcp.com offers 100 free tool calls per day with no credit card required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should use n8n-MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anyone who uses n8n for automation but wants AI to do the heavy lifting. It is especially useful for non-developers, small business owners, and marketers who want to build complex workflows without learning n8n's node system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does n8n-MCP work with Claude only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. n8n-MCP works with any AI tool that supports the Model Context Protocol, including Claude Desktop, Claude Code, Cursor, Windsurf, and VS Code with GitHub Copilot."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- ══ READING PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const scrollTop = document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (scrollTop / scrollHeight * 100) + '%';
+  });
+</script>
+
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>n8n-MCP Complete Guide 2026</span>
+</nav>
+
+<!-- ══ HERO ══ -->
+<div class="mdl-hero">
+  <span class="mdl-hero-tag">AI & Automation</span>
+  <h1>n8n-MCP: Complete Beginner's Guide 2026 [With Setup Steps]</h1>
+  <div class="mdl-hero-meta">
+    <span>April 11, 2026</span>
+    <span>8 min read</span>
+    <span>Mayank Digital Lab</span>
+  </div>
+  <img
+    src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    alt="n8n-MCP guide 2026 — AI assistant building automation workflows on a laptop"
+    width="1200"
+    height="630"
+    loading="eager"
+    class="mdl-hero-img"
+  />
+</div>
+
+<!-- ══ ARTICLE ══ -->
+<article class="mdl-article" lang="en">
+
+  <!-- TOC -->
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <div class="mdl-toc-title">In This Guide</div>
+    <ol>
+      <li><a href="#what-is-n8n-mcp">What is n8n-MCP?</a></li>
+      <li><a href="#how-it-works">How n8n-MCP Works — Simple Explanation</a></li>
+      <li><a href="#why-matters">Why This Matters for Businesses in 2026</a></li>
+      <li><a href="#setup">How to Set Up n8n-MCP (Step-by-Step)</a></li>
+      <li><a href="#tools">Tools You Need</a></li>
+      <li><a href="#use-cases">Real-World Use Cases</a></li>
+      <li><a href="#references">References</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
+
+  <!-- INTRO -->
+  <p>Most people think building automation workflows requires a developer. You describe what you want, and they spend hours clicking through tools like n8n, connecting nodes, and debugging errors. <strong>n8n-MCP changes that completely.</strong></p>
+
+  <p><strong>n8n-MCP</strong> is a free, open-source server that connects AI assistants — like Claude — directly to n8n's workflow automation platform. You describe what you want in plain English, and the AI builds the entire workflow for you. No coding. No guesswork. No hours wasted on configuration.</p>
+
+  <p>In this guide, you will learn exactly what n8n-MCP is, how it works, how to set it up in minutes, and how businesses worldwide are using it to automate repetitive tasks without hiring a developer.</p>
+
+  <!-- SECTION 1 -->
+  <h2 id="what-is-n8n-mcp">What is n8n-MCP?</h2>
+
+  <p><strong>n8n-MCP</strong> (Model Context Protocol for n8n) is a bridge between AI assistants and the n8n workflow automation tool. Think of it like a translator between two experts — the AI knows how to reason, and n8n knows how to automate. n8n-MCP lets them speak the same language.</p>
+
+  <p>Here is the simple version: n8n has over 1,396 "nodes" — these are building blocks for automation. One node sends an email. Another one posts to Slack. Another one reads a Google Sheet. Normally, you have to manually drag, drop, and configure these yourself. With n8n-MCP, you tell Claude what you want, and it picks the right nodes, configures them correctly, and hands you a ready-to-run workflow.</p>
+
+  <div class="mdl-callout">
+    <div class="mdl-callout-label">Key Fact</div>
+    <p>n8n-MCP was created by developer <strong>Piotr Czlonkowski</strong> and has earned over <strong>16,600 stars on GitHub</strong> — one of the fastest-growing open-source automation tools in 2026. It covers 1,396 n8n nodes with over 2,700 ready-to-use workflow templates.</p>
+  </div>
+
+  <p>The "MCP" part stands for Model Context Protocol — a standard created by Anthropic that lets AI models connect to external tools and data sources. n8n-MCP is built on this standard, which means it works with Claude, Cursor, Windsurf, VS Code, and other AI tools — not just one.</p>
+
+  <!-- SECTION 2 -->
+  <h2 id="how-it-works">How n8n-MCP Works — Simple Explanation</h2>
+
+  <img
+    src="https://images.pexels.com/photos/7374/startup-photos.jpg?auto=compress&cs=tinysrgb&w=1200"
+    alt="n8n-MCP how it works — developer using AI to automate workflow tasks"
+    width="1200"
+    height="630"
+    loading="lazy"
+    class="mdl-section-img"
+  />
+  <p class="img-caption">n8n-MCP acts as the brain behind your automation — you give instructions, AI does the building.</p>
+
+  <p>Picture this: you walk into a restaurant and tell the waiter "I want something spicy, no meat, and fast." You do not go into the kitchen and cook it yourself. The waiter (n8n-MCP) takes your request to the kitchen (n8n), and a meal (workflow) comes back.</p>
+
+  <p>That is exactly how n8n-MCP works:</p>
+
+  <ol>
+    <li><strong>You type a request</strong> — "Build me a workflow that sends a Slack message every time a new row is added to Google Sheets."</li>
+    <li><strong>Claude queries n8n-MCP</strong> — it searches the database for the right nodes (Google Sheets trigger, Slack send message).</li>
+    <li><strong>n8n-MCP validates the configuration</strong> — it checks that every required field is filled in correctly, so the workflow does not fail at runtime.</li>
+    <li><strong>Claude builds the workflow</strong> — fully configured, ready to deploy or download.</li>
+    <li><strong>You review and activate</strong> — in n8n, click activate. Done.</li>
+  </ol>
+
+  <p>The whole process takes 2–5 minutes instead of 30–60 minutes.</p>
+
+  <h3>The Flow at a Glance</h3>
+
+  <div class="mdl-code">
+You → "Send Slack alert when new Google Sheet row added"
+  ↓
+Claude + n8n-MCP → searches 1,396 nodes → finds: Google Sheets Trigger + Slack
+  ↓
+n8n-MCP → validates every parameter → no missing fields
+  ↓
+Claude → builds workflow JSON → ready to import into n8n
+  ↓
+You → import → activate → automation is live ✅
+  </div>
+
+  <!-- SECTION 3 -->
+  <h2 id="why-matters">Why This Matters for Businesses in 2026</h2>
+
+  <p>Time is the most expensive resource in any business. If your team spends 3 hours a week copying data between systems, following up on leads manually, or sending repetitive emails — that is money wasted every single week.</p>
+
+  <p>Before n8n-MCP existed, building automations required either a developer or significant n8n expertise. Most small businesses could not afford either. Now, with n8n-MCP, a marketing manager or operations lead can describe what they need in plain English and have a working automation in under 10 minutes.</p>
+
+  <p>Here is what makes 2026 different: AI tools like Claude are now smart enough to understand complex workflow logic, not just simple tasks. They can build multi-step automations that handle conditions, loops, error-handling, and data transformation — things that previously took developers days to set up.</p>
+
+  <div class="mdl-callout">
+    <div class="mdl-callout-label">Real Example</div>
+    <p>A US-based e-commerce team used n8n-MCP to build a workflow that qualifies new leads from a Typeform, checks their company size via an API, and routes them to the right Slack channel — all built in one Claude conversation. What would have taken a developer 4 hours took 8 minutes.</p>
+  </div>
+
+  <p>Want to see what AI automation can do for your business? Read our guide on <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n vs Make vs Zapier: Which Automation Tool Wins in 2026</a> to understand how n8n compares before committing to it.</p>
+
+  <!-- SECTION 4 -->
+  <h2 id="setup">How to Set Up n8n-MCP (Step-by-Step)</h2>
+
+  <img
+    src="https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    alt="n8n-MCP setup steps — developer configuring Claude Desktop with n8n-mcp server"
+    width="1200"
+    height="630"
+    loading="lazy"
+    class="mdl-section-img"
+  />
+  <p class="img-caption">Setting up n8n-MCP takes less than 5 minutes with the npx method — no installations required.</p>
+
+  <p>There are four ways to run n8n-MCP. Here are the two fastest for beginners:</p>
+
+  <h3>Method 1: npx (Fastest — No Download Needed)</h3>
+
+  <p><strong>Prerequisites:</strong> Node.js installed on your computer. Download it free from <a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a>.</p>
+
+  <p><strong>Step 1 — Open your Claude Desktop config file.</strong> Location depends on your OS:</p>
+  <ul>
+    <li>macOS: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code></li>
+    <li>Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code></li>
+    <li>Linux: <code>~/.config/Claude/claude_desktop_config.json</code></li>
+  </ul>
+
+  <p><strong>Step 2 — Add n8n-MCP to the config.</strong> Paste this inside the file:</p>
+
+  <div class="mdl-code">{
+  "mcpServers": {
+    "n8n-mcp": {
+      "command": "npx",
+      "args": ["n8n-mcp"],
+      "env": {
+        "MCP_MODE": "stdio",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true"
+      }
+    }
+  }
+}</div>
+
+  <p><strong>Step 3 — Restart Claude Desktop.</strong> n8n-MCP will download and connect automatically on first use. That is it — no installation step needed.</p>
+
+  <div class="mdl-callout">
+    <div class="mdl-callout-label">Important</div>
+    <p>The <code>MCP_MODE: "stdio"</code> setting is required. Without it, you will see JSON parsing errors in the Claude Desktop UI. Always include it.</p>
+  </div>
+
+  <h3>Method 2: Hosted Service (No Setup at All)</h3>
+
+  <p>If you do not want to run anything locally, visit <a href="https://dashboard.n8n-mcp.com" target="_blank" rel="noopener">dashboard.n8n-mcp.com</a>. Sign up for free, get an API key, and connect it to Claude Desktop. The free tier gives you 100 tool calls per day — enough to build and test multiple workflows at no cost.</p>
+
+  <h3>Connect Your n8n Instance (Optional but Powerful)</h3>
+
+  <p>For the full experience — where Claude can actually deploy workflows directly into your n8n account — add your n8n API credentials:</p>
+
+  <div class="mdl-code">"env": {
+  "MCP_MODE": "stdio",
+  "LOG_LEVEL": "error",
+  "DISABLE_CONSOLE_OUTPUT": "true",
+  "N8N_API_URL": "https://your-n8n-instance.com",
+  "N8N_API_KEY": "your-api-key"
+}</div>
+
+  <p>Without this, Claude still builds workflows — it just gives you a JSON file to import manually. Either way works.</p>
+
+  <!-- SECTION 5 -->
+  <h2 id="tools">Tools You Need</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>What It Does</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Desktop</strong></td>
+          <td>The AI assistant that talks to n8n-MCP</td>
+          <td>Free (Pro plan for heavy use)</td>
+        </tr>
+        <tr>
+          <td><strong>n8n</strong></td>
+          <td>The workflow automation platform</td>
+          <td>Free (self-hosted) / Paid cloud</td>
+        </tr>
+        <tr>
+          <td><strong>Node.js</strong></td>
+          <td>Required to run n8n-MCP via npx</td>
+          <td>Free</td>
+        </tr>
+        <tr>
+          <td><strong>n8n-MCP (npx)</strong></td>
+          <td>The MCP server that bridges Claude and n8n</td>
+          <td>Free (open-source)</td>
+        </tr>
+        <tr>
+          <td><strong>n8n-MCP Hosted</strong></td>
+          <td>Cloud version — no setup required</td>
+          <td>Free tier (100 calls/day)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>You can also use n8n-MCP with Cursor, Windsurf, or VS Code with GitHub Copilot — it works with any AI tool that supports MCP. See the <a href="/blog/what-is-mcp-model-context-protocol">complete guide to Model Context Protocol (MCP)</a> to understand how all these tools connect.</p>
+
+  <!-- SECTION 6 -->
+  <h2 id="use-cases">Real-World Use Cases</h2>
+
+  <p>Here are practical examples of workflows businesses are building with n8n-MCP right now:</p>
+
+  <h3>1. Lead Qualification Automation</h3>
+  <p>A new contact fills a form on your website → n8n checks their company size via an API → routes hot leads to your CRM and cold leads to a nurture email sequence. Built in Claude in under 10 minutes with n8n-MCP.</p>
+
+  <h3>2. Slack Alerts from Any Data Source</h3>
+  <p>Monitor a Google Sheet, Airtable, or database for new rows → send an instant Slack message to the right channel with key details. No coding — you just describe the trigger and the message format.</p>
+
+  <h3>3. Content Pipeline Automation</h3>
+  <p>When a new blog is published on your site → automatically post a summary to LinkedIn, Twitter/X, and your email list. Claude builds the complete multi-step workflow, including delays and formatting.</p>
+
+  <h3>4. AI-Powered Customer Support Routing</h3>
+  <p>New support ticket comes in → Claude reads the content, classifies the issue (billing, technical, general) → routes it to the right team member with priority flags. This is a common use case for our <a href="/ai-chatbot-crm-automation">AI Chatbot + CRM Automation</a> clients.</p>
+
+  <h3>5. Weekly Reporting Workflows</h3>
+  <p>Every Monday at 9 AM → pull data from Google Analytics, Stripe, and your CRM → compile into a Google Sheet → send a formatted email digest to your leadership team. Zero manual work.</p>
+
+  <p>If any of these sound useful for your business, our team at <a href="/ai-agent-automation-services">Mayank Digital Lab's AI Agent Automation Services</a> can build and deploy custom n8n workflows for you — fully set up, tested, and ready to run.</p>
+
+  <!-- SECTION: IMPORTANT WARNING -->
+  <div class="mdl-callout">
+    <div class="mdl-callout-label">⚠ Safety Warning</div>
+    <p>Never test AI-built workflows directly on your live n8n production environment. Always make a copy of your workflow first, test in a development environment, and validate changes before going live. AI results can occasionally have configuration errors — reviewing before activating takes 2 minutes and prevents hours of debugging.</p>
+  </div>
+
+  <!-- REFERENCES -->
+  <h2 id="references">References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://github.com/czlonkowski/n8n-mcp" target="_blank" rel="noopener">n8n-MCP GitHub Repository — Official source, documentation, and setup guides</a></li>
+    <li><a href="https://n8n.io" target="_blank" rel="noopener">n8n Official Website — The workflow automation platform n8n-MCP connects to</a></li>
+    <li><a href="https://www.anthropic.com/news/model-context-protocol" target="_blank" rel="noopener">Anthropic — Model Context Protocol (MCP) announcement and documentation</a></li>
+    <li><a href="https://dashboard.n8n-mcp.com" target="_blank" rel="noopener">n8n-MCP Hosted Dashboard — Free hosted version with 100 calls/day</a></li>
+  </ul>
+
+  <!-- COMPANY CTA -->
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+      <h2>Need Help Setting Up n8n or AI Automation?</h2>
+      <p>
+        At <strong>Mayank Digital Lab</strong>, we help businesses worldwide save hours every week with
+        expert AI automation, n8n workflows, CRM integration, and WhatsApp automation.
+        Whether you are starting from scratch or scaling existing systems — we build what works.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ AI Agent Automation</span>
+        <span>✅ n8n Workflow Setup</span>
+        <span>✅ WhatsApp &amp; CRM Automation</span>
+        <span>✅ Lead Qualification Systems</span>
+        <span>✅ Website &amp; SEO Services</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is n8n-MCP?</h3>
+      <p>n8n-MCP is a free, open-source MCP server that connects AI assistants like Claude to n8n's workflow automation platform. It gives AI tools full access to 1,396 n8n nodes so they can build, configure, and validate workflows for you automatically — without you needing to know how n8n works internally.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How does n8n-MCP work?</h3>
+      <p>n8n-MCP runs as a local server (or hosted cloud service) that your AI assistant connects to via the Model Context Protocol. When you describe a workflow in plain English, your AI queries n8n-MCP's database of nodes, finds the right ones, validates every configuration parameter, and builds a working workflow — ready to import into n8n.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Is n8n-MCP free to use?</h3>
+      <p>Yes. The project is open-source under the MIT license and completely free to self-host using <code>npx n8n-mcp</code>. There is also a hosted version at dashboard.n8n-mcp.com with a free tier of 100 tool calls per day — no credit card required. Paid plans are available for heavier usage.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Who should use n8n-MCP?</h3>
+      <p>n8n-MCP is ideal for non-developers, small business owners, marketers, and operations teams who want to automate repetitive tasks but do not want to learn n8n's full node system. It is also a major productivity boost for developers and agencies who build workflows for clients regularly.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Does n8n-MCP only work with Claude?</h3>
+      <p>No. n8n-MCP works with any AI tool that supports the Model Context Protocol — including Claude Desktop, Claude Code, Cursor, Windsurf, VS Code with GitHub Copilot, and more. The MCP standard is open and growing, so more tools are being added regularly.</p>
+    </div>
+  </section>
+
+</article>
