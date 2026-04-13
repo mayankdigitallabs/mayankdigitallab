@@ -99,6 +99,25 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "website-losing-customers-first-5-seconds-2026",
+    title: "Why Your Website Is Losing Customers in the First 5 Seconds (2026)",
+    description: "Your website is losing customers in the first 5 seconds. Learn the 7 biggest reasons visitors leave instantly and how to fix each one for more leads and sales.",
+    date: "2026-04-13",
+    category: "Web Development & UX",
+    readTime: "8 min read",
+    keywords: [
+      "website losing customers",
+      "website bounce rate",
+      "improve website conversions",
+      "website speed optimization",
+      "reduce bounce rate",
+      "website UX mistakes",
+      "conversion rate optimization"
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
