@@ -50,10 +50,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/icon-512.png",
-        width: 512,
-        height: 512,
-        alt: "Mayank Digital Labs"
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Mayank Digital Labs - Website Development & Marketing Agency in Gurugram"
       }
     ]
   },
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     title: "Mayank Digital Labs | Growth + AI Automation",
     description:
       "Scale with conversion-first websites, SEO, ads, and AI workflow automation built for global businesses.",
-    images: ["/icon-512.png"]
+    images: ["/og-image.png"]
   }
 };
 

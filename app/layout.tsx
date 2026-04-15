@@ -29,12 +29,17 @@ export const metadata: Metadata = {
   description:
     "Mayank Digital Labs is a digital marketing agency serving businesses worldwide with website development, SEO, Google Ads, Meta Ads, social media, email marketing, and AI agent automation.",
   keywords: [
-    "website development agency worldwide",
-    "SEO and Google Ads expert",
-    "digital marketing agency global",
-    "Instagram LinkedIn marketing agency",
-    "Meta ads management services",
-    "AI agent automation agency"
+    "website development agency Gurugram",
+    "digital marketing agency Gurugram",
+    "web developer Gurugram Haryana",
+    "SEO agency Gurugram India",
+    "website developer near me Gurugram",
+    "AI automation agency India",
+    "Google Ads expert Gurugram",
+    "Meta ads management Gurugram",
+    "social media marketing India",
+    "Mayank Digital Labs",
+    "mayank digital labs Gurugram"
   ],
   robots: {
     index: true,
@@ -66,10 +71,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/icon-512.png",
-        width: 512,
-        height: 512,
-        alt: "Mayank Digital Labs"
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Mayank Digital Labs - Website Development & Marketing Agency in Gurugram"
       }
     ]
   },
@@ -77,7 +82,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mayank Digital Labs",
     description: siteConfig.tagline,
-    images: ["/icon-512.png"]
+    images: ["/og-image.png"]
   }
 };
 
@@ -100,8 +105,8 @@ const organizationSchema = {
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "10:00",
-      closes: "19:00"
+      opens: siteConfig.workingHoursSchema.opens,
+      closes: siteConfig.workingHoursSchema.closes
     }
   ],
   telephone: siteConfig.phone,
@@ -111,7 +116,7 @@ const organizationSchema = {
     telephone: siteConfig.phone,
     contactType: "customer support",
     areaServed: "IN",
-    availableLanguage: ["en", "hi"]
+    availableLanguage: ["en"]
   },
   address: {
     "@type": "PostalAddress",
@@ -140,7 +145,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="" />
+        <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
       </head>
       <body className={`${heading.variable} ${body.variable} font-body`}>

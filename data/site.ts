@@ -3,23 +3,27 @@
 // Edit brand details, links, and contact information here.
 export const siteConfig = {
   brandName: "Mayank Digital Labs",
-  shortBrand: "Mayank Digital Labs",
+  shortBrand: "MDL",
+  // TODO: Update to custom domain e.g. https://mayankdigitallabs.com
   domain: "https://mayankdigitallab.vercel.app",
-  tagline: "Growth-focused websites, SEO, ads, and AI automation for ambitious brands worldwide.",
+  tagline: "Website Development, SEO & AI Automation Agency in Gurugram, India — serving ambitious brands worldwide.",
   address: "Sector 39 Kanhai More, Gurugram, Haryana,122022 India",
   businessLocality: "Gurugram",
   businessRegion: "Haryana",
   postalCode: "122022",
   countryCode: "IN",
-  mapEmbedQuery: "Sector 39 Kanhai More, Gurugram, Haryana 122022",
+  mapEmbedQuery: "Sector 39 Kanhai More, Gurugram, Haryana 122022, India",
   phone: "+91 8882663340",
+  // TODO: Switch to professional email after custom domain setup e.g. mayank@mayankdigitallabs.com
   email: "mayankdigitallabs@gmail.com",
   workingHours: "Mon - Sat: 10:00 AM to 7:00 PM IST",
+  workingHoursDisplay: "Mon \u2013 Sat: 10:00 AM \u2013 7:00 PM IST",
+  workingHoursSchema: { opens: "10:00", closes: "19:00" },
   socialLinks: [
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "Facebook", href: "https://facebook.com" },
-    { label: "YouTube", href: "https://youtube.com" }
+    { label: "Instagram", href: "https://instagram.com/mayankdigitallabs" },
+    { label: "LinkedIn", href: "https://linkedin.com/company/mayankdigitallabs" },
+    { label: "Facebook", href: "https://facebook.com/mayankdigitallabs" },
+    { label: "YouTube", href: "https://youtube.com/@mayankdigitallabs" }
   ],
   trustPoints: ["No spam", "Response within 24 hours", "100% confidential strategy call"]
 };
