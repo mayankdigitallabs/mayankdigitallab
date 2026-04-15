@@ -140,6 +140,17 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "agentic-ai-devops-guide-2026",
+    title: "Agentic AI in DevOps: Complete Beginner's Guide 2026",
+    description: "Agentic AI in DevOps lets AI agents independently build, test, fix, and deploy software. Learn how it works, top tools in 2026, and how to get started safely.",
+    date: "2026-04-16",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: ["agentic AI DevOps", "AI in DevOps 2026", "AI DevOps automation", "agentic AI tools", "DevOps AI agents", "AI-powered CI/CD", "autonomous DevOps", "self-healing infrastructure", "LLM DevOps", "AI pipeline automation", "optimize DevOps with AI"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
