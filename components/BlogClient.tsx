@@ -11,18 +11,33 @@ interface BlogClientProps {
 
 /* ── Cover image map (add new slugs here as blogs are published) ── */
 const coverImages: Record<string, string> = {
+  // AI abstract / circuit board — blue-teal tech feel
   "what-is-mcp-model-context-protocol":
     "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team around a whiteboard — warm meeting scene
   "ai-dealer-intelligence-system":
-    "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Analytics dashboard on screen — charts & graphs
   "complete-seo-guide-2026":
-    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sticky-note workflow board — automation planning
   "n8n-vs-make-vs-zapier-complete-guide-2026":
-    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Server rack corridor — data center / cloud security
   "cloud-misconfiguration-cost-guide-2026":
     "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // UI wireframe sketches on paper — web design / planning
   "wordpress-shopify-future-ai-2026":
-    "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Colorful network/node diagram — automation flow
+  "n8n-mcp-guide-2026":
+    "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Online shopping cart on laptop — ecommerce / Shopify
+  "claude-mcp-shopify-wordpress-connector-guide-2026":
+    "https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person frustrated at slow website — UX / conversion
+  "website-losing-customers-first-5-seconds-2026":
+    "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
