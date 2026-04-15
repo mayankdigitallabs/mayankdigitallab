@@ -118,6 +118,28 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "vibe-coding-ai-assisted-development-guide-2026",
+    title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
+    description: "Vibe coding lets you build real software by describing what you want in plain English — AI writes the code for you. Learn how it works, best tools, and who should use it in 2026.",
+    date: "2026-04-15",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: ["vibe coding", "AI-assisted development", "AI coding tools", "build apps without coding", "cursor AI", "bolt.new", "GitHub Copilot"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "chatgpt-vs-claude-vs-gemini-comparison-2026",
+    title: "ChatGPT vs Claude vs Gemini: The Definitive AI Chatbot Comparison 2026",
+    description: "ChatGPT vs Claude vs Gemini — full 2026 comparison: features, pricing, coding benchmarks, writing quality, and which AI chatbot is right for you.",
+    date: "2026-04-15",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: ["ChatGPT vs Claude vs Gemini", "best AI chatbot 2026", "Claude vs ChatGPT", "Gemini vs ChatGPT", "AI chatbot comparison", "ChatGPT features 2026", "Claude 3.7 vs GPT-4o", "Gemini 2.5 Pro review", "best AI for coding", "best AI for writing", "AI tools comparison 2026"],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
