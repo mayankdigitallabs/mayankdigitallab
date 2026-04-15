@@ -10,6 +10,9 @@ interface BlogClientProps {
 }
 
 /* ── Cover image map (add new slugs here as blogs are published) ── */
+/* RULE: Every slug MUST have its own unique image — never two slugs sharing the same photo ID.
+         Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
+         Do NOT let any blog fall through to DEFAULT_COVER — add the entry before publishing. */
 const coverImages: Record<string, string> = {
   // AI abstract / circuit board — blue-teal tech feel
   "what-is-mcp-model-context-protocol":
@@ -23,21 +26,33 @@ const coverImages: Record<string, string> = {
   // Sticky-note workflow board — automation planning
   "n8n-vs-make-vs-zapier-complete-guide-2026":
     "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Server rack corridor — data center / cloud security
+  // Server rack corridor — data center / cloud security cost
   "cloud-misconfiguration-cost-guide-2026":
     "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // UI wireframe sketches on paper — web design / planning
+  // UI wireframe sketches on paper — web design / ecommerce platforms
   "wordpress-shopify-future-ai-2026":
     "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Colorful network/node diagram — automation flow
+  // Colorful network/node diagram — n8n automation flow
   "n8n-mcp-guide-2026":
     "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Online shopping cart on laptop — ecommerce / Shopify
+  // Online shopping cart on laptop — ecommerce / Shopify connector
   "claude-mcp-shopify-wordpress-connector-guide-2026":
     "https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Person frustrated at slow website — UX / conversion
+  // Person frustrated at slow website — UX / bounce rate
   "website-losing-customers-first-5-seconds-2026":
     "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person describing to AI, AI writes code — vibe coding
+  "vibe-coding-ai-assisted-development-guide-2026":
+    "https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer working with multiple AI chat tools on screen — chatbot comparison
+  "chatgpt-vs-claude-vs-gemini-comparison-2026":
+    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer monitoring CI/CD pipeline on multiple screens — DevOps
+  "agentic-ai-devops-guide-2026":
+    "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team reviewing cloud security controls and misconfiguration risks
+  "cloud-misconfiguration-security-guide-2026":
+    "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

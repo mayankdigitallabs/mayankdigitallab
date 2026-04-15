@@ -642,6 +642,49 @@ Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
 - [ ] Mobile responsive verified
 - [ ] JSON-LD valid (test at schema.org/validator)
 
+### 8a. Blog Cover Image Rule — UNIQUE image per blog (MANDATORY)
+
+Every blog MUST have its own unique, topic-relevant cover image. Two blogs can NEVER share the same Pexels photo ID.
+
+**Why this matters:** The blog listing page (`/blog`) shows card thumbnails for every post. If two blogs use the same image, the grid looks broken and unprofessional. Google Images also de-duplicates identical images, reducing traffic.
+
+**Step 1 — Choose the right image BEFORE writing the blog:**
+- Search Pexels for a keyword matching the blog topic (e.g. "DevOps pipeline", "AI chatbot", "cloud security lock", "coding laptop")
+- Pick an image that is **visually different** from all images already in use (listed below)
+- Use the same Pexels photo ID for both the HTML hero image AND the blog card
+
+**Step 2 — Add the image to the blog HTML:**
+- Use the chosen Pexels ID in the hero `<img>` tag inside `data/[slug].html`
+- Also use it in `og:image`, JSON-LD, and `page.tsx` `openGraph.images`
+
+**Step 3 — Register the cover in `components/BlogClient.tsx`:**
+After every new blog, add a line to the `coverImages` map:
+```ts
+// One-line description of what the image shows — topic relevance
+"your-new-blog-slug":
+  "https://images.pexels.com/photos/[ID]/pexels-photo-[ID].jpeg?auto=compress&cs=tinysrgb&w=800",
+```
+**NEVER publish a blog without adding its entry here.** Any slug missing from `coverImages` falls through to the generic `DEFAULT_COVER`, making it look identical to other unregistered blogs.
+
+**Current cover image registry (DO NOT reuse these IDs):**
+| Slug | Pexels ID | Shows |
+|---|---|---|
+| what-is-mcp-model-context-protocol | 8386440 | AI circuit board |
+| ai-dealer-intelligence-system | 3182812 | Business team whiteboard |
+| complete-seo-guide-2026 | 590022 | Analytics dashboard |
+| n8n-vs-make-vs-zapier-complete-guide-2026 | 3183197 | Sticky-note workflow board |
+| cloud-misconfiguration-cost-guide-2026 | 1148820 | Server rack corridor |
+| wordpress-shopify-future-ai-2026 | 1779487 | UI wireframe sketches |
+| n8n-mcp-guide-2026 | 4164418 | Network/node diagram |
+| claude-mcp-shopify-wordpress-connector-guide-2026 | 5632399 | Shopping cart on laptop |
+| website-losing-customers-first-5-seconds-2026 | 3760067 | Person at slow website |
+| vibe-coding-ai-assisted-development-guide-2026 | 11035471 | Developer describing to AI |
+| chatgpt-vs-claude-vs-gemini-comparison-2026 | 1181671 | Developer with AI tools |
+| agentic-ai-devops-guide-2026 | 1181675 | DevOps monitoring screens |
+| cloud-misconfiguration-security-guide-2026 | 3184292 | Team reviewing security |
+
+**Update this table every time you add a new blog.**
+
 ### 9. Next.js Integration — 3 Files Required Per Blog (MANDATORY)
 
 Every new blog requires exactly 3 files. Do all 3 automatically:
