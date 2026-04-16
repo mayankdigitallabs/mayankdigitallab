@@ -65,6 +65,9 @@ const coverImages: Record<string, string> = {
   // Business team discussing digital strategy — local SEO Gurugram
   "gurugram-business-seo-guide-2026":
     "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop and phone showing business social media pages — website vs instagram comparison
+  "website-vs-instagram-page-business-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

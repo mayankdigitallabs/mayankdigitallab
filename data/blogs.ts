@@ -258,6 +258,26 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "website-vs-instagram-page-business-2026",
+    title: "Website vs Instagram Page: Which is Better for Your Business in 2026?",
+    description: "Website vs Instagram page — which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
+    date: "2026-04-17",
+    category: "Digital Marketing",
+    readTime: "8 min read",
+    keywords: [
+      "website vs instagram page",
+      "website or instagram for business",
+      "instagram business page benefits",
+      "website benefits for business",
+      "small business online presence",
+      "social media vs website 2026",
+      "instagram vs website",
+      "do I need a website or instagram",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
