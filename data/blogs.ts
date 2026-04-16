@@ -278,6 +278,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "what-is-claude-mythos-ai-security-2026",
+    title: "What is Claude Mythos? The AI Model That Sent Shockwaves Through Cybersecurity (2026)",
+    description:
+      "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+    date: "2026-04-17",
+    category: "AI & Security",
+    readTime: "9 min read",
+    keywords: [
+      "Claude Mythos",
+      "Anthropic AI",
+      "AI cybersecurity",
+      "Mythos security flaws",
+      "Project Glasswing",
+      "AI model 2026",
+      "code security AI",
+      "Anthropic model",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",

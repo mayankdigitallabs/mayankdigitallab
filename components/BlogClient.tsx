@@ -68,6 +68,9 @@ const coverImages: Record<string, string> = {
   // Laptop and phone showing business social media pages — website vs instagram comparison
   "website-vs-instagram-page-business-2026":
     "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Glowing digital code on dark screen — AI cybersecurity risks
+  "what-is-claude-mythos-ai-security-2026":
+    "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
