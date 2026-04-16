@@ -217,6 +217,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "website-cost-gurugram-2025",
+    title: "Website Cost in Gurugram 2025 — Real Price Breakdown [No Fluff]",
+    description:
+      "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites — no fluff, just honest numbers.",
+    date: "2026-04-17",
+    category: "Web Development",
+    readTime: "8 min read",
+    keywords: [
+      "website cost in Gurugram",
+      "web design price Gurugram",
+      "website development charges",
+      "ecommerce website cost Gurugram",
+      "small business website price",
+      "freelancer vs agency website",
+      "website making cost India 2025",
+      "WordPress website cost",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",

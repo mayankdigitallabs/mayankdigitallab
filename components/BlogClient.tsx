@@ -59,6 +59,9 @@ const coverImages: Record<string, string> = {
   // Person earning money online with laptop — affiliate marketing income
   "how-to-do-affiliate-marketing-with-hostinger-2026":
     "https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer working on laptop building a website — web development pricing
+  "website-cost-gurugram-2025":
+    "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
