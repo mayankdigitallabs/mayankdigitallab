@@ -71,6 +71,9 @@ const coverImages: Record<string, string> = {
   // Glowing digital code on dark screen — AI cybersecurity risks
   "what-is-claude-mythos-ai-security-2026":
     "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Professional searching documents with AI — RAG knowledge retrieval
+  "what-is-rag-retrieval-augmented-generation-2026":
+    "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

@@ -299,6 +299,28 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "what-is-rag-retrieval-augmented-generation-2026",
+    title: "What is RAG? Retrieval-Augmented Generation Explained Simply (2026)",
+    description: "RAG explained simply — what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
+    date: "2026-04-17",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "what is RAG",
+      "retrieval augmented generation",
+      "RAG AI agent",
+      "how RAG works",
+      "RAG vs fine-tuning",
+      "GraphRAG",
+      "RAG alternatives 2026",
+      "vector database",
+      "AI memory",
+      "LLM knowledge",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
