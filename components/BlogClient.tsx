@@ -53,6 +53,9 @@ const coverImages: Record<string, string> = {
   // Team reviewing cloud security controls and misconfiguration risks
   "cloud-misconfiguration-security-guide-2026":
     "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer writing code on screen — IDE & code editor comparison
+  "best-ide-code-editors-complete-guide-2026":
+    "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
