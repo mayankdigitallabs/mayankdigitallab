@@ -62,6 +62,9 @@ const coverImages: Record<string, string> = {
   // Developer working on laptop building a website — web development pricing
   "website-cost-gurugram-2025":
     "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team discussing digital strategy — local SEO Gurugram
+  "gurugram-business-seo-guide-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

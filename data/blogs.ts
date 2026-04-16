@@ -238,6 +238,26 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "gurugram-business-seo-guide-2026",
+    title: "Top 5 Reasons Your Gurugram Business Needs SEO in 2026",
+    description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats competitors, and grows revenue fast.",
+    date: "2026-04-17",
+    category: "SEO",
+    readTime: "8 min read",
+    keywords: [
+      "Gurugram business SEO",
+      "local SEO Gurugram",
+      "SEO for Gurugram businesses",
+      "Gurgaon SEO services",
+      "why businesses need SEO",
+      "digital marketing Gurugram",
+      "search engine optimisation Gurugram",
+      "Gurugram online visibility",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",
