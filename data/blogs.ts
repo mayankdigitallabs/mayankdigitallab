@@ -197,6 +197,26 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "how-to-do-affiliate-marketing-with-hostinger-2026",
+    title: "How to Do Affiliate Marketing with Hostinger in 2026 — Complete Beginner's Guide",
+    description: "Learn how to do affiliate marketing with Hostinger in 2026. Step-by-step guide to earn passive income — commissions, strategies, and real tips for beginners.",
+    date: "2026-04-17",
+    category: "Affiliate Marketing",
+    readTime: "8 min read",
+    keywords: [
+      "hostinger affiliate marketing",
+      "hostinger affiliate program",
+      "how to earn with hostinger",
+      "hostinger commission",
+      "web hosting affiliate",
+      "affiliate marketing 2026",
+      "passive income affiliate",
+      "promote hostinger",
+    ],
+    featured: false,
+    published: true,
+  },
   // Add more blog posts here as you create them
   // {
   //   slug: "your-new-blog-slug",

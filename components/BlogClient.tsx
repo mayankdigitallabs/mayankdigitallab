@@ -56,6 +56,9 @@ const coverImages: Record<string, string> = {
   // Developer writing code on screen — IDE & code editor comparison
   "best-ide-code-editors-complete-guide-2026":
     "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person earning money online with laptop — affiliate marketing income
+  "how-to-do-affiliate-marketing-with-hostinger-2026":
+    "https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
