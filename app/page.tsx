@@ -35,33 +35,34 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency Worldwide | Websites, SEO, Ads, AI Agents",
+  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation — Mayank Digital Labs",
   description:
-    "Mayank Digital Labs builds conversion-focused websites, SEO, social media, ads, email funnels, and AI agent automation systems for businesses worldwide.",
+    "Mayank Digital Labs is a digital marketing agency in Gurugram offering SEO, Google Ads, Meta Ads, website development, and AI automation. Serving businesses worldwide. Free strategy call.",
   alternates: {
     canonical: "/"
   },
   keywords: [...seoKeywords.home],
   openGraph: {
-    title: "Mayank Digital Labs | Websites, SEO, Ads, AI Agents",
+    title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
     description:
-      "Conversion-focused websites, SEO, paid media, and AI agent automation built for measurable business growth.",
+      "SEO, Google Ads, Meta Ads, website development, and AI automation for businesses in Gurugram and worldwide. Book a free strategy call.",
     url: siteConfig.domain,
     type: "website",
+    locale: "en_US",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Mayank Digital Labs - Website Development & Marketing Agency in Gurugram"
+        alt: "Mayank Digital Labs - Digital Marketing Agency in Gurugram"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mayank Digital Labs | Growth + AI Automation",
+    title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
     description:
-      "Scale with conversion-first websites, SEO, ads, and AI workflow automation built for global businesses.",
+      "SEO, Google Ads, Meta Ads, websites & AI automation — Mayank Digital Labs, Gurugram. Free strategy call.",
     images: ["/og-image.png"]
   }
 };
@@ -180,7 +181,7 @@ export default function HomePage() {
               Premium Digital Growth Partner
             </p>
             <h1 className="font-heading text-balance text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-              Growth-Focused Websites & Ads for Ambitious Brands
+              Digital Marketing Agency in Gurugram — Websites, SEO & AI Automation
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
               We help businesses worldwide scale with website development, SEO, Instagram & LinkedIn marketing,

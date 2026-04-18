@@ -11,9 +11,9 @@ import { internalLinkGroups, seoKeywords } from "@/data/seo";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Digital Marketing Pricing 2026 — SEO, Ads, Websites & AI Packages",
   description:
-    "Transparent dual-currency pricing (USD + INR) for website development, SEO retainers, social media management, Google and Meta ads management, email marketing, and AI agent automation worldwide.",
+    "Transparent USD + INR pricing for website development, SEO retainers, Google Ads, Meta Ads, social media, email marketing, and AI agent automation. No hidden charges.",
   keywords: [...seoKeywords.pricing],
   alternates: {
     canonical: "/pricing"

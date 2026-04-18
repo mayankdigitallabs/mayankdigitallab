@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -8,14 +8,14 @@ export const metadata: Metadata = {
     "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
   alternates: {
     canonical:
-      "https://mayankdigitallab.vercel.app/blog/what-is-claude-mythos-ai-security-2026",
+      "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
   },
   openGraph: {
     title:
       "What is Claude Mythos? The AI Model That Sent Shockwaves Through Cybersecurity (2026)",
     description:
       "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
-    url: "https://mayankdigitallab.vercel.app/blog/what-is-claude-mythos-ai-security-2026",
+    url: "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

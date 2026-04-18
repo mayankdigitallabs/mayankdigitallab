@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     "Cloud misconfiguration security is the #1 cause of cloud data breaches in 2026. Learn what it is, real examples, how to fix it, and the best tools to stay protected.",
   alternates: {
     canonical:
-      "https://mayankdigitallab.vercel.app/blog/cloud-misconfiguration-security-guide-2026",
+      "https://www.mayankdigitallabs.in/blog/cloud-misconfiguration-security-guide-2026",
   },
   openGraph: {
     title: "Cloud Misconfiguration Security: Complete Guide 2026",
     description:
       "Cloud misconfiguration security is the #1 cause of cloud data breaches in 2026. Learn what it is, real examples, how to fix it, and the best tools to stay protected.",
-    url: "https://mayankdigitallab.vercel.app/blog/cloud-misconfiguration-security-guide-2026",
+    url: "https://www.mayankdigitallabs.in/blog/cloud-misconfiguration-security-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

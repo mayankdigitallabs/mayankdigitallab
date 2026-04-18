@@ -22,7 +22,9 @@ const staticRoutes: Array<{
   { url: "/testimonials",                                  priority: 0.7, changeFrequency: "monthly" },
   { url: "/gallery",                                       priority: 0.7, changeFrequency: "monthly" },
   { url: "/blog",                                          priority: 0.9, changeFrequency: "daily"   },
-  { url: "/digital-marketing-agency-gurugram",             priority: 0.8, changeFrequency: "monthly" },
+  { url: "/digital-marketing-agency-gurugram",             priority: 0.9, changeFrequency: "monthly" },
+  { url: "/seo-agency-gurugram",                           priority: 0.9, changeFrequency: "monthly" },
+  { url: "/google-ads-agency-gurugram",                    priority: 0.9, changeFrequency: "monthly" },
   { url: "/website-development-company-delhi-ncr",         priority: 0.8, changeFrequency: "monthly" },
 ];
 

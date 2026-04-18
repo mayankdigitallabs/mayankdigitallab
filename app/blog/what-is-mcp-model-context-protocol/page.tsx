@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -11,17 +11,17 @@ export const metadata: Metadata = {
   authors: [{ name: "Mayank Digital Lab" }],
   robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol"
+    canonical: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol"
   },
   openGraph: {
     type: "article",
     siteName: "Mayank Digital Lab",
     title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
     description: "Learn how MCP lets AI connect to files, GitHub, Gmail, databases, and 200+ tools. Step-by-step setup, 20 real-world use cases, and code examples — for everyone from beginners to developers.",
-    url: "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol",
+    url: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol",
     images: [
       {
-        url: "https://mayankdigitallab.vercel.app/og-mcp-guide.png",
+        url: "https://www.mayankdigitallabs.in/og-mcp-guide.png",
         width: 1200,
         height: 630,
         alt: "MCP Model Context Protocol — Complete Guide 2026 covering architecture, setup, and real-world use cases"
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     creator: "@mayankdigitallab",
     title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
     description: "Learn how MCP lets AI connect to files, GitHub, Gmail, databases & 200+ tools. Setup guide, 20 use cases, code examples. For everyone from kids to developers.",
-    images: ["https://mayankdigitallab.vercel.app/og-mcp-guide.png"]
+    images: ["https://www.mayankdigitallabs.in/og-mcp-guide.png"]
   },
   other: {
     "article:author": "https://example.com/author",

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "Hostinger Affiliate Marketing Guide 2026 — Mayank Digital Lab",
   description: "Learn how to do affiliate marketing with Hostinger in 2026. Step-by-step guide to earn passive income — commissions, strategies, and real tips for beginners.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
+    canonical: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
   },
   openGraph: {
     title: "Hostinger Affiliate Marketing Guide 2026 — Earn Passive Income",
     description: "Step-by-step guide to earn passive income with Hostinger affiliate marketing in 2026. Commissions, strategies, and real tips for beginners.",
-    url: "https://mayankdigitallab.vercel.app/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
+    url: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

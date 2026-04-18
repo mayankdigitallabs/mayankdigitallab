@@ -5,7 +5,7 @@ export const siteConfig = {
   brandName: "Mayank Digital Labs",
   shortBrand: "MDL",
   // TODO: Update to custom domain e.g. https://mayankdigitallabs.com
-  domain: "https://mayankdigitallab.vercel.app",
+  domain: "https://www.mayankdigitallabs.in",
   tagline: "Website Development, SEO & AI Automation Agency in Gurugram, India — serving ambitious brands worldwide.",
   address: "Sector 39 Kanhai More, Gurugram, Haryana,122022 India",
   businessLocality: "Gurugram",

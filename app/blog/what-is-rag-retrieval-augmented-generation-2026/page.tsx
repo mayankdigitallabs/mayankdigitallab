@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "What is RAG? Retrieval-Augmented Generation Guide 2026",
   description: "RAG explained simply — what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/what-is-rag-retrieval-augmented-generation-2026",
+    canonical: "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026",
   },
   openGraph: {
     title: "What is RAG? Retrieval-Augmented Generation Explained Simply (2026)",
     description: "RAG explained simply — what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
-    url: "https://mayankdigitallab.vercel.app/blog/what-is-rag-retrieval-augmented-generation-2026",
+    url: "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
