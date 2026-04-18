@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "Top 5 Reasons Your Gurugram Business Needs SEO in 2026",
   description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats competitors, and grows revenue fast.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/gurugram-business-seo-guide-2026",
+    canonical: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",
   },
   openGraph: {
     title: "Top 5 Reasons Your Gurugram Business Needs SEO in 2026",
     description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats competitors, and grows revenue fast.",
-    url: "https://mayankdigitallab.vercel.app/blog/gurugram-business-seo-guide-2026",
+    url: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

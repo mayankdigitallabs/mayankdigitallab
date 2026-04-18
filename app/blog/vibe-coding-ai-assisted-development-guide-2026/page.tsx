@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "What is Vibe Coding? AI-Assisted Development Guide 2026 — Mayank Digital Lab",
   description: "Vibe coding lets you build real software by describing what you want in plain English — AI writes the code for you. Learn how it works, best tools, and who should use it in 2026.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/vibe-coding-ai-assisted-development-guide-2026",
+    canonical: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",
   },
   openGraph: {
     title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
     description: "Vibe coding lets you build real software using plain English. No programming experience needed. Learn the best AI coding tools and how to get started in 2026.",
-    url: "https://mayankdigitallab.vercel.app/blog/vibe-coding-ai-assisted-development-guide-2026",
+    url: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

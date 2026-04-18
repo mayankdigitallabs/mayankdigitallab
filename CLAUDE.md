@@ -1,4 +1,4 @@
-# Blog Standards — MCP Education Portal
+﻿# Blog Standards — MCP Education Portal
 
 ---
 
@@ -86,7 +86,7 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
   "@graph": [
     {
       "@type": "Article",
-      "@id": "https://mayankdigitallab.vercel.app/blog/[slug]#article",
+      "@id": "https://www.mayankdigitallabs.in/blog/[slug]#article",
       "headline": "[Full Blog Title — exact match to H1]",
       "description": "[Meta description — 150–160 chars]",
       "image": {
@@ -98,21 +98,21 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
       "author": {
         "@type": "Organization",
         "name": "Mayank Digital Lab",
-        "url": "https://mayankdigitallab.vercel.app"
+        "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Mayank Digital Lab",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://mayankdigitallab.vercel.app/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/logo.svg"
         }
       },
       "datePublished": "2026-04-09T08:00:00+00:00",
       "dateModified": "2026-04-09T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://mayankdigitallab.vercel.app/blog/[slug]"
+        "@id": "https://www.mayankdigitallabs.in/blog/[slug]"
       },
       "inLanguage": "en",
       "wordCount": 1500,
@@ -127,19 +127,19 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://mayankdigitallab.vercel.app/"
+          "item": "https://www.mayankdigitallabs.in/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Blog",
-          "item": "https://mayankdigitallab.vercel.app/blog"
+          "item": "https://www.mayankdigitallabs.in/blog"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "[Blog Title Short]",
-          "item": "https://mayankdigitallab.vercel.app/blog/[slug]"
+          "item": "https://www.mayankdigitallabs.in/blog/[slug]"
         }
       ]
     },
@@ -245,7 +245,7 @@ Every blog must target a global audience, not just India or any single region:
 - **`lang="en"`** on the wrapping article element (signals English to all global crawlers)
 - **hreflang `x-default`** meta tag — tells Google this page targets all English speakers globally
   ```html
-  <link rel="alternate" hreflang="x-default" href="https://mayankdigitallab.vercel.app/blog/[slug]" />
+  <link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/[slug]" />
   ```
 - **Open Graph locale** set to `en_US` (globally understood):
   ```html
@@ -704,12 +704,12 @@ export const metadata: Metadata = {
   title: "Full Blog Title Here — Mayank Digital Lab",
   description: "150–160 char meta description with primary keyword.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/[slug]",
+    canonical: "https://www.mayankdigitallabs.in/blog/[slug]",
   },
   openGraph: {
     title: "Full Blog Title Here",
     description: "150–160 char meta description with primary keyword.",
-    url: "https://mayankdigitallab.vercel.app/blog/[slug]",
+    url: "https://www.mayankdigitallabs.in/blog/[slug]",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
@@ -766,19 +766,19 @@ Every `app/blog/[slug]/page.tsx` MUST export a `generateMetadata` function or a 
 
 ### 9b. Domain Consistency Rule — MANDATORY, Check Before Every Push
 
-The **only allowed domain** across the entire site is: `mayankdigitallab.vercel.app`
+The **only allowed domain** across the entire site is: `www.mayankdigitallabs.in`
 
 Never use `mcpdigital.in`, `mcpdigital.com`, or any other domain anywhere in blog files. Before every `git push`, do a find-and-replace search in your editor for `mcpdigital` — if any result appears, fix it before pushing.
 
-Every blog HTML file must use `mayankdigitallab.vercel.app` in ALL of these locations:
-- ✅ `<link rel="canonical" href="https://mayankdigitallab.vercel.app/blog/[slug]" />`
-- ✅ `<meta property="og:url" content="https://mayankdigitallab.vercel.app/blog/[slug]" />`
-- ✅ JSON-LD `"@id": "https://mayankdigitallab.vercel.app/blog/[slug]#article"`
-- ✅ JSON-LD `"mainEntityOfPage": "https://mayankdigitallab.vercel.app/blog/[slug]"`
-- ✅ JSON-LD `"author.url": "https://mayankdigitallab.vercel.app"`
+Every blog HTML file must use `www.mayankdigitallabs.in` in ALL of these locations:
+- ✅ `<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/[slug]" />`
+- ✅ `<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/[slug]" />`
+- ✅ JSON-LD `"@id": "https://www.mayankdigitallabs.in/blog/[slug]#article"`
+- ✅ JSON-LD `"mainEntityOfPage": "https://www.mayankdigitallabs.in/blog/[slug]"`
+- ✅ JSON-LD `"author.url": "https://www.mayankdigitallabs.in"`
 - ✅ JSON-LD `"publisher.name": "Mayank Digital Lab"`
 - ✅ JSON-LD breadcrumb `"item"` URLs — all 3 levels
-- ✅ `hreflang href="https://mayankdigitallab.vercel.app/blog/[slug]"`
+- ✅ `hreflang href="https://www.mayankdigitallabs.in/blog/[slug]"`
 
 Two different domains on the same site causes Google to split ranking signals and stall indexing entirely.
 
@@ -787,7 +787,7 @@ Two different domains on the same site causes Google to split ranking signals an
 Before every `git push`, verify all 3 files are correct. Do not push until all boxes are checked:
 
 **File 1 — `data/[slug].html`**
-- [ ] Domain is `mayankdigitallab.vercel.app` in canonical, og:url, JSON-LD, breadcrumbs, hreflang
+- [ ] Domain is `www.mayankdigitallabs.in` in canonical, og:url, JSON-LD, breadcrumbs, hreflang
 - [ ] No mention of `mcpdigital.in` anywhere — search the file before pushing
 - [ ] Author name is `Mayank Digital Lab` in JSON-LD (not "MCP Digital" or any other name)
 - [ ] `datePublished` and `dateModified` are set to today's date in ISO 8601 format
@@ -795,7 +795,7 @@ Before every `git push`, verify all 3 files are correct. Do not push until all b
 
 **File 2 — `app/blog/[slug]/page.tsx`**
 - [ ] `generateMetadata` export exists — not just the default page function
-- [ ] Canonical URL in metadata says `mayankdigitallab.vercel.app/blog/[slug]`
+- [ ] Canonical URL in metadata says `www.mayankdigitallabs.in/blog/[slug]`
 - [ ] `og:url` matches canonical exactly
 - [ ] Title is under 60 characters
 - [ ] Description is 150–160 characters
@@ -807,7 +807,7 @@ Before every `git push`, verify all 3 files are correct. Do not push until all b
 - [ ] `date` is today in `YYYY-MM-DD` format
 
 **After push — always do these 3 steps:**
-1. Open the live blog URL → right-click → View Page Source → confirm canonical says `mayankdigitallab.vercel.app`
+1. Open the live blog URL → right-click → View Page Source → confirm canonical says `www.mayankdigitallabs.in`
 2. Go to Search Console → URL Inspection → paste URL → click "Request Indexing"
 3. Go to `search.google.com/test/rich-results` → paste URL → confirm JSON-LD has zero errors
 

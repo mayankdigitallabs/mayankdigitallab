@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -8,13 +8,13 @@ export const metadata: Metadata = {
     "Best IDE & code editors in 2026 — VS Code, JetBrains, Cursor, Vim, Neovim compared. Downloads, features, install steps, vibe coding explained. Global guide.",
   alternates: {
     canonical:
-      "https://mayankdigitallab.vercel.app/blog/best-ide-code-editors-complete-guide-2026",
+      "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
   },
   openGraph: {
     title: "Best IDE & Code Editors 2026 — Complete Comparison Guide [With Install Steps]",
     description:
       "VS Code, JetBrains, Cursor, Vim, Neovim & more — full comparison with downloads, features, install guides, and vibe coding explained.",
-    url: "https://mayankdigitallab.vercel.app/blog/best-ide-code-editors-complete-guide-2026",
+    url: "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",

@@ -1,4 +1,4 @@
-import type { NextConfig } from "next";
+﻿import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -35,8 +35,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.mayankdigitallab.vercel.app" }],
-        destination: "https://mayankdigitallab.vercel.app/:path*",
+        has: [{ type: "host", value: "www.www.mayankdigitallabs.in" }],
+        destination: "https://www.mayankdigitallabs.in/:path*",
         permanent: true
       }
     ];

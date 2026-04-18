@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title: "Website vs Instagram Page: Which is Better for Business 2026?",
   description: "Website vs Instagram page — which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
   alternates: {
-    canonical: "https://mayankdigitallab.vercel.app/blog/website-vs-instagram-page-business-2026",
+    canonical: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",
   },
   openGraph: {
     title: "Website vs Instagram Page: Which is Better for Your Business in 2026?",
     description: "Website vs Instagram page — which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
-    url: "https://mayankdigitallab.vercel.app/blog/website-vs-instagram-page-business-2026",
+    url: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
