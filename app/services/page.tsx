@@ -13,19 +13,20 @@ import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { IconResolver } from "@/components/IconResolver";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Digital Marketing Services — SEO, Google Ads, Websites & AI Automation",
   description:
-    "Website development, SEO, social media marketing, Google Ads, Meta Ads, email marketing, graphic design, UI/UX design, branding, and AI-ready growth services worldwide.",
+    "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide.",
   keywords: [...seoKeywords.services],
   alternates: {
     canonical: "/services"
   },
   openGraph: {
-    title: "Services | Mayank Digital Labs",
+    title: "Digital Marketing Services — SEO, Ads, Websites & AI | Mayank Digital Labs",
     description:
-      "Explore website, SEO, paid media, lifecycle marketing, and creative services built for global growth goals.",
+      "SEO, Google Ads, Meta Ads, website development, social media, and AI automation for global growth.",
     url: `${siteConfig.domain}/services`,
-    type: "website"
+    type: "website",
+    locale: "en_US"
   }
 };
 

@@ -4,17 +4,18 @@ import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";
 
 export const metadata: Metadata = {
-  title: "Blog | Mayank Digital Lab",
+  title: "Digital Marketing Blog 2026 — SEO, AI & Automation Guides | Mayank Digital Labs",
   description:
-    "Read expert articles on AI automation, MCP integrations, B2B sales systems, SEO, and conversion-driven web strategy. New blog posts appear automatically in the Mayank Digital Lab blog.",
+    "Expert guides on SEO, AI automation, n8n, MCP integrations, Google Ads, and digital marketing for businesses worldwide. Free, practical advice published daily.",
   keywords: [
+    "digital marketing blog 2026",
+    "SEO tips blog",
     "AI automation blog",
-    "MCP blog",
-    "B2B growth content",
-    "SEO blog",
-    "digital strategy",
-    "Claude MCP",
-    "AI integration"
+    "MCP tutorial blog",
+    "n8n automation guide",
+    "Google Ads tips",
+    "website development blog",
+    "AI tools for business"
   ],
   alternates: {
     canonical: "/blog"
@@ -24,19 +25,20 @@ export const metadata: Metadata = {
     follow: true
   },
   openGraph: {
-    title: "Blog | Mayank Digital Lab",
+    title: "Digital Marketing Blog 2026 — SEO, AI & Automation | Mayank Digital Labs",
     description:
-      "Read expert articles on AI automation, MCP integrations, B2B sales systems, SEO, and conversion-driven web strategy.",
+      "Free guides on SEO, AI automation, MCP, n8n, Google Ads, and website strategy for businesses worldwide.",
     url: `${siteConfig.domain}/blog`,
     type: "website",
-    siteName: "Mayank Digital Lab"
+    locale: "en_US",
+    siteName: "Mayank Digital Labs"
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog | Mayank Digital Lab",
+    title: "Digital Marketing Blog 2026 — SEO, AI & Automation | Mayank Digital Labs",
     description:
-      "Expert articles on AI automation, MCP integrations, B2B growth, and SEO. New blog posts appear automatically.",
-    creator: "@mayankdigitallab"
+      "Free daily guides on SEO, AI automation, n8n, MCP, Google Ads, and digital marketing strategy.",
+    creator: "@mayankdigitallabs"
   }
 };
 
