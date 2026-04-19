@@ -8,56 +8,99 @@ import {
   BarChart3,
   FileText,
   Sparkles,
+  MessageSquare,
+  Share2,
+  TrendingUp,
+  Zap,
+  ShoppingCart,
 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 /**
  * Growth Engine Diagram
- * ──────────────────────
- * Stripe-style animated connection diagram showing Mayank Digital Labs
- * at the center with all services connected via flowing dotted lines.
- *
- * Desktop: absolute-positioned nodes + SVG connection lines with animated
- *          dash offset (creates the flowing-data illusion).
- * Mobile:  clean stacked grid fallback.
+ * ─────────────────────
+ * Stripe-style dense mesh network. Central MDL node, orbit of 12 services,
+ * curved bezier connection paths (center ↔ node + node ↔ neighbour),
+ * flowing dash animation + traveling light particles on each path.
  */
 
 type Node = {
   id: string;
   label: string;
   icon: React.ComponentType<{ className?: string }>;
-  /* Position in % of the diagram container (desktop only) */
-  x: number;
+  x: number; // % of container
   y: number;
 };
 
+/* 12 nodes spread in an oval around the centre */
 const nodes: Node[] = [
-  { id: "seo",        label: "SEO",              icon: Search,     x: 15, y: 12 },
-  { id: "ads",        label: "Google Ads",       icon: Target,     x: 50, y: 8  },
-  { id: "meta",       label: "Meta Ads",         icon: Megaphone,  x: 85, y: 12 },
-  { id: "website",    label: "Website Dev",      icon: Globe,      x: 10, y: 50 },
-  { id: "ai",         label: "AI Automation",    icon: Bot,        x: 90, y: 50 },
-  { id: "email",      label: "Email & CRM",      icon: Mail,       x: 15, y: 88 },
-  { id: "analytics",  label: "Analytics",        icon: BarChart3,  x: 50, y: 92 },
-  { id: "content",    label: "Content & Blog",   icon: FileText,   x: 85, y: 88 },
+  { id: "seo",        label: "SEO",            icon: Search,      x: 50, y: 6  },
+  { id: "ads",        label: "Google Ads",     icon: Target,      x: 78, y: 10 },
+  { id: "meta",       label: "Meta Ads",       icon: Megaphone,   x: 93, y: 30 },
+  { id: "ai",         label: "AI Automation",  icon: Bot,         x: 97, y: 55 },
+  { id: "ecom",       label: "E-Commerce",     icon: ShoppingCart, x: 90, y: 80 },
+  { id: "content",    label: "Content & Blog", icon: FileText,    x: 72, y: 94 },
+  { id: "analytics",  label: "Analytics",      icon: BarChart3,   x: 50, y: 98 },
+  { id: "email",      label: "Email & CRM",    icon: Mail,        x: 28, y: 94 },
+  { id: "whatsapp",   label: "WhatsApp",       icon: MessageSquare, x: 10, y: 80 },
+  { id: "website",    label: "Website Dev",    icon: Globe,       x: 3,  y: 55 },
+  { id: "social",     label: "Social Media",   icon: Share2,      x: 7,  y: 30 },
+  { id: "growth",     label: "Growth Ads",     icon: TrendingUp,  x: 22, y: 10 },
 ];
 
-/* Integration tool cluster — shown as small coloured tiles */
 const integrations = [
-  { label: "WordPress",    color: "from-blue-500 to-blue-700",    initial: "W" },
-  { label: "Shopify",      color: "from-emerald-500 to-emerald-700", initial: "S" },
-  { label: "HubSpot",      color: "from-orange-500 to-red-600",    initial: "H" },
-  { label: "n8n",          color: "from-pink-500 to-rose-600",     initial: "n" },
-  { label: "GA4",          color: "from-amber-500 to-yellow-600",  initial: "G" },
-  { label: "Meta",         color: "from-blue-600 to-indigo-700",   initial: "M" },
-  { label: "WhatsApp",     color: "from-green-500 to-emerald-600", initial: "W" },
-  { label: "Claude AI",    color: "from-violet-500 to-purple-700", initial: "C" },
+  { label: "WordPress",  color: "from-blue-500 to-blue-700",       initial: "W" },
+  { label: "Shopify",    color: "from-emerald-500 to-emerald-700", initial: "S" },
+  { label: "HubSpot",    color: "from-orange-500 to-red-600",      initial: "H" },
+  { label: "n8n",        color: "from-pink-500 to-rose-600",       initial: "n" },
+  { label: "GA4",        color: "from-amber-500 to-yellow-600",    initial: "G" },
+  { label: "Meta",       color: "from-blue-600 to-indigo-700",     initial: "M" },
+  { label: "WhatsApp",   color: "from-green-500 to-emerald-600",   initial: "W" },
+  { label: "Claude AI",  color: "from-violet-500 to-purple-700",   initial: "C" },
 ];
+
+/* SVG viewBox constants */
+const VW = 1000;
+const VH = 625;
+const CX = 500;
+const CY = 312.5;
+
+/* Convert % node coords to viewBox coords */
+const toVB = (n: Node) => ({ x: (n.x / 100) * VW, y: (n.y / 100) * VH });
+
+/* Cubic bezier from center to node with mid-curve control points */
+function centerCurve(n: Node, i: number) {
+  const { x, y } = toVB(n);
+  const midX = (CX + x) / 2;
+  const midY = (CY + y) / 2;
+  // Perpendicular offset to bow the curve
+  const dx = x - CX;
+  const dy = y - CY;
+  const len = Math.sqrt(dx * dx + dy * dy) || 1;
+  const nx = -dy / len;
+  const ny = dx / len;
+  const bow = (i % 2 === 0 ? 1 : -1) * 60;
+  const c1x = midX + nx * bow;
+  const c1y = midY + ny * bow;
+  return `M ${CX} ${CY} Q ${c1x} ${c1y} ${x} ${y}`;
+}
+
+/* Curve between two neighbour nodes (slight arc) */
+function neighbourCurve(a: Node, b: Node) {
+  const A = toVB(a);
+  const B = toVB(b);
+  const midX = (A.x + B.x) / 2;
+  const midY = (A.y + B.y) / 2;
+  // Pull the midpoint toward centre slightly for graceful arcs
+  const pullX = midX + (CX - midX) * 0.25;
+  const pullY = midY + (CY - midY) * 0.25;
+  return `M ${A.x} ${A.y} Q ${pullX} ${pullY} ${B.x} ${B.y}`;
+}
 
 export function GrowthEngineDiagram() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#14100a] to-ink-900 py-20 text-white sm:py-24">
-      {/* Grid + glow backdrop */}
+      {/* Dot grid backdrop */}
       <div
         className="pointer-events-none absolute inset-0 opacity-40"
         style={{
@@ -66,39 +109,45 @@ export function GrowthEngineDiagram() {
           backgroundSize: "28px 28px",
         }}
       />
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-600/10 blur-3xl" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-600/10 blur-3xl" />
 
-      {/* Inline CSS: flowing dashes + central pulse */}
+      {/* Inline animations */}
       <style
         dangerouslySetInnerHTML={{
           __html: `
-          @keyframes mdl-flow {
-            to { stroke-dashoffset: -40; }
-          }
+          @keyframes mdl-flow-dash { to { stroke-dashoffset: -60; } }
+          @keyframes mdl-flow-dash-slow { to { stroke-dashoffset: -80; } }
           @keyframes mdl-pulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(212,130,10,0.5), 0 0 60px rgba(212,130,10,0.4); }
-            50%      { box-shadow: 0 0 0 18px rgba(212,130,10,0), 0 0 80px rgba(212,130,10,0.6); }
+            0%, 100% { box-shadow: 0 0 0 0 rgba(212,130,10,0.55), 0 0 80px rgba(212,130,10,0.45); }
+            50%      { box-shadow: 0 0 0 22px rgba(212,130,10,0), 0 0 110px rgba(212,130,10,0.7); }
           }
           @keyframes mdl-float {
             0%, 100% { transform: translateY(0); }
             50%      { transform: translateY(-4px); }
           }
-          .mdl-flow-line {
-            stroke-dasharray: 6 6;
-            animation: mdl-flow 1.5s linear infinite;
+          @keyframes mdl-node-glow {
+            0%, 100% { opacity: 0.35; }
+            50%      { opacity: 0.85; }
           }
-          .mdl-central-pulse {
-            animation: mdl-pulse 2.8s ease-in-out infinite;
-          }
-          .mdl-node-float {
-            animation: mdl-float 4s ease-in-out infinite;
+          .mdl-flow-primary   { stroke-dasharray: 4 8;  animation: mdl-flow-dash 1.4s linear infinite; }
+          .mdl-flow-secondary { stroke-dasharray: 2 10; animation: mdl-flow-dash-slow 2.2s linear infinite; }
+          .mdl-central-pulse  { animation: mdl-pulse 2.8s ease-in-out infinite; }
+          .mdl-node-float     { animation: mdl-float 4s ease-in-out infinite; }
+          .mdl-node-dot       { animation: mdl-node-glow 2.4s ease-in-out infinite; }
+
+          /* Light-particle travelling along each path */
+          @keyframes mdl-particle {
+            0%   { offset-distance: 0%;   opacity: 0; }
+            10%  { opacity: 1; }
+            90%  { opacity: 1; }
+            100% { offset-distance: 100%; opacity: 0; }
           }
         `,
         }}
       />
 
       <Container className="relative">
-        {/* Section heading */}
+        {/* Heading */}
         <div className="mx-auto mb-14 max-w-3xl text-center">
           <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
             <Sparkles className="h-3.5 w-3.5" />
@@ -111,48 +160,126 @@ export function GrowthEngineDiagram() {
             </span>
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            SEO, ads, website, AI automation, and analytics — all orchestrated by one senior team,
-            connected to the tools you already use.
+            SEO, ads, website, AI automation, CRM and analytics — an interconnected mesh where
+            every channel feeds data into the next.
           </p>
         </div>
 
-        {/* ─── DESKTOP DIAGRAM ─── */}
-        <div className="relative mx-auto hidden aspect-[16/10] max-w-5xl md:block">
-          {/* SVG connection lines — behind nodes */}
+        {/* DESKTOP DIAGRAM */}
+        <div className="relative mx-auto hidden aspect-[16/10] max-w-6xl md:block">
           <svg
             className="absolute inset-0 h-full w-full"
-            viewBox="0 0 1000 625"
+            viewBox={`0 0 ${VW} ${VH}`}
             preserveAspectRatio="none"
             aria-hidden
           >
             <defs>
-              <linearGradient id="mdl-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#d4820a" stopOpacity="0.4" />
-                <stop offset="100%" stopColor="#d4820a" stopOpacity="0.9" />
+              <linearGradient id="mdl-line-primary" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%"   stopColor="#f59e0b" stopOpacity="0.95" />
+                <stop offset="100%" stopColor="#d4820a" stopOpacity="0.35" />
               </linearGradient>
+              <linearGradient id="mdl-line-secondary" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%"   stopColor="#d4820a" stopOpacity="0.3" />
+                <stop offset="50%"  stopColor="#a855f7" stopOpacity="0.5" />
+                <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0.25" />
+              </linearGradient>
+              <radialGradient id="mdl-dot-grad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%"   stopColor="#fbbf24" stopOpacity="1"  />
+                <stop offset="60%"  stopColor="#d4820a" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#d4820a" stopOpacity="0" />
+              </radialGradient>
+              <filter id="mdl-soft-glow">
+                <feGaussianBlur stdDeviation="2" />
+              </filter>
             </defs>
-            {/* Lines from center (500, 312.5) to each node */}
-            {nodes.map((n) => {
-              const nx = (n.x / 100) * 1000;
-              const ny = (n.y / 100) * 625;
+
+            {/* Neighbour ring (outer mesh) — secondary soft curves */}
+            {nodes.map((n, i) => {
+              const next = nodes[(i + 1) % nodes.length];
+              const skip = nodes[(i + 2) % nodes.length];
               return (
-                <line
-                  key={n.id}
-                  x1="500"
-                  y1="312.5"
-                  x2={nx}
-                  y2={ny}
-                  stroke="url(#mdl-line-grad)"
-                  strokeWidth="1.5"
-                  className="mdl-flow-line"
+                <g key={`ring-${n.id}`}>
+                  <path
+                    d={neighbourCurve(n, next)}
+                    stroke="url(#mdl-line-secondary)"
+                    strokeWidth="1"
+                    fill="none"
+                    className="mdl-flow-secondary"
+                    opacity="0.7"
+                  />
+                  {/* Every other skip-connection for density */}
+                  {i % 2 === 0 && (
+                    <path
+                      d={neighbourCurve(n, skip)}
+                      stroke="url(#mdl-line-secondary)"
+                      strokeWidth="0.8"
+                      fill="none"
+                      className="mdl-flow-secondary"
+                      opacity="0.4"
+                    />
+                  )}
+                </g>
+              );
+            })}
+
+            {/* Center → node primary curves */}
+            {nodes.map((n, i) => (
+              <path
+                key={`c-${n.id}`}
+                d={centerCurve(n, i)}
+                stroke="url(#mdl-line-primary)"
+                strokeWidth="1.4"
+                fill="none"
+                className="mdl-flow-primary"
+              />
+            ))}
+
+            {/* Travelling light particles along center curves */}
+            {nodes.map((n, i) => {
+              const path = centerCurve(n, i);
+              const duration = 3 + (i % 4) * 0.6;
+              const delay = (i * 0.35).toFixed(2);
+              return (
+                <circle
+                  key={`p-${n.id}`}
+                  r="2.8"
+                  fill="#fde68a"
+                  filter="url(#mdl-soft-glow)"
+                  style={{
+                    offsetPath: `path('${path}')`,
+                    // @ts-expect-error vendor prefix for broader browser support
+                    WebkitOffsetPath: `path('${path}')`,
+                    animation: `mdl-particle ${duration}s linear ${delay}s infinite`,
+                  }}
                 />
               );
             })}
+
+            {/* Glow dots at each node position */}
+            {nodes.map((n) => {
+              const { x, y } = toVB(n);
+              return (
+                <circle
+                  key={`dot-${n.id}`}
+                  cx={x}
+                  cy={y}
+                  r="14"
+                  fill="url(#mdl-dot-grad)"
+                  className="mdl-node-dot"
+                />
+              );
+            })}
+
+            {/* Center glow halo */}
+            <circle cx={CX} cy={CY} r="80" fill="url(#mdl-dot-grad)" opacity="0.6" />
           </svg>
 
-          {/* Central "MDL" node */}
+          {/* Central MDL node */}
           <div className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
-            <div className="mdl-central-pulse rounded-3xl border border-brand-300/40 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-700 px-7 py-5 text-center shadow-2xl">
+            <div className="mdl-central-pulse rounded-3xl border border-brand-300/50 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-700 px-7 py-5 text-center shadow-2xl">
+              <div className="mb-1 flex items-center justify-center">
+                <Zap className="h-4 w-4 text-amber-200" />
+              </div>
               <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-amber-100">
                 Mayank Digital
               </p>
@@ -166,19 +293,23 @@ export function GrowthEngineDiagram() {
           </div>
 
           {/* Service nodes */}
-          {nodes.map((node) => {
+          {nodes.map((node, i) => {
             const Icon = node.icon;
             return (
               <div
                 key={node.id}
                 className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
-                style={{ left: `${node.x}%`, top: `${node.y}%` }}
+                style={{
+                  left: `${node.x}%`,
+                  top: `${node.y}%`,
+                  animationDelay: `${(i * 0.25).toFixed(2)}s`,
+                }}
               >
-                <div className="mdl-node-float inline-flex items-center gap-2.5 rounded-2xl border border-slate-600/60 bg-gradient-to-br from-slate-800/90 to-slate-900/90 px-4 py-2.5 shadow-xl backdrop-blur transition hover:border-brand-400/70 hover:from-slate-800 hover:to-slate-900">
-                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-600 text-white shadow-sm">
-                    <Icon className="h-4 w-4" />
+                <div className="mdl-node-float inline-flex items-center gap-2 rounded-2xl border border-slate-600/70 bg-gradient-to-br from-slate-800/95 to-slate-900/95 px-3.5 py-2 shadow-xl backdrop-blur transition hover:border-brand-400/80 hover:from-slate-800 hover:to-slate-900">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-600 text-white shadow-sm">
+                    <Icon className="h-3.5 w-3.5" />
                   </span>
-                  <span className="text-sm font-semibold text-white whitespace-nowrap">
+                  <span className="text-xs font-semibold text-white whitespace-nowrap">
                     {node.label}
                   </span>
                 </div>
@@ -187,9 +318,8 @@ export function GrowthEngineDiagram() {
           })}
         </div>
 
-        {/* ─── MOBILE FALLBACK: stacked grid ─── */}
+        {/* MOBILE */}
         <div className="md:hidden">
-          {/* Central node on top */}
           <div className="mx-auto mb-8 inline-flex w-full max-w-xs justify-center">
             <div className="mdl-central-pulse w-full rounded-3xl border border-brand-300/40 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-700 px-6 py-5 text-center shadow-2xl">
               <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-amber-100">
@@ -201,7 +331,6 @@ export function GrowthEngineDiagram() {
               </p>
             </div>
           </div>
-
           <div className="grid grid-cols-2 gap-3">
             {nodes.map((node) => {
               const Icon = node.icon;
@@ -220,7 +349,7 @@ export function GrowthEngineDiagram() {
           </div>
         </div>
 
-        {/* ─── Integration tools strip ─── */}
+        {/* Integrations strip */}
         <div className="mt-16 rounded-3xl border border-slate-700/50 bg-slate-900/40 p-6 backdrop-blur">
           <p className="mb-5 text-center text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
             Connects with tools you already use
