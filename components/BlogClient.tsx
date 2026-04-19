@@ -74,6 +74,15 @@ const coverImages: Record<string, string> = {
   // Professional searching documents with AI — RAG knowledge retrieval
   "what-is-rag-retrieval-augmented-generation-2026":
     "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer coding workspace with multiple screens — AI coding tools comparison
+  "best-ai-tools-for-developers-2026":
+    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Clean productivity desk workspace — Notion guide and workflows
+  "notion-complete-guide-2026":
+    "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer at laptop with code — will AI replace software engineers
+  "will-ai-replace-software-engineers-2026":
+    "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
@@ -360,6 +369,33 @@ function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: 
 
 /* Newsletter banner */
 function NewsletterBanner() {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error" | "duplicate">("idle");
+  const [errorMsg, setErrorMsg] = useState("");
+
+  async function handleSignUp() {
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setStatus("error");
+      setErrorMsg("Please enter a valid email address.");
+      return;
+    }
+    setStatus("loading");
+    try {
+      const res = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      if (res.status === 409) { setStatus("duplicate"); return; }
+      if (!res.ok) { setStatus("error"); setErrorMsg("Something went wrong. Please try again."); return; }
+      setStatus("success");
+      setEmail("");
+    } catch {
+      setStatus("error");
+      setErrorMsg("Network error. Please try again.");
+    }
+  }
+
   return (
     <div
       style={{
@@ -402,46 +438,64 @@ function NewsletterBanner() {
           Our newsletter covers the latest posts and news in AI, SEO &amp; automation.
         </p>
       </div>
-      <div
-        style={{
-          display: "flex",
-          gap: 10,
-          flex: "0 0 auto",
-          flexWrap: "wrap",
-        }}
-      >
-        <input
-          type="email"
-          placeholder="Your email address"
-          style={{
-            padding: "10px 16px",
-            borderRadius: 8,
-            border: "1px solid rgba(255,255,255,0.15)",
-            background: "rgba(255,255,255,0.08)",
-            color: C.cream,
-            fontSize: 13,
-            outline: "none",
-            minWidth: 200,
-            fontFamily: fontSans,
-          }}
-        />
-        <button
-          type="button"
-          style={{
-            background: C.orange,
-            color: "#fff",
-            border: "none",
-            borderRadius: 8,
-            padding: "10px 22px",
-            fontWeight: 700,
-            fontSize: 13,
-            cursor: "pointer",
-            fontFamily: fontSans,
-            whiteSpace: "nowrap",
-          }}
-        >
-          Sign up →
-        </button>
+      <div style={{ flex: "0 0 auto", flexWrap: "wrap" }}>
+        {status === "success" ? (
+          <p style={{ color: "#86efac", fontSize: 13, fontFamily: fontSans, margin: 0 }}>
+            ✅ You&apos;re subscribed! Check your inbox soon.
+          </p>
+        ) : status === "duplicate" ? (
+          <p style={{ color: "#fcd34d", fontSize: 13, fontFamily: fontSans, margin: 0 }}>
+            You&apos;re already subscribed.
+          </p>
+        ) : (
+          <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+            <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+              <input
+                type="email"
+                placeholder="Your email address"
+                value={email}
+                onChange={(e) => { setEmail(e.target.value); setStatus("idle"); }}
+                onKeyDown={(e) => e.key === "Enter" && handleSignUp()}
+                style={{
+                  padding: "10px 16px",
+                  borderRadius: 8,
+                  border: "1px solid rgba(255,255,255,0.15)",
+                  background: "rgba(255,255,255,0.08)",
+                  color: C.cream,
+                  fontSize: 13,
+                  outline: "none",
+                  minWidth: 200,
+                  fontFamily: fontSans,
+                }}
+              />
+              <button
+                type="button"
+                onClick={handleSignUp}
+                disabled={status === "loading"}
+                style={{
+                  background: C.orange,
+                  color: "#fff",
+                  border: "none",
+                  borderRadius: 8,
+                  padding: "10px 22px",
+                  fontWeight: 700,
+                  fontSize: 13,
+                  cursor: status === "loading" ? "not-allowed" : "pointer",
+                  fontFamily: fontSans,
+                  whiteSpace: "nowrap",
+                  opacity: status === "loading" ? 0.7 : 1,
+                }}
+              >
+                {status === "loading" ? "Subscribing…" : "Sign up →"}
+              </button>
+            </div>
+            {status === "error" && (
+              <p style={{ color: "#fca5a5", fontSize: 12, margin: 0, fontFamily: fontSans }}>
+                {errorMsg}
+              </p>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
