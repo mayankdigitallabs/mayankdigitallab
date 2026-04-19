@@ -83,6 +83,9 @@ const coverImages: Record<string, string> = {
   // Developer at laptop with code: will AI replace software engineers
   "will-ai-replace-software-engineers-2026":
     "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person typing prompt on laptop: Claude token optimization guide
+  "how-to-use-claude-with-less-tokens-2026":
+    "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
