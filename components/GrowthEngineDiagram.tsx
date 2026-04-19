@@ -11,9 +11,9 @@ type LabelPt = Pt & { label: string };
 // ── Node centres (px) ─────────────────────────────────────────
 const C:  Pt = { x: 510, y: 285 };   // Mayank Digital Labs (centre)
 const WD: Pt = { x: 280, y: 182 };   // Website Design
-const DM: Pt = { x: 720, y: 182 };   // Digital Marketing
+const DM: Pt = { x: 770, y: 182 };   // Digital Marketing
 const GD: Pt = { x: 280, y: 390 };   // Graphic Design
-const AU: Pt = { x: 720, y: 390 };   // Automation
+const AU: Pt = { x: 770, y: 390 };   // Automation
 
 // WD children — 150 px spacing, symmetric around WD.x=280
 const wdLeaves: LabelPt[] = [
@@ -23,14 +23,14 @@ const wdLeaves: LabelPt[] = [
   { x: 505, y: 52, label: "Speed & SEO Opt." },
 ];  // centre = (55+505)/2 = 280 ✓
 
-// DM children — 120 px spacing, symmetric around DM.x=720
+// DM children — 120 px spacing, symmetric around DM.x=770
 const dmLeaves: LabelPt[] = [
-  { x: 480, y: 52, label: "SEO" },
-  { x: 600, y: 52, label: "Google Ads" },
-  { x: 720, y: 52, label: "Meta Ads" },
-  { x: 840, y: 52, label: "Growth Ads" },
-  { x: 960, y: 52, label: "Analytics" },
-];  // centre = (480+960)/2 = 720 ✓
+  { x: 530, y: 52, label: "SEO" },
+  { x: 650, y: 52, label: "Google Ads" },
+  { x: 770, y: 52, label: "Meta Ads" },
+  { x: 890, y: 52, label: "Growth Ads" },
+  { x: 1010, y: 52, label: "Analytics" },
+];  // centre = (530+1010)/2 = 770 ✓
 
 // GD children — same x spread as WD
 const gdLeaves: LabelPt[] = [
@@ -40,9 +40,9 @@ const gdLeaves: LabelPt[] = [
   { x: 505, y: 518, label: "Brochure & Print" },
 ];
 
-// AU children — 2-column × 3-row grid (270 px between columns)
-const AU_L = 565;
-const AU_R = 835;
+// AU children — 2-column × 3-row grid (270 px between columns), symmetric around AU.x=770
+const AU_L = 635;
+const AU_R = 905;
 const auLeaves: LabelPt[] = [
   { x: AU_L, y: 450, label: "Email Drip Sequences" },
   { x: AU_R, y: 450, label: "CRM Automation" },
