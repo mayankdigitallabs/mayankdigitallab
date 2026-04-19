@@ -76,14 +76,6 @@ export const metadata: Metadata = {
   },
 };
 
-/* ── Hero stats ── */
-const heroStats = [
-  { value: "150+", label: "Projects delivered" },
-  { value: "40+", label: "Clients worldwide" },
-  { value: "4.9★", label: "Average rating" },
-  { value: "7 yrs", label: "Experience" },
-];
-
 /* ── Results numbers (real client outcomes) ── */
 const resultCards = [
   {
@@ -320,17 +312,6 @@ export default function HomePage() {
           <HeroSlider />
         </Container>
 
-        {/* Stats strip at bottom of hero */}
-        <div className="relative border-t border-white/10 bg-black/20 backdrop-blur">
-          <Container className="grid grid-cols-2 gap-6 py-8 sm:grid-cols-4">
-            {heroStats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <div className="font-heading text-3xl font-bold text-white sm:text-4xl">{stat.value}</div>
-                <div className="mt-1 text-xs uppercase tracking-wider text-slate-400 sm:text-sm">{stat.label}</div>
-              </div>
-            ))}
-          </Container>
-        </div>
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
