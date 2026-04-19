@@ -13,40 +13,44 @@ type LabelPt = Pt & { label: string };
 // ── CENTER ────────────────────────────────────────────────────
 const C: Pt = { x: 720, y: 355 };
 
-// WD/GD children span x 92–590  → centre = 341
-// DM children span x 840–1340   → centre = 1090
-// AU columns at 1042 & 1302     → centre = 1172
+// Each category is centred over its children group
+// WD/GD: children 110–575 → centre 342  →  category x = 342
+// DM:    children 840–1340 → centre 1090 →  category x = 1090
+// AU:    columns 1042 & 1302 → centre 1172
 
-// ── CATEGORY NODES (each centred over its children) ───────────
-const WD: Pt = { x: 341, y: 222 };
+// ── CATEGORY NODES ───────────────────────────────────────────
+const WD: Pt = { x: 342, y: 222 };
 const DM: Pt = { x: 1090, y: 222 };
-const GD: Pt = { x: 341, y: 488 };
+const GD: Pt = { x: 342, y: 488 };
 const AU: Pt = { x: 1172, y: 488 };
 
-// ── LEAF NODES ────────────────────────────────────────────────
+// ── LEAF NODES — children symmetric around their category ─────
+// WD/GD: 4 nodes, 155 px spacing, centred on 342
 const wdLeaves: LabelPt[] = [
-  { x: 92,  y: 90,  label: "Website & AMC" },
-  { x: 255, y: 90,  label: "Custom Web Apps" },
-  { x: 422, y: 90,  label: "E-Commerce Store" },
-  { x: 590, y: 90,  label: "Speed & SEO Opt." },
+  { x: 110, y: 90,  label: "Website & AMC" },
+  { x: 265, y: 90,  label: "Custom Web Apps" },
+  { x: 420, y: 90,  label: "E-Commerce Store" },
+  { x: 575, y: 90,  label: "Speed & SEO Opt." },
 ];
 
+// DM: 5 nodes, 125 px spacing, centred on 1090
 const dmLeaves: LabelPt[] = [
-  { x: 840, y: 90,  label: "SEO" },
-  { x: 968, y: 90,  label: "Google Ads" },
-  { x: 1095, y: 90, label: "Meta Ads" },
-  { x: 1222, y: 90, label: "Growth Ads" },
+  { x: 840,  y: 90, label: "SEO" },
+  { x: 965,  y: 90, label: "Google Ads" },
+  { x: 1090, y: 90, label: "Meta Ads" },
+  { x: 1215, y: 90, label: "Growth Ads" },
   { x: 1340, y: 90, label: "Analytics" },
 ];
 
+// GD: same x spread as WD
 const gdLeaves: LabelPt[] = [
-  { x: 92,  y: 625, label: "Video Reel Editing" },
-  { x: 255, y: 625, label: "Brand Identity Kit" },
-  { x: 422, y: 625, label: "UI/UX Design (Figma)" },
-  { x: 590, y: 625, label: "Brochure & Print" },
+  { x: 110, y: 625, label: "Video Reel Editing" },
+  { x: 265, y: 625, label: "Brand Identity Kit" },
+  { x: 420, y: 625, label: "UI/UX Design (Figma)" },
+  { x: 575, y: 625, label: "Brochure & Print" },
 ];
 
-// Automation: 2-column × 3-row grid
+// Automation: 2-column × 3-row grid, 260 px apart
 const AU_L = 1042;
 const AU_R = 1302;
 const auLeaves: LabelPt[] = [
