@@ -33,9 +33,24 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Redirect double-www typo → canonical
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.www.mayankdigitallabs.in" }],
+        destination: "https://www.mayankdigitallabs.in/:path*",
+        permanent: true
+      },
+      // Redirect Vercel preview URL → canonical domain (prevents duplicate content)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "mayankdigitallab.vercel.app" }],
+        destination: "https://www.mayankdigitallabs.in/:path*",
+        permanent: true
+      },
+      // Redirect non-www → www
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "mayankdigitallabs.in" }],
         destination: "https://www.mayankdigitallabs.in/:path*",
         permanent: true
       }
