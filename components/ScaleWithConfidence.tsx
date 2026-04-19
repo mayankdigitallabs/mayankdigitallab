@@ -126,7 +126,7 @@ export function ScaleWithConfidence() {
     <section className="relative overflow-hidden bg-[#0b1033] py-16 text-white sm:py-20">
       <RibbonCanvas />
 
-      <Container className="relative z-10 flex flex-col justify-between gap-0" style={{ minHeight: "340px" }}>
+      <Container className="relative z-10">
         {/* Heading — top-left */}
         <div className="max-w-xl">
           <h2 className="font-heading text-2xl font-bold leading-[1.18] tracking-tight sm:text-3xl lg:text-4xl">
@@ -138,15 +138,14 @@ export function ScaleWithConfidence() {
           </h2>
         </div>
 
-        {/* Stats — bottom-left, pushed down */}
-        <div className="mt-auto grid gap-8 pt-28 sm:grid-cols-3 sm:pt-32">
+        {/* Stats — pushed below the ribbon */}
+        <div className="mt-48 grid gap-8 sm:mt-56 sm:grid-cols-3">
           {stats.map((s, i) => (
             <div key={s.label}>
               <p
-                className="font-heading text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl"
-                style={{
-                  color: i === 0 ? "#ff7eb3" : i === 1 ? "#c084fc" : "#818cf8",
-                }}
+                className={`font-heading text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl ${
+                  i === 0 ? "text-[#ff7eb3]" : i === 1 ? "text-[#c084fc]" : "text-[#818cf8]"
+                }`}
               >
                 {s.value}
               </p>
