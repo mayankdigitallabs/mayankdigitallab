@@ -46,15 +46,15 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation: Mayank Digital Labs",
+  title: "Digital Marketing Agency in India | SEO, Ads, AI Automation: Mayank Digital Labs",
   description:
-    "Mayank Digital Labs is a digital marketing agency in Gurugram offering SEO, Google Ads, Meta Ads, website development, and AI automation. Serving 40+ businesses worldwide. 4.9★ rated. Free strategy call.",
+    "Mayank Digital Labs is a digital marketing agency serving businesses across India with a strong NCR (Delhi, Gurugram, Noida) focus. SEO, Google Ads, Meta Ads, website development, and AI automation. 40+ clients. 4.9★ rated.",
   alternates: { canonical: "/" },
   keywords: [...seoKeywords.home],
   openGraph: {
-    title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
+    title: "Digital Marketing Agency in India | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, website development, and AI automation for businesses in Gurugram and worldwide. 4.9★ rated. Book a free strategy call.",
+      "Pan-India digital marketing agency with NCR (Delhi, Gurugram, Noida) focus. SEO, Google Ads, Meta Ads, website development, and AI automation. 4.9★ rated. Free strategy call.",
     url: siteConfig.domain,
     type: "website",
     locale: "en_US",
@@ -63,15 +63,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Mayank Digital Labs - Digital Marketing Agency in Gurugram",
+        alt: "Mayank Digital Labs: Digital Marketing Agency in India (NCR focus)",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
+    title: "Digital Marketing Agency in India | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, websites & AI automation: Mayank Digital Labs, Gurugram. Free strategy call.",
+      "SEO, Google Ads, Meta Ads, websites & AI automation for businesses across India, with a strong NCR focus. Free strategy call.",
     images: ["/og-image.png"],
   },
 };
@@ -259,14 +259,15 @@ export default function HomePage() {
             </div>
 
             <h1 className="font-heading text-balance text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Digital Marketing Agency in Gurugram: Websites, SEO &{" "}
+              Digital Marketing Agency in India: Websites, SEO &{" "}
               <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-amber-300 bg-clip-text text-transparent">
                 AI Automation
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              We help businesses worldwide scale with website development, SEO, Instagram & LinkedIn marketing,
-              Google & Meta ads, and lifecycle email campaigns.
+              We help businesses across India (with a strong NCR focus: Delhi, Gurugram, Noida, Faridabad)
+              scale with website development, SEO, Instagram & LinkedIn marketing, Google & Meta ads, and
+              lifecycle email campaigns.
             </p>
 
             {/* CTAs */}
