@@ -100,17 +100,17 @@ function neighbourCurve(a: Node, b: Node) {
 
 export function GrowthEngineDiagram() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#14100a] to-ink-900 py-20 text-white sm:py-24">
-      {/* Dot grid backdrop */}
+    <section className="relative overflow-hidden bg-[#0d1b4b] py-20 text-white sm:py-24">
+      {/* Dot grid backdrop — Stripe-style blue dots */}
       <div
-        className="pointer-events-none absolute inset-0 opacity-40"
+        className="pointer-events-none absolute inset-0"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 1px 1px, rgba(212,130,10,0.15) 1px, transparent 0)",
+            "radial-gradient(circle at 1px 1px, rgba(99,102,241,0.25) 1px, transparent 0)",
           backgroundSize: "28px 28px",
         }}
       />
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-600/10 blur-3xl" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-600/10 blur-3xl" />
 
       {/* Inline animations */}
       <style
@@ -119,8 +119,8 @@ export function GrowthEngineDiagram() {
           @keyframes mdl-flow-dash { to { stroke-dashoffset: -60; } }
           @keyframes mdl-flow-dash-slow { to { stroke-dashoffset: -80; } }
           @keyframes mdl-pulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(212,130,10,0.55), 0 0 80px rgba(212,130,10,0.45); }
-            50%      { box-shadow: 0 0 0 22px rgba(212,130,10,0), 0 0 110px rgba(212,130,10,0.7); }
+            0%, 100% { box-shadow: 0 0 0 0 rgba(99,102,241,0.55), 0 0 80px rgba(99,102,241,0.45); }
+            50%      { box-shadow: 0 0 0 22px rgba(99,102,241,0), 0 0 110px rgba(99,102,241,0.7); }
           }
           @keyframes mdl-float {
             0%, 100% { transform: translateY(0); }
@@ -150,13 +150,13 @@ export function GrowthEngineDiagram() {
       <Container className="relative">
         {/* Heading */}
         <div className="mx-auto mb-14 max-w-3xl text-center">
-          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
+          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-indigo-200">
             <Sparkles className="h-3.5 w-3.5" />
             How It All Connects
           </p>
           <h2 className="font-heading text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl">
             Your complete growth stack,{" "}
-            <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-amber-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-indigo-300 via-violet-300 to-cyan-300 bg-clip-text text-transparent">
               one connected system
             </span>
           </h2>
@@ -176,18 +176,18 @@ export function GrowthEngineDiagram() {
           >
             <defs>
               <linearGradient id="mdl-line-primary" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%"   stopColor="#f59e0b" stopOpacity="0.95" />
-                <stop offset="100%" stopColor="#d4820a" stopOpacity="0.35" />
+                <stop offset="0%"   stopColor="#818cf8" stopOpacity="0.95" />
+                <stop offset="100%" stopColor="#6366f1" stopOpacity="0.35" />
               </linearGradient>
               <linearGradient id="mdl-line-secondary" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%"   stopColor="#d4820a" stopOpacity="0.3" />
-                <stop offset="50%"  stopColor="#a855f7" stopOpacity="0.5" />
-                <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0.25" />
+                <stop offset="0%"   stopColor="#6366f1" stopOpacity="0.3" />
+                <stop offset="50%"  stopColor="#a5b4fc" stopOpacity="0.5" />
+                <stop offset="100%" stopColor="#818cf8" stopOpacity="0.25" />
               </linearGradient>
               <radialGradient id="mdl-dot-grad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%"   stopColor="#fbbf24" stopOpacity="1"  />
-                <stop offset="60%"  stopColor="#d4820a" stopOpacity="0.6" />
-                <stop offset="100%" stopColor="#d4820a" stopOpacity="0" />
+                <stop offset="0%"   stopColor="#a5b4fc" stopOpacity="1"  />
+                <stop offset="60%"  stopColor="#6366f1" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#6366f1" stopOpacity="0" />
               </radialGradient>
               <filter id="mdl-soft-glow">
                 <feGaussianBlur stdDeviation="2" />
@@ -244,7 +244,7 @@ export function GrowthEngineDiagram() {
                 <circle
                   key={`p-${n.id}`}
                   r="2.8"
-                  fill="#fde68a"
+                  fill="#c7d2fe"
                   filter="url(#mdl-soft-glow)"
                   style={{
                     offsetPath: `path('${path}')`,
@@ -277,17 +277,17 @@ export function GrowthEngineDiagram() {
 
           {/* Central MDL node */}
           <div className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
-            <div className="mdl-central-pulse rounded-3xl border border-brand-300/50 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-700 px-7 py-5 text-center shadow-2xl">
+            <div className="mdl-central-pulse rounded-3xl border border-indigo-300/50 bg-gradient-to-br from-indigo-500 via-indigo-600 to-indigo-700 px-7 py-5 text-center shadow-2xl">
               <div className="mb-1 flex items-center justify-center">
-                <Zap className="h-4 w-4 text-amber-200" />
+                <Zap className="h-4 w-4 text-indigo-200" />
               </div>
-              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-amber-100">
+              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-indigo-100">
                 Mayank Digital
               </p>
               <p className="font-heading text-2xl font-bold tracking-tight text-white">
                 Labs
               </p>
-              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-amber-200">
+              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-indigo-200">
                 Growth Engine
               </p>
             </div>
@@ -306,8 +306,8 @@ export function GrowthEngineDiagram() {
                   animationDelay: `${(i * 0.25).toFixed(2)}s`,
                 }}
               >
-                <div className="mdl-node-float inline-flex items-center gap-2 rounded-2xl border border-slate-600/70 bg-gradient-to-br from-slate-800/95 to-slate-900/95 px-3.5 py-2 shadow-xl backdrop-blur transition hover:border-brand-400/80 hover:from-slate-800 hover:to-slate-900">
-                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-600 text-white shadow-sm">
+                <div className="mdl-node-float inline-flex items-center gap-2 rounded-2xl border border-slate-600/70 bg-gradient-to-br from-slate-800/95 to-slate-900/95 px-3.5 py-2 shadow-xl backdrop-blur transition hover:border-indigo-400/80 hover:from-slate-800 hover:to-slate-900">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 text-white shadow-sm">
                     <Icon className="h-3.5 w-3.5" />
                   </span>
                   <span className="text-xs font-semibold text-white whitespace-nowrap">
@@ -322,12 +322,12 @@ export function GrowthEngineDiagram() {
         {/* MOBILE */}
         <div className="md:hidden">
           <div className="mx-auto mb-8 inline-flex w-full max-w-xs justify-center">
-            <div className="mdl-central-pulse w-full rounded-3xl border border-brand-300/40 bg-gradient-to-br from-brand-500 via-brand-600 to-brand-700 px-6 py-5 text-center shadow-2xl">
-              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-amber-100">
+            <div className="mdl-central-pulse w-full rounded-3xl border border-indigo-300/40 bg-gradient-to-br from-indigo-500 via-indigo-600 to-indigo-700 px-6 py-5 text-center shadow-2xl">
+              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-indigo-100">
                 Mayank Digital
               </p>
               <p className="font-heading text-2xl font-bold tracking-tight text-white">Labs</p>
-              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-amber-200">
+              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-indigo-200">
                 Growth Engine
               </p>
             </div>
@@ -340,7 +340,7 @@ export function GrowthEngineDiagram() {
                   key={node.id}
                   className="flex items-center gap-2.5 rounded-2xl border border-slate-600/60 bg-gradient-to-br from-slate-800/90 to-slate-900/90 px-3 py-2.5 shadow-lg"
                 >
-                  <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-600 text-white">
+                  <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 text-white">
                     <Icon className="h-3.5 w-3.5" />
                   </span>
                   <span className="text-xs font-semibold text-white">{node.label}</span>
