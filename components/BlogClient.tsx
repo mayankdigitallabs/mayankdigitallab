@@ -86,6 +86,9 @@ const coverImages: Record<string, string> = {
   // Person typing prompt on laptop: Claude token optimization guide
   "how-to-use-claude-with-less-tokens-2026":
     "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Code on laptop screen: Docker vs XAMPP vs Laragon local dev comparison
+  "docker-vs-xampp-vs-laragon-local-dev-2026":
+    "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
