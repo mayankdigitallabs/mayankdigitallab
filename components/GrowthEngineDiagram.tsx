@@ -2,8 +2,8 @@ import { Zap } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 // ── ViewBox ───────────────────────────────────────────────────
-const VW = 1300;
-const VH = 680;
+const VW = 1440;
+const VH = 700;
 const toL = (x: number) => `${(x / VW) * 100}%`;
 const toT = (y: number) => `${(y / VH) * 100}%`;
 
@@ -11,44 +11,44 @@ type Pt = { x: number; y: number };
 type LabelPt = Pt & { label: string };
 
 // ── CENTER ────────────────────────────────────────────────────
-const C: Pt = { x: 650, y: 338 };
+const C: Pt = { x: 720, y: 348 };
 
 // ── CATEGORY NODES ────────────────────────────────────────────
-const WD: Pt = { x: 245, y: 222 };   // Website Design   (top-left)
-const DM: Pt = { x: 1055, y: 222 };  // Digital Marketing (top-right)
-const GD: Pt = { x: 245, y: 455 };   // Graphic Design   (bottom-left)
-const AU: Pt = { x: 1055, y: 455 };  // Automation       (bottom-right)
+const WD: Pt = { x: 278, y: 230 };   // Website Design
+const DM: Pt = { x: 1162, y: 230 };  // Digital Marketing
+const GD: Pt = { x: 278, y: 468 };   // Graphic Design
+const AU: Pt = { x: 1162, y: 468 };  // Automation
 
-// ── LEAF NODES ────────────────────────────────────────────────
+// ── LEAF NODES  (165 px spacing for WD/GD, 140 px for DM, 172 px for AU) ─
 const wdLeaves: LabelPt[] = [
-  { x: 55,  y: 88,  label: "Website & AMC" },
-  { x: 195, y: 88,  label: "Custom Web Apps" },
-  { x: 338, y: 88,  label: "E-Commerce Store" },
-  { x: 480, y: 88,  label: "Speed & SEO Opt." },
+  { x: 88,  y: 90,  label: "Website & AMC" },
+  { x: 253, y: 90,  label: "Custom Web Apps" },
+  { x: 420, y: 90,  label: "E-Commerce Store" },
+  { x: 588, y: 90,  label: "Speed & SEO Opt." },
 ];
 
 const dmLeaves: LabelPt[] = [
-  { x: 720, y: 88,  label: "SEO" },
-  { x: 840, y: 88,  label: "Google Ads" },
-  { x: 960, y: 88,  label: "Meta Ads" },
-  { x: 1082, y: 88, label: "Growth Ads" },
-  { x: 1202, y: 88, label: "Analytics" },
+  { x: 792, y: 90,  label: "SEO" },
+  { x: 932, y: 90,  label: "Google Ads" },
+  { x: 1072, y: 90, label: "Meta Ads" },
+  { x: 1212, y: 90, label: "Growth Ads" },
+  { x: 1348, y: 90, label: "Analytics" },
 ];
 
 const gdLeaves: LabelPt[] = [
-  { x: 48,  y: 592, label: "Video Reel Editing" },
-  { x: 192, y: 592, label: "Brand Identity Kit" },
-  { x: 342, y: 592, label: "UI/UX Design (Figma)" },
-  { x: 492, y: 592, label: "Brochure & Print" },
+  { x: 82,  y: 610, label: "Video Reel Editing" },
+  { x: 252, y: 610, label: "Brand Identity Kit" },
+  { x: 428, y: 610, label: "UI/UX Design (Figma)" },
+  { x: 598, y: 610, label: "Brochure & Print" },
 ];
 
 const auLeaves: LabelPt[] = [
-  { x: 720, y: 572, label: "Email Drip Sequences" },
-  { x: 872, y: 572, label: "CRM Automation (HubSpot)" },
-  { x: 1032, y: 572, label: "Lead Gen Automation" },
-  { x: 1178, y: 572, label: "WhatsApp Auto-Reply" },
-  { x: 796, y: 644, label: "AI Chatbot Integration" },
-  { x: 1010, y: 644, label: "Reporting Dashboard" },
+  { x: 790, y: 590, label: "Email Drip Sequences" },
+  { x: 962, y: 590, label: "CRM Automation" },
+  { x: 1130, y: 590, label: "Lead Gen Automation" },
+  { x: 1300, y: 590, label: "WhatsApp Auto-Reply" },
+  { x: 876, y: 662, label: "AI Chatbot Integration" },
+  { x: 1100, y: 662, label: "Reporting Dashboard" },
 ];
 
 const categories = [
@@ -124,7 +124,7 @@ export function GrowthEngineDiagram() {
         </div>
 
         {/* ── DESKTOP ── */}
-        <div className="relative mx-auto hidden max-w-5xl md:block" style={{ aspectRatio: "1300/680" }}>
+        <div className="relative mx-auto hidden max-w-5xl md:block" style={{ aspectRatio: "1440/700" }}>
           {/* SVG lines */}
           <svg
             className="absolute inset-0 h-full w-full"
