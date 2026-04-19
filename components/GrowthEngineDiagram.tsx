@@ -48,15 +48,16 @@ const nodes: Node[] = [
   { id: "growth",     label: "Growth Ads",     icon: TrendingUp,    x: 32, y: 22 },
 ];
 
+/* Real brand logos served from simpleicons CDN (SVG, official colours) */
 const integrations = [
-  { label: "WordPress",  color: "from-blue-500 to-blue-700",       initial: "W" },
-  { label: "Shopify",    color: "from-emerald-500 to-emerald-700", initial: "S" },
-  { label: "HubSpot",    color: "from-orange-500 to-red-600",      initial: "H" },
-  { label: "n8n",        color: "from-pink-500 to-rose-600",       initial: "n" },
-  { label: "GA4",        color: "from-amber-500 to-yellow-600",    initial: "G" },
-  { label: "Meta",       color: "from-blue-600 to-indigo-700",     initial: "M" },
-  { label: "WhatsApp",   color: "from-green-500 to-emerald-600",   initial: "W" },
-  { label: "Claude AI",  color: "from-violet-500 to-purple-700",   initial: "C" },
+  { label: "WordPress", logo: "https://cdn.simpleicons.org/wordpress/21759B" },
+  { label: "Shopify",   logo: "https://cdn.simpleicons.org/shopify/95BF47" },
+  { label: "HubSpot",   logo: "https://cdn.simpleicons.org/hubspot/FF7A59" },
+  { label: "n8n",       logo: "https://cdn.simpleicons.org/n8n/EA4B71" },
+  { label: "GA4",       logo: "https://cdn.simpleicons.org/googleanalytics/E37400" },
+  { label: "Meta",      logo: "https://cdn.simpleicons.org/meta/0467DF" },
+  { label: "WhatsApp",  logo: "https://cdn.simpleicons.org/whatsapp/25D366" },
+  { label: "Claude AI", logo: "https://cdn.simpleicons.org/claude/D97757" },
 ];
 
 /* SVG viewBox constants */
@@ -358,14 +359,20 @@ export function GrowthEngineDiagram() {
             {integrations.map((tool) => (
               <div
                 key={tool.label}
-                className="group flex items-center gap-2.5 rounded-xl border border-slate-700/50 bg-slate-900/60 py-2 pl-2 pr-4 transition hover:border-brand-400/50 hover:bg-slate-900"
+                className="group flex items-center gap-2.5 rounded-xl border border-slate-700/50 bg-white/95 py-2 pl-3 pr-4 transition hover:border-brand-400/60 hover:bg-white"
               >
-                <span
-                  className={`inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br font-bold text-white shadow-sm ${tool.color}`}
-                >
-                  {tool.initial}
+                <span className="inline-flex h-7 w-7 items-center justify-center">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={tool.logo}
+                    alt={`${tool.label} logo`}
+                    width={28}
+                    height={28}
+                    loading="lazy"
+                    className="h-7 w-7 object-contain"
+                  />
                 </span>
-                <span className="text-sm font-semibold text-slate-200 transition group-hover:text-white">
+                <span className="text-sm font-semibold text-slate-800 transition group-hover:text-slate-950">
                   {tool.label}
                 </span>
               </div>

@@ -334,11 +334,6 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          CLIENT LOGO STRIP: auto-scrolling marquee
-         ═══════════════════════════════════════════════════════════ */}
-      <ClientLogoStrip />
-
-      {/* ═══════════════════════════════════════════════════════════
           RESULTS: concrete numbers (proof + dwell time for SEO)
          ═══════════════════════════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
