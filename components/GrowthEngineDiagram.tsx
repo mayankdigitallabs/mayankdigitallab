@@ -306,11 +306,9 @@ export function GrowthEngineDiagram() {
                   animationDelay: `${(i * 0.25).toFixed(2)}s`,
                 }}
               >
-                <div className="mdl-node-float inline-flex items-center gap-2 rounded-2xl border border-slate-600/70 bg-gradient-to-br from-slate-800/95 to-slate-900/95 px-3.5 py-2 shadow-xl backdrop-blur transition hover:border-indigo-400/80 hover:from-slate-800 hover:to-slate-900">
-                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 text-white shadow-sm">
-                    <Icon className="h-3.5 w-3.5" />
-                  </span>
-                  <span className="text-xs font-semibold text-white whitespace-nowrap">
+                <div className="mdl-node-float inline-flex items-center gap-2.5 rounded-2xl border border-indigo-400/40 bg-gradient-to-br from-indigo-600 to-indigo-700 px-4 py-2.5 shadow-[0_4px_24px_rgba(99,102,241,0.35)] transition hover:from-indigo-500 hover:to-indigo-600 hover:shadow-[0_4px_32px_rgba(99,102,241,0.55)]">
+                  <Icon className="h-4 w-4 shrink-0 text-indigo-100" />
+                  <span className="text-sm font-semibold text-white whitespace-nowrap">
                     {node.label}
                   </span>
                 </div>
@@ -338,12 +336,10 @@ export function GrowthEngineDiagram() {
               return (
                 <div
                   key={node.id}
-                  className="flex items-center gap-2.5 rounded-2xl border border-slate-600/60 bg-gradient-to-br from-slate-800/90 to-slate-900/90 px-3 py-2.5 shadow-lg"
+                  className="flex items-center gap-2.5 rounded-2xl border border-indigo-400/40 bg-gradient-to-br from-indigo-600 to-indigo-700 px-3 py-2.5 shadow-lg"
                 >
-                  <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 text-white">
-                    <Icon className="h-3.5 w-3.5" />
-                  </span>
-                  <span className="text-xs font-semibold text-white">{node.label}</span>
+                  <Icon className="h-4 w-4 shrink-0 text-indigo-100" />
+                  <span className="text-sm font-semibold text-white">{node.label}</span>
                 </div>
               );
             })}
