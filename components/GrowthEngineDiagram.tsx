@@ -13,11 +13,15 @@ type LabelPt = Pt & { label: string };
 // ── CENTER ────────────────────────────────────────────────────
 const C: Pt = { x: 720, y: 355 };
 
-// ── CATEGORY NODES ────────────────────────────────────────────
-const WD: Pt = { x: 278, y: 232 };
-const DM: Pt = { x: 1162, y: 232 };
-const GD: Pt = { x: 278, y: 478 };
-const AU: Pt = { x: 1162, y: 478 };
+// WD/GD children span x 92–590  → centre = 341
+// DM children span x 840–1340   → centre = 1090
+// AU columns at 1042 & 1302     → centre = 1172
+
+// ── CATEGORY NODES (each centred over its children) ───────────
+const WD: Pt = { x: 341, y: 222 };
+const DM: Pt = { x: 1090, y: 222 };
+const GD: Pt = { x: 341, y: 488 };
+const AU: Pt = { x: 1172, y: 488 };
 
 // ── LEAF NODES ────────────────────────────────────────────────
 const wdLeaves: LabelPt[] = [
@@ -36,22 +40,22 @@ const dmLeaves: LabelPt[] = [
 ];
 
 const gdLeaves: LabelPt[] = [
-  { x: 92,  y: 618, label: "Video Reel Editing" },
-  { x: 255, y: 618, label: "Brand Identity Kit" },
-  { x: 422, y: 618, label: "UI/UX Design (Figma)" },
-  { x: 590, y: 618, label: "Brochure & Print" },
+  { x: 92,  y: 625, label: "Video Reel Editing" },
+  { x: 255, y: 625, label: "Brand Identity Kit" },
+  { x: 422, y: 625, label: "UI/UX Design (Figma)" },
+  { x: 590, y: 625, label: "Brochure & Print" },
 ];
 
-// Automation: 2-column × 3-row grid — 260 px between columns
-const AU_L = 1042;  // left column x
-const AU_R = 1302;  // right column x
+// Automation: 2-column × 3-row grid
+const AU_L = 1042;
+const AU_R = 1302;
 const auLeaves: LabelPt[] = [
-  { x: AU_L, y: 568, label: "Email Drip Sequences" },
-  { x: AU_R, y: 568, label: "CRM Automation" },
-  { x: AU_L, y: 635, label: "Lead Gen Automation" },
-  { x: AU_R, y: 635, label: "WhatsApp Auto-Reply" },
-  { x: AU_L, y: 702, label: "AI Chatbot Integration" },
-  { x: AU_R, y: 702, label: "Reporting Dashboard" },
+  { x: AU_L, y: 572, label: "Email Drip Sequences" },
+  { x: AU_R, y: 572, label: "CRM Automation" },
+  { x: AU_L, y: 638, label: "Lead Gen Automation" },
+  { x: AU_R, y: 638, label: "WhatsApp Auto-Reply" },
+  { x: AU_L, y: 704, label: "AI Chatbot Integration" },
+  { x: AU_R, y: 704, label: "Reporting Dashboard" },
 ];
 
 const categories = [
