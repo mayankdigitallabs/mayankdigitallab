@@ -20,6 +20,7 @@ import {
   Globe,
 } from "lucide-react";
 import { HeroSlider } from "@/components/HeroSlider";
+import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { ServiceCard } from "@/components/ServiceCard";
 import { PricingCard } from "@/components/PricingCard";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -348,6 +349,11 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          CLIENT LOGO STRIP — auto-scrolling marquee
+         ═══════════════════════════════════════════════════════════ */}
+      <ClientLogoStrip />
 
       {/* ═══════════════════════════════════════════════════════════
           RESULTS — concrete numbers (proof + dwell time for SEO)
