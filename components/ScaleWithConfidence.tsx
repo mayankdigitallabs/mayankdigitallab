@@ -48,8 +48,8 @@ function RibbonCanvas() {
       t += 0.003; // slow drift
 
       const LINES = 80;       // lines per ribbon
-      const SPREAD = 80;      // half-thickness of each ribbon (px)
-      const sway = Math.sin(t) * 12; // gentle vertical sway
+      const SPREAD = 55;      // half-thickness of each ribbon (px)
+      const sway = Math.sin(t) * 8; // gentle vertical sway
 
       // ── Ribbon A: bottom-left → top-right (amber → pink) ──────────────
       for (let i = 0; i < LINES; i++) {
@@ -148,7 +148,7 @@ function RibbonCanvas() {
 
 export function ScaleWithConfidence() {
   return (
-    <section className="relative overflow-hidden bg-[#070418] py-20 text-white sm:py-28">
+    <section className="relative overflow-hidden bg-[#070418] py-14 text-white sm:py-16">
       {/* Canvas ribbon animation */}
       <RibbonCanvas />
 
@@ -168,7 +168,7 @@ export function ScaleWithConfidence() {
           </h2>
         </div>
 
-        <div className="mt-48 grid gap-8 sm:mt-56 sm:grid-cols-3">
+        <div className="mt-24 grid gap-8 sm:mt-28 sm:grid-cols-3">
           {stats.map((s) => (
             <div key={s.label}>
               <div className="font-heading text-5xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
