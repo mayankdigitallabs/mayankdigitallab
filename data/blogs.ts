@@ -68,8 +68,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "wordpress-shopify-future-ai-2026",
-    title: "WordPress and Shopify Future in AI Era — Will They Survive or Thrive? [2026 Guide]",
-    description: "WordPress and Shopify future in AI era — will they survive or die? Complete 2026 guide with AI tools, setup tips, and market analysis.",
+    title: "WordPress and Shopify Future in AI Era: Will They Survive or Thrive? [2026 Guide]",
+    description: "WordPress and Shopify future in AI era: will they survive or die? Complete 2026 guide with AI tools, setup tips, and market analysis.",
     date: "2026-04-09",
     category: "Web Development",
     readTime: "8 min read",
@@ -121,7 +121,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "vibe-coding-ai-assisted-development-guide-2026",
     title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
-    description: "Vibe coding lets you build real software by describing what you want in plain English — AI writes the code for you. Learn how it works, best tools, and who should use it in 2026.",
+    description: "Vibe coding lets you build real software by describing what you want in plain English: AI writes the code for you. Learn how it works, best tools, and who should use it in 2026.",
     date: "2026-04-15",
     category: "AI & Automation",
     readTime: "9 min read",
@@ -132,7 +132,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "chatgpt-vs-claude-vs-gemini-comparison-2026",
     title: "ChatGPT vs Claude vs Gemini: The Definitive AI Chatbot Comparison 2026",
-    description: "ChatGPT vs Claude vs Gemini — full 2026 comparison: features, pricing, coding benchmarks, writing quality, and which AI chatbot is right for you.",
+    description: "ChatGPT vs Claude vs Gemini: full 2026 comparison: features, pricing, coding benchmarks, writing quality, and which AI chatbot is right for you.",
     date: "2026-04-15",
     category: "AI & Automation",
     readTime: "8 min read",
@@ -176,9 +176,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-ide-code-editors-complete-guide-2026",
-    title: "Best IDE & Code Editors in 2026 — Complete Comparison Guide [With Install Steps + Vibe Coding]",
+    title: "Best IDE & Code Editors in 2026: Complete Comparison Guide [With Install Steps + Vibe Coding]",
     description:
-      "Best IDE and code editors in 2026 — VS Code, JetBrains, Cursor, Vim, Neovim compared. Downloads, features, install guides, and vibe coding explained. Global guide.",
+      "Best IDE and code editors in 2026: VS Code, JetBrains, Cursor, Vim, Neovim compared. Downloads, features, install guides, and vibe coding explained. Global guide.",
     date: "2026-04-16",
     category: "Web Development",
     readTime: "22 min read",
@@ -199,8 +199,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-do-affiliate-marketing-with-hostinger-2026",
-    title: "How to Do Affiliate Marketing with Hostinger in 2026 — Complete Beginner's Guide",
-    description: "Learn how to do affiliate marketing with Hostinger in 2026. Step-by-step guide to earn passive income — commissions, strategies, and real tips for beginners.",
+    title: "How to Do Affiliate Marketing with Hostinger in 2026: Complete Beginner's Guide",
+    description: "Learn how to do affiliate marketing with Hostinger in 2026. Step-by-step guide to earn passive income: commissions, strategies, and real tips for beginners.",
     date: "2026-04-17",
     category: "Affiliate Marketing",
     readTime: "8 min read",
@@ -219,9 +219,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "website-cost-gurugram-2025",
-    title: "Website Cost in Gurugram 2025 — Real Price Breakdown [No Fluff]",
+    title: "Website Cost in Gurugram 2025: Real Price Breakdown [No Fluff]",
     description:
-      "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites — no fluff, just honest numbers.",
+      "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites: no fluff, just honest numbers.",
     date: "2026-04-17",
     category: "Web Development",
     readTime: "8 min read",
@@ -261,7 +261,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "website-vs-instagram-page-business-2026",
     title: "Website vs Instagram Page: Which is Better for Your Business in 2026?",
-    description: "Website vs Instagram page — which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
+    description: "Website vs Instagram page: which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
     date: "2026-04-17",
     category: "Digital Marketing",
     readTime: "8 min read",
@@ -282,7 +282,7 @@ export const blogPosts: BlogPost[] = [
     slug: "what-is-claude-mythos-ai-security-2026",
     title: "What is Claude Mythos? The AI Model That Sent Shockwaves Through Cybersecurity (2026)",
     description:
-      "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+      "Claude Mythos is Anthropic's most powerful AI model: but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
     date: "2026-04-17",
     category: "AI & Security",
     readTime: "9 min read",
@@ -302,7 +302,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-rag-retrieval-augmented-generation-2026",
     title: "What is RAG? Retrieval-Augmented Generation Explained Simply (2026)",
-    description: "RAG explained simply — what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
+    description: "RAG explained simply: what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
     date: "2026-04-17",
     category: "AI & Automation",
     readTime: "9 min read",

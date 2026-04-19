@@ -46,7 +46,7 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation — Mayank Digital Labs",
+  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation: Mayank Digital Labs",
   description:
     "Mayank Digital Labs is a digital marketing agency in Gurugram offering SEO, Google Ads, Meta Ads, website development, and AI automation. Serving 40+ businesses worldwide. 4.9★ rated. Free strategy call.",
   alternates: { canonical: "/" },
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, websites & AI automation — Mayank Digital Labs, Gurugram. Free strategy call.",
+      "SEO, Google Ads, Meta Ads, websites & AI automation: Mayank Digital Labs, Gurugram. Free strategy call.",
     images: ["/og-image.png"],
   },
 };
@@ -240,7 +240,7 @@ export default function HomePage() {
       />
 
       {/* ═══════════════════════════════════════════════════════════
-          HERO — upgraded with gradient blobs, gradient text, stats
+          HERO: upgraded with gradient blobs, gradient text, stats
          ═══════════════════════════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] text-white">
         <div className="absolute inset-0 bg-hero-grid opacity-60" />
@@ -267,7 +267,7 @@ export default function HomePage() {
             </div>
 
             <h1 className="font-heading text-balance text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Digital Marketing Agency in Gurugram — Websites, SEO &{" "}
+              Digital Marketing Agency in Gurugram: Websites, SEO &{" "}
               <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-amber-300 bg-clip-text text-transparent">
                 AI Automation
               </span>
@@ -334,7 +334,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          TRUST STRIP — instant credibility under hero
+          TRUST STRIP: instant credibility under hero
          ═══════════════════════════════════════════════════════════ */}
       <section className="border-b border-slate-200 bg-white py-6">
         <Container>
@@ -353,12 +353,12 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          CLIENT LOGO STRIP — auto-scrolling marquee
+          CLIENT LOGO STRIP: auto-scrolling marquee
          ═══════════════════════════════════════════════════════════ */}
       <ClientLogoStrip />
 
       {/* ═══════════════════════════════════════════════════════════
-          RESULTS — concrete numbers (proof + dwell time for SEO)
+          RESULTS: concrete numbers (proof + dwell time for SEO)
          ═══════════════════════════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-100/30 to-transparent" />
@@ -397,12 +397,12 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          SCALE WITH CONFIDENCE — Stripe-style animated wave band
+          SCALE WITH CONFIDENCE: Stripe-style animated wave band
          ═══════════════════════════════════════════════════════════ */}
       <ScaleWithConfidence />
 
       {/* ═══════════════════════════════════════════════════════════
-          GROWTH ENGINE DIAGRAM — Stripe-style connected services
+          GROWTH ENGINE DIAGRAM: Stripe-style connected services
          ═══════════════════════════════════════════════════════════ */}
       <GrowthEngineDiagram />
 
@@ -631,7 +631,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          DESIGN PRICING — recolored to brand palette for consistency
+          DESIGN PRICING: recolored to brand palette for consistency
          ═══════════════════════════════════════════════════════════ */}
       <section
         id="design-pricing"
@@ -749,14 +749,14 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          LATEST BLOG — internal linking boost + SEO dwell time
+          LATEST BLOG: internal linking boost + SEO dwell time
          ═══════════════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-16 sm:py-20">
         <Container>
           <SectionHeading
             eyebrow="From the Blog"
             title="Latest insights on SEO, AI & marketing"
-            description="Practical guides, tool reviews, and playbooks from our team — updated every week."
+            description="Practical guides, tool reviews, and playbooks from our team: updated every week."
             action={
               <Link
                 href="/blog"

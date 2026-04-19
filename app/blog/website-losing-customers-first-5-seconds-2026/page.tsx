@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Why Your Website Is Losing Customers in the First 5 Seconds — Mayank Digital Lab",
+  title: "Why Your Website Is Losing Customers in the First 5 Seconds: Mayank Digital Lab",
   description: "Your website is losing customers in the first 5 seconds. Learn the 7 biggest reasons visitors leave instantly and how to fix each one for more leads and sales.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-losing-customers-first-5-seconds-2026",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "website losing customers — frustrated user on laptop with poor website experience",
+        alt: "website losing customers: frustrated user on laptop with poor website experience",
       },
     ],
   },

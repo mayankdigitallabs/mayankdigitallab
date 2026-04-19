@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "cloud misconfiguration security — lock and shield representing cloud data protection",
+        alt: "cloud misconfiguration security: lock and shield representing cloud data protection",
       },
     ],
   },

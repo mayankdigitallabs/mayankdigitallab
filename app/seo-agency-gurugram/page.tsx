@@ -9,7 +9,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "SEO Agency in Gurugram — Rank #1 on Google | Mayank Digital Labs",
+  title: "SEO Agency in Gurugram: Rank #1 on Google | Mayank Digital Labs",
   description:
     "Top SEO agency in Gurugram. Mayank Digital Labs offers technical SEO, local SEO, content SEO, and link building to help Gurugram businesses rank higher on Google. Free SEO audit.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     canonical: "/seo-agency-gurugram"
   },
   openGraph: {
-    title: "SEO Agency in Gurugram | Rank Higher on Google — Mayank Digital Labs",
+    title: "SEO Agency in Gurugram | Rank Higher on Google: Mayank Digital Labs",
     description:
       "Technical SEO, local SEO, content strategy, and link building for Gurugram businesses. Free SEO audit available.",
     url: `${siteConfig.domain}/seo-agency-gurugram`,
@@ -64,23 +64,23 @@ const seoServices = [
     icon: BarChart3,
     title: "SEO Reporting & Analytics",
     description:
-      "Monthly reports with keyword rankings, organic traffic growth, click-through rates, and conversion attribution — easy to read, no jargon."
+      "Monthly reports with keyword rankings, organic traffic growth, click-through rates, and conversion attribution: easy to read, no jargon."
   }
 ];
 
 const seoProcess = [
-  { step: "01", title: "Free SEO Audit", detail: "We audit your current rankings, technical health, content gaps, and backlink profile — and share a prioritised fix list." },
+  { step: "01", title: "Free SEO Audit", detail: "We audit your current rankings, technical health, content gaps, and backlink profile: and share a prioritised fix list." },
   { step: "02", title: "Keyword Strategy", detail: "We identify low-competition, high-intent keywords your Gurugram customers are searching for right now." },
   { step: "03", title: "On-Page Optimisation", detail: "Fix title tags, meta descriptions, page structure, internal links, and schema markup across your entire site." },
   { step: "04", title: "Content & Link Building", detail: "Publish SEO-optimised blog content and earn backlinks from relevant industry sources to grow your domain authority." },
-  { step: "05", title: "Monthly Reporting", detail: "Track keyword movement, traffic growth, and leads attributed to organic search — every month, every time." }
+  { step: "05", title: "Monthly Reporting", detail: "Track keyword movement, traffic growth, and leads attributed to organic search: every month, every time." }
 ];
 
 const faqs: FAQItem[] = [
   {
     question: "How long does SEO take to show results in Gurugram?",
     answer:
-      "Most businesses see measurable improvement in 3–6 months. Local SEO and low-competition keywords often rank faster — sometimes within 4–8 weeks of optimisation."
+      "Most businesses see measurable improvement in 3–6 months. Local SEO and low-competition keywords often rank faster: sometimes within 4–8 weeks of optimisation."
   },
   {
     question: "Do you offer local SEO for Gurugram businesses specifically?",
@@ -95,12 +95,12 @@ const faqs: FAQItem[] = [
   {
     question: "Do you work on websites built with WordPress, Shopify, or custom code?",
     answer:
-      "Yes. We work with all major platforms — WordPress, Shopify, Wix, Webflow, Next.js, and custom-coded sites."
+      "Yes. We work with all major platforms: WordPress, Shopify, Wix, Webflow, Next.js, and custom-coded sites."
   },
   {
     question: "Can SEO work alongside Google Ads?",
     answer:
-      "Absolutely. SEO and Google Ads complement each other — Ads gives you immediate visibility while SEO builds long-term organic rankings. Many of our clients run both simultaneously."
+      "Absolutely. SEO and Google Ads complement each other: Ads gives you immediate visibility while SEO builds long-term organic rankings. Many of our clients run both simultaneously."
   }
 ];
 
@@ -149,10 +149,10 @@ export default function SEOAgencyGurugramPage() {
             SEO Agency · Gurugram
           </p>
           <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            SEO Agency in Gurugram — Rank Higher on Google
+            SEO Agency in Gurugram: Rank Higher on Google
           </h1>
           <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            <strong className="text-white">Mayank Digital Labs</strong> is a dedicated SEO agency in Gurugram helping local businesses rank on the first page of Google. We cover technical SEO, local SEO, content strategy, and link building — everything your site needs to outrank competitors in Gurugram and across India.
+            <strong className="text-white">Mayank Digital Labs</strong> is a dedicated SEO agency in Gurugram helping local businesses rank on the first page of Google. We cover technical SEO, local SEO, content strategy, and link building: everything your site needs to outrank competitors in Gurugram and across India.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <PrimaryLink href="/contact#lead-form">Get Free SEO Audit</PrimaryLink>
@@ -189,10 +189,10 @@ export default function SEOAgencyGurugramPage() {
           />
           <div className="prose prose-slate max-w-none text-sm sm:text-base text-slate-600 leading-relaxed space-y-4">
             <p>
-              Think of it this way: if someone in Gurugram searches "best interior designer near me" or "website development company Gurugram" — your business should appear on page 1. If it doesn&apos;t, those customers are going to your competitors.
+              Think of it this way: if someone in Gurugram searches "best interior designer near me" or "website development company Gurugram": your business should appear on page 1. If it doesn&apos;t, those customers are going to your competitors.
             </p>
             <p>
-              Unlike Google Ads, SEO is a long-term channel. Once you rank, you get free clicks every month — without paying per click. A well-ranked blog post or service page can bring in qualified leads for years.
+              Unlike Google Ads, SEO is a long-term channel. Once you rank, you get free clicks every month: without paying per click. A well-ranked blog post or service page can bring in qualified leads for years.
             </p>
             <p>
               Mayank Digital Labs has helped businesses in Gurugram, Noida, Delhi, and internationally go from invisible on Google to ranking on page 1 for their most valuable keywords.
@@ -207,7 +207,7 @@ export default function SEOAgencyGurugramPage() {
           <SectionHeading
             eyebrow="SEO Services"
             title="What's included in our SEO service in Gurugram"
-            description="A full-service approach that covers every layer of SEO — technical, on-page, content, and authority."
+            description="A full-service approach that covers every layer of SEO: technical, on-page, content, and authority."
             align="center"
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -263,7 +263,7 @@ export default function SEOAgencyGurugramPage() {
               { label: "Digital Marketing Agency Gurugram", href: "/digital-marketing-agency-gurugram" },
               { label: "Google Ads Agency Gurugram", href: "/google-ads-agency-gurugram" },
               { label: "Website Development Company", href: "/website-development-company-delhi-ncr" },
-              { label: "Complete SEO Guide 2026 — Free Blog", href: "/blog/complete-seo-guide-2026" },
+              { label: "Complete SEO Guide 2026: Free Blog", href: "/blog/complete-seo-guide-2026" },
               { label: "Top 5 SEO Reasons for Gurugram Business", href: "/blog/gurugram-business-seo-guide-2026" },
               { label: "View SEO Pricing Plans", href: "/pricing?category=seo-retainers" }
             ].map((item) => (
@@ -299,7 +299,7 @@ export default function SEOAgencyGurugramPage() {
             Find out why your website isn&apos;t ranking on Google
           </h2>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
-            We will audit your Gurugram business website for free — checking technical issues, keyword gaps, and competitor rankings. No commitment. Just actionable insights.
+            We will audit your Gurugram business website for free: checking technical issues, keyword gaps, and competitor rankings. No commitment. Just actionable insights.
           </p>
           <div className="mt-8">
             <PrimaryLink href="/contact#lead-form">Get Your Free SEO Audit →</PrimaryLink>

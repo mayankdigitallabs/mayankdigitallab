@@ -17,6 +17,10 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=400",
   "wordpress-shopify-future-ai-2026":
     "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=400",
+  "best-ai-tools-for-developers-2026":
+    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=400",
+  "notion-complete-guide-2026":
+    "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400",
 };
 
 function getCover(slug: string): string {
@@ -40,7 +44,7 @@ interface Props {
 }
 
 /* ─────────────────────────────────────────────
-   BlogPostLayout — wraps every single blog post
+   BlogPostLayout: wraps every single blog post
    with sidebar + social share + related posts
 ───────────────────────────────────────────── */
 export function BlogPostLayout({ post, html }: Props) {

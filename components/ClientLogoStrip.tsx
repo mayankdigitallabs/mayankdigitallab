@@ -24,7 +24,7 @@ import { Container } from "@/components/ui/Container";
  * 3. Tweak the rendering block further down (marked with "RENDER") to use
  *    <img> for image items while keeping text fallback for unfilled slots.
  *
- * That's it — animation + layout stay the same.
+ * That's it: animation + layout stay the same.
  */
 
 type LogoItem = {
@@ -50,7 +50,7 @@ const marqueeItems = [...items, ...items];
 export function ClientLogoStrip() {
   return (
     <section className="relative overflow-hidden border-y border-slate-200 bg-white py-10">
-      {/* Inline keyframes — works in server components without Tailwind config changes */}
+      {/* Inline keyframes: works in server components without Tailwind config changes */}
       <style
         dangerouslySetInnerHTML={{
           __html: `
@@ -74,7 +74,7 @@ export function ClientLogoStrip() {
         </p>
       </Container>
 
-      {/* Marquee area — full bleed so logos slide off-screen */}
+      {/* Marquee area: full bleed so logos slide off-screen */}
       <div className="mdl-marquee-wrap relative">
         {/* Left/right fade masks for a premium look */}
         <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-20 bg-gradient-to-r from-white to-transparent" />

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Will AI Replace Software Engineers? The Truth in 2026 — Mayank Digital Labs",
+  title: "Will AI Replace Software Engineers? The Truth in 2026: Mayank Digital Labs",
   description:
     "Will AI replace software engineers in 2026? Discover what the data says, which jobs are safe, and how developers can future-proof their careers today.",
   alternates: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Will AI replace software engineers — developer working with code",
+        alt: "Will AI replace software engineers: developer working with code",
       },
     ],
   },

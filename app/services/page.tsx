@@ -21,13 +21,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconResolver } from "@/components/IconResolver";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services — SEO, Google Ads, Websites & AI Automation",
+  title: "Digital Marketing Services: SEO, Google Ads, Websites & AI Automation",
   description:
     "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide.",
   keywords: [...seoKeywords.services],
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Digital Marketing Services — SEO, Ads, Websites & AI | Mayank Digital Labs",
+    title: "Digital Marketing Services: SEO, Ads, Websites & AI | Mayank Digital Labs",
     description:
       "SEO, Google Ads, Meta Ads, website development, social media, and AI automation for global growth.",
     url: `${siteConfig.domain}/services`,
@@ -56,7 +56,7 @@ const whyUs = [
   {
     icon: TrendingUp,
     title: "ROI-focused execution",
-    description: "Every campaign is tied to qualified leads, conversion rate, and CAC — not vanity metrics.",
+    description: "Every campaign is tied to qualified leads, conversion rate, and CAC: not vanity metrics.",
   },
   {
     icon: Zap,
@@ -66,12 +66,12 @@ const whyUs = [
   {
     icon: Users,
     title: "Senior-led team",
-    description: "You work directly with experienced strategists — no junior handoffs, no layered agencies.",
+    description: "You work directly with experienced strategists: no junior handoffs, no layered agencies.",
   },
   {
     icon: Award,
     title: "Transparent reporting",
-    description: "Plain-language weekly updates and monthly reports with clear next steps — no jargon walls.",
+    description: "Plain-language weekly updates and monthly reports with clear next steps: no jargon walls.",
   },
 ];
 
@@ -84,7 +84,7 @@ const processSteps = [
   {
     step: "02",
     title: "Design & Build",
-    description: "Our team designs, develops, and sets up everything — while you focus on running your business.",
+    description: "Our team designs, develops, and sets up everything: while you focus on running your business.",
   },
   {
     step: "03",
@@ -101,7 +101,7 @@ const processSteps = [
 export default function ServicesPage() {
   return (
     <div className="bg-slate-50">
-      {/* ── HERO — dark with gradient + stats ── */}
+      {/* ── HERO: dark with gradient + stats ── */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] pb-24 pt-20 text-white sm:pt-28">
         {/* Decorative gradient blobs */}
         <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-brand-600/20 blur-3xl" />
@@ -118,7 +118,7 @@ export default function ServicesPage() {
               Growth systems that <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-brand-500 bg-clip-text text-transparent">actually convert</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl">
-              Websites, SEO, paid ads, AI automation, email, and design — engineered to generate leads, revenue, and
+              Websites, SEO, paid ads, AI automation, email, and design: engineered to generate leads, revenue, and
               brand authority for businesses worldwide.
             </p>
 
@@ -177,7 +177,7 @@ export default function ServicesPage() {
         </Container>
       </section>
 
-      {/* ── SERVICES — numbered cards with gradient accents ── */}
+      {/* ── SERVICES: numbered cards with gradient accents ── */}
       <section id="services" className="py-20 sm:py-24">
         <Container>
           <div className="mx-auto mb-16 max-w-3xl text-center">
@@ -189,7 +189,7 @@ export default function ServicesPage() {
               <span className="text-brand-600">built for real growth</span>
             </h2>
             <p className="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-              Nine proven service lines. One integrated team. Pick what you need — or combine them into
+              Nine proven service lines. One integrated team. Pick what you need: or combine them into
               one growth engine.
             </p>
           </div>

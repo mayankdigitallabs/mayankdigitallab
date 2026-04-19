@@ -54,7 +54,7 @@ export function ScaleWithConfidence() {
       <div className="pointer-events-none absolute right-1/4 top-1/3 h-96 w-96 rounded-full bg-violet-600/25 blur-3xl mdl-wave-glow" />
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-500/30 blur-3xl" />
 
-      {/* Animated wave ribbon — behind content */}
+      {/* Animated wave ribbon: behind content */}
       <svg
         className="pointer-events-none absolute inset-0 h-full w-full"
         viewBox="0 0 1600 600"
@@ -75,7 +75,7 @@ export function ScaleWithConfidence() {
           </filter>
         </defs>
 
-        {/* Stack of wave lines — each slightly offset vertically for ribbon depth */}
+        {/* Stack of wave lines: each slightly offset vertically for ribbon depth */}
         <g className="mdl-wave-group" filter="url(#mdl-wave-blur)">
           {Array.from({ length: 40 }).map((_, i) => {
             const offset = i * 3;
@@ -120,7 +120,7 @@ export function ScaleWithConfidence() {
             <span className="text-white">Scale with confidence.</span>{" "}
             <span className="text-slate-400">
               Handle every lead, campaign, and workflow with consistent
-              speed and reliability — even during peak growth periods.
+              speed and reliability: even during peak growth periods.
             </span>
           </h2>
         </div>

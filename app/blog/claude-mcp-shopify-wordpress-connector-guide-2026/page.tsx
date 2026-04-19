@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "Claude MCP connector for Shopify and WordPress — ecommerce dashboard with AI automation",
+          alt: "Claude MCP connector for Shopify and WordPress: ecommerce dashboard with AI automation",
         },
       ],
     },

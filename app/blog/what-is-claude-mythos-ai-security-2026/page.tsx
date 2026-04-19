@@ -3,9 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is Claude Mythos? AI Security Guide 2026 — Mayank Digital Lab",
+  title: "What is Claude Mythos? AI Security Guide 2026: Mayank Digital Lab",
   description:
-    "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+    "Claude Mythos is Anthropic's most powerful AI model: but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title:
       "What is Claude Mythos? The AI Model That Sent Shockwaves Through Cybersecurity (2026)",
     description:
-      "Claude Mythos is Anthropic's most powerful AI model — but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+      "Claude Mythos is Anthropic's most powerful AI model: but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Claude Mythos AI cybersecurity — Anthropic's most powerful AI model",
+        alt: "Claude Mythos AI cybersecurity: Anthropic's most powerful AI model",
       },
     ],
   },

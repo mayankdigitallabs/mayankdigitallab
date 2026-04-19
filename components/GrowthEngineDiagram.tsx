@@ -160,7 +160,7 @@ export function GrowthEngineDiagram() {
             </span>
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            SEO, ads, website, AI automation, CRM and analytics — an interconnected mesh where
+            SEO, ads, website, AI automation, CRM and analytics: an interconnected mesh where
             every channel feeds data into the next.
           </p>
         </div>
@@ -193,7 +193,7 @@ export function GrowthEngineDiagram() {
               </filter>
             </defs>
 
-            {/* Neighbour ring (outer mesh) — secondary soft curves */}
+            {/* Neighbour ring (outer mesh): secondary soft curves */}
             {nodes.map((n, i) => {
               const next = nodes[(i + 1) % nodes.length];
               const skip = nodes[(i + 2) % nodes.length];
