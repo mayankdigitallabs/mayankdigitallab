@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 
 // ── ViewBox ───────────────────────────────────────────────────
 const VW = 1440;
-const VH = 700;
+const VH = 720;
 const toL = (x: number) => `${(x / VW) * 100}%`;
 const toT = (y: number) => `${(y / VH) * 100}%`;
 
@@ -11,44 +11,47 @@ type Pt = { x: number; y: number };
 type LabelPt = Pt & { label: string };
 
 // ── CENTER ────────────────────────────────────────────────────
-const C: Pt = { x: 720, y: 348 };
+const C: Pt = { x: 720, y: 355 };
 
 // ── CATEGORY NODES ────────────────────────────────────────────
-const WD: Pt = { x: 278, y: 230 };   // Website Design
-const DM: Pt = { x: 1162, y: 230 };  // Digital Marketing
-const GD: Pt = { x: 278, y: 468 };   // Graphic Design
-const AU: Pt = { x: 1162, y: 468 };  // Automation
+const WD: Pt = { x: 278, y: 232 };
+const DM: Pt = { x: 1162, y: 232 };
+const GD: Pt = { x: 278, y: 478 };
+const AU: Pt = { x: 1162, y: 478 };
 
-// ── LEAF NODES  (165 px spacing for WD/GD, 140 px for DM, 172 px for AU) ─
+// ── LEAF NODES ────────────────────────────────────────────────
 const wdLeaves: LabelPt[] = [
-  { x: 88,  y: 90,  label: "Website & AMC" },
-  { x: 253, y: 90,  label: "Custom Web Apps" },
-  { x: 420, y: 90,  label: "E-Commerce Store" },
-  { x: 588, y: 90,  label: "Speed & SEO Opt." },
+  { x: 92,  y: 90,  label: "Website & AMC" },
+  { x: 255, y: 90,  label: "Custom Web Apps" },
+  { x: 422, y: 90,  label: "E-Commerce Store" },
+  { x: 590, y: 90,  label: "Speed & SEO Opt." },
 ];
 
 const dmLeaves: LabelPt[] = [
-  { x: 792, y: 90,  label: "SEO" },
-  { x: 932, y: 90,  label: "Google Ads" },
-  { x: 1072, y: 90, label: "Meta Ads" },
-  { x: 1212, y: 90, label: "Growth Ads" },
-  { x: 1348, y: 90, label: "Analytics" },
+  { x: 840, y: 90,  label: "SEO" },
+  { x: 968, y: 90,  label: "Google Ads" },
+  { x: 1095, y: 90, label: "Meta Ads" },
+  { x: 1222, y: 90, label: "Growth Ads" },
+  { x: 1340, y: 90, label: "Analytics" },
 ];
 
 const gdLeaves: LabelPt[] = [
-  { x: 82,  y: 610, label: "Video Reel Editing" },
-  { x: 252, y: 610, label: "Brand Identity Kit" },
-  { x: 428, y: 610, label: "UI/UX Design (Figma)" },
-  { x: 598, y: 610, label: "Brochure & Print" },
+  { x: 92,  y: 618, label: "Video Reel Editing" },
+  { x: 255, y: 618, label: "Brand Identity Kit" },
+  { x: 422, y: 618, label: "UI/UX Design (Figma)" },
+  { x: 590, y: 618, label: "Brochure & Print" },
 ];
 
+// Automation: 2-column × 3-row grid — 260 px between columns
+const AU_L = 1042;  // left column x
+const AU_R = 1302;  // right column x
 const auLeaves: LabelPt[] = [
-  { x: 790, y: 590, label: "Email Drip Sequences" },
-  { x: 962, y: 590, label: "CRM Automation" },
-  { x: 1130, y: 590, label: "Lead Gen Automation" },
-  { x: 1300, y: 590, label: "WhatsApp Auto-Reply" },
-  { x: 876, y: 662, label: "AI Chatbot Integration" },
-  { x: 1100, y: 662, label: "Reporting Dashboard" },
+  { x: AU_L, y: 568, label: "Email Drip Sequences" },
+  { x: AU_R, y: 568, label: "CRM Automation" },
+  { x: AU_L, y: 635, label: "Lead Gen Automation" },
+  { x: AU_R, y: 635, label: "WhatsApp Auto-Reply" },
+  { x: AU_L, y: 702, label: "AI Chatbot Integration" },
+  { x: AU_R, y: 702, label: "Reporting Dashboard" },
 ];
 
 const categories = [
@@ -124,7 +127,7 @@ export function GrowthEngineDiagram() {
         </div>
 
         {/* ── DESKTOP ── */}
-        <div className="relative mx-auto hidden max-w-5xl md:block" style={{ aspectRatio: "1440/700" }}>
+        <div className="relative mx-auto hidden max-w-5xl md:block" style={{ aspectRatio: "1440/720" }}>
           {/* SVG lines */}
           <svg
             className="absolute inset-0 h-full w-full"
@@ -211,8 +214,8 @@ export function GrowthEngineDiagram() {
                 className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
                 style={{ left: toL(leaf.x), top: toT(leaf.y) }}
               >
-                <div className="rounded-lg border border-indigo-500/35 bg-[#162156] px-2.5 py-1.5 shadow-md">
-                  <span className="whitespace-nowrap text-[11px] font-medium text-slate-200">
+                <div className="rounded-lg border border-indigo-400/60 bg-[#1a2860] px-3 py-1.5 shadow-md">
+                  <span className="whitespace-nowrap text-[11px] font-semibold text-slate-100">
                     {leaf.label}
                   </span>
                 </div>
