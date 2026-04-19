@@ -1,379 +1,252 @@
-import {
-  Search,
-  Target,
-  Megaphone,
-  Globe,
-  Bot,
-  Mail,
-  BarChart3,
-  FileText,
-  Sparkles,
-  MessageSquare,
-  Share2,
-  TrendingUp,
-  Zap,
-  ShoppingCart,
-} from "lucide-react";
+import { Zap } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
-/**
- * Growth Engine Diagram
- * ─────────────────────
- * Stripe-style dense mesh network. Central MDL node, orbit of 12 services,
- * curved bezier connection paths (center ↔ node + node ↔ neighbour),
- * flowing dash animation + traveling light particles on each path.
- */
+// ── ViewBox ───────────────────────────────────────────────────
+const VW = 1100;
+const VH = 660;
+const toL = (x: number) => `${(x / VW) * 100}%`;
+const toT = (y: number) => `${(y / VH) * 100}%`;
 
-type Node = {
-  id: string;
-  label: string;
-  icon: React.ComponentType<{ className?: string }>;
-  x: number; // % of container
-  y: number;
-};
+type Pt = { x: number; y: number };
+type LabelPt = Pt & { label: string };
 
-/* 12 nodes in a tight oval around the centre (shorter lines) */
-const nodes: Node[] = [
-  { id: "seo",        label: "SEO",            icon: Search,        x: 50, y: 18 },
-  { id: "ads",        label: "Google Ads",     icon: Target,        x: 68, y: 22 },
-  { id: "meta",       label: "Meta Ads",       icon: Megaphone,     x: 78, y: 35 },
-  { id: "ai",         label: "AI Automation",  icon: Bot,           x: 82, y: 50 },
-  { id: "ecom",       label: "E-Commerce",     icon: ShoppingCart,  x: 78, y: 65 },
-  { id: "content",    label: "Content & Blog", icon: FileText,      x: 68, y: 78 },
-  { id: "analytics",  label: "Analytics",      icon: BarChart3,     x: 50, y: 82 },
-  { id: "email",      label: "Email & CRM",    icon: Mail,          x: 32, y: 78 },
-  { id: "whatsapp",   label: "WhatsApp",       icon: MessageSquare, x: 22, y: 65 },
-  { id: "website",    label: "Website Dev",    icon: Globe,         x: 18, y: 50 },
-  { id: "social",     label: "Social Media",   icon: Share2,        x: 22, y: 35 },
-  { id: "growth",     label: "Growth Ads",     icon: TrendingUp,    x: 32, y: 22 },
+// ── CENTER ────────────────────────────────────────────────────
+const C: Pt = { x: 550, y: 325 };
+
+// ── CATEGORY NODES ────────────────────────────────────────────
+const WD: Pt = { x: 210, y: 215 };   // Website Design   (top-left)
+const DM: Pt = { x: 890, y: 215 };   // Digital Marketing (top-right)
+const GD: Pt = { x: 210, y: 435 };   // Graphic Design   (bottom-left)
+const AU: Pt = { x: 890, y: 435 };   // Automation       (bottom-right)
+
+// ── LEAF NODES ────────────────────────────────────────────────
+const wdLeaves: LabelPt[] = [
+  { x: 52,  y: 85,  label: "Website & AMC" },
+  { x: 168, y: 85,  label: "Custom Web Apps" },
+  { x: 290, y: 85,  label: "E-Commerce Store" },
+  { x: 412, y: 85,  label: "Speed & SEO Opt." },
 ];
 
-/* Real brand logos served from simpleicons CDN (SVG, official colours) */
-const integrations = [
-  { label: "WordPress", logo: "https://cdn.simpleicons.org/wordpress/21759B" },
-  { label: "Shopify",   logo: "https://cdn.simpleicons.org/shopify/95BF47" },
-  { label: "HubSpot",   logo: "https://cdn.simpleicons.org/hubspot/FF7A59" },
-  { label: "n8n",       logo: "https://cdn.simpleicons.org/n8n/EA4B71" },
-  { label: "GA4",       logo: "https://cdn.simpleicons.org/googleanalytics/E37400" },
-  { label: "Meta",      logo: "https://cdn.simpleicons.org/meta/0467DF" },
-  { label: "WhatsApp",  logo: "https://cdn.simpleicons.org/whatsapp/25D366" },
-  { label: "Claude AI", logo: "https://cdn.simpleicons.org/claude/D97757" },
+const dmLeaves: LabelPt[] = [
+  { x: 622, y: 85,  label: "SEO" },
+  { x: 724, y: 85,  label: "Google Ads" },
+  { x: 828, y: 85,  label: "Meta Ads" },
+  { x: 932, y: 85,  label: "Growth Ads" },
+  { x: 1038, y: 85, label: "Analytics" },
 ];
 
-/* SVG viewBox constants */
-const VW = 1000;
-const VH = 625;
-const CX = 500;
-const CY = 312.5;
+const gdLeaves: LabelPt[] = [
+  { x: 38,  y: 578, label: "Video Reel Editing" },
+  { x: 162, y: 578, label: "Brand Identity Kit" },
+  { x: 292, y: 578, label: "UI/UX Design (Figma)" },
+  { x: 425, y: 578, label: "Brochure & Print" },
+];
 
-/* Convert % node coords to viewBox coords */
-const toVB = (n: Node) => ({ x: (n.x / 100) * VW, y: (n.y / 100) * VH });
+const auLeaves: LabelPt[] = [
+  { x: 628, y: 558, label: "Email Drip Sequences" },
+  { x: 762, y: 558, label: "CRM Automation (HubSpot)" },
+  { x: 910, y: 558, label: "Lead Gen Automation" },
+  { x: 1050, y: 558, label: "WhatsApp Auto-Reply" },
+  { x: 718, y: 628, label: "AI Chatbot Integration" },
+  { x: 918, y: 628, label: "Reporting Dashboard" },
+];
 
-/* Cubic bezier from center to node with mid-curve control points */
-function centerCurve(n: Node, i: number) {
-  const { x, y } = toVB(n);
-  const midX = (CX + x) / 2;
-  const midY = (CY + y) / 2;
-  // Perpendicular offset to bow the curve
-  const dx = x - CX;
-  const dy = y - CY;
-  const len = Math.sqrt(dx * dx + dy * dy) || 1;
-  const nx = -dy / len;
-  const ny = dx / len;
-  const bow = (i % 2 === 0 ? 1 : -1) * 25;
-  const c1x = midX + nx * bow;
-  const c1y = midY + ny * bow;
-  return `M ${CX} ${CY} Q ${c1x} ${c1y} ${x} ${y}`;
-}
+const categories = [
+  { pt: WD, label: "Website Design",    leaves: wdLeaves },
+  { pt: DM, label: "Digital Marketing", leaves: dmLeaves },
+  { pt: GD, label: "Graphic Design",    leaves: gdLeaves },
+  { pt: AU, label: "Automation",        leaves: auLeaves },
+];
 
-/* Curve between two neighbour nodes (slight arc) */
-function neighbourCurve(a: Node, b: Node) {
-  const A = toVB(a);
-  const B = toVB(b);
-  const midX = (A.x + B.x) / 2;
-  const midY = (A.y + B.y) / 2;
-  // Pull the midpoint toward centre slightly for graceful arcs
-  const pullX = midX + (CX - midX) * 0.25;
-  const pullY = midY + (CY - midY) * 0.25;
-  return `M ${A.x} ${A.y} Q ${pullX} ${pullY} ${B.x} ${B.y}`;
-}
+// Straight-line path helper
+const L = (a: Pt, b: Pt) => `M ${a.x} ${a.y} L ${b.x} ${b.y}`;
+
+// Mobile card groups
+const mobileGroups = [
+  {
+    title: "Website Design",
+    items: ["Website & AMC", "Custom Web Apps", "E-Commerce Store", "Speed & SEO Opt."],
+  },
+  {
+    title: "Digital Marketing",
+    items: ["SEO", "Google Ads", "Meta Ads", "Growth Ads", "Analytics"],
+  },
+  {
+    title: "Graphic Design",
+    items: ["Video Reel Editing", "Brand Identity Kit", "UI/UX Design (Figma)", "Brochure & Print"],
+  },
+  {
+    title: "Automation",
+    items: ["Email Drip Sequences", "CRM Automation (HubSpot)", "Lead Gen Automation", "WhatsApp Auto-Reply", "AI Chatbot Integration", "Reporting Dashboard"],
+  },
+];
 
 export function GrowthEngineDiagram() {
   return (
-    <section className="relative overflow-hidden bg-[#0d1b4b] py-20 text-white sm:py-24">
-      {/* Dot grid backdrop — Stripe-style blue dots */}
+    <section className="relative overflow-hidden bg-[#0d1b4b] py-16 text-white sm:py-20">
+      {/* Dot grid */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 1px 1px, rgba(99,102,241,0.25) 1px, transparent 0)",
+            "radial-gradient(circle at 1px 1px, rgba(99,102,241,0.28) 1px, transparent 0)",
           backgroundSize: "28px 28px",
         }}
       />
-      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-600/10 blur-3xl" />
 
-      {/* Inline animations */}
+      {/* Animations */}
       <style
         dangerouslySetInnerHTML={{
           __html: `
-          @keyframes mdl-flow-dash { to { stroke-dashoffset: -60; } }
-          @keyframes mdl-flow-dash-slow { to { stroke-dashoffset: -80; } }
+          @keyframes mdl-dash  { to { stroke-dashoffset: -20; } }
           @keyframes mdl-pulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(99,102,241,0.55), 0 0 80px rgba(99,102,241,0.45); }
-            50%      { box-shadow: 0 0 0 22px rgba(99,102,241,0), 0 0 110px rgba(99,102,241,0.7); }
+            0%,100% { box-shadow: 0 0 0 0 rgba(99,102,241,.5), 0 0 40px rgba(99,102,241,.25); }
+            50%      { box-shadow: 0 0 0 14px rgba(99,102,241,0), 0 0 60px rgba(99,102,241,.5); }
           }
-          @keyframes mdl-float {
-            0%, 100% { transform: translateY(0); }
-            50%      { transform: translateY(-4px); }
-          }
-          @keyframes mdl-node-glow {
-            0%, 100% { opacity: 0.35; }
-            50%      { opacity: 0.85; }
-          }
-          .mdl-flow-primary   { stroke-dasharray: 4 8;  animation: mdl-flow-dash 1.4s linear infinite; }
-          .mdl-flow-secondary { stroke-dasharray: 2 10; animation: mdl-flow-dash-slow 2.2s linear infinite; }
-          .mdl-central-pulse  { animation: mdl-pulse 2.8s ease-in-out infinite; }
-          .mdl-node-float     { animation: mdl-float 4s ease-in-out infinite; }
-          .mdl-node-dot       { animation: mdl-node-glow 2.4s ease-in-out infinite; }
-
-          /* Light-particle travelling along each path */
-          @keyframes mdl-particle {
-            0%   { offset-distance: 0%;   opacity: 0; }
-            10%  { opacity: 1; }
-            90%  { opacity: 1; }
-            100% { offset-distance: 100%; opacity: 0; }
-          }
+          .mdl-dash  { animation: mdl-dash  1.6s linear infinite; }
+          .mdl-pulse { animation: mdl-pulse 2.6s ease-in-out infinite; }
         `,
         }}
       />
 
       <Container className="relative">
         {/* Heading */}
-        <div className="mx-auto mb-14 max-w-3xl text-center">
-          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-indigo-200">
-            <Sparkles className="h-3.5 w-3.5" />
+        <div className="mb-10 text-center">
+          <p className="mb-2 inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-indigo-200">
             How It All Connects
           </p>
-          <h2 className="font-heading text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl">
+          <h2 className="font-heading text-3xl font-bold sm:text-4xl">
             Your complete growth stack,{" "}
-            <span className="bg-gradient-to-r from-indigo-300 via-violet-300 to-cyan-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-indigo-300 to-cyan-300 bg-clip-text text-transparent">
               one connected system
             </span>
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            SEO, ads, website, AI automation, CRM and analytics: an interconnected mesh where
-            every channel feeds data into the next.
-          </p>
         </div>
 
-        {/* DESKTOP DIAGRAM */}
-        <div className="relative mx-auto hidden aspect-[16/11] max-w-4xl md:block">
+        {/* ── DESKTOP ── */}
+        <div className="relative mx-auto hidden max-w-5xl md:block" style={{ aspectRatio: `${VW}/${VH}` }}>
+          {/* SVG lines */}
           <svg
             className="absolute inset-0 h-full w-full"
             viewBox={`0 0 ${VW} ${VH}`}
             preserveAspectRatio="none"
             aria-hidden
           >
-            <defs>
-              <linearGradient id="mdl-line-primary" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%"   stopColor="#818cf8" stopOpacity="0.95" />
-                <stop offset="100%" stopColor="#6366f1" stopOpacity="0.35" />
-              </linearGradient>
-              <linearGradient id="mdl-line-secondary" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%"   stopColor="#6366f1" stopOpacity="0.3" />
-                <stop offset="50%"  stopColor="#a5b4fc" stopOpacity="0.5" />
-                <stop offset="100%" stopColor="#818cf8" stopOpacity="0.25" />
-              </linearGradient>
-              <radialGradient id="mdl-dot-grad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%"   stopColor="#a5b4fc" stopOpacity="1"  />
-                <stop offset="60%"  stopColor="#6366f1" stopOpacity="0.6" />
-                <stop offset="100%" stopColor="#6366f1" stopOpacity="0" />
-              </radialGradient>
-              <filter id="mdl-soft-glow">
-                <feGaussianBlur stdDeviation="2" />
-              </filter>
-            </defs>
-
-            {/* Neighbour ring (outer mesh): secondary soft curves */}
-            {nodes.map((n, i) => {
-              const next = nodes[(i + 1) % nodes.length];
-              const skip = nodes[(i + 2) % nodes.length];
-              return (
-                <g key={`ring-${n.id}`}>
-                  <path
-                    d={neighbourCurve(n, next)}
-                    stroke="url(#mdl-line-secondary)"
-                    strokeWidth="1"
-                    fill="none"
-                    className="mdl-flow-secondary"
-                    opacity="0.7"
-                  />
-                  {/* Every other skip-connection for density */}
-                  {i % 2 === 0 && (
-                    <path
-                      d={neighbourCurve(n, skip)}
-                      stroke="url(#mdl-line-secondary)"
-                      strokeWidth="0.8"
-                      fill="none"
-                      className="mdl-flow-secondary"
-                      opacity="0.4"
-                    />
-                  )}
-                </g>
-              );
-            })}
-
-            {/* Center → node primary curves */}
-            {nodes.map((n, i) => (
+            {/* Center → category: solid */}
+            {categories.map(({ pt, label }) => (
               <path
-                key={`c-${n.id}`}
-                d={centerCurve(n, i)}
-                stroke="url(#mdl-line-primary)"
-                strokeWidth="1.4"
+                key={`c-${label}`}
+                d={L(C, pt)}
+                stroke="rgba(129,140,248,0.65)"
+                strokeWidth="1.5"
                 fill="none"
-                className="mdl-flow-primary"
               />
             ))}
 
-            {/* Travelling light particles along center curves */}
-            {nodes.map((n, i) => {
-              const path = centerCurve(n, i);
-              const duration = 3 + (i % 4) * 0.6;
-              const delay = (i * 0.35).toFixed(2);
-              return (
-                <circle
-                  key={`p-${n.id}`}
-                  r="2.8"
-                  fill="#c7d2fe"
-                  filter="url(#mdl-soft-glow)"
-                  style={{
-                    offsetPath: `path('${path}')`,
-                    // @ts-expect-error vendor prefix for broader browser support
-                    WebkitOffsetPath: `path('${path}')`,
-                    animation: `mdl-particle ${duration}s linear ${delay}s infinite`,
-                  }}
+            {/* Category → leaves: dashed animated */}
+            {categories.map(({ pt, label, leaves }) =>
+              leaves.map((leaf, i) => (
+                <path
+                  key={`${label}-${i}`}
+                  d={L(pt, leaf)}
+                  stroke="rgba(129,140,248,0.45)"
+                  strokeWidth="1"
+                  strokeDasharray="4 6"
+                  fill="none"
+                  className="mdl-dash"
+                  style={{ animationDelay: `${i * 0.15}s` }}
                 />
-              );
-            })}
+              ))
+            )}
 
-            {/* Glow dots at each node position */}
-            {nodes.map((n) => {
-              const { x, y } = toVB(n);
-              return (
+            {/* Dot at each leaf junction */}
+            {categories.flatMap(({ leaves }) =>
+              leaves.map((leaf, i) => (
                 <circle
-                  key={`dot-${n.id}`}
-                  cx={x}
-                  cy={y}
-                  r="14"
-                  fill="url(#mdl-dot-grad)"
-                  className="mdl-node-dot"
+                  key={`dot-${leaf.x}-${leaf.y}`}
+                  cx={leaf.x}
+                  cy={leaf.y}
+                  r="3"
+                  fill="rgba(129,140,248,0.6)"
                 />
-              );
-            })}
-
-            {/* Center glow halo */}
-            <circle cx={CX} cy={CY} r="80" fill="url(#mdl-dot-grad)" opacity="0.6" />
+              ))
+            )}
           </svg>
 
-          {/* Central MDL node */}
-          <div className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
-            <div className="mdl-central-pulse rounded-3xl border border-indigo-300/50 bg-gradient-to-br from-indigo-500 via-indigo-600 to-indigo-700 px-7 py-5 text-center shadow-2xl">
-              <div className="mb-1 flex items-center justify-center">
-                <Zap className="h-4 w-4 text-indigo-200" />
-              </div>
-              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-indigo-100">
+          {/* ── Center node ── */}
+          <div
+            className="absolute z-20 -translate-x-1/2 -translate-y-1/2"
+            style={{ left: toL(C.x), top: toT(C.y) }}
+          >
+            <div className="mdl-pulse rounded-2xl border border-indigo-300/50 bg-gradient-to-br from-indigo-500 via-indigo-600 to-indigo-700 px-6 py-4 text-center shadow-2xl">
+              <Zap className="mx-auto mb-1 h-4 w-4 text-indigo-200" />
+              <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-indigo-200">
                 Mayank Digital
               </p>
-              <p className="font-heading text-2xl font-bold tracking-tight text-white">
-                Labs
-              </p>
-              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-indigo-200">
+              <p className="font-heading text-xl font-bold leading-tight text-white">Labs</p>
+              <p className="text-[9px] font-semibold uppercase tracking-[0.14em] text-indigo-200">
                 Growth Engine
               </p>
             </div>
           </div>
 
-          {/* Service nodes */}
-          {nodes.map((node, i) => {
-            const Icon = node.icon;
-            return (
+          {/* ── Category nodes ── */}
+          {categories.map(({ pt, label }) => (
+            <div
+              key={label}
+              className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
+              style={{ left: toL(pt.x), top: toT(pt.y) }}
+            >
+              <div className="rounded-xl border border-indigo-400/50 bg-gradient-to-br from-indigo-600 to-indigo-700 px-4 py-2 shadow-lg">
+                <span className="text-sm font-bold text-white">{label}</span>
+              </div>
+            </div>
+          ))}
+
+          {/* ── Leaf nodes ── */}
+          {categories.flatMap(({ leaves }) =>
+            leaves.map((leaf) => (
               <div
-                key={node.id}
+                key={`${leaf.x}-${leaf.y}`}
                 className="absolute z-10 -translate-x-1/2 -translate-y-1/2"
-                style={{
-                  left: `${node.x}%`,
-                  top: `${node.y}%`,
-                  animationDelay: `${(i * 0.25).toFixed(2)}s`,
-                }}
+                style={{ left: toL(leaf.x), top: toT(leaf.y) }}
               >
-                <div className="mdl-node-float inline-flex items-center gap-2.5 rounded-2xl border border-indigo-400/40 bg-gradient-to-br from-indigo-600 to-indigo-700 px-4 py-2.5 shadow-[0_4px_24px_rgba(99,102,241,0.35)] transition hover:from-indigo-500 hover:to-indigo-600 hover:shadow-[0_4px_32px_rgba(99,102,241,0.55)]">
-                  <Icon className="h-4 w-4 shrink-0 text-indigo-100" />
-                  <span className="text-sm font-semibold text-white whitespace-nowrap">
-                    {node.label}
+                <div className="rounded-lg border border-indigo-500/35 bg-[#162156] px-2.5 py-1.5 shadow-md">
+                  <span className="whitespace-nowrap text-[11px] font-medium text-slate-200">
+                    {leaf.label}
                   </span>
                 </div>
               </div>
-            );
-          })}
+            ))
+          )}
         </div>
 
-        {/* MOBILE */}
-        <div className="md:hidden">
-          <div className="mx-auto mb-8 inline-flex w-full max-w-xs justify-center">
-            <div className="mdl-central-pulse w-full rounded-3xl border border-indigo-300/40 bg-gradient-to-br from-indigo-500 via-indigo-600 to-indigo-700 px-6 py-5 text-center shadow-2xl">
-              <p className="font-heading text-[10px] font-bold uppercase tracking-[0.18em] text-indigo-100">
-                Mayank Digital
-              </p>
-              <p className="font-heading text-2xl font-bold tracking-tight text-white">Labs</p>
-              <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-indigo-200">
-                Growth Engine
-              </p>
-            </div>
+        {/* ── MOBILE ── */}
+        <div className="space-y-4 md:hidden">
+          <div className="mb-6 rounded-2xl border border-indigo-300/40 bg-gradient-to-br from-indigo-500 to-indigo-700 p-4 text-center shadow-xl">
+            <p className="text-[9px] font-bold uppercase tracking-widest text-indigo-200">
+              Mayank Digital
+            </p>
+            <p className="font-heading text-2xl font-bold text-white">Labs</p>
+            <p className="text-[9px] font-semibold uppercase tracking-widest text-indigo-200">
+              Growth Engine
+            </p>
           </div>
-          <div className="grid grid-cols-2 gap-3">
-            {nodes.map((node) => {
-              const Icon = node.icon;
-              return (
-                <div
-                  key={node.id}
-                  className="flex items-center gap-2.5 rounded-2xl border border-indigo-400/40 bg-gradient-to-br from-indigo-600 to-indigo-700 px-3 py-2.5 shadow-lg"
-                >
-                  <Icon className="h-4 w-4 shrink-0 text-indigo-100" />
-                  <span className="text-sm font-semibold text-white">{node.label}</span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Integrations strip */}
-        <div className="mt-16 rounded-3xl border border-slate-700/50 bg-slate-900/40 p-6 backdrop-blur">
-          <p className="mb-5 text-center text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
-            Connects with tools you already use
-          </p>
-          <div className="flex flex-wrap justify-center gap-3">
-            {integrations.map((tool) => (
-              <div
-                key={tool.label}
-                className="group flex items-center gap-2.5 rounded-xl border border-slate-700/50 bg-white/95 py-2 pl-3 pr-4 transition hover:border-brand-400/60 hover:bg-white"
-              >
-                <span className="inline-flex h-7 w-7 items-center justify-center">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={tool.logo}
-                    alt={`${tool.label} logo`}
-                    width={28}
-                    height={28}
-                    loading="lazy"
-                    className="h-7 w-7 object-contain"
-                  />
-                </span>
-                <span className="text-sm font-semibold text-slate-800 transition group-hover:text-slate-950">
-                  {tool.label}
-                </span>
+          {mobileGroups.map((group) => (
+            <div key={group.title} className="rounded-xl border border-indigo-500/30 bg-[#111d4a] p-4">
+              <p className="mb-3 text-sm font-bold text-indigo-300">{group.title}</p>
+              <div className="grid grid-cols-2 gap-2">
+                {group.items.map((item) => (
+                  <div
+                    key={item}
+                    className="rounded-lg border border-indigo-500/25 bg-[#162156] px-2.5 py-1.5"
+                  >
+                    <span className="text-xs font-medium text-slate-300">{item}</span>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </Container>
     </section>
