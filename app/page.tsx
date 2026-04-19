@@ -775,6 +775,11 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
+          CLIENT LOGO STRIP: industry proof just before testimonials
+         ═══════════════════════════════════════════════════════════ */}
+      <ClientLogoStrip />
+
+      {/* ═══════════════════════════════════════════════════════════
           TESTIMONIALS
          ═══════════════════════════════════════════════════════════ */}
       <section id="testimonials" className="relative overflow-hidden py-16 sm:py-20">
