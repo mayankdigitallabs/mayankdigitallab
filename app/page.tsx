@@ -21,6 +21,8 @@ import {
 } from "lucide-react";
 import { HeroSlider } from "@/components/HeroSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
+import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
+import { ScaleWithConfidence } from "@/components/ScaleWithConfidence";
 import { ServiceCard } from "@/components/ServiceCard";
 import { PricingCard } from "@/components/PricingCard";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -393,6 +395,16 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          SCALE WITH CONFIDENCE — Stripe-style animated wave band
+         ═══════════════════════════════════════════════════════════ */}
+      <ScaleWithConfidence />
+
+      {/* ═══════════════════════════════════════════════════════════
+          GROWTH ENGINE DIAGRAM — Stripe-style connected services
+         ═══════════════════════════════════════════════════════════ */}
+      <GrowthEngineDiagram />
 
       {/* ═══════════════════════════════════════════════════════════
           WHY US
