@@ -32,20 +32,20 @@ type Node = {
   y: number;
 };
 
-/* 12 nodes spread in an oval around the centre */
+/* 12 nodes in a tight oval around the centre (shorter lines) */
 const nodes: Node[] = [
-  { id: "seo",        label: "SEO",            icon: Search,      x: 50, y: 6  },
-  { id: "ads",        label: "Google Ads",     icon: Target,      x: 78, y: 10 },
-  { id: "meta",       label: "Meta Ads",       icon: Megaphone,   x: 93, y: 30 },
-  { id: "ai",         label: "AI Automation",  icon: Bot,         x: 97, y: 55 },
-  { id: "ecom",       label: "E-Commerce",     icon: ShoppingCart, x: 90, y: 80 },
-  { id: "content",    label: "Content & Blog", icon: FileText,    x: 72, y: 94 },
-  { id: "analytics",  label: "Analytics",      icon: BarChart3,   x: 50, y: 98 },
-  { id: "email",      label: "Email & CRM",    icon: Mail,        x: 28, y: 94 },
-  { id: "whatsapp",   label: "WhatsApp",       icon: MessageSquare, x: 10, y: 80 },
-  { id: "website",    label: "Website Dev",    icon: Globe,       x: 3,  y: 55 },
-  { id: "social",     label: "Social Media",   icon: Share2,      x: 7,  y: 30 },
-  { id: "growth",     label: "Growth Ads",     icon: TrendingUp,  x: 22, y: 10 },
+  { id: "seo",        label: "SEO",            icon: Search,        x: 50, y: 18 },
+  { id: "ads",        label: "Google Ads",     icon: Target,        x: 68, y: 22 },
+  { id: "meta",       label: "Meta Ads",       icon: Megaphone,     x: 78, y: 35 },
+  { id: "ai",         label: "AI Automation",  icon: Bot,           x: 82, y: 50 },
+  { id: "ecom",       label: "E-Commerce",     icon: ShoppingCart,  x: 78, y: 65 },
+  { id: "content",    label: "Content & Blog", icon: FileText,      x: 68, y: 78 },
+  { id: "analytics",  label: "Analytics",      icon: BarChart3,     x: 50, y: 82 },
+  { id: "email",      label: "Email & CRM",    icon: Mail,          x: 32, y: 78 },
+  { id: "whatsapp",   label: "WhatsApp",       icon: MessageSquare, x: 22, y: 65 },
+  { id: "website",    label: "Website Dev",    icon: Globe,         x: 18, y: 50 },
+  { id: "social",     label: "Social Media",   icon: Share2,        x: 22, y: 35 },
+  { id: "growth",     label: "Growth Ads",     icon: TrendingUp,    x: 32, y: 22 },
 ];
 
 const integrations = [
@@ -79,7 +79,7 @@ function centerCurve(n: Node, i: number) {
   const len = Math.sqrt(dx * dx + dy * dy) || 1;
   const nx = -dy / len;
   const ny = dx / len;
-  const bow = (i % 2 === 0 ? 1 : -1) * 60;
+  const bow = (i % 2 === 0 ? 1 : -1) * 25;
   const c1x = midX + nx * bow;
   const c1y = midY + ny * bow;
   return `M ${CX} ${CY} Q ${c1x} ${c1y} ${x} ${y}`;
@@ -166,7 +166,7 @@ export function GrowthEngineDiagram() {
         </div>
 
         {/* DESKTOP DIAGRAM */}
-        <div className="relative mx-auto hidden aspect-[16/10] max-w-6xl md:block">
+        <div className="relative mx-auto hidden aspect-[16/11] max-w-4xl md:block">
           <svg
             className="absolute inset-0 h-full w-full"
             viewBox={`0 0 ${VW} ${VH}`}
