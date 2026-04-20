@@ -40,6 +40,7 @@ import { homeAiAutomationPlans, homePricingSummary } from "@/data/home";
 import { pricingSections } from "@/data/pricing";
 import { projects } from "@/data/projects";
 import { internalLinkGroups, seoKeywords } from "@/data/seo";
+import { locations, locationServices } from "@/data/location-pages";
 import { highlightCards, services } from "@/data/services";
 import { getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
@@ -864,6 +865,44 @@ export default function HomePage() {
             description="Quick answers about timelines, pricing, contracts, and communication."
           />
           <FAQAccordion items={homeFaqs} />
+        </Container>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          LOCATION PAGES: Delhi NCR service coverage grid
+         ═══════════════════════════════════════════════════════════ */}
+      <section className="bg-white py-16 sm:py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="Delhi NCR Coverage"
+            title="Digital marketing services across Delhi NCR"
+            description="We serve businesses in Noida, Delhi, Faridabad, Ghaziabad, Greater Noida, Dwarka, Rohini, Saket, Indirapuram, and Lajpat Nagar with expert SEO, web development, Google Ads, and social media services."
+            align="center"
+          />
+          <div className="space-y-10">
+            {locationServices.map((svc) => (
+              <div key={svc.slug}>
+                <h3 className="mb-4 font-heading text-lg font-semibold text-ink-900 flex items-center gap-3">
+                  <span className="inline-flex rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-700">
+                    {svc.shortName}
+                  </span>
+                  {svc.name} — Delhi NCR
+                </h3>
+                <div className="grid gap-2 grid-cols-2 sm:grid-cols-3 md:grid-cols-5">
+                  {locations.map((loc) => (
+                    <Link
+                      key={`${svc.slug}-${loc.citySlug}`}
+                      href={`/${svc.slug}-${loc.citySlug}`}
+                      className="group flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:bg-white hover:text-brand-700 hover:shadow-sm"
+                    >
+                      <span>{svc.shortName} in {loc.city}</span>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-500" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </Container>
       </section>
 
