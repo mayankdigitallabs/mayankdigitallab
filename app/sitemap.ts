@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllBlogPosts } from "@/data/blogs";
 import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
+import { locationPages } from "@/data/location-pages";
 
 const staticRoutes: Array<{
   url: string;
@@ -52,5 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...blogEntries, ...portfolioEntries];
+  const locationEntries = locationPages.map((page) => ({
+    url: `${siteConfig.domain}/${page.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...portfolioEntries, ...locationEntries];
 }
