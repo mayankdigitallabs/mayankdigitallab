@@ -26,7 +26,7 @@ export async function generateMetadata(
     description: page.metaDesc,
     keywords: [
       `${page.service.titleKeyword} ${page.location.city}`,
-      `${page.service.keyword ?? page.service.name} ${page.location.city}`,
+      `${page.service.shortName} ${page.location.city}`,
       `digital marketing ${page.location.city}`,
       "Mayank Digital Labs",
       `${page.service.name} Delhi NCR`,
