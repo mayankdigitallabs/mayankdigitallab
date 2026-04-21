@@ -92,6 +92,36 @@ const coverImages: Record<string, string> = {
   // Code on laptop screen: Docker vs XAMPP vs Laragon local dev comparison
   "docker-vs-xampp-vs-laragon-local-dev-2026":
     "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Code on screen - best web developer hiring guide Delhi NCR
+  "best-web-developer-delhi-ncr-2026":
+    "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer at desk collaborating - custom website development Greater Noida
+  "custom-website-development-greater-noida-2026":
+    "https://images.pexels.com/photos/3861959/pexels-photo-3861959.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Shopping cart on mobile - e-commerce development Noida
+  "ecommerce-development-noida-2026":
+    "https://images.pexels.com/photos/5632381/pexels-photo-5632381.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team reviewing web page on laptop - landing page design Delhi
+  "landing-page-design-delhi-2026":
+    "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Online store product on laptop - Shopify developer Faridabad
+  "shopify-developer-faridabad-2026":
+    "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Website mockup on monitor - web design agency Ghaziabad
+  "web-design-agency-ghaziabad-2026":
+    "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer coding on laptop - web developer South Delhi
+  "web-developer-south-delhi-2026":
+    "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Budget/pricing notepad - website cost Delhi NCR
+  "website-cost-delhi-ncr-2026":
+    "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer at laptop with code - website development company Delhi NCR
+  "website-development-company-delhi-ncr-2026":
+    "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // WordPress admin dashboard on laptop - WordPress developer Noida
+  "wordpress-developer-noida-2026":
+    "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
