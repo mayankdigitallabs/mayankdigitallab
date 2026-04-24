@@ -339,7 +339,7 @@ export const blogPosts: BlogPost[] = [
       "coding assistant comparison",
     ],
     featured: false,
-    published: true,
+    published: false, // HTML content file missing — hide until blog is written
   },
   {
     slug: "notion-complete-guide-2026",
@@ -359,7 +359,7 @@ export const blogPosts: BlogPost[] = [
       "Notion setup",
     ],
     featured: false,
-    published: true,
+    published: false, // HTML content file missing — hide until blog is written
   },
   {
     slug: "how-to-use-claude-with-less-tokens-2026",
