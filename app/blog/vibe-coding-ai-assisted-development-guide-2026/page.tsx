@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is Vibe Coding? AI-Assisted Development Guide 2026: Mayank Digital Lab",
+  title: "Vibe Coding: AI-Assisted Development Guide 2026",
   description: "Vibe coding lets you build real software by describing what you want in plain English: AI writes the code for you. Learn how it works, best tools, and who should use it in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",

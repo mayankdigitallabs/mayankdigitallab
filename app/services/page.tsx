@@ -21,7 +21,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconResolver } from "@/components/IconResolver";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services: SEO, Google Ads, Websites & AI Automation",
+  title: "Digital Marketing Services: SEO, Ads & AI | Mayank Digital Labs",
   description:
     "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide.",
   keywords: [...seoKeywords.services],

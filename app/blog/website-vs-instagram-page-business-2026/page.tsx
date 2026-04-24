@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Website vs Instagram Page: Which is Better for Business 2026?",
+  title: "Website vs Instagram for Business 2026 | MDL",
   description: "Website vs Instagram page: which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",

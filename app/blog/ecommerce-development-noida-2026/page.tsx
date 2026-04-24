@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "E-Commerce Development in Noida 2026 — Launch Your Online Store",
+  title: "E-Commerce Development Noida 2026 | Mayank Digital Lab",
   description: "Everything you need to know about e-commerce development in Noida — platforms, costs, features, and how to launch a successful online store in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ecommerce-development-noida-2026",

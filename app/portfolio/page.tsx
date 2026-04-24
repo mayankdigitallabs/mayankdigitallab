@@ -6,9 +6,9 @@ import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Portfolio | Digital Marketing Case Studies | Mayank Digital Labs",
   description:
-    "Explore Mayank Digital Labs portfolio projects across e-commerce, coaching, real estate, healthcare, and local services with measurable growth outcomes.",
+    "Browse Mayank Digital Labs portfolio: real results across e-commerce, coaching, real estate & local businesses. SEO, ads, and web projects with measurable growth.",
   alternates: {
     canonical: "/portfolio"
   },

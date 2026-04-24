@@ -3,8 +3,8 @@ import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "Privacy policy for Mayank Digital Labs.",
+  title: "Privacy Policy | Mayank Digital Labs",
+  description: "Read the Mayank Digital Labs privacy policy covering data collection, usage, cookies, and your rights as a user of our digital marketing services.",
   alternates: {
     canonical: "/privacy-policy"
   },

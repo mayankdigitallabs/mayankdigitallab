@@ -5,7 +5,7 @@ import { getBlogPostBySlug } from "@/data/blogs";
 import { BlogPostLayout } from "@/components/BlogPostLayout";
 
 export const metadata: Metadata = {
-  title: "What is MCP (Model Context Protocol)? Complete Guide 2026: How AI Connects to Everything",
+  title: "What is MCP (Model Context Protocol)? Guide 2026",
   description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams. Easy enough for beginners, deep enough for developers.",
   keywords: "MCP, Model Context Protocol, MCP tutorial, MCP guide, MCP setup, Claude MCP, AI tools integration, MCP server, MCP client, MCP examples, anthropic MCP, AI protocol, LLM tools, AI integration 2026",
   authors: [{ name: "Mayank Digital Lab" }],

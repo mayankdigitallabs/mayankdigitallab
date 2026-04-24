@@ -9,7 +9,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "SEO Agency in Gurugram: Rank #1 on Google | Mayank Digital Labs",
+  title: "SEO Agency in Gurugram | Rank Higher on Google | MDL",
   description:
     "Top SEO agency in Gurugram. Mayank Digital Labs offers technical SEO, local SEO, content SEO, and link building to help Gurugram businesses rank higher on Google. Free SEO audit.",
   keywords: [

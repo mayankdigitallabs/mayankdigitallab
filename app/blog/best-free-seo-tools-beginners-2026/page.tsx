@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "7 Best Free SEO Tools for Beginners in 2026 (No Credit Card Needed)",
+  title: "7 Best Free SEO Tools for Beginners 2026",
   description:
     "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic — no paid subscription needed.",
   alternates: {

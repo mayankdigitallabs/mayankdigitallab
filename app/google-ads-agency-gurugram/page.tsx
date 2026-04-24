@@ -9,7 +9,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency in Gurugram: PPC Management | Mayank Digital Labs",
+  title: "Google Ads Agency in Gurugram | PPC Management | MDL",
   description:
     "Expert Google Ads agency in Gurugram. Mayank Digital Labs manages Search, Display, and Performance Max campaigns for Gurugram businesses. Lowest cost-per-lead guaranteed. Free audit.",
   keywords: [
