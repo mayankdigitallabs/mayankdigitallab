@@ -122,6 +122,24 @@ const coverImages: Record<string, string> = {
   // WordPress admin dashboard on laptop - WordPress developer Noida
   "wordpress-developer-noida-2026":
     "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business handshake / client meeting: first digital marketing client guide
+  "how-to-get-first-client-digital-marketing-agency-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // SEO analytics on screen: best free SEO tools beginners
+  "best-free-seo-tools-beginners-2026":
+    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI robot / chatbot interface: how AI chatbot works customer service
+  "how-ai-chatbot-works-customer-service-2026":
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Social media ads on phone: Facebook Ads vs Google Ads comparison
+  "facebook-ads-vs-google-ads-comparison-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person creating content at desk: personal brand social media guide
+  "how-to-build-personal-brand-social-media-2026":
+    "https://images.pexels.com/photos/3153201/pexels-photo-3153201.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Server/hosting dashboard: deploy WordPress on Vercel guide
+  "deploy-wordpress-vercel-guide-2026":
+    "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

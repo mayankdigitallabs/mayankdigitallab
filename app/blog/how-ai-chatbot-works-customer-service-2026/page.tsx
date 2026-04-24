@@ -1,0 +1,51 @@
+import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
+
+export const metadata: Metadata = {
+  title: "How Does an AI Chatbot Work for Customer Service? (2026 Guide)",
+  description:
+    "Learn how AI chatbots work for customer service in 2026. Simple explanation of how chatbots answer questions, handle complaints, and save businesses money 24/7.",
+  alternates: {
+    canonical:
+      "https://www.mayankdigitallabs.in/blog/how-ai-chatbot-works-customer-service-2026",
+  },
+  openGraph: {
+    title: "How Does an AI Chatbot Work for Customer Service? (2026 Guide)",
+    description:
+      "Learn how AI chatbots work for customer service in 2026. Simple explanation of how chatbots answer questions, handle complaints, and save businesses money 24/7.",
+    url: "https://www.mayankdigitallabs.in/blog/how-ai-chatbot-works-customer-service-2026",
+    siteName: "Mayank Digital Lab",
+    type: "article",
+    locale: "en_US",
+    images: [
+      {
+        url: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        width: 1200,
+        height: 630,
+        alt: "how AI chatbot works for customer service 2026",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How Does an AI Chatbot Work for Customer Service? (2026)",
+    description:
+      "Simple guide to how AI chatbots handle customer service — no tech knowledge needed.",
+    images: [
+      "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    ],
+  },
+};
+
+export default function Page() {
+  const html = fs.readFileSync(
+    path.join(
+      process.cwd(),
+      "data",
+      "how-ai-chatbot-works-customer-service-2026.html"
+    ),
+    "utf8"
+  );
+  return <div dangerouslySetInnerHTML={{ __html: html }} />;
+}
