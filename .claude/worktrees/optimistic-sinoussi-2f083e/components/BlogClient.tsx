@@ -1,0 +1,740 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { siteConfig } from "@/data/site";
+import { type BlogPost } from "@/data/blogs";
+
+interface BlogClientProps {
+  initialBlogPosts: BlogPost[];
+}
+
+/* ── Cover image map (add new slugs here as blogs are published) ── */
+/* RULE: Every slug MUST have its own unique image — never two slugs sharing the same photo ID.
+         Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
+         Do NOT let any blog fall through to DEFAULT_COVER — add the entry before publishing. */
+const coverImages: Record<string, string> = {
+  // AI abstract / circuit board — blue-teal tech feel
+  "what-is-mcp-model-context-protocol":
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team around a whiteboard — warm meeting scene
+  "ai-dealer-intelligence-system":
+    "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Analytics dashboard on screen — charts & graphs
+  "complete-seo-guide-2026":
+    "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sticky-note workflow board — automation planning
+  "n8n-vs-make-vs-zapier-complete-guide-2026":
+    "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Server rack corridor — data center / cloud security cost
+  "cloud-misconfiguration-cost-guide-2026":
+    "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // UI wireframe sketches on paper — web design / ecommerce platforms
+  "wordpress-shopify-future-ai-2026":
+    "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Colorful network/node diagram — n8n automation flow
+  "n8n-mcp-guide-2026":
+    "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Online shopping cart on laptop — ecommerce / Shopify connector
+  "claude-mcp-shopify-wordpress-connector-guide-2026":
+    "https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person frustrated at slow website — UX / bounce rate
+  "website-losing-customers-first-5-seconds-2026":
+    "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person describing to AI, AI writes code — vibe coding
+  "vibe-coding-ai-assisted-development-guide-2026":
+    "https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer working with multiple AI chat tools on screen — chatbot comparison
+  "chatgpt-vs-claude-vs-gemini-comparison-2026":
+    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer monitoring CI/CD pipeline on multiple screens — DevOps
+  "agentic-ai-devops-guide-2026":
+    "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team reviewing cloud security controls and misconfiguration risks
+  "cloud-misconfiguration-security-guide-2026":
+    "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer writing code on screen — IDE & code editor comparison
+  "best-ide-code-editors-complete-guide-2026":
+    "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person earning money online with laptop — affiliate marketing income
+  "how-to-do-affiliate-marketing-with-hostinger-2026":
+    "https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer working on laptop building a website — web development pricing
+  "website-cost-gurugram-2025":
+    "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team discussing digital strategy — local SEO Gurugram
+  "gurugram-business-seo-guide-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop and phone showing business social media pages — website vs instagram comparison
+  "website-vs-instagram-page-business-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Glowing digital code on dark screen — AI cybersecurity risks
+  "what-is-claude-mythos-ai-security-2026":
+    "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Professional searching documents with AI — RAG knowledge retrieval
+  "what-is-rag-retrieval-augmented-generation-2026":
+    "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
+};
+
+const DEFAULT_COVER =
+  "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800";
+
+function getCover(slug: string): string {
+  return coverImages[slug] ?? DEFAULT_COVER;
+}
+
+function formatDate(dateStr: string): string {
+  return new Date(dateStr).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  });
+}
+
+/* ── Brand tokens ── */
+const C = {
+  dark: "#1a1208",
+  orange: "#d4820a",
+  orangeHover: "#b86e08",
+  cream: "#faf6ee",
+  body: "#2a221a",
+  muted: "#72665a",
+  border: "#e8dfd4",
+  cardBg: "#ffffff",
+  orangeBadgeBg: "rgba(212,130,10,0.11)",
+} as const;
+
+const fontMono = "'DM Mono', 'Courier New', monospace";
+const fontSerif = "'Fraunces', Georgia, serif";
+const fontSans = "'Instrument Sans', system-ui, sans-serif";
+
+/* ── Shared sub-components ── */
+
+function CategoryBadge({
+  label,
+  size = "md",
+  onClick,
+}: {
+  label: string;
+  size?: "sm" | "md";
+  onClick?: (cat: string) => void;
+}) {
+  return (
+    <span
+      onClick={(e) => {
+        if (onClick) {
+          e.preventDefault();
+          e.stopPropagation();
+          onClick(label);
+        }
+      }}
+      onMouseEnter={(e) => {
+        if (onClick) {
+          const el = e.currentTarget;
+          el.style.background = C.orange;
+          el.style.color = "#fff";
+          el.style.cursor = "pointer";
+        }
+      }}
+      onMouseLeave={(e) => {
+        if (onClick) {
+          const el = e.currentTarget;
+          el.style.background = C.orangeBadgeBg;
+          el.style.color = C.orange;
+        }
+      }}
+      style={{
+        fontFamily: fontMono,
+        fontSize: size === "sm" ? 9 : 10,
+        fontWeight: 600,
+        letterSpacing: "0.08em",
+        textTransform: "uppercase",
+        background: C.orangeBadgeBg,
+        color: C.orange,
+        borderRadius: 999,
+        padding: size === "sm" ? "2px 8px" : "3px 10px",
+        display: "inline-block",
+        lineHeight: 1.6,
+        transition: "background 0.15s, color 0.15s",
+        cursor: onClick ? "pointer" : "default",
+      }}
+    >
+      {label}
+    </span>
+  );
+}
+
+function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTime: string; showAuthor?: boolean }) {
+  return (
+    <div
+      style={{
+        display: "flex",
+        gap: 12,
+        fontSize: 11,
+        color: C.muted,
+        fontFamily: fontMono,
+        flexWrap: "wrap",
+        alignItems: "center",
+      }}
+    >
+      {showAuthor && <span>By Mayank Digital Lab</span>}
+      {showAuthor && <span style={{ opacity: 0.4 }}>·</span>}
+      <span>{formatDate(date)}</span>
+      <span style={{ opacity: 0.4 }}>·</span>
+      <span>{readTime}</span>
+    </div>
+  );
+}
+
+/* Latest Post — large card */
+function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none", display: "block" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 14,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 2px 16px rgba(26,18,8,0.08)",
+          transition: "transform 0.2s, box-shadow 0.2s",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 8px 28px rgba(26,18,8,0.13)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(26,18,8,0.08)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={800}
+          height={420}
+          loading="eager"
+          style={{ width: "100%", height: 240, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "22px 24px 26px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} onClick={onCategoryClick} />
+          <h2
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "clamp(1.05rem,2vw,1.25rem)",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "10px 0 8px",
+              lineHeight: 1.35,
+            }}
+          >
+            {post.title}
+          </h2>
+          <p style={{ fontSize: 13, color: C.muted, lineHeight: 1.72, margin: "0 0 16px", flex: 1 }}>
+            {post.description}
+          </p>
+          <PostMeta date={post.date} readTime={post.readTime} />
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Editor's Pick small card */
+function PickCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 10,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 1px 8px rgba(26,18,8,0.06)",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          transition: "transform 0.15s, box-shadow 0.15s",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-2px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 20px rgba(26,18,8,0.12)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 1px 8px rgba(26,18,8,0.06)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={400}
+          height={200}
+          loading="lazy"
+          style={{ width: "100%", height: 116, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "12px 14px 14px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} size="sm" onClick={onCategoryClick} />
+          <h3
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "0.82rem",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "7px 0 6px",
+              lineHeight: 1.42,
+              flex: 1,
+            }}
+          >
+            {post.title}
+          </h3>
+          <p style={{ fontSize: 10, color: C.muted, fontFamily: fontMono, margin: 0 }}>
+            {formatDate(post.date)}
+          </p>
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Grid post card */
+function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+  return (
+    <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
+      <article
+        style={{
+          background: C.cardBg,
+          borderRadius: 12,
+          overflow: "hidden",
+          border: `1px solid ${C.border}`,
+          boxShadow: "0 2px 10px rgba(26,18,8,0.06)",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
+          transition: "transform 0.2s, box-shadow 0.2s",
+        }}
+        onMouseEnter={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 8px 24px rgba(26,18,8,0.12)";
+        }}
+        onMouseLeave={(e) => {
+          (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 10px rgba(26,18,8,0.06)";
+        }}
+      >
+        <img
+          src={getCover(post.slug)}
+          alt={`${post.title} — Mayank Digital Lab`}
+          width={400}
+          height={220}
+          loading="lazy"
+          style={{ width: "100%", height: 168, objectFit: "cover", display: "block" }}
+        />
+        <div style={{ padding: "16px 18px 20px", flex: 1, display: "flex", flexDirection: "column" }}>
+          <CategoryBadge label={post.category} onClick={onCategoryClick} />
+          <h3
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "0.95rem",
+              fontWeight: 700,
+              color: C.dark,
+              margin: "9px 0 7px",
+              lineHeight: 1.4,
+              flex: 1,
+            }}
+          >
+            {post.title}
+          </h3>
+          <p style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, margin: "0 0 14px" }}>
+            {post.description.length > 105 ? post.description.slice(0, 105) + "…" : post.description}
+          </p>
+          <PostMeta date={post.date} readTime={post.readTime} showAuthor={false} />
+        </div>
+      </article>
+    </Link>
+  );
+}
+
+/* Newsletter banner */
+function NewsletterBanner() {
+  return (
+    <div
+      style={{
+        background: C.dark,
+        borderRadius: 14,
+        padding: "36px 32px",
+        display: "flex",
+        flexWrap: "wrap",
+        alignItems: "center",
+        justifyContent: "space-between",
+        gap: 24,
+        margin: "48px 0",
+      }}
+    >
+      <div style={{ flex: "1 1 280px" }}>
+        <p
+          style={{
+            fontFamily: fontMono,
+            fontSize: 10,
+            letterSpacing: "0.22em",
+            textTransform: "uppercase",
+            color: C.orange,
+            margin: "0 0 6px",
+          }}
+        >
+          Stay Updated
+        </p>
+        <h2
+          style={{
+            fontFamily: fontSerif,
+            fontSize: "clamp(1.1rem,2.5vw,1.5rem)",
+            fontWeight: 700,
+            color: C.cream,
+            margin: "0 0 6px",
+          }}
+        >
+          Keep up to date with digital marketing!
+        </h2>
+        <p style={{ fontSize: 13, color: "#b5a89a", margin: 0, lineHeight: 1.65 }}>
+          Our newsletter covers the latest posts and news in AI, SEO &amp; automation.
+        </p>
+      </div>
+      <div
+        style={{
+          display: "flex",
+          gap: 10,
+          flex: "0 0 auto",
+          flexWrap: "wrap",
+        }}
+      >
+        <input
+          type="email"
+          placeholder="Your email address"
+          style={{
+            padding: "10px 16px",
+            borderRadius: 8,
+            border: "1px solid rgba(255,255,255,0.15)",
+            background: "rgba(255,255,255,0.08)",
+            color: C.cream,
+            fontSize: 13,
+            outline: "none",
+            minWidth: 200,
+            fontFamily: fontSans,
+          }}
+        />
+        <button
+          type="button"
+          style={{
+            background: C.orange,
+            color: "#fff",
+            border: "none",
+            borderRadius: 8,
+            padding: "10px 22px",
+            fontWeight: 700,
+            fontSize: 13,
+            cursor: "pointer",
+            fontFamily: fontSans,
+            whiteSpace: "nowrap",
+          }}
+        >
+          Sign up →
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/* ── Main component ── */
+export function BlogClient({ initialBlogPosts }: BlogClientProps) {
+  const [activeCategory, setActiveCategory] = useState("All");
+  const [searchTerm, setSearchTerm] = useState("");
+
+  const categories = useMemo(
+    () => ["All", ...Array.from(new Set(initialBlogPosts.map((p) => p.category))).sort()],
+    [initialBlogPosts]
+  );
+
+  const filteredPosts = useMemo(() => {
+    let posts =
+      activeCategory === "All"
+        ? initialBlogPosts
+        : initialBlogPosts.filter((p) => p.category === activeCategory);
+    if (searchTerm.trim()) {
+      const q = searchTerm.toLowerCase();
+      posts = posts.filter(
+        (p) =>
+          p.title.toLowerCase().includes(q) ||
+          p.description.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q)
+      );
+    }
+    return posts;
+  }, [activeCategory, initialBlogPosts, searchTerm]);
+
+  const sortedPosts = useMemo(
+    () =>
+      [...filteredPosts].sort(
+        (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+      ),
+    [filteredPosts]
+  );
+
+  const isDefaultView = activeCategory === "All" && !searchTerm.trim();
+  const latestPost = isDefaultView ? sortedPosts[0] ?? null : null;
+  const editorsPicks = isDefaultView ? sortedPosts.slice(1, 5) : [];
+  const gridPosts = isDefaultView ? sortedPosts.slice(5) : sortedPosts;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    url: `${siteConfig.domain}/blog`,
+    name: "Mayank Digital Lab Blog",
+    description:
+      "Expert articles on AI automation, MCP integrations, B2B growth, SEO, and digital marketing.",
+    blogPost: initialBlogPosts.map((post) => ({
+      "@type": "BlogPosting",
+      headline: post.title,
+      description: post.description,
+      articleSection: post.category,
+      url: `${siteConfig.domain}/blog/${post.slug}`,
+      datePublished: post.date,
+      author: { "@type": "Organization", name: "Mayank Digital Lab" },
+    })),
+  };
+
+  return (
+    <div style={{ background: C.cream, minHeight: "100vh", fontFamily: fontSans }}>
+      {/* Google Fonts for MCP brand typography */}
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');`,
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+
+      {/* ── HERO HEADER ── */}
+      <div style={{ background: C.dark, padding: "52px 24px 44px" }}>
+        <div style={{ maxWidth: 1180, margin: "0 auto" }}>
+          <p
+            style={{
+              fontFamily: fontMono,
+              fontSize: 11,
+              letterSpacing: "0.22em",
+              textTransform: "uppercase",
+              color: C.orange,
+              margin: "0 0 10px",
+            }}
+          >
+            MAYANK DIGITAL LAB
+          </p>
+          <h1
+            style={{
+              fontFamily: fontSerif,
+              fontSize: "clamp(1.8rem,4vw,2.8rem)",
+              fontWeight: 700,
+              color: C.cream,
+              margin: "0 0 10px",
+              lineHeight: 1.18,
+            }}
+          >
+            Mayank Digital Lab Blog
+          </h1>
+          <p style={{ color: "#b5a89a", fontSize: 15, margin: 0, maxWidth: 480, lineHeight: 1.68 }}>
+            Expert tips on AI automation, SEO, cloud security, and digital growth strategies worldwide.
+          </p>
+        </div>
+      </div>
+
+      {/* ── MAIN CONTENT ── */}
+      <div style={{ maxWidth: 1180, margin: "0 auto", padding: "36px 24px 64px" }}>
+
+        {/* TOP SECTION: Latest Post + Editor's Picks */}
+        {isDefaultView && latestPost && (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+            {/* Left: Latest Post */}
+            <div>
+              <p
+                style={{
+                  fontFamily: fontMono,
+                  fontSize: 11,
+                  letterSpacing: "0.18em",
+                  textTransform: "uppercase",
+                  color: C.muted,
+                  margin: "0 0 14px",
+                }}
+              >
+                Latest Post
+              </p>
+              <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} />
+            </div>
+
+            {/* Right: Editor's Picks */}
+            {editorsPicks.length > 0 && (
+              <div>
+                <p
+                  style={{
+                    fontFamily: fontMono,
+                    fontSize: 11,
+                    letterSpacing: "0.18em",
+                    textTransform: "uppercase",
+                    color: C.muted,
+                    margin: "0 0 14px",
+                  }}
+                >
+                  Editor&apos;s Picks
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  {editorsPicks.map((post) => (
+                    <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* ── FILTER BAR ── */}
+        <div
+          style={{
+            borderTop: `1px solid ${C.border}`,
+            paddingTop: 24,
+            marginBottom: 28,
+          }}
+        >
+          <div className="flex flex-wrap items-center gap-3">
+            <span
+              style={{
+                fontFamily: fontMono,
+                fontSize: 11,
+                color: C.muted,
+                letterSpacing: "0.12em",
+                textTransform: "uppercase",
+                marginRight: 4,
+              }}
+            >
+              Filters
+            </span>
+
+            {categories.map((cat) => {
+              const isActive = activeCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveCategory(cat)}
+                  style={{
+                    padding: "6px 16px",
+                    borderRadius: 999,
+                    border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
+                    background: isActive ? C.orange : C.cardBg,
+                    color: isActive ? "#fff" : C.muted,
+                    fontSize: 12,
+                    fontWeight: 600,
+                    fontFamily: fontSans,
+                    cursor: "pointer",
+                    transition: "all 0.15s",
+                    lineHeight: 1,
+                  }}
+                  onMouseEnter={(e) => {
+                    if (!isActive) {
+                      const btn = e.currentTarget;
+                      btn.style.background = C.orange;
+                      btn.style.borderColor = C.orange;
+                      btn.style.color = "#fff";
+                    }
+                  }}
+                  onMouseLeave={(e) => {
+                    if (!isActive) {
+                      const btn = e.currentTarget;
+                      btn.style.background = C.cardBg;
+                      btn.style.borderColor = C.border;
+                      btn.style.color = C.muted;
+                    }
+                  }}
+                >
+                  {cat}
+                </button>
+              );
+            })}
+
+            <div style={{ marginLeft: "auto" }}>
+              <input
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                placeholder="Search..."
+                style={{
+                  padding: "8px 18px",
+                  borderRadius: 999,
+                  border: `1.5px solid ${C.border}`,
+                  background: C.cardBg,
+                  fontSize: 13,
+                  color: C.body,
+                  outline: "none",
+                  fontFamily: fontSans,
+                  width: 190,
+                  transition: "border-color 0.15s",
+                }}
+                onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
+                onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* ── GRID POSTS ── */}
+        {sortedPosts.length === 0 ? (
+          <div style={{ textAlign: "center", padding: "60px 0 40px", color: C.muted }}>
+            <p style={{ fontSize: 15, marginBottom: 16 }}>No posts found. Try a different search or category.</p>
+            <button
+              type="button"
+              onClick={() => { setActiveCategory("All"); setSearchTerm(""); }}
+              style={{
+                padding: "9px 22px",
+                borderRadius: 999,
+                background: C.orange,
+                color: "#fff",
+                border: "none",
+                cursor: "pointer",
+                fontSize: 13,
+                fontWeight: 600,
+                fontFamily: fontSans,
+              }}
+            >
+              Clear filters
+            </button>
+          </div>
+        ) : gridPosts.length > 0 || !isDefaultView ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {(isDefaultView ? gridPosts : sortedPosts).map((post) => (
+              <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+            ))}
+          </div>
+        ) : null}
+
+        {/* Newsletter — always shown below content */}
+        <NewsletterBanner />
+
+        {/* Post count footer note */}
+        <p
+          style={{
+            textAlign: "center",
+            fontFamily: fontMono,
+            fontSize: 11,
+            color: C.muted,
+            letterSpacing: "0.1em",
+            opacity: 0.7,
+          }}
+        >
+          {initialBlogPosts.length} article{initialBlogPosts.length !== 1 ? "s" : ""} published &mdash; new posts added regularly
+        </p>
+      </div>
+    </div>
+  );
+}

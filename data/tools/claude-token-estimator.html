@@ -1,0 +1,698 @@
+<!-- ══ CLAUDE TOKEN ESTIMATOR ══ -->
+<!-- Place at: app/tools/claude-token-estimator/page.tsx (wrap with dangerouslySetInnerHTML) -->
+<!-- Or use as standalone HTML file -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+  /* ── Reset & Base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .cte-root {
+    --orange: #d4820a;
+    --orange-light: #f5c97a;
+    --brown-dark: #1a1208;
+    --cream: #faf6ee;
+    --body-text: #2a221a;
+    --muted: #72665a;
+    --border: rgba(212,130,10,0.18);
+    --bg-card: #fff;
+    --haiku: #2563eb;
+    --sonnet: #7c3aed;
+    --opus: #b91c1c;
+
+    background: var(--cream);
+    color: var(--body-text);
+    font-family: 'Instrument Sans', sans-serif;
+    min-height: 100vh;
+    padding: 0 0 80px;
+  }
+
+  /* ── Hero ── */
+  .cte-hero {
+    background: var(--brown-dark);
+    padding: 64px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cte-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(212,130,10,0.18) 0%, transparent 70%);
+  }
+  .cte-hero-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--orange);
+    display: block;
+    margin-bottom: 18px;
+    position: relative;
+  }
+  .cte-hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 600;
+    color: var(--cream);
+    line-height: 1.15;
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .cte-hero h1 em {
+    font-style: italic;
+    color: var(--orange-light);
+  }
+  .cte-hero p {
+    font-size: 16px;
+    color: #b5a89a;
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.65;
+    position: relative;
+  }
+
+  /* ── Main Container ── */
+  .cte-main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 0;
+  }
+
+  /* ── Input Area ── */
+  .cte-input-wrap {
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(26,18,8,0.06);
+  }
+  .cte-input-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    background: #fdf9f4;
+  }
+  .cte-input-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .cte-char-count {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--orange);
+  }
+  .cte-textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 20px;
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--body-text);
+    border: none;
+    outline: none;
+    resize: vertical;
+    background: transparent;
+  }
+  .cte-textarea::placeholder {
+    color: #b5a89a;
+  }
+  .cte-input-footer {
+    padding: 12px 20px;
+    border-top: 1px solid var(--border);
+    background: #fdf9f4;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .cte-btn-clear {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .cte-btn-clear:hover { color: var(--orange); border-color: var(--orange); }
+
+  .cte-btn-paste {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--cream);
+    background: var(--orange);
+    border: none;
+    border-radius: 4px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .cte-btn-paste:hover { background: #b86e08; }
+
+  .cte-sample-btn {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    background: none;
+    border: 1px dashed var(--border);
+    border-radius: 4px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .cte-sample-btn:hover { color: var(--body-text); border-color: var(--muted); }
+
+  /* ── Results Grid ── */
+  .cte-results {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .cte-model-card {
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .cte-model-card:hover {
+    box-shadow: 0 8px 32px rgba(26,18,8,0.1);
+    transform: translateY(-2px);
+  }
+  .cte-model-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+  .cte-model-card.haiku::before  { background: var(--haiku); }
+  .cte-model-card.sonnet::before { background: var(--sonnet); }
+  .cte-model-card.opus::before   { background: var(--opus); }
+
+  .cte-model-name {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .cte-model-card.haiku  .cte-model-name { color: var(--haiku); }
+  .cte-model-card.sonnet .cte-model-name { color: var(--sonnet); }
+  .cte-model-card.opus   .cte-model-name { color: var(--opus); }
+
+  .cte-model-tier {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+
+  .cte-stat {
+    margin-bottom: 14px;
+  }
+  .cte-stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .cte-stat-value {
+    font-size: 1.6rem;
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    color: var(--body-text);
+    line-height: 1;
+  }
+  .cte-stat-sub {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+
+  .cte-divider { border: none; border-top: 1px solid var(--border); margin: 14px 0; }
+
+  .cte-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .cte-price-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .cte-price-val {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--body-text);
+  }
+  .cte-total-cost {
+    background: var(--cream);
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .cte-total-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .cte-total-val {
+    font-family: 'Fraunces', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--orange);
+  }
+
+  /* ── Token Bar ── */
+  .cte-token-bar-wrap { margin: 32px 0 0; }
+  .cte-token-bar-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .cte-bar-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .cte-bar-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    width: 70px;
+    flex-shrink: 0;
+  }
+  .cte-bar-track {
+    flex: 1;
+    height: 8px;
+    background: #f0ebe3;
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .cte-bar-fill {
+    height: 100%;
+    border-radius: 99px;
+    transition: width 0.5s cubic-bezier(.4,0,.2,1);
+    width: 0;
+  }
+  .cte-bar-fill.haiku  { background: var(--haiku); }
+  .cte-bar-fill.sonnet { background: var(--sonnet); }
+  .cte-bar-fill.opus   { background: var(--opus); }
+  .cte-bar-val {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--body-text);
+    width: 80px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  /* ── Info Note ── */
+  .cte-info {
+    background: #fff8ee;
+    border: 1px solid rgba(212,130,10,0.25);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 32px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.65;
+    font-family: 'DM Mono', monospace;
+  }
+  .cte-info strong { color: var(--orange); font-weight: 500; }
+
+  /* ── Empty State ── */
+  .cte-empty {
+    text-align: center;
+    padding: 40px 24px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    display: block;
+  }
+  .cte-empty-icon { font-size: 2.5rem; display: block; margin-bottom: 12px; opacity: 0.4; }
+
+  /* ── Comparison Table ── */
+  .cte-compare {
+    margin-top: 40px;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .cte-compare-title {
+    padding: 18px 24px;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    background: #fdf9f4;
+  }
+  .cte-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .cte-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    background: #fdf9f4;
+    border-bottom: 1px solid var(--border);
+  }
+  .cte-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0ebe3;
+    color: var(--body-text);
+    font-family: 'Instrument Sans', sans-serif;
+  }
+  .cte-table tr:last-child td { border-bottom: none; }
+  .cte-table td:first-child { font-weight: 600; }
+  .cte-badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-weight: 500;
+  }
+  .badge-haiku  { background: #dbeafe; color: var(--haiku); }
+  .badge-sonnet { background: #ede9fe; color: var(--sonnet); }
+  .badge-opus   { background: #fee2e2; color: var(--opus); }
+  .badge-fast   { background: #dcfce7; color: #16a34a; }
+  .badge-smart  { background: #fef9c3; color: #854d0e; }
+
+  /* ── Responsive ── */
+  @media (max-width: 600px) {
+    .cte-results { grid-template-columns: 1fr; }
+    .cte-hero { padding: 48px 20px 36px; }
+    .cte-table { font-size: 12px; }
+    .cte-table th, .cte-table td { padding: 10px 12px; }
+  }
+</style>
+
+<div class="cte-root">
+
+  <!-- Hero -->
+  <div class="cte-hero">
+    <span class="cte-hero-tag">Free Tool · Mayank Digital Lab</span>
+    <h1>Claude Token<br/><em>Estimator</em></h1>
+    <p>Paste any text below. Instantly see estimated token count and cost for every Claude model.</p>
+  </div>
+
+  <div class="cte-main">
+
+    <!-- Input -->
+    <div class="cte-input-wrap">
+      <div class="cte-input-header">
+        <span class="cte-input-label">Your Text</span>
+        <span class="cte-char-count" id="cteCharCount">0 characters</span>
+      </div>
+      <textarea
+        class="cte-textarea"
+        id="cteInput"
+        placeholder="Paste your prompt, article, document, or any text here…&#10;&#10;Try pasting an email, a blog post, or a system prompt to see how many tokens it uses."
+        oninput="cteUpdate()"
+      ></textarea>
+      <div class="cte-input-footer">
+        <button class="cte-btn-clear" onclick="cteClear()">Clear</button>
+        <button class="cte-btn-paste" onclick="ctePaste()">Paste from clipboard</button>
+        <button class="cte-sample-btn" onclick="cteSample()">Load sample text</button>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div id="cteResults">
+      <span class="cte-empty">
+        <span class="cte-empty-icon">⬆</span>
+        Paste or type any text above to see token estimates
+      </span>
+    </div>
+
+    <!-- Static pricing table -->
+    <div class="cte-compare">
+      <div class="cte-compare-title">Claude Model Pricing Reference (2026)</div>
+      <table class="cte-table">
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Best For</th>
+            <th>Input (per 1M tokens)</th>
+            <th>Output (per 1M tokens)</th>
+            <th>Context Window</th>
+            <th>Speed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="cte-badge badge-haiku">claude-haiku-4-5</span></td>
+            <td>Simple tasks, high volume</td>
+            <td>$0.80</td>
+            <td>$4.00</td>
+            <td>200K</td>
+            <td><span class="cte-badge badge-fast">Fastest</span></td>
+          </tr>
+          <tr>
+            <td><span class="cte-badge badge-sonnet">claude-sonnet-4-6</span></td>
+            <td>Everyday tasks, balanced</td>
+            <td>$3.00</td>
+            <td>$15.00</td>
+            <td>200K</td>
+            <td><span class="cte-badge badge-fast">Fast</span></td>
+          </tr>
+          <tr>
+            <td><span class="cte-badge badge-opus">claude-opus-4-6</span></td>
+            <td>Complex reasoning, research</td>
+            <td>$15.00</td>
+            <td>$75.00</td>
+            <td>200K</td>
+            <td><span class="cte-badge badge-smart">Smartest</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Info note -->
+    <div class="cte-info">
+      <strong>How this estimate works:</strong> Token count is estimated at ~4 characters per token (English text average). Actual tokens may vary ±10–15% depending on language, formatting, and special characters. Costs shown are for <strong>input tokens only</strong> — output tokens are billed separately. Use the Anthropic Tokenizer for exact counts.
+      <br/><br/>
+      <strong>Prices shown:</strong> USD per million tokens as of April 2026. Cached prompt tokens are billed at 10% of input cost. Check <a href="https://anthropic.com/pricing" target="_blank" rel="noopener" style="color: #d4820a;">anthropic.com/pricing</a> for the latest rates.
+    </div>
+
+  </div>
+</div>
+
+<script>
+  // Pricing per 1 million tokens (USD)
+  const MODELS = [
+    {
+      id: 'haiku',
+      name: 'Claude Haiku',
+      version: 'claude-haiku-4-5',
+      tier: 'Fastest · Best for high volume',
+      inputPer1M: 0.80,
+      outputPer1M: 4.00,
+      contextK: 200,
+      color: '#2563eb',
+    },
+    {
+      id: 'sonnet',
+      name: 'Claude Sonnet',
+      version: 'claude-sonnet-4-6',
+      tier: 'Balanced · Everyday tasks',
+      inputPer1M: 3.00,
+      outputPer1M: 15.00,
+      contextK: 200,
+      color: '#7c3aed',
+    },
+    {
+      id: 'opus',
+      name: 'Claude Opus',
+      version: 'claude-opus-4-6',
+      tier: 'Most Intelligent · Complex tasks',
+      inputPer1M: 15.00,
+      outputPer1M: 75.00,
+      contextK: 200,
+      color: '#b91c1c',
+    },
+  ];
+
+  function estimateTokens(text) {
+    if (!text) return 0;
+    // ~4 chars per token for English; adjust for code/special chars
+    return Math.ceil(text.length / 4);
+  }
+
+  function formatCost(usd) {
+    if (usd < 0.000001) return '$0.000000';
+    if (usd < 0.001) return '$' + usd.toFixed(6);
+    if (usd < 0.01)  return '$' + usd.toFixed(5);
+    if (usd < 1)     return '$' + usd.toFixed(4);
+    return '$' + usd.toFixed(3);
+  }
+
+  function formatTokens(n) {
+    if (n >= 1000000) return (n/1000000).toFixed(2) + 'M';
+    if (n >= 1000)    return (n/1000).toFixed(1) + 'K';
+    return n.toString();
+  }
+
+  function calcCost(tokens, pricePerMillion) {
+    return (tokens / 1000000) * pricePerMillion;
+  }
+
+  function cteUpdate() {
+    const text = document.getElementById('cteInput').value;
+    const chars = text.length;
+    document.getElementById('cteCharCount').textContent = chars.toLocaleString() + ' characters';
+
+    const tokens = estimateTokens(text);
+    const container = document.getElementById('cteResults');
+
+    if (tokens === 0) {
+      container.innerHTML = '<span class="cte-empty"><span class="cte-empty-icon">⬆</span>Paste or type any text above to see token estimates</span>';
+      return;
+    }
+
+    const maxTokens = Math.max(...MODELS.map(() => tokens));
+
+    let cardsHtml = '<div class="cte-results">';
+    MODELS.forEach(m => {
+      const inputCost = calcCost(tokens, m.inputPer1M);
+      const outputCost = calcCost(tokens, m.outputPer1M);
+      const totalCost = inputCost + outputCost;
+      const pctOfContext = ((tokens / (m.contextK * 1000)) * 100).toFixed(1);
+
+      cardsHtml += `
+        <div class="cte-model-card ${m.id}">
+          <div class="cte-model-name">${m.name}</div>
+          <div class="cte-model-tier">${m.tier}</div>
+
+          <div class="cte-stat">
+            <div class="cte-stat-label">Estimated Tokens</div>
+            <div class="cte-stat-value">${formatTokens(tokens)}</div>
+            <div class="cte-stat-sub">${pctOfContext}% of ${m.contextK}K context window</div>
+          </div>
+
+          <hr class="cte-divider"/>
+
+          <div class="cte-price-row">
+            <span class="cte-price-label">Input cost</span>
+            <span class="cte-price-val">${formatCost(inputCost)}</span>
+          </div>
+          <div class="cte-price-row">
+            <span class="cte-price-label">Output cost</span>
+            <span class="cte-price-val">${formatCost(outputCost)}</span>
+          </div>
+          <div class="cte-price-row" style="opacity:0.6;font-size:11px;">
+            <span class="cte-price-label" style="font-family:'DM Mono',monospace;font-size:10px;color:#72665a;">Rate (input/output per 1M)</span>
+            <span class="cte-price-val" style="font-size:11px;">$${m.inputPer1M} / $${m.outputPer1M}</span>
+          </div>
+
+          <div class="cte-total-cost">
+            <span class="cte-total-label">Est. Total</span>
+            <span class="cte-total-val">${formatCost(totalCost)}</span>
+          </div>
+        </div>
+      `;
+    });
+    cardsHtml += '</div>';
+
+    // Token bar comparison
+    let barsHtml = `
+      <div class="cte-token-bar-wrap">
+        <div class="cte-token-bar-title">Cost comparison — input tokens</div>
+    `;
+    const maxCost = Math.max(...MODELS.map(m => calcCost(tokens, m.inputPer1M)));
+    MODELS.forEach(m => {
+      const cost = calcCost(tokens, m.inputPer1M);
+      const pct = maxCost > 0 ? (cost / maxCost * 100) : 0;
+      barsHtml += `
+        <div class="cte-bar-row">
+          <span class="cte-bar-label">${m.name.replace('Claude ','')}</span>
+          <div class="cte-bar-track">
+            <div class="cte-bar-fill ${m.id}" style="width:${pct}%"></div>
+          </div>
+          <span class="cte-bar-val">${formatCost(cost)}</span>
+        </div>
+      `;
+    });
+    barsHtml += '</div>';
+
+    container.innerHTML = cardsHtml + barsHtml;
+  }
+
+  function cteClear() {
+    document.getElementById('cteInput').value = '';
+    cteUpdate();
+  }
+
+  async function ctePaste() {
+    try {
+      const text = await navigator.clipboard.readText();
+      document.getElementById('cteInput').value = text;
+      cteUpdate();
+    } catch (e) {
+      alert('Clipboard access denied. Please paste manually (Ctrl+V / Cmd+V).');
+    }
+  }
+
+  function cteSample() {
+    const sample = `Model Context Protocol (MCP) is an open standard developed by Anthropic that defines how AI models can interact with external tools and data sources. MCP acts as a universal connector — rather than building a custom integration for every tool, developers define a standard interface that any AI model can use.
+
+Think of MCP like USB-C for AI. Just as USB-C lets you connect any compatible device to any port, MCP lets any compatible AI model connect to any MCP-enabled tool or data source.
+
+Why does this matter? Before MCP, every AI tool integration required custom code. If you wanted Claude to search the web, access a database, and send an email, you needed three separate integrations, each with its own authentication, error handling, and data formats. MCP solves this by standardising the interface.
+
+Key components of MCP:
+1. MCP Hosts — AI applications like Claude that initiate connections
+2. MCP Clients — Protocol clients that maintain connections to servers
+3. MCP Servers — Programs that expose specific capabilities (web search, file access, APIs)
+4. Local Data Sources — Files, databases, and services on your machine
+5. Remote Services — External APIs and cloud services
+
+This architecture means a single MCP server can serve multiple AI models, and a single AI model can connect to dozens of MCP servers simultaneously — creating genuinely agentic, tool-using AI systems.`;
+
+    document.getElementById('cteInput').value = sample;
+    cteUpdate();
+  }
+</script>

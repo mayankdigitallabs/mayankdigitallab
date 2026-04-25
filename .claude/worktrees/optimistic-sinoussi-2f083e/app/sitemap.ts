@@ -1,0 +1,56 @@
+import type { MetadataRoute } from "next";
+import { getAllBlogPosts } from "@/data/blogs";
+import { projects } from "@/data/projects";
+import { siteConfig } from "@/data/site";
+
+const staticRoutes: Array<{
+  url: string;
+  priority: number;
+  changeFrequency: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
+}> = [
+  { url: "/",                                              priority: 1.0, changeFrequency: "weekly"  },
+  { url: "/services",                                      priority: 0.9, changeFrequency: "monthly" },
+  { url: "/pricing",                                       priority: 0.9, changeFrequency: "monthly" },
+  { url: "/contact",                                       priority: 0.9, changeFrequency: "monthly" },
+  { url: "/portfolio",                                     priority: 0.8, changeFrequency: "monthly" },
+  { url: "/ai-agent-automation-services",                  priority: 0.8, changeFrequency: "monthly" },
+  { url: "/ai-chatbot-crm-automation",                     priority: 0.8, changeFrequency: "monthly" },
+  { url: "/ai-lead-qualification-follow-up-automation",    priority: 0.8, changeFrequency: "monthly" },
+  { url: "/graphic-design-services",                       priority: 0.8, changeFrequency: "monthly" },
+  { url: "/ui-ux-design-services",                         priority: 0.8, changeFrequency: "monthly" },
+  { url: "/about",                                         priority: 0.7, changeFrequency: "monthly" },
+  { url: "/testimonials",                                  priority: 0.7, changeFrequency: "monthly" },
+  { url: "/gallery",                                       priority: 0.7, changeFrequency: "monthly" },
+  { url: "/blog",                                          priority: 0.9, changeFrequency: "daily"   },
+  { url: "/digital-marketing-agency-gurugram",             priority: 0.9, changeFrequency: "monthly" },
+  { url: "/seo-agency-gurugram",                           priority: 0.9, changeFrequency: "monthly" },
+  { url: "/google-ads-agency-gurugram",                    priority: 0.9, changeFrequency: "monthly" },
+  { url: "/website-development-company-delhi-ncr",         priority: 0.8, changeFrequency: "monthly" },
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+
+  const staticEntries = staticRoutes.map(({ url, priority, changeFrequency }) => ({
+    url: `${siteConfig.domain}${url}`,
+    lastModified: now,
+    changeFrequency,
+    priority,
+  }));
+
+  const blogEntries = getAllBlogPosts().map((post) => ({
+    url: `${siteConfig.domain}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
+
+  const portfolioEntries = projects.map((project) => ({
+    url: `${siteConfig.domain}/portfolio/${project.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...portfolioEntries];
+}

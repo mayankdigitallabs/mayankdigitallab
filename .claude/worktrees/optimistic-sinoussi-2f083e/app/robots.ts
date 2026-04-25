@@ -1,0 +1,57 @@
+﻿import type { MetadataRoute } from "next";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/", "/_next/"],
+      },
+      // OpenAI / ChatGPT
+      { userAgent: "GPTBot", allow: "/" },
+      { userAgent: "ChatGPT-User", allow: "/" },
+      { userAgent: "OAI-SearchBot", allow: "/" },
+      // Anthropic / Claude
+      { userAgent: "ClaudeBot", allow: "/" },
+      { userAgent: "anthropic-ai", allow: "/" },
+      { userAgent: "Claude-Web", allow: "/" },
+      // Google Gemini / Bard
+      { userAgent: "Google-Extended", allow: "/" },
+      { userAgent: "Googlebot-Extended", allow: "/" },
+      // Perplexity
+      { userAgent: "PerplexityBot", allow: "/" },
+      // Apple Intelligence
+      { userAgent: "Applebot-Extended", allow: "/" },
+      { userAgent: "Applebot", allow: "/" },
+      // Meta AI
+      { userAgent: "Meta-ExternalAgent", allow: "/" },
+      { userAgent: "Meta-ExternalFetcher", allow: "/" },
+      { userAgent: "FacebookBot", allow: "/" },
+      // Microsoft Copilot / Bing AI
+      { userAgent: "Bingbot", allow: "/" },
+      { userAgent: "BingPreview", allow: "/" },
+      // Amazon Alexa / AI
+      { userAgent: "Amazonbot", allow: "/" },
+      // ByteDance / TikTok AI
+      { userAgent: "Bytespider", allow: "/" },
+      // You.com
+      { userAgent: "YouBot", allow: "/" },
+      // Cohere
+      { userAgent: "cohere-ai", allow: "/" },
+      // Common Crawl (used to train many LLMs)
+      { userAgent: "CCBot", allow: "/" },
+      // DuckDuckGo AI
+      { userAgent: "DuckAssistBot", allow: "/" },
+      // Diffbot (AI data extraction)
+      { userAgent: "Diffbot", allow: "/" },
+      // iAsk AI
+      { userAgent: "iaskspider", allow: "/" },
+      // AI2 (Allen Institute)
+      { userAgent: "AI2Bot", allow: "/" },
+      // Hugging Face
+      { userAgent: "HuggingFaceBot", allow: "/" },
+    ],
+    sitemap: "https://www.mayankdigitallabs.in/sitemap.xml",
+  };
+}
