@@ -4,21 +4,30 @@ import fs from "node:fs";
 import path from "node:path";
 import { faqSchemas } from "@/lib/faq-schemas";
 
-// TODO: Update title, description, and img ID for this specific blog
 export const metadata: Metadata = {
-  title: "Blog Title Here — Mayank Digital Lab",
-  description: "150-160 char description with primary keyword.",
-  alternates: { canonical: "https://mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol" },
+  title: "What is MCP (Model Context Protocol)? Complete Guide 2026 | Mayank Digital Lab",
+  description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.",
+  keywords: ["MCP", "Model Context Protocol", "MCP tutorial", "MCP guide", "MCP setup", "Claude MCP", "AI tools integration", "MCP server", "MCP client", "anthropic MCP", "AI protocol", "LLM tools", "AI integration 2026"],
+  authors: [{ name: "Mayank Digital Lab" }],
+  robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+  alternates: {
+    canonical: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol"
+  },
   openGraph: {
-    title: "Blog Title Here",
-    description: "150-160 char description.",
-    url: "https://mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol",
+    title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
+    description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples.",
+    url: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Blog title" }],
+    images: [{ url: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "What is MCP Model Context Protocol: AI circuit board illustration" }],
   },
-  twitter: { card: "summary_large_image", title: "Blog Title Here", description: "Description here.", images: ["https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: {
+    card: "summary_large_image",
+    title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
+    description: "Learn what MCP is, how it works, and 20 real-world use cases. Step-by-step setup guide for beginners and developers.",
+    images: ["https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200"]
+  },
 };
 
 export default function BlogPage() {

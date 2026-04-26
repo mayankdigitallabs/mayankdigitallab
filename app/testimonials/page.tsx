@@ -7,9 +7,9 @@ import { testimonials } from "@/data/testimonials";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Testimonials",
+  title: "Client Testimonials & Reviews | Mayank Digital Labs",
   description:
-    "Read client testimonials and success stories from businesses that scaled with Mayank Digital Labs websites, SEO, and paid ads services.",
+    "Real client reviews from businesses that grew with Mayank Digital Labs SEO, Google Ads, and website development services. 4.9★ average rating.",
   alternates: {
     canonical: "/testimonials"
   },

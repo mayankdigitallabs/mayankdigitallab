@@ -74,9 +74,9 @@ const coverImages: Record<string, string> = {
   // Professional searching documents with AI: RAG knowledge retrieval
   "what-is-rag-retrieval-augmented-generation-2026":
     "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer coding workspace with multiple screens: AI coding tools comparison
+  // Programmer with multiple monitors and code on screen: AI developer tools comparison
   "best-ai-tools-for-developers-2026":
-    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Clean productivity desk workspace: Notion guide and workflows
   "notion-complete-guide-2026":
     "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -122,6 +122,24 @@ const coverImages: Record<string, string> = {
   // WordPress admin dashboard on laptop - WordPress developer Noida
   "wordpress-developer-noida-2026":
     "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business handshake / client meeting: first digital marketing client guide
+  "how-to-get-first-client-digital-marketing-agency-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // SEO analytics on screen: best free SEO tools beginners
+  "best-free-seo-tools-beginners-2026":
+    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI robot / chatbot interface: how AI chatbot works customer service
+  "how-ai-chatbot-works-customer-service-2026":
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Social media ads on phone: Facebook Ads vs Google Ads comparison
+  "facebook-ads-vs-google-ads-comparison-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person creating content at desk: personal brand social media guide
+  "how-to-build-personal-brand-social-media-2026":
+    "https://images.pexels.com/photos/3153201/pexels-photo-3153201.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Server/hosting dashboard: deploy WordPress on Vercel guide
+  "deploy-wordpress-vercel-guide-2026":
+    "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

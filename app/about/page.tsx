@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 
 export const metadata: Metadata = {
-  title: "About Mayank Digital Labs: Digital Marketing Agency in Gurugram",
+  title: "About Mayank Digital Labs | Digital Marketing Agency",
   description:
     "Mayank Digital Labs is a Gurugram-based digital marketing agency with 6+ years of experience in SEO, website development, Google Ads, and AI automation for businesses worldwide.",
   keywords: [...seoKeywords.about],

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best Web Developer in Delhi NCR 2026 — How to Hire Right",
+  title: "Best Web Developer in Delhi NCR 2026 | MDL",
   description: "Looking for the best web developer in Delhi NCR? Learn what skills to check, how to hire right, and what a top web developer delivers in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/best-web-developer-delhi-ncr-2026",
