@@ -4,21 +4,21 @@ import fs from "node:fs";
 import path from "node:path";
 import { faqSchemas } from "@/lib/faq-schemas";
 
-// TODO: Update title, description, and img ID for this specific blog
 export const metadata: Metadata = {
-  title: "Blog Title Here — Mayank Digital Lab",
-  description: "150-160 char description with primary keyword.",
-  alternates: { canonical: "https://mayankdigitallabs.in/blog/ai-dealer-intelligence-system" },
+  title: "How to Build an AI-Powered Dealer Intelligence System That Scales | Mayank Digital Lab",
+  description: "A complete technical guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for global B2B manufacturers.",
+  keywords: ["AI dealer intelligence", "B2B sales automation", "WhatsApp automation", "Google Apps Script", "lead scoring"],
+  alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-dealer-intelligence-system" },
   openGraph: {
-    title: "Blog Title Here",
-    description: "150-160 char description.",
-    url: "https://mayankdigitallabs.in/blog/ai-dealer-intelligence-system",
+    title: "How to Build an AI-Powered Dealer Intelligence System That Scales Globally",
+    description: "A complete technical guide to building an AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for global B2B manufacturers.",
+    url: "https://www.mayankdigitallabs.in/blog/ai-dealer-intelligence-system",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Blog title" }],
+    images: [{ url: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI dealer intelligence system: business team building automation pipeline" }],
   },
-  twitter: { card: "summary_large_image", title: "Blog Title Here", description: "Description here.", images: ["https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "How to Build an AI-Powered Dealer Intelligence System", description: "Complete guide: AI dealer scoring, WhatsApp automation, and Google Sheets pipeline for B2B manufacturers.", images: ["https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {

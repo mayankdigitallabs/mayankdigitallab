@@ -4,21 +4,21 @@ import fs from "node:fs";
 import path from "node:path";
 import { faqSchemas } from "@/lib/faq-schemas";
 
-// TODO: Update title, description, and img ID for this specific blog
 export const metadata: Metadata = {
-  title: "Blog Title Here — Mayank Digital Lab",
-  description: "150-160 char description with primary keyword.",
-  alternates: { canonical: "https://mayankdigitallabs.in/blog/complete-seo-guide-2026" },
+  title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step) | Mayank Digital Lab",
+  description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies that actually rank.",
+  keywords: ["SEO guide 2026", "how to rank #1 on Google", "technical SEO", "on-page SEO", "off-page SEO"],
+  alternates: { canonical: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026" },
   openGraph: {
-    title: "Blog Title Here",
-    description: "150-160 char description.",
-    url: "https://mayankdigitallabs.in/blog/complete-seo-guide-2026",
+    title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step)",
+    description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies.",
+    url: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Blog title" }],
+    images: [{ url: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO guide 2026: analytics dashboard showing ranking data" }],
   },
-  twitter: { card: "summary_large_image", title: "Blog Title Here", description: "Description here.", images: ["https://images.pexels.com/photos/PHOTO_ID/pexels-photo-PHOTO_ID.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Complete SEO Guide 2026: How to Rank #1 on Google", description: "Step-by-step SEO guide: keyword research, on-page, technical, and off-page SEO strategies that rank fast in 2026.", images: ["https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
