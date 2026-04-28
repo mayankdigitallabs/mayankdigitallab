@@ -22,6 +22,7 @@ interface ModelResult extends ModelPricing {
   inputCost: number;
   outputCost: number;
   costPer1000Calls: number;
+  tokens: number;
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
@@ -79,7 +80,7 @@ function computeModelResults(tokens: number): ModelResult[] {
     const inputCost = (tokens / 1_000_000) * model.inputPerMillion;
     const outputCost = (tokens / 1_000_000) * model.outputPerMillion;
     const costPer1000Calls = inputCost * 1000;
-    return { ...model, inputCost, outputCost, costPer1000Calls };
+    return { ...model, inputCost, outputCost, costPer1000Calls, tokens };
   });
 }
 
