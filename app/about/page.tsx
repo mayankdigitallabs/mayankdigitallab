@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import { seoKeywords } from "@/data/seo";
 import { siteConfig } from "@/data/site";

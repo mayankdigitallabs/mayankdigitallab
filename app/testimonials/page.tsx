@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { TestimonialsSlider } from "@/components/TestimonialsSlider";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -9,7 +9,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Client Testimonials & Reviews | Mayank Digital Labs",
   description:
-    "Real client reviews from businesses that grew with Mayank Digital Labs SEO, Google Ads, and website development services. 4.9★ average rating.",
+    "Real client reviews from businesses that grew with Mayank Digital Labs SEO, Google Ads, and website development services. 4.9? average rating.",
   alternates: {
     canonical: "/testimonials"
   },

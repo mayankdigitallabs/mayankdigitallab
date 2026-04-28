@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Shopify Developer in Faridabad 2026 | MDL",
+  title: "Shopify Developer in Faridabad 2026 | Mayank Digital Labs",
   description: "Looking for a Shopify developer in Faridabad? Learn what they build, how much they charge, and how to launch your online store fast in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/shopify-developer-faridabad-2026",
