@@ -140,6 +140,30 @@ const coverImages: Record<string, string> = {
   // Server/hosting dashboard: deploy WordPress on Vercel guide
   "deploy-wordpress-vercel-guide-2026":
     "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop with web design on screen: website cost in India 2026 price guide
+  "how-much-does-a-website-cost-in-india-2026":
+    "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team working on CRM dashboard: Zoho CRM automation small business
+  "zoho-crm-automation-small-business-2026":
+    "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business person comparing CRM tools: Salesforce vs Zoho CRM 2026
+  "salesforce-vs-zoho-crm-2026":
+    "https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // CRM comparison for small business: Salesforce vs Zoho small business
+  "salesforce-vs-zoho-crm-small-business-2026":
+    "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business automation workflow: Zoho automation business guide
+  "zoho-automation-business-guide-2026":
+    "https://images.pexels.com/photos/3183153/pexels-photo-3183153.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sales team using CRM: Salesforce automation small business
+  "salesforce-automation-small-business-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // CRM dashboard on screen: what is CRM automation guide
+  "what-is-crm-automation-guide-2026":
+    "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Automation workflow nodes: n8n vs Zapier small business
+  "n8n-vs-zapier-small-business-2026":
+    "https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
