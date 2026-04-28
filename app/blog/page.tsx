@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";

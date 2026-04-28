@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { FAQAccordion } from "@/components/FAQAccordion";
