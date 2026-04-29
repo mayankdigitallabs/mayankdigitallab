@@ -165,6 +165,24 @@ const coverImages: Record<string, string> = {
   // Automation workflow nodes: n8n vs Zapier small business
   "n8n-vs-zapier-small-business-2026":
     "https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop showing Google search: why website not showing on google
+  "why-website-not-showing-on-google-2026":
+    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team celebrating positive customer feedback: google reviews for business
+  "how-to-get-google-reviews-fast-2026":
+    "https://images.pexels.com/photos/3184286/pexels-photo-3184286.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business owner checking local search: local SEO checklist small business
+  "local-seo-checklist-small-business-2026":
+    "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI workflow circuit: what is AI automation small business
+  "what-is-ai-automation-small-business-2026":
+    "https://images.pexels.com/photos/8386423/pexels-photo-8386423.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone showing social media ad: facebook ads local business
+  "facebook-ads-local-business-guide-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer comparing platforms on laptop: wordpress vs nextjs
+  "wordpress-vs-nextjs-business-website-2026":
+    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

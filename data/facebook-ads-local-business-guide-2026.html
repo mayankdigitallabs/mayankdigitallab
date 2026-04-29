@@ -1,0 +1,318 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--orange:#d4820a;--dark:#1a1208;--cream:#faf6ee;--body:#2a221a;--muted:#72665a}
+body{background:var(--cream);color:var(--body);font-family:'Instrument Sans',sans-serif}
+.mdl-progress{position:fixed;top:0;left:0;height:3px;background:var(--orange);z-index:9999;width:0%;transition:width .1s linear}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.5px}
+.mdl-breadcrumb a{color:var(--orange);text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+article{max-width:820px;margin:0 auto;padding:0 24px 80px}
+h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;color:var(--dark);margin-bottom:16px;font-weight:700}
+h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:var(--dark);margin:48px 0 16px;font-weight:600}
+h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--dark);margin:32px 0 12px;font-weight:600}
+p{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:16px}
+ul,ol{padding-left:20px;margin-bottom:16px}
+li{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:8px}
+.meta-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)}
+.meta-tag{background:rgba(212,130,10,.12);border:1px solid rgba(212,130,10,.3);color:var(--orange);padding:4px 10px;border-radius:4px}
+.toc{background:#fff;border:1px solid rgba(212,130,10,.25);border-radius:8px;padding:24px 28px;margin:32px 0}
+.toc h2{font-size:1rem;font-family:'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin:0 0 16px;font-weight:500}
+.toc ol{margin:0}.toc li{font-size:14px;margin-bottom:8px}
+.toc a{color:var(--orange);text-decoration:none}.toc a:hover{text-decoration:underline}
+.callout{background:rgba(212,130,10,.08);border-left:3px solid var(--orange);border-radius:0 6px 6px 0;padding:16px 20px;margin:24px 0}
+.callout p{margin:0;font-size:15px}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+thead{background:var(--dark);color:var(--cream)}
+thead th{padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1px;font-weight:500}
+tbody tr:nth-child(even){background:rgba(212,130,10,.05)}
+td{padding:12px 16px;border-bottom:1px solid rgba(212,130,10,.15);vertical-align:top}
+figcaption{font-size:13px;color:var(--muted);font-family:'DM Mono',monospace;text-align:center;margin-top:8px;margin-bottom:24px}
+.mdl-faq{margin-top:48px}
+.mdl-faq-item{border-bottom:1px solid rgba(212,130,10,.2);padding:20px 0}
+.mdl-faq-item h3{margin:0 0 10px;font-size:1.05rem}
+.mdl-faq-item p{margin:0;font-size:15px}
+.references{margin-top:48px}.references ul{list-style:disc}.references li{font-size:15px}.references a{color:var(--orange)}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+@media(max-width:600px){article{padding:0 16px 60px}.toc{padding:16px}}
+</style>
+
+<div class="mdl-progress" id="mdl-progress"></div>
+<script>window.addEventListener('scroll',()=>{const d=document.documentElement;document.getElementById('mdl-progress').style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%'});</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026#article",
+      "headline": "How to Run Facebook Ads for Local Business 2026: Step-by-Step Beginner Guide",
+      "description": "Learn how to run Facebook Ads for your local business in 2026. Step-by-step guide to targeting, budgeting, and creating ads that bring real customers — not just likes.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-04-29T08:00:00+00:00",
+      "dateModified": "2026-04-29T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1500,
+      "timeRequired": "PT8M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["facebook ads local business","how to run facebook ads","facebook ads for small business 2026","meta ads local targeting","facebook ad campaign setup","local business facebook marketing","facebook ads beginner guide","meta ads 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"Facebook Ads Local Business Guide 2026","item":"https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Facebook advertising cost for a local business?",
+          "acceptedAnswer": {"@type":"Answer","text":"You can start Facebook Ads with as little as ₹200–₹500 per day (approximately $3–$6 USD). For a local business testing ads for the first time, a budget of ₹5,000–₹10,000 per month is enough to see real results and understand what works."}
+        },
+        {
+          "@type": "Question",
+          "name": "Are Facebook Ads effective for local businesses?",
+          "acceptedAnswer": {"@type":"Answer","text":"Yes. Facebook Ads have very precise local targeting — you can show ads only to people within 5 km of your shop, in a specific age group, with specific interests. For local businesses, this precision makes Facebook Ads one of the most cost-effective paid marketing options available."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best Facebook ad type for a local business?",
+          "acceptedAnswer": {"@type":"Answer","text":"For most local businesses, the best ad types are: Lead Generation ads (collect customer contact details directly on Facebook) and Traffic ads (send people to your website or WhatsApp). Start with Lead Generation ads if you want phone calls or inquiries."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take for Facebook Ads to work?",
+          "acceptedAnswer": {"@type":"Answer","text":"Facebook's algorithm needs 3–7 days to learn who responds to your ad (called the 'learning phase'). After that, results stabilise. Most businesses see meaningful results within 2–4 weeks of running ads consistently."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<meta charset="utf-8" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Learn how to run Facebook Ads for your local business in 2026. Step-by-step guide to targeting, budgeting, and creating ads that bring real customers — not just likes." />
+<meta name="keywords" content="facebook ads local business, how to run facebook ads, facebook ads for small business 2026, meta ads local targeting, facebook ad campaign setup, local business facebook marketing, facebook ads beginner guide, meta ads 2026" />
+
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Facebook Ads Local Business Guide 2026</span>
+</nav>
+
+<article lang="en">
+  <div class="meta-bar">
+    <span class="meta-tag">Digital Marketing</span>
+    <span>April 29, 2026</span>
+    <span>8 min read</span>
+  </div>
+
+  <h1>How to Run Facebook Ads for Local Business 2026: Step-by-Step Beginner Guide</h1>
+
+  <p>Running <strong>Facebook Ads for local business</strong> is one of the fastest ways to get new customers in your area — without waiting months for SEO to work. Facebook and Instagram (both owned by Meta) let you show ads specifically to people within a few kilometres of your shop, in your exact target age group, with relevant interests. This guide walks you through setup, targeting, budgets, and what actually works in 2026.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="facebook ads local business — smartphone showing social media ad for local shop"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Facebook Ads reach the right local customers at the right time — even on a small budget.</figcaption>
+  </figure>
+
+  <div class="toc">
+    <h2>What You Will Learn</h2>
+    <ol>
+      <li><a href="#why-facebook">Why Facebook Ads Work for Local Businesses</a></li>
+      <li><a href="#setup">Step-by-Step Ad Setup</a></li>
+      <li><a href="#targeting">Local Targeting: The Right Way</a></li>
+      <li><a href="#budget">Budget Guide for Beginners</a></li>
+      <li><a href="#ad-types">Best Ad Types for Local Business</a></li>
+      <li><a href="#mistakes">5 Mistakes to Avoid</a></li>
+    </ol>
+  </div>
+
+  <h2 id="why-facebook">Why Facebook Ads Work for Local Businesses</h2>
+  <p>Google Ads show your ad when someone actively searches. Facebook Ads interrupt — they show up in someone's feed before they even think about your product. This works especially well for local businesses because:</p>
+  <ul>
+    <li>You can target by <strong>radius</strong> (e.g. "show ads only to people within 5 km of my restaurant")</li>
+    <li>You can target by <strong>age, gender, and interests</strong> (e.g. women aged 25–45 interested in beauty and skincare)</li>
+    <li>The <strong>cost per lead is lower</strong> than Google Ads for most local service businesses</li>
+    <li>You can run ads on both <strong>Facebook and Instagram</strong> from one dashboard</li>
+  </ul>
+  <p>For a comparison of Facebook vs Google Ads, read our guide: <a href="/blog/facebook-ads-vs-google-ads-comparison-2026">Facebook Ads vs Google Ads: Complete Comparison 2026</a>.</p>
+
+  <h2 id="setup">Step-by-Step Ad Setup</h2>
+  <ol>
+    <li><strong>Create a Meta Business Account</strong> at business.facebook.com (free)</li>
+    <li><strong>Connect your Facebook Page</strong> (create one if you do not have one — it is free)</li>
+    <li><strong>Go to Ads Manager</strong> → click "Create Campaign"</li>
+    <li><strong>Choose your objective</strong> — for most local businesses, start with "Leads" or "Traffic"</li>
+    <li><strong>Set your audience</strong> (location, age, gender, interests — details in next section)</li>
+    <li><strong>Set your budget</strong> — start with ₹200–₹500 per day</li>
+    <li><strong>Create your ad</strong> — upload image or video, write headline and body text</li>
+    <li><strong>Publish and monitor</strong> — check results after 3 days, adjust if needed</li>
+  </ol>
+
+  <div class="callout"><p>Install the <strong>Meta Pixel</strong> on your website before running ads. It tracks which ad visitors took action — essential for understanding what works.</p></div>
+
+  <h2 id="targeting">Local Targeting: The Right Way</h2>
+  <p>This is where most beginners go wrong. They target too broadly and waste money. Here is how to do it right:</p>
+
+  <h3>Location targeting:</h3>
+  <ul>
+    <li>Set location to "People who live in this location" — not "people who recently visited"</li>
+    <li>Use radius targeting: 5–15 km for restaurants, salons, clinics. 20–40 km for services that travel to customers</li>
+    <li>In India: target by city + pin codes for more precision in dense urban areas</li>
+  </ul>
+
+  <h3>Audience targeting:</h3>
+  <ul>
+    <li><strong>Demographic:</strong> Match your real customer age and gender (check who actually buys from you)</li>
+    <li><strong>Interests:</strong> Be specific — "Indian cooking" is better than "food". "Yoga" is better than "fitness"</li>
+    <li><strong>Behaviours:</strong> Target "small business owners" for B2B, "frequent travellers" for hotels</li>
+    <li><strong>Custom Audience:</strong> Upload your existing customer list — Facebook finds similar people (called Lookalike Audience)</li>
+  </ul>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="facebook ads local business — marketing team planning social media ad campaign"
+      width="1200"
+      height="630"
+      loading="lazy"
+    />
+    <figcaption>Precise local targeting is what makes Facebook Ads cost-effective for small budgets.</figcaption>
+  </figure>
+
+  <h2 id="budget">Budget Guide for Beginners</h2>
+  <table>
+    <thead><tr><th>Monthly Budget</th><th>What to Expect</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>₹5,000–₹10,000</td><td>Testing — find what works, gather data</td><td>First-time advertisers</td></tr>
+      <tr><td>₹10,000–₹25,000</td><td>Consistent leads — 20–60 inquiries/month</td><td>Growing local businesses</td></tr>
+      <tr><td>₹25,000–₹50,000</td><td>Scaling — predictable customer flow</td><td>Established businesses</td></tr>
+      <tr><td>₹50,000+</td><td>Dominant local presence, multiple campaigns</td><td>Multi-location businesses</td></tr>
+    </tbody>
+  </table>
+  <p>Start small. Run ads for 2 weeks at ₹300/day. See which ad gets the lowest cost per lead. Then put more budget into the winner.</p>
+
+  <h2 id="ad-types">Best Ad Types for Local Business</h2>
+  <h3>Lead Generation Ads (Best for service businesses)</h3>
+  <p>A form opens directly inside Facebook — the customer enters name, phone, email without leaving the app. You get their contact details instantly. Perfect for: clinics, salons, coaching, home services, real estate.</p>
+
+  <h3>Traffic Ads (Best for e-commerce and restaurants)</h3>
+  <p>Sends people to your website, menu, or WhatsApp. Works well when you have a strong landing page or online ordering system.</p>
+
+  <h3>Video Ads (Highest engagement)</h3>
+  <p>A 15–30 second video of your shop, team, or product performs best on Instagram Reels. You do not need professional video — a clear, well-lit phone video works.</p>
+
+  <h2 id="mistakes">5 Mistakes to Avoid</h2>
+  <ol>
+    <li><strong>Targeting too broadly</strong> — "all of India" for a local shop wastes budget on people who cannot visit you</li>
+    <li><strong>Stopping ads after 2–3 days</strong> — Facebook needs 7 days to learn. Stopping early means you never see results</li>
+    <li><strong>Using only text in ads</strong> — images and videos get 3–5x more clicks than text-only posts</li>
+    <li><strong>No clear CTA</strong> — every ad must have one action: "Call Now", "Book Free Consultation", "Order Online"</li>
+    <li><strong>Not following up on leads</strong> — a lead that is not contacted within 5 minutes is 80% less likely to convert. Set up instant WhatsApp alerts</li>
+  </ol>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Running Facebook Ads for Your Business?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we set up, manage, and optimise Facebook and Instagram ad campaigns for local businesses. We handle targeting, creative, budgets, and lead follow-up automation — you just answer the calls.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Facebook & Instagram Ads</span>
+        <span>✅ Google Ads Management</span>
+        <span>✅ Lead Generation Campaigns</span>
+        <span>✅ WhatsApp Lead Automation</span>
+        <span>✅ SEO & Content Marketing</span>
+        <span>✅ Landing Page Design</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Ad Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to review your ad potential.</p>
+    </div>
+  </section>
+
+  <section class="references">
+    <h2>References & Further Reading</h2>
+    <ul>
+      <li><a href="https://www.facebook.com/business/ads" target="_blank" rel="noopener">Meta — Facebook Ads for Business: official guide</a></li>
+      <li><a href="https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks" target="_blank" rel="noopener">WordStream — Facebook Advertising Benchmarks by Industry</a></li>
+      <li><a href="https://www.searchenginejournal.com/facebook-ads-guide/263460/" target="_blank" rel="noopener">Search Engine Journal — Complete Facebook Ads Guide 2026</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Facebook_advertising" target="_blank" rel="noopener">Wikipedia — Facebook Advertising Overview</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How much does Facebook advertising cost for a local business?</h3>
+      <p>You can start Facebook Ads with as little as ₹200–₹500 per day (approximately $3–$6 USD). For a local business testing ads for the first time, a budget of ₹5,000–₹10,000 per month is enough to see real results and understand what works.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Are Facebook Ads effective for local businesses?</h3>
+      <p>Yes. Facebook Ads have very precise local targeting — you can show ads only to people within 5 km of your shop, in a specific age group, with specific interests. For local businesses, this precision makes Facebook Ads one of the most cost-effective paid marketing options available.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is the best Facebook ad type for a local business?</h3>
+      <p>For most local businesses, the best ad types are: Lead Generation ads (collect customer contact details directly on Facebook) and Traffic ads (send people to your website or WhatsApp). Start with Lead Generation ads if you want phone calls or inquiries.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does it take for Facebook Ads to work?</h3>
+      <p>Facebook's algorithm needs 3–7 days to learn who responds to your ad (called the 'learning phase'). After that, results stabilise. Most businesses see meaningful results within 2–4 weeks of running ads consistently.</p>
+    </div>
+  </section>
+</article>

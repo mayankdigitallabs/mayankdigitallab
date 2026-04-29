@@ -1,0 +1,359 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--orange:#d4820a;--dark:#1a1208;--cream:#faf6ee;--body:#2a221a;--muted:#72665a}
+body{background:var(--cream);color:var(--body);font-family:'Instrument Sans',sans-serif}
+.mdl-progress{position:fixed;top:0;left:0;height:3px;background:var(--orange);z-index:9999;width:0%;transition:width .1s linear}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.5px}
+.mdl-breadcrumb a{color:var(--orange);text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+article{max-width:820px;margin:0 auto;padding:0 24px 80px}
+.hero-img{width:100%;height:auto;border-radius:8px;margin:32px 0 24px;display:block}
+h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;color:var(--dark);margin-bottom:16px;font-weight:700}
+h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:var(--dark);margin:48px 0 16px;font-weight:600}
+h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--dark);margin:32px 0 12px;font-weight:600}
+p{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:16px}
+ul,ol{padding-left:20px;margin-bottom:16px}
+li{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:8px}
+.meta-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)}
+.meta-tag{background:rgba(212,130,10,.12);border:1px solid rgba(212,130,10,.3);color:var(--orange);padding:4px 10px;border-radius:4px}
+.toc{background:#fff;border:1px solid rgba(212,130,10,.25);border-radius:8px;padding:24px 28px;margin:32px 0}
+.toc h2{font-size:1rem;font-family:'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin:0 0 16px;font-weight:500}
+.toc ol{margin:0}
+.toc li{font-size:14px;margin-bottom:8px}
+.toc a{color:var(--orange);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.callout{background:rgba(212,130,10,.08);border-left:3px solid var(--orange);border-radius:0 6px 6px 0;padding:16px 20px;margin:24px 0}
+.callout p{margin:0;font-size:15px}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+thead{background:var(--dark);color:var(--cream)}
+thead th{padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1px;font-weight:500}
+tbody tr:nth-child(even){background:rgba(212,130,10,.05)}
+td{padding:12px 16px;border-bottom:1px solid rgba(212,130,10,.15);vertical-align:top}
+figcaption{font-size:13px;color:var(--muted);font-family:'DM Mono',monospace;text-align:center;margin-top:8px;margin-bottom:24px}
+.mdl-faq{margin-top:48px}
+.mdl-faq-item{border-bottom:1px solid rgba(212,130,10,.2);padding:20px 0}
+.mdl-faq-item h3{margin:0 0 10px;font-size:1.05rem}
+.mdl-faq-item p{margin:0;font-size:15px}
+.references{margin-top:48px}
+.references ul{list-style:disc}
+.references li{font-size:15px}
+.references a{color:var(--orange)}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+@media(max-width:600px){article{padding:0 16px 60px}.toc{padding:16px}}
+</style>
+
+<div class="mdl-progress" id="mdl-progress"></div>
+<script>window.addEventListener('scroll',()=>{const d=document.documentElement;document.getElementById('mdl-progress').style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%'});</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026#article",
+      "headline": "Why Your Website is Not Showing on Google 2026: 9 Real Reasons + Fixes",
+      "description": "Website not showing on Google? Discover 9 proven reasons why Google ignores your site in 2026 — and exact fixes you can apply today to start ranking fast.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-04-29T08:00:00+00:00",
+      "dateModified": "2026-04-29T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1500,
+      "timeRequired": "PT8M",
+      "articleSection": "SEO & Digital Marketing",
+      "keywords": ["website not showing on google","why website not indexed","google not indexing site","website invisible google","fix google indexing","site not appearing google search","google search console fix","seo for beginners 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"Why Website Not Showing on Google 2026","item":"https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my website not showing on Google?",
+          "acceptedAnswer": {"@type":"Answer","text":"The most common reasons are: your site is too new (Google needs time to crawl it), your pages are set to 'noindex', you have no backlinks, your content is thin or duplicate, or you have not submitted your sitemap to Google Search Console."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take for Google to index a new website?",
+          "acceptedAnswer": {"@type":"Answer","text":"A brand new website typically takes 1–4 weeks to appear in Google. You can speed this up by submitting your sitemap via Google Search Console and getting links from other websites pointing to yours."}
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check if my website is indexed by Google?",
+          "acceptedAnswer": {"@type":"Answer","text":"Type 'site:yourwebsite.com' into Google search. If pages appear, they are indexed. If nothing appears, Google has not indexed your site yet. You can also check Google Search Console for coverage reports."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is Google Search Console and is it free?",
+          "acceptedAnswer": {"@type":"Answer","text":"Google Search Console is a free tool by Google that shows how your website performs in search. You can submit sitemaps, fix indexing errors, check which keywords bring traffic, and request Google to re-crawl your pages."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<meta charset="utf-8" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Website not showing on Google? Discover 9 proven reasons why Google ignores your site in 2026 — and exact fixes you can apply today to start ranking fast." />
+<meta name="keywords" content="website not showing on google, why website not indexed, google not indexing site, website invisible google, fix google indexing, site not appearing google search, google search console fix, seo for beginners 2026" />
+
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Why Website Not Showing on Google 2026</span>
+</nav>
+
+<article lang="en">
+  <div class="meta-bar">
+    <span class="meta-tag">SEO</span>
+    <span>April 29, 2026</span>
+    <span>8 min read</span>
+  </div>
+
+  <h1>Why Your Website is Not Showing on Google 2026: 9 Real Reasons + Fixes</h1>
+
+  <p>Your <strong>website not showing on Google</strong> is one of the most frustrating problems a business owner can face. You built the site, published your pages — and nothing. No visitors, no calls, no sales from search. The good news: every reason has a clear fix. This guide covers the 9 most common causes and tells you exactly what to do today.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="website not showing on google — laptop displaying Google search results"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Most websites are invisible to Google for fixable technical reasons.</figcaption>
+  </figure>
+
+  <div class="toc">
+    <h2>What You Will Learn</h2>
+    <ol>
+      <li><a href="#too-new">Your Site is Too New</a></li>
+      <li><a href="#noindex">Noindex Tag is Blocking Google</a></li>
+      <li><a href="#no-sitemap">No Sitemap Submitted</a></li>
+      <li><a href="#thin-content">Thin or Duplicate Content</a></li>
+      <li><a href="#no-backlinks">Zero Backlinks</a></li>
+      <li><a href="#slow-speed">Site Too Slow</a></li>
+      <li><a href="#not-mobile">Not Mobile-Friendly</a></li>
+      <li><a href="#penalty">Google Penalty</a></li>
+      <li><a href="#wrong-keywords">Targeting Wrong Keywords</a></li>
+    </ol>
+  </div>
+
+  <h2 id="too-new">1. Your Site is Too New — Google Has Not Found It Yet</h2>
+  <p>Google does not index every site the moment it launches. It sends crawlers (called Googlebots) to discover websites. A brand-new site with no links pointing to it can take 1–4 weeks to appear in search results.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Go to <strong>Google Search Console</strong> (free tool at search.google.com/search-console)</li>
+    <li>Add your website and verify ownership</li>
+    <li>Submit your sitemap (usually at yoursite.com/sitemap.xml)</li>
+    <li>Use the URL Inspection tool → click "Request Indexing" for your homepage</li>
+  </ul>
+  <div class="callout"><p>Type <strong>site:yourwebsite.com</strong> in Google. If zero results appear, your site is not indexed yet.</p></div>
+
+  <h2 id="noindex">2. Noindex Tag is Blocking Google</h2>
+  <p>This is the most common mistake. When you build a site on WordPress, Wix, or another platform, there is often a setting that says "Discourage search engines from indexing this site." Developers turn this on during construction — and forget to turn it off after launch.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li><strong>WordPress:</strong> Go to Settings → Reading → uncheck "Discourage search engines"</li>
+    <li><strong>Any site:</strong> View page source → search for "noindex" — if you find it, remove it</li>
+    <li>Check Google Search Console → Coverage → look for "Excluded" pages with "noindex" tag</li>
+  </ul>
+
+  <h2 id="no-sitemap">3. No Sitemap Submitted to Google</h2>
+  <p>A sitemap is a file that lists every page on your website. Think of it like a map you hand to Google saying "here are all the rooms in my house, please visit them." Without it, Google may miss important pages entirely.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Install <strong>Yoast SEO</strong> or <strong>RankMath</strong> (WordPress) — they auto-generate your sitemap</li>
+    <li>Go to Google Search Console → Sitemaps → paste your sitemap URL → Submit</li>
+    <li>Your sitemap is usually at: yoursite.com/sitemap.xml or yoursite.com/sitemap_index.xml</li>
+  </ul>
+
+  <h2 id="thin-content">4. Thin or Duplicate Content</h2>
+  <p>Google's job is to show users the best, most helpful answer. If your pages have fewer than 300 words, copy-pasted text from other sites, or pages that all say the same thing — Google will not rank them. It ignores low-quality content.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Every important page should have at least 500 words of original content</li>
+    <li>Blog posts should be 1,200–1,800 words to compete for rankings</li>
+    <li>Delete or combine very similar pages into one stronger page</li>
+    <li>Check for duplicate content using <a href="https://www.siteliner.com" target="_blank" rel="noopener">Siteliner</a> (free tool)</li>
+  </ul>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="website not showing on google — analytics dashboard showing no traffic"
+      width="1200"
+      height="630"
+      loading="lazy"
+    />
+    <figcaption>Zero traffic is almost always caused by one of these 9 fixable problems.</figcaption>
+  </figure>
+
+  <h2 id="no-backlinks">5. Zero Backlinks — Google Does Not Trust Your Site</h2>
+  <p>Backlinks are links from other websites pointing to yours. Google treats each backlink as a vote of trust. A site with no backlinks is like a new restaurant with zero reviews — Google does not know if it is worth recommending.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>List your business on <strong>Google Business Profile</strong> (free, high-authority backlink)</li>
+    <li>Submit to <strong>JustDial</strong>, <strong>IndiaMART</strong>, <strong>Sulekha</strong> — all free directories</li>
+    <li>Write a guest blog post for another website in your industry</li>
+    <li>Share your blog posts on LinkedIn, Reddit, and Quora — drives traffic and signals trust</li>
+  </ul>
+  <p>For a deeper dive, read our <a href="/blog/complete-seo-guide-2026">Complete SEO Guide 2026</a> — it covers backlink strategy in detail.</p>
+
+  <h2 id="slow-speed">6. Your Site is Too Slow</h2>
+  <p>Google confirmed that page speed is a ranking factor. If your site takes more than 3 seconds to load, Google ranks it lower — and most visitors leave before it even opens. A slow site is invisible in two ways: to users and to Google.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Test your speed at <a href="https://pagespeed.web.dev" target="_blank" rel="noopener">PageSpeed Insights</a> (free, by Google)</li>
+    <li>Compress all images using TinyPNG or ShortPixel</li>
+    <li>Use a fast hosting provider — avoid cheap shared hosting for business sites</li>
+    <li>Enable caching (WP Rocket or W3 Total Cache for WordPress)</li>
+  </ul>
+
+  <h2 id="not-mobile">7. Your Site is Not Mobile-Friendly</h2>
+  <p>Over 60% of Google searches happen on mobile phones. Google now uses "mobile-first indexing" — meaning it judges your site based on how it looks on a phone, not a desktop. A site that looks broken on mobile will not rank.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Test at <a href="https://search.google.com/test/mobile-friendly" target="_blank" rel="noopener">Google Mobile-Friendly Test</a></li>
+    <li>Use a responsive WordPress theme (Astra, GeneratePress, or Hello)</li>
+    <li>Make sure text is readable without zooming and buttons are easy to tap</li>
+  </ul>
+
+  <h2 id="penalty">8. Google Has Penalised Your Site</h2>
+  <p>If your site used black-hat SEO tactics — buying links, stuffing keywords, using duplicate content — Google may have issued a manual penalty. This removes your site from search results entirely.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Open Google Search Console → Security & Manual Actions → Manual Actions</li>
+    <li>If a penalty exists, fix the issue (remove bad links, clean up content)</li>
+    <li>Submit a Reconsideration Request to Google after fixing</li>
+  </ul>
+  <div class="callout"><p>Most small business sites have no penalty — check this last. The first 7 reasons are far more common.</p></div>
+
+  <h2 id="wrong-keywords">9. You Are Targeting the Wrong Keywords</h2>
+  <p>Your site might be indexed but ranking on page 10 — effectively invisible. This happens when you target keywords that are too competitive (like "best restaurant" or "laptop reviews") instead of specific, low-competition phrases your customers actually search.</p>
+  <h3>Fix:</h3>
+  <ul>
+    <li>Use <strong>Google Search Console</strong> → Performance → see which queries you appear for</li>
+    <li>Use <a href="https://ahrefs.com/keyword-generator" target="_blank" rel="noopener">Ahrefs Free Keyword Generator</a> to find low-competition keywords</li>
+    <li>Target location-specific phrases: "plumber in South Delhi" beats "plumber"</li>
+    <li>Read our guide on <a href="/blog/best-free-seo-tools-beginners-2026">7 Best Free SEO Tools for Beginners 2026</a></li>
+  </ul>
+
+  <h2>Quick Fix Checklist</h2>
+  <table>
+    <thead><tr><th>Problem</th><th>Check</th><th>Fix Time</th></tr></thead>
+    <tbody>
+      <tr><td>Not indexed</td><td>site:yoursite.com in Google</td><td>5 min</td></tr>
+      <tr><td>Noindex tag</td><td>View source → search "noindex"</td><td>2 min</td></tr>
+      <tr><td>No sitemap</td><td>Google Search Console → Sitemaps</td><td>10 min</td></tr>
+      <tr><td>Thin content</td><td>Check word count on key pages</td><td>1–2 days</td></tr>
+      <tr><td>No backlinks</td><td>Google Business Profile + directories</td><td>1 hour</td></tr>
+      <tr><td>Slow speed</td><td>PageSpeed Insights score &lt; 50</td><td>1–3 hours</td></tr>
+      <tr><td>Not mobile</td><td>Google Mobile-Friendly Test</td><td>1–4 hours</td></tr>
+      <tr><td>Penalty</td><td>Search Console → Manual Actions</td><td>Varies</td></tr>
+      <tr><td>Wrong keywords</td><td>Search Console → Performance</td><td>Ongoing</td></tr>
+    </tbody>
+  </table>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Getting Your Website on Google?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we audit websites, fix indexing problems, and build SEO strategies that bring real organic traffic. We have helped businesses across India and globally rank on page 1 within weeks.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ SEO Audit & Indexing Fix</span>
+        <span>✅ Technical SEO</span>
+        <span>✅ Content Marketing</span>
+        <span>✅ Google Search Console Setup</span>
+        <span>✅ Backlink Building</span>
+        <span>✅ Website Speed Optimization</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free SEO Audit →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to diagnose why your site is invisible.</p>
+    </div>
+  </section>
+
+  <section class="references">
+    <h2>References & Further Reading</h2>
+    <ul>
+      <li><a href="https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers" target="_blank" rel="noopener">Google Search Central — How Googlebot Crawls & Indexes Sites</a></li>
+      <li><a href="https://search.google.com/search-console" target="_blank" rel="noopener">Google Search Console — Free official tool to monitor indexing</a></li>
+      <li><a href="https://pagespeed.web.dev" target="_blank" rel="noopener">PageSpeed Insights — Test your site speed (Google)</a></li>
+      <li><a href="https://moz.com/learn/seo/why-sites-arent-indexed" target="_blank" rel="noopener">Moz — Why Sites Are Not Indexed by Google</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Why is my website not showing on Google?</h3>
+      <p>The most common reasons are: your site is too new (Google needs time to crawl it), your pages are set to 'noindex', you have no backlinks, your content is thin or duplicate, or you have not submitted your sitemap to Google Search Console.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does it take for Google to index a new website?</h3>
+      <p>A brand new website typically takes 1–4 weeks to appear in Google. You can speed this up by submitting your sitemap via Google Search Console and getting links from other websites pointing to yours.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How do I check if my website is indexed by Google?</h3>
+      <p>Type "site:yourwebsite.com" into Google search. If pages appear, they are indexed. If nothing appears, Google has not indexed your site yet. You can also check Google Search Console for coverage reports.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is Google Search Console and is it free?</h3>
+      <p>Google Search Console is a free tool by Google that shows how your website performs in search. You can submit sitemaps, fix indexing errors, check which keywords bring traffic, and request Google to re-crawl your pages.</p>
+    </div>
+  </section>
+</article>
