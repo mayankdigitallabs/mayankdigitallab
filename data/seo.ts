@@ -90,13 +90,18 @@ export const seoKeywords = {
     "hire digital marketing agency ncr"
   ],
   about: [
-    "about digital growth agency",
-    "digital marketing agency in gurugram",
-    "digital marketing company in delhi ncr",
-    "seo and web development team",
-    "performance marketing specialists",
-    "ai automation consulting team",
-    "lead generation experts ncr"
+    "about mayank digital labs",
+    "mayank kumar prajapati digital marketing",
+    "digital marketing agency gurugram india",
+    "digital marketing company delhi ncr",
+    "seo agency gurugram founded 2019",
+    "performance marketing specialists india",
+    "ai automation agency gurugram",
+    "website development company gurugram",
+    "lead generation experts india",
+    "digital marketing founder gurugram",
+    "best digital marketing agency gurugram",
+    "full service digital agency india"
   ],
   aiAutomation: [
     "ai agent automation services worldwide",

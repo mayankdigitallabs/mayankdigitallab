@@ -23,17 +23,75 @@ import { IconResolver } from "@/components/IconResolver";
 export const metadata: Metadata = {
   title: "Digital Marketing Services: SEO, Google Ads, Websites & AI Automation",
   description:
-    "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide.",
+    "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide. Starting from $85/month.",
   keywords: [...seoKeywords.services],
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Digital Marketing Services: SEO, Ads, Websites & AI | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, website development, social media, and AI automation for global growth.",
+      "SEO, Google Ads, Meta Ads, website development, social media, and AI automation for global growth. 9 service lines. Starting from $85/month.",
     url: `${siteConfig.domain}/services`,
     type: "website",
     locale: "en_US",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Digital Marketing Services by Mayank Digital Labs: SEO, Ads, Websites, AI Automation",
+      },
+    ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Digital Marketing Services | Mayank Digital Labs",
+    description:
+      "SEO, Google Ads, Meta Ads, websites & AI automation for global businesses. Starting from $85/month.",
+    images: ["/og-image.png"],
+  },
+};
+
+const servicesBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.domain },
+    { "@type": "ListItem", position: 2, name: "Services", item: `${siteConfig.domain}/services` }
+  ]
+};
+
+const servicesWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${siteConfig.domain}/services#webpage`,
+  url: `${siteConfig.domain}/services`,
+  name: "Digital Marketing Services: SEO, Google Ads, Websites & AI Automation | Mayank Digital Labs",
+  description:
+    "Mayank Digital Labs offers 9 digital marketing services: website development, SEO, Google Ads, Meta Ads, social media, email automation, graphic design, UI/UX design, and AI agent automation.",
+  isPartOf: { "@id": `${siteConfig.domain}/#website` },
+  about: { "@id": `${siteConfig.domain}/#organization` },
+  inLanguage: "en",
+  breadcrumb: { "@id": `${siteConfig.domain}/services#breadcrumb` },
+  speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2"] }
+};
+
+const servicesItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Digital Marketing Services by Mayank Digital Labs",
+  description: "Complete list of digital marketing, web development, and AI automation services",
+  numberOfItems: 9,
+  itemListElement: [
+    { "@type": "ListItem", position: 1, item: { "@type": "Service", name: "Website Design & Development", description: "High-performance websites built to convert visitors into leads.", url: `${siteConfig.domain}/services#website-design-development`, provider: { "@id": `${siteConfig.domain}/#organization` }, offers: { "@type": "Offer", priceSpecification: { "@type": "PriceSpecification", price: "300", priceCurrency: "USD", description: "Starting price per project" } } } },
+    { "@type": "ListItem", position: 2, item: { "@type": "Service", name: "SEO Services", description: "Technical SEO, on-page optimization, content strategy, and link building.", url: `${siteConfig.domain}/services#seo-services`, provider: { "@id": `${siteConfig.domain}/#organization` }, offers: { "@type": "Offer", priceSpecification: { "@type": "PriceSpecification", price: "120", priceCurrency: "USD", unitText: "per month" } } } },
+    { "@type": "ListItem", position: 3, item: { "@type": "Service", name: "Google Ads Management", description: "Intent-driven search campaigns optimized to generate qualified leads.", url: `${siteConfig.domain}/services#google-ads-management`, provider: { "@id": `${siteConfig.domain}/#organization` }, offers: { "@type": "Offer", priceSpecification: { "@type": "PriceSpecification", price: "120", priceCurrency: "USD", unitText: "per month" } } } },
+    { "@type": "ListItem", position: 4, item: { "@type": "Service", name: "Meta Ads Management", description: "Facebook and Instagram ad campaigns for awareness, leads, and sales.", url: `${siteConfig.domain}/services#meta-ads-management`, provider: { "@id": `${siteConfig.domain}/#organization` } } },
+    { "@type": "ListItem", position: 5, item: { "@type": "Service", name: "Instagram & LinkedIn Marketing", description: "Social media strategy, content creation, and community management.", url: `${siteConfig.domain}/services#social-media-marketing`, provider: { "@id": `${siteConfig.domain}/#organization` } } },
+    { "@type": "ListItem", position: 6, item: { "@type": "Service", name: "Email Marketing & Automation", description: "Lifecycle email campaigns with welcome sequences, nurture flows, and re-engagement automations.", url: `${siteConfig.domain}/services#email-marketing`, provider: { "@id": `${siteConfig.domain}/#organization` } } },
+    { "@type": "ListItem", position: 7, item: { "@type": "Service", name: "Graphic Design Services", description: "Social media creatives, campaign banners, and brand collateral systems.", url: `${siteConfig.domain}/graphic-design-services`, provider: { "@id": `${siteConfig.domain}/#organization` } } },
+    { "@type": "ListItem", position: 8, item: { "@type": "Service", name: "UI/UX Design Services", description: "Wireframes, high-fidelity interface design, and developer-ready documentation.", url: `${siteConfig.domain}/ui-ux-design-services`, provider: { "@id": `${siteConfig.domain}/#organization` } } },
+    { "@type": "ListItem", position: 9, item: { "@type": "Service", name: "AI Agent Automation", description: "Custom AI agents for lead qualification, CRM automation, and workflow orchestration.", url: `${siteConfig.domain}/ai-agent-automation-services`, provider: { "@id": `${siteConfig.domain}/#organization` }, offers: { "@type": "Offer", priceSpecification: { "@type": "PriceSpecification", price: "220", priceCurrency: "USD", unitText: "per month" } } } }
+  ]
 };
 
 const serviceImages = [
@@ -101,6 +159,10 @@ const processSteps = [
 export default function ServicesPage() {
   return (
     <div className="bg-slate-50">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesWebPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesItemListSchema) }} />
+
       {/* ── HERO: dark with gradient + stats ── */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] pb-24 pt-20 text-white sm:pt-28">
         {/* Decorative gradient blobs */}

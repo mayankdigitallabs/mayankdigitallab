@@ -189,6 +189,29 @@ const homeOrganizationSchema = {
   },
 };
 
+const homeWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${siteConfig.domain}/#webpage`,
+  url: siteConfig.domain,
+  name: "Digital Marketing Agency in India | SEO, Ads, AI Automation: Mayank Digital Labs",
+  description:
+    "Mayank Digital Labs is a digital marketing agency serving businesses across India with SEO, Google Ads, Meta Ads, website development, and AI automation. 40+ clients. 4.9★ rated.",
+  isPartOf: { "@id": `${siteConfig.domain}/#website` },
+  about: { "@id": `${siteConfig.domain}/#organization` },
+  inLanguage: "en",
+  breadcrumb: {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.domain }
+    ]
+  },
+  speakable: {
+    "@type": "SpeakableSpecification",
+    cssSelector: ["h1", "h2"]
+  }
+};
+
 const homeOfferCatalogSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -225,6 +248,7 @@ export default function HomePage() {
 
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeWebPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeOrganizationSchema) }} />
       <script

@@ -51,6 +51,25 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "AI2Bot", allow: "/" },
       // Hugging Face
       { userAgent: "HuggingFaceBot", allow: "/" },
+      // xAI / Grok
+      { userAgent: "xAI-Bot", allow: "/" },
+      { userAgent: "Grok", allow: "/" },
+      // Mistral AI
+      { userAgent: "MistralBot", allow: "/" },
+      // DeepSeek
+      { userAgent: "DeepSeek-WebCrawler", allow: "/" },
+      // SearchGPT / OpenAI web
+      { userAgent: "OAI-SearchBot", allow: "/" },
+      // Brave Search AI
+      { userAgent: "Brave-Spider", allow: "/" },
+      // Naver / HyperCLOVA
+      { userAgent: "NaverBot", allow: "/" },
+      // Baidu AI
+      { userAgent: "Baiduspider", allow: "/" },
+      // Semrush (for SEO health)
+      { userAgent: "SemrushBot", allow: "/" },
+      // Ahrefs (for SEO health)
+      { userAgent: "AhrefsBot", allow: "/" },
     ],
     sitemap: "https://www.mayankdigitallabs.in/sitemap.xml",
   };

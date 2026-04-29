@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CurrencyModeProvider } from "@/components/currency/CurrencyModeProvider";
 import { siteConfig } from "@/data/site";
 
@@ -68,21 +69,12 @@ export const metadata: Metadata = {
     url: siteConfig.domain,
     siteName: "Mayank Digital Labs",
     type: "website",
-    locale: "en_US",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Mayank Digital Labs - Website Development & Marketing Agency in Gurugram"
-      }
-    ]
+    locale: "en_US"
   },
   twitter: {
     card: "summary_large_image",
     title: "Mayank Digital Labs",
-    description: siteConfig.tagline,
-    images: ["/og-image.png"]
+    description: siteConfig.tagline
   }
 };
 
@@ -91,50 +83,136 @@ const validSocialLinks = siteConfig.socialLinks
   .map((item) => item.href.trim())
   .filter((href) => href.length > 0 && !placeholderSocialPattern.test(href));
 
-const organizationSchema = {
+/* ── Unified @graph schema: Organization + WebSite cross-referenced ── */
+const siteSchema = {
   "@context": "https://schema.org",
-  "@type": ["ProfessionalService", "LocalBusiness"],
-  name: siteConfig.brandName,
-  url: siteConfig.domain,
-  image: `${siteConfig.domain}/icon-512.png`,
-  logo: `${siteConfig.domain}/icon-512.png`,
-  description: siteConfig.tagline,
-  areaServed: "Worldwide",
-  priceRange: "USD",
-  openingHoursSpecification: [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: siteConfig.workingHoursSchema.opens,
-      closes: siteConfig.workingHoursSchema.closes
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": `${siteConfig.domain}/#organization`,
+      name: siteConfig.brandName,
+      alternateName: "MDL",
+      url: siteConfig.domain,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${siteConfig.domain}/#logo`,
+        url: `${siteConfig.domain}/icon-512.png`,
+        width: 512,
+        height: 512,
+        caption: siteConfig.brandName
+      },
+      image: `${siteConfig.domain}/og-image.png`,
+      description:
+        "Mayank Digital Labs is a full-service digital marketing agency based in Gurugram, India, serving businesses globally with website development, SEO, Google Ads, Meta Ads, social media marketing, email automation, graphic design, UI/UX design, and AI agent automation.",
+      foundingDate: "2019",
+      slogan: siteConfig.tagline,
+      areaServed: "Worldwide",
+      priceRange: "$$",
+      currenciesAccepted: "INR, USD",
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          opens: siteConfig.workingHoursSchema.opens,
+          closes: siteConfig.workingHoursSchema.closes
+        }
+      ],
+      telephone: siteConfig.phone,
+      email: siteConfig.email,
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: siteConfig.phone,
+          contactType: "customer support",
+          areaServed: "Worldwide",
+          availableLanguage: ["English", "Hindi"]
+        },
+        {
+          "@type": "ContactPoint",
+          email: siteConfig.email,
+          contactType: "sales",
+          availableLanguage: ["English", "Hindi"]
+        }
+      ],
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: siteConfig.address,
+        addressLocality: siteConfig.businessLocality,
+        addressRegion: siteConfig.businessRegion,
+        postalCode: siteConfig.postalCode,
+        addressCountry: siteConfig.countryCode
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: "28.4595",
+        longitude: "77.0266"
+      },
+      founder: {
+        "@type": "Person",
+        "@id": `${siteConfig.domain}/#founder`,
+        name: "Mayank Kumar Prajapati",
+        jobTitle: "Founder & Digital Growth Strategist"
+      },
+      numberOfEmployees: {
+        "@type": "QuantitativeValue",
+        minValue: 2,
+        maxValue: 10
+      },
+      knowsAbout: [
+        "Search Engine Optimization",
+        "Website Development",
+        "Google Ads Management",
+        "Meta Ads Management",
+        "AI Agent Automation",
+        "Social Media Marketing",
+        "Email Marketing Automation",
+        "Graphic Design",
+        "UI/UX Design",
+        "Performance Marketing",
+        "CRM Automation",
+        "WhatsApp Automation"
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Digital Marketing Services",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Website Design & Development", url: `${siteConfig.domain}/services#website-design-development` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: `${siteConfig.domain}/services#seo-services` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Google Ads Management", url: `${siteConfig.domain}/services#google-ads-management` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Meta Ads Management", url: `${siteConfig.domain}/services#meta-ads-management` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Agent Automation", url: `${siteConfig.domain}/ai-agent-automation-services` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Social Media Marketing", url: `${siteConfig.domain}/services#social-media-marketing` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Email Marketing & Automation", url: `${siteConfig.domain}/services#email-marketing` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Graphic Design Services", url: `${siteConfig.domain}/graphic-design-services` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "UI/UX Design Services", url: `${siteConfig.domain}/ui-ux-design-services` } }
+        ]
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        reviewCount: "40",
+        bestRating: "5",
+        worstRating: "1"
+      },
+      ...(validSocialLinks.length > 0 ? { sameAs: validSocialLinks } : {})
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.domain}/#website`,
+      name: siteConfig.brandName,
+      url: siteConfig.domain,
+      inLanguage: "en",
+      publisher: { "@id": `${siteConfig.domain}/#organization` },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: `${siteConfig.domain}/blog?search={search_term_string}`
+        },
+        "query-input": "required name=search_term_string"
+      }
     }
-  ],
-  telephone: siteConfig.phone,
-  email: siteConfig.email,
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: siteConfig.phone,
-    contactType: "customer support",
-    areaServed: "IN",
-    availableLanguage: ["en"]
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: siteConfig.address,
-    addressLocality: siteConfig.businessLocality,
-    addressRegion: siteConfig.businessRegion,
-    postalCode: siteConfig.postalCode,
-    addressCountry: siteConfig.countryCode
-  },
-  ...(validSocialLinks.length > 0 ? { sameAs: validSocialLinks } : {})
-};
-
-const websiteSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: siteConfig.brandName,
-  url: siteConfig.domain,
-  inLanguage: "en"
+  ]
 };
 
 export default function RootLayout({
@@ -151,15 +229,15 @@ export default function RootLayout({
       <body className={`${heading.variable} ${body.variable} font-body`}>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
         />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
         <CurrencyModeProvider>
           <div className="relative min-h-screen">
             <Header />
             <main>{children}</main>
             <Footer />
             <BackToTop />
+            <WhatsAppButton />
           </div>
         </CurrencyModeProvider>
       </body>

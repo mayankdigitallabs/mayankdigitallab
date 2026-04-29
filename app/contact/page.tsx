@@ -1,5 +1,5 @@
 ﻿import type { Metadata } from "next";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, CalendarDays } from "lucide-react";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
@@ -10,21 +10,128 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Mayank Digital Labs: Free Strategy Call for SEO, Ads & Websites",
   description:
-    "Book a free strategy call with Mayank Digital Labs, Gurugram. Discuss SEO, Google Ads, website development, and AI automation for your business. Response within 24 hours.",
-  alternates: {
-    canonical: "/contact"
-  },
+    "Book a free strategy call with Mayank Digital Labs, Gurugram. Get expert help with SEO, Google Ads, website development, and AI automation for your business. Response within 24 hours.",
+  keywords: [
+    "contact digital marketing agency gurugram",
+    "hire seo agency gurugram",
+    "book free strategy call digital marketing",
+    "digital marketing consultant gurugram",
+    "website development quote gurugram",
+    "google ads agency contact india",
+    "ai automation agency contact india",
+    "mayank digital labs contact",
+    "digital marketing agency near me contact",
+    "free website audit india"
+  ],
+  alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact | Mayank Digital Labs",
-    description: "Get in touch for a strategy call on websites, SEO, ads, and AI automation.",
+    title: "Contact Mayank Digital Labs: Free Strategy Call",
+    description:
+      "Book a free strategy call for SEO, Google Ads, website development, and AI automation. Response within 24 hours. Based in Gurugram, serving clients worldwide.",
     url: `${siteConfig.domain}/contact`,
-    type: "website"
+    type: "website",
+    locale: "en_US",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Contact Mayank Digital Labs: Book a Free Strategy Call",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Mayank Digital Labs",
+    description:
+      "Book a free strategy call for SEO, ads, websites & AI automation. Response within 24 hours.",
+    images: ["/og-image.png"],
+  },
+};
+
+const contactBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.domain },
+    { "@type": "ListItem", position: 2, name: "Contact", item: `${siteConfig.domain}/contact` }
+  ]
+};
+
+const contactPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": `${siteConfig.domain}/contact#webpage`,
+  url: `${siteConfig.domain}/contact`,
+  name: "Contact Mayank Digital Labs",
+  description:
+    "Contact Mayank Digital Labs to book a free strategy call for SEO, Google Ads, website development, and AI automation. Response within 24 hours.",
+  isPartOf: { "@id": `${siteConfig.domain}/#website` },
+  about: { "@id": `${siteConfig.domain}/#organization` },
+  inLanguage: "en",
+  breadcrumb: { "@id": `${siteConfig.domain}/contact#breadcrumb` }
+};
+
+const contactLocalBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${siteConfig.domain}/#localbusiness`,
+  name: siteConfig.brandName,
+  url: siteConfig.domain,
+  telephone: siteConfig.phone,
+  email: siteConfig.email,
+  image: `${siteConfig.domain}/og-image.png`,
+  priceRange: "$$",
+  currenciesAccepted: "INR, USD",
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: siteConfig.workingHoursSchema.opens,
+      closes: siteConfig.workingHoursSchema.closes
+    }
+  ],
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Sector 39, Kanhai More",
+    addressLocality: siteConfig.businessLocality,
+    addressRegion: siteConfig.businessRegion,
+    postalCode: siteConfig.postalCode,
+    addressCountry: siteConfig.countryCode
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: "28.4595",
+    longitude: "77.0266"
+  },
+  hasMap: `https://maps.google.com/?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}`,
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.9",
+    reviewCount: "40",
+    bestRating: "5",
+    worstRating: "1"
   }
+};
+
+const contactFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: contactFaqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer }
+  }))
 };
 
 export default function ContactPage() {
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactBreadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactLocalBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactFaqSchema) }} />
+
       <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
         <Container className="max-w-4xl">
           <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
@@ -37,6 +144,27 @@ export default function ContactPage() {
             Share your goals, current marketing challenges, and growth targets. We&apos;ll respond with a practical
             roadmap tailored to your business.
           </p>
+        </Container>
+      </section>
+
+      {/* Calendly quick-book strip */}
+      <section className="border-b border-slate-100 bg-brand-50 py-8">
+        <Container className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-widest text-brand-600">Skip the wait</p>
+            <p className="mt-1 text-lg font-semibold text-ink-900">
+              Prefer to book a slot directly? Pick a time that works for you.
+            </p>
+          </div>
+          <a
+            href={siteConfig.calendlyUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow transition hover:bg-brand-700"
+          >
+            <CalendarDays className="h-4 w-4" />
+            Book a Call on Calendly
+          </a>
         </Container>
       </section>
 
