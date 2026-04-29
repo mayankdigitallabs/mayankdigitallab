@@ -72,6 +72,11 @@ export function TestimonialsSlider({ compact = false }: TestimonialsSliderProps)
                 </span>
               </div>
 
+              {item.result ? (
+                <p className="mb-3 inline-flex items-center rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-200">
+                  ↑ {item.result}
+                </p>
+              ) : null}
               <Quote className="mb-3 h-5 w-5 text-brand-500/75" />
               <p className="text-sm leading-relaxed text-slate-700 sm:text-base">{`"${item.quote}"`}</p>
 

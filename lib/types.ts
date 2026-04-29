@@ -55,6 +55,7 @@ export type Testimonial = {
   company: string;
   quote: string;
   rating: number;
+  result?: string;
 };
 
 export type FAQItem = {

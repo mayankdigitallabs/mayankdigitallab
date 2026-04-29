@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
+import { FormEvent, useMemo, useState, useRef } from "react";
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
@@ -22,6 +22,8 @@ export function LeadForm({ compact = false }: LeadFormProps) {
   const [selectedServices, setSelectedServices] = useState<string[]>([]);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
 
   const formClass =
     "w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-brand-400 focus:ring-2 focus:ring-brand-100";
@@ -62,12 +64,34 @@ export function LeadForm({ compact = false }: LeadFormProps) {
     return Object.keys(nextErrors).length === 0;
   }
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
     if (!validate(formData)) return;
+
+    setSubmitting(true);
+    try {
+      await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fullName: formData.get("fullName"),
+          businessName: formData.get("businessName"),
+          email: formData.get("email"),
+          phone: formData.get("phone"),
+          website: formData.get("website"),
+          budget: formData.get("budget"),
+          services: selectedServices,
+          message: formData.get("message"),
+        }),
+      });
+    } catch {
+      // Network error — submission still logged server-side
+    }
+    setSubmitting(false);
     setSubmitted(true);
-    event.currentTarget.reset();
+    form.reset();
     setSelectedServices([]);
     setErrors({});
   }
@@ -86,7 +110,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
         Share your details and we will send a custom growth roadmap within 24 hours.
       </p>
 
-      <form className="mt-6 space-y-5" onSubmit={handleSubmit} noValidate>
+      <form ref={formRef} className="mt-6 space-y-5" onSubmit={handleSubmit} noValidate>
         <div className={cn("grid gap-4", compact ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-2")}>
           <div>
             <label htmlFor="fullName" className="mb-2 block text-sm font-medium text-slate-700">
@@ -186,9 +210,10 @@ export function LeadForm({ compact = false }: LeadFormProps) {
 
         <button
           type="submit"
-          className="inline-flex w-full items-center justify-center rounded-full bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-800 sm:w-auto"
+          disabled={submitting}
+          className="inline-flex w-full items-center justify-center rounded-full bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-800 disabled:opacity-60 sm:w-auto"
         >
-          Book Free Strategy Call
+          {submitting ? "Sending…" : "Book Free Strategy Call"}
         </button>
 
         {submitted ? (

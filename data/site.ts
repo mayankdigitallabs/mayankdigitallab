@@ -14,8 +14,8 @@ export const siteConfig = {
   countryCode: "IN",
   mapEmbedQuery: "Sector 39 Kanhai More, Gurugram, Haryana 122022, India",
   phone: "+91 8882663340",
-  // TODO: Switch to professional email after custom domain setup e.g. mayank@mayankdigitallabs.com
-  email: "mayankdigitallabs@gmail.com",
+  email: "mayankdigitallab@gmail.com",
+  calendlyUrl: "https://calendly.com/mayankdigitallabs",
   workingHours: "Mon - Sat: 10:00 AM to 7:00 PM IST",
   workingHoursDisplay: "Mon \u2013 Sat: 10:00 AM \u2013 7:00 PM IST",
   workingHoursSchema: { opens: "10:00", closes: "19:00" },

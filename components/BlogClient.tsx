@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { siteConfig } from "@/data/site";
 import { type BlogPost } from "@/data/blogs";
 
@@ -109,22 +110,22 @@ function formatDate(dateStr: string): string {
   });
 }
 
-/* ── Brand tokens ── */
+/* ── Brand tokens (aligned with main site) ── */
 const C = {
-  dark: "#1a1208",
-  orange: "#d4820a",
-  orangeHover: "#b86e08",
-  cream: "#faf6ee",
-  body: "#2a221a",
-  muted: "#72665a",
-  border: "#e8dfd4",
+  dark: "#0e1325",
+  orange: "#385df7",
+  orangeHover: "#273fdb",
+  cream: "#f3f5fb",
+  body: "#1e293b",
+  muted: "#64748b",
+  border: "#e2e8f0",
   cardBg: "#ffffff",
-  orangeBadgeBg: "rgba(212,130,10,0.11)",
+  orangeBadgeBg: "rgba(56,93,247,0.08)",
 } as const;
 
 const fontMono = "'DM Mono', 'Courier New', monospace";
-const fontSerif = "'Fraunces', Georgia, serif";
-const fontSans = "'Instrument Sans', system-ui, sans-serif";
+const fontSerif = "'Sora', system-ui, sans-serif";
+const fontSans = "'Manrope', system-ui, sans-serif";
 
 /* ── Shared sub-components ── */
 
@@ -229,14 +230,16 @@ function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryC
           (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(26,18,8,0.08)";
         }}
       >
-        <img
-          src={getCover(post.slug)}
-          alt={`${post.title}: Mayank Digital Lab`}
-          width={800}
-          height={420}
-          loading="eager"
-          style={{ width: "100%", height: 240, objectFit: "cover", display: "block" }}
-        />
+        <div style={{ position: "relative", width: "100%", height: 240 }}>
+          <Image
+            src={getCover(post.slug)}
+            alt={`${post.title}: Mayank Digital Lab`}
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover"
+            priority
+          />
+        </div>
         <div style={{ padding: "22px 24px 26px", flex: 1, display: "flex", flexDirection: "column" }}>
           <CategoryBadge label={post.category} onClick={onCategoryClick} />
           <h2
@@ -286,14 +289,15 @@ function PickCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: 
           (e.currentTarget as HTMLElement).style.boxShadow = "0 1px 8px rgba(26,18,8,0.06)";
         }}
       >
-        <img
-          src={getCover(post.slug)}
-          alt={`${post.title}: Mayank Digital Lab`}
-          width={400}
-          height={200}
-          loading="lazy"
-          style={{ width: "100%", height: 116, objectFit: "cover", display: "block" }}
-        />
+        <div style={{ position: "relative", width: "100%", height: 116 }}>
+          <Image
+            src={getCover(post.slug)}
+            alt={`${post.title}: Mayank Digital Lab`}
+            fill
+            sizes="(max-width: 1024px) 50vw, 25vw"
+            className="object-cover"
+          />
+        </div>
         <div style={{ padding: "12px 14px 14px", flex: 1, display: "flex", flexDirection: "column" }}>
           <CategoryBadge label={post.category} size="sm" onClick={onCategoryClick} />
           <h3
@@ -343,14 +347,15 @@ function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: 
           (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 10px rgba(26,18,8,0.06)";
         }}
       >
-        <img
-          src={getCover(post.slug)}
-          alt={`${post.title}: Mayank Digital Lab`}
-          width={400}
-          height={220}
-          loading="lazy"
-          style={{ width: "100%", height: 168, objectFit: "cover", display: "block" }}
-        />
+        <div style={{ position: "relative", width: "100%", height: 168 }}>
+          <Image
+            src={getCover(post.slug)}
+            alt={`${post.title}: Mayank Digital Lab`}
+            fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className="object-cover"
+          />
+        </div>
         <div style={{ padding: "16px 18px 20px", flex: 1, display: "flex", flexDirection: "column" }}>
           <CategoryBadge label={post.category} onClick={onCategoryClick} />
           <h3
@@ -570,10 +575,10 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
 
   return (
     <div style={{ background: C.cream, minHeight: "100vh", fontFamily: fontSans }}>
-      {/* Google Fonts for MCP brand typography */}
+      {/* DM Mono for meta labels — Sora/Manrope loaded by root layout */}
       <style
         dangerouslySetInnerHTML={{
-          __html: `@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');`,
+          __html: `@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');`,
         }}
       />
 
