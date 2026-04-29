@@ -1,8 +1,13 @@
-﻿# Blog Standards: MCP Education Portal
+# Blog Standards — Mayank Digital Labs
+
+**Site:** https://www.mayankdigitallabs.in  
+**Brand:** Mayank Digital Labs  
+**Email:** mayankdigitallab@gmail.com  
+**GitHub:** https://github.com/mayankdigitallab-pixel/mayankdigitallab  
 
 ---
 
-## STEP 0: Content Strategy (Do This FIRST Before Writing HTML)
+## STEP 0 — Content Strategy (Do This FIRST Before Writing HTML)
 
 Before writing any blog HTML, use this prompt to plan the keyword strategy, title, meta, and content:
 
@@ -16,17 +21,19 @@ Main Keyword: "{{MAIN KEYWORD}}"
 
 IMPORTANT GOAL:
 - Rank this blog quickly on Google (fast indexing + low competition)
-- Target GLOBAL audience (USA, UK, worldwide)
+- Targeting: Primary — India (Hindi-speaking professionals, English content)
+             Secondary — USA, UK, Global
+- Add "India" in title when relevant — CTR increases significantly for Indian searches
 - Keep it simple, clear, and beginner-friendly
 
 Requirements:
-1. Length: 1200–1800 words (sweet spot: strong authority without fluff)
+1. Length: 1200–1800 words (sweet spot — strong authority without fluff)
 2. Keyword Strategy:
    - Use the EXACT main keyword in: Title, First 100 words, At least 3–5 headings
    - Add 5–8 related long-tail keywords naturally
 3. Title Rules:
    - Must be highly clickable
-   - Include year (2025 or 2026)
+   - Include year (2026)
    - Use simple words like: "What is", "Guide", "Explained", "Examples"
 4. Structure:
    - H1 Title
@@ -38,14 +45,33 @@ Requirements:
    - Simple explanations (easy English)
 5. SEO Optimization:
    - Meta title (max 60 characters)
-   - Meta description (max 155 characters)
+   - Meta description (max 155 characters) — use this formula:
+     [Main keyword] + [Specific benefit/number] + [Action word] + [Year]
+     ❌ "Complete guide to IDE and code editors for developers in 2026."
+     ✅ "Compare 7 best IDEs of 2026 — VS Code, JetBrains, Neovim. Find which saves you the most time. Free & paid."
    - Use keyword naturally (no stuffing)
-   - FAQ section (3–5 questions based on Google search intent)
+   - FAQ section: Copy EXACT questions from Google's "People Also Ask" box for your main keyword — this directly increases featured snippet chances
 6. Writing Style: Human-like, engaging, no fluff, no complex jargon
 7. Output: Title · Meta Title · Meta Description · Full Blog Content
 ```
 
-Once content is planned → convert it into full MCP HTML format following all rules below.
+Once content is planned → convert it into full HTML format following all rules below.
+
+---
+
+## STEP 0b — Existing Blog Refresh Rule
+
+Agar kisi blog ke impressions 200+ hain par CTR 0.5% se kam hai — us blog ko update karo:
+
+1. Title change karo (CTR formula use karo — section 6b-i dekho)
+2. Meta description rewrite karo (formula use karo — Step 0 dekho)
+3. `dateModified` update karo JSON-LD mein (aaj ki date)
+4. First 100 words rewrite karo with better hook
+5. Search Console → URL Inspection → "Request Indexing"
+
+**Priority blogs to refresh right now:**
+- `/blog/best-ide-code-editors-complete-guide-2026` — 637 impressions, 0.16% CTR ← fix this first
+- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — 297 impressions, 0% CTR
 
 ---
 
@@ -56,7 +82,7 @@ Once content is planned → convert it into full MCP HTML format following all r
 - Load via Google Fonts preconnect links at top of each HTML file
 - Font sizes: `clamp(2rem, 5vw, 3.2rem)` for h1, scale down for h2/h3
 
-### 2. Color Scheme (MCP Brand)
+### 2. Color Scheme (Brand)
 | Token | Hex |
 |---|---|
 | Primary orange | `#d4820a` |
@@ -66,17 +92,17 @@ Once content is planned → convert it into full MCP HTML format following all r
 | Muted text | `#72665a` |
 
 ### 3. HTML Structure (no full doc tags)
-- NO `<html>`, `<head>`, `<body>`, `<nav>`, `<footer>`: Next.js layout provides these
+- NO `<html>`, `<head>`, `<body>`, `<nav>`, `<footer>` — Next.js layout provides these
 - Structure order: Google Fonts link → `<style>` → JSON-LD schema → breadcrumb → hero → TOC → intro → sections → CTA → FAQs
 
 ### 4. SEO Elements (every blog must have)
-- `<meta name="description">`: 150–160 chars, compelling, includes keyword
-- `<meta name="keywords">`: 8–12 comma-separated keywords
+- `<meta name="description">` — 150–160 chars, compelling, includes keyword
+- `<meta name="keywords">` — 8–12 comma-separated keywords
 - Canonical URL tag
 - Open Graph tags: `og:title`, `og:description`, `og:image`, `og:url`, `og:type`, `og:locale`
 - Twitter Card tags: `twitter:card`, `twitter:title`, `twitter:description`, `twitter:image`
 
-### 4a. Complete JSON-LD Schema Block (MANDATORY: paste into every blog)
+### 4a. Complete JSON-LD Schema Block (MANDATORY — paste into every blog)
 Place this full block at the top of the HTML file, before the breadcrumb HTML:
 
 ```html
@@ -87,8 +113,8 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
     {
       "@type": "Article",
       "@id": "https://www.mayankdigitallabs.in/blog/[slug]#article",
-      "headline": "[Full Blog Title: exact match to H1]",
-      "description": "[Meta description: 150–160 chars]",
+      "headline": "[Full Blog Title — exact match to H1]",
+      "description": "[Meta description — 150–160 chars]",
       "image": {
         "@type": "ImageObject",
         "url": "https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200",
@@ -97,19 +123,19 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
       },
       "author": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.mayankdigitallabs.in/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
         }
       },
-      "datePublished": "2026-04-09T08:00:00+00:00",
-      "dateModified": "2026-04-09T08:00:00+00:00",
+      "datePublished": "2026-04-28T08:00:00+00:00",
+      "dateModified": "2026-04-28T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.mayankdigitallabs.in/blog/[slug]"
@@ -117,7 +143,7 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
       "inLanguage": "en",
       "wordCount": 1500,
       "timeRequired": "PT8M",
-      "articleSection": "[Category: e.g. SEO, AI & Automation, Web Development]",
+      "articleSection": "[Category — e.g. SEO, AI & Automation, Web Development]",
       "keywords": ["keyword1", "keyword2", "keyword3"]
     },
     {
@@ -186,7 +212,7 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
 ```
 
 **Fill in for every blog:**
-- `[slug]` → URL slug (e.g. `what-is-vibe-coding-2026`)
+- `[slug]` → URL slug (e.g. `zoho-crm-automation-small-business-2026`)
 - `[Full Blog Title]` → exact H1 title
 - `[id]` → Pexels photo ID
 - `datePublished` + `dateModified` → today's date in ISO 8601
@@ -195,7 +221,7 @@ Place this full block at the top of the HTML file, before the breadcrumb HTML:
 - `articleSection` → match the blog category
 - `keywords` → same as meta keywords array
 
-### 4b. Breadcrumb HTML Markup (MANDATORY: place right after JSON-LD block)
+### 4b. Breadcrumb HTML Markup (MANDATORY — place right after JSON-LD block)
 Every blog must show a visible breadcrumb navigation at the top of the content:
 
 ```html
@@ -205,7 +231,7 @@ Every blog must show a visible breadcrumb navigation at the top of the content:
   <span aria-hidden="true"> › </span>
   <a href="/blog">Blog</a>
   <span aria-hidden="true"> › </span>
-  <span>[Blog Title Short: current page]</span>
+  <span>[Blog Title Short — current page]</span>
 </nav>
 ```
 
@@ -220,389 +246,212 @@ Add this CSS in the blog `<style>` block:
   color: #72665a;
   letter-spacing: 0.5px;
 }
-.mdl-breadcrumb a {
-  color: #d4820a;
-  text-decoration: none;
-}
-.mdl-breadcrumb a:hover {
-  text-decoration: underline;
-}
-.mdl-breadcrumb span[aria-hidden] {
-  margin: 0 6px;
-  opacity: 0.5;
-}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
 ```
 
 **Rules:**
 - Always 3 levels: Home › Blog › [Current Page Title]
-- Current page (last item) is NOT a link: it's just text
+- Current page (last item) is NOT a link — it's just text
 - `aria-label="Breadcrumb"` on `<nav>` for accessibility
 - Breadcrumb matches the `BreadcrumbList` JSON-LD exactly
 
-### 5. Global SEO (to get traffic from worldwide: MANDATORY)
-Every blog must target a global audience, not just India or any single region:
+### 5. Global SEO (MANDATORY)
+Every blog must target a global audience:
 
-- **`lang="en"`** on the wrapping article element (signals English to all global crawlers)
-- **hreflang `x-default`** meta tag: tells Google this page targets all English speakers globally
+- **`lang="en"`** on the wrapping article element
+- **hreflang `x-default`** meta tag:
   ```html
   <link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/[slug]" />
   ```
-- **Open Graph locale** set to `en_US` (globally understood):
+- **Open Graph locale** set to `en_US`:
   ```html
   <meta property="og:locale" content="en_US" />
   ```
-- **International date format** in JSON-LD: ISO 8601 (`2026-04-09`): no regional date formats
-- **Keywords must include global search intent**: use terms people search worldwide, not just Indian local terms. Include both US/UK spellings where relevant (e.g., "optimize" + "optimise")
-- **No geo-restricted content**: do not block or redirect based on country
-- **Core Web Vitals friendly**: images must have `width`/`height` attributes, use `loading="lazy"` on images below the fold
-- **Charset UTF-8** declared: `<meta charset="utf-8" />`
+- **International date format** in JSON-LD: ISO 8601 (`2026-04-28`)
+- **Keywords must include global search intent**
+- **Charset UTF-8**: `<meta charset="utf-8" />`
 - **Schema `inLanguage`**: set to `"en"` in JSON-LD Article schema
-- **Avoid INR-only pricing** in blog content: use global currency context or USD where applicable
+- **Avoid INR-only pricing** — use USD or global context
 
 ### 6. Content Rules
-- Word count: **1200–1800 words** per blog: the ideal sweet spot for fast ranking
-  - ❌ Under 800 words = weak authority, Google won't trust it
-  - ❌ Over 2500 words = slow ranking, becomes fluff-heavy
-  - ✅ 1200–1800 words = strong enough for authority, lean enough for fast indexing
+- Word count: **1200–1800 words**
 - Keyword density: 1–2% (do not stuff)
 - Use H2 for main sections, H3 for subsections
 - Images: from Pexels (free), with descriptive `alt` text including keyword
-- Include at least 1 external link to a credible source (Wikipedia, Google, Moz, etc.)
+- Include at least 1 external link to a credible source (Wikipedia, Google, Moz, Zoho docs, Salesforce docs, etc.)
 
 ### 6a. Slug Rule (MANDATORY)
-The URL slug must follow these rules: Google reads slugs as ranking signals:
+```
+✅ CORRECT: zoho-crm-automation-small-business-2026
+✅ CORRECT: salesforce-vs-zoho-crm-comparison-2026
+✅ CORRECT: website-cost-india-2026
+❌ WRONG:   whatIsZohoCRM (no camelCase)
+❌ WRONG:   zoho-crm-automation-complete-guide-for-beginners-in-2026 (too long)
+```
+- Lowercase + hyphens only
+- Include exact main keyword
+- Under 60 characters
+- End with `-2026`
+- No stop words
+
+### 6b. Exact Keyword Title Rule (CRITICAL)
+
+**Two separate titles — always write both:**
+
+| | Rule | Example |
+|---|---|---|
+| **H1 Title** | Can be longer, fully descriptive | "Best IDE & Code Editors 2026: VS Code vs JetBrains vs Vim — India Developer Guide" |
+| **Meta Title** | MAX 60 characters strictly | "Best IDE & Code Editors 2026: VS Code vs JetBrains" |
+
+Meta title 60 chars se zyada hua toh Google apne aap truncate karta hai — CTR girta hai.
+**Always count characters before finalizing meta title.**
 
 ```
-✅ CORRECT: what-is-vibe-coding-guide-2026
-✅ CORRECT: n8n-vs-zapier-comparison-2026
-❌ WRONG:   whatIsVibeCoding (no camelCase)
-❌ WRONG:   what-is-vibe-coding-a-complete-guide-for-beginners-in-2026 (too long)
-❌ WRONG:   blog-post-1 (no keyword)
+✅ CORRECT H1:   "Zoho CRM Automation for Small Business: Complete Guide 2026"
+✅ CORRECT META: "Zoho CRM Automation for Small Business 2026" — 43 chars ✅
+
+✅ CORRECT H1:   "Salesforce vs Zoho CRM: Which is Better in 2026?"
+✅ CORRECT META: "Salesforce vs Zoho CRM: Which is Better? 2026" — 46 chars ✅
+
+❌ WRONG META:   "Zoho CRM Automation Complete Guide for Small Business Owners 2026" — 65 chars, too long
+❌ WRONG:        "Understanding Zoho Automation Trends in 2026" — no keyword, no hook
 ```
 
-- Use lowercase letters and hyphens only: no underscores, no spaces
-- Include exact main keyword in the slug
-- Keep slug under 60 characters
-- Include year at the end: `-2026`
-- No stop words: remove "a", "an", "the", "and", "or", "but", "in", "on", "at"
-
-### 6b-i. Exact Keyword Title Rule (CRITICAL for fast ranking)
-The blog title MUST start with the exact main keyword: no exceptions:
-
+**"India" word — kab add karein, kab nahi:**
 ```
-✅ CORRECT: "What is Vibe Coding? Beginner's Guide 2026"
-✅ CORRECT: "n8n vs Zapier: Complete Comparison Guide 2026"
-❌ WRONG:   "Understanding Vibe Coding Trends in 2026"
-❌ WRONG:   "A Complete Guide to Understanding n8n and Zapier"
+✅ Add "India" when: pricing, local services, agency, cost, hiring topics
+   "Website Cost in India 2026" ✅
+   "Best SEO Agency in India 2026" ✅
+
+❌ Don't add "India" when: global tools, software, AI, comparisons
+   "VS Code vs JetBrains 2026" — India mat lagao ❌
+   "What is Claude Console 2026" — India irrelevant hai ❌
 ```
 
-- First word(s) of title = exact main keyword
-- Then add: year, "Guide", "Explained", "Examples", "vs", "How to"
-- Same rule applies to H1 and meta title
-
-### 6b-ii. CTR Title Formula (More Clicks = Higher Rankings)
-A high CTR (Click-Through Rate) tells Google your result is popular → rankings go up automatically.
-
-**The Formula:**
+### 6b-i. CTR Title Formula
 ```
 [Main Keyword] + [Power Word] + [Number or Year] + [Benefit or Curiosity Hook]
 ```
 
-**Power Words that boost clicks:**
-| Category | Words to Use |
-|---|---|
-| Speed | Fast, Quick, In 5 Minutes, Instantly |
-| Easy | Simple, Beginner-Friendly, Step-by-Step, No Experience Needed |
-| Value | Free, Without Paying, Best Free |
-| Trust | Proven, Works in 2026, Expert, Real |
-| Curiosity | You Didn't Know, Most People Miss, Secret, Hidden |
-| Size | Complete, Ultimate, Full, Everything You Need |
-
-**Title Templates that always get high CTR:**
+**Title Templates:**
 ```
 ✅ What is [Keyword]? Complete Beginner's Guide (2026)
-✅ [Keyword] Explained in 5 Minutes: With Real Examples
+✅ [Keyword] Explained in 5 Minutes — With Real Examples
 ✅ [Tool A] vs [Tool B]: Which One is Better in 2026?
 ✅ How to [Keyword] Step-by-Step (Even If You're a Beginner)
-✅ 7 Best [Keyword] Tools in 2026: Free & Paid
-✅ [Keyword]: What It Is, How It Works, and Why It Matters
+✅ 7 Best [Keyword] Tools in 2026 — Free & Paid
 ```
-
-**Bracket trick: adds extra info without making title long:**
-```
-✅ What is Vibe Coding? Beginner's Guide 2026 [With Examples]
-✅ n8n vs Zapier: Full Comparison 2026 [Free Tool Included]
-```
-
-**Rules:**
-- Always include a number if possible (numbers increase CTR by 36%)
-- Keep meta title under 60 characters: Google cuts it off after that
-- Never use ALL CAPS: it looks spammy and reduces trust
-- Test: read your title out loud: if it sounds boring, rewrite it
-
-### 6b. Featured Snippet Optimization (Win Position 0 on Google)
-Google shows "featured snippets": the answer box at the very top. Every blog must be structured to win it:
-
-**For "What is X" blogs:**
-```html
-<p><strong>[Main Keyword]</strong> is [one clear sentence definition in under 50 words].</p>
-```
-Place this in the first paragraph, immediately after H1.
-
-**For "How to" blogs: use numbered steps:**
-```html
-<ol>
-  <li><strong>Step 1:</strong> Do this first...</li>
-  <li><strong>Step 2:</strong> Then do this...</li>
-</ol>
-```
-
-**For "vs" comparison blogs: use a table:**
-```html
-<table>
-  <tr><th>Feature</th><th>Tool A</th><th>Tool B</th></tr>
-  <tr><td>Price</td><td>Free</td><td>$20/month</td></tr>
-</table>
-```
-
-**For "Best X" or list blogs: use a bullet list with bolded answers:**
-```html
-<ul>
-  <li><strong>Best for beginners:</strong> Tool A: because...</li>
-</ul>
-```
-
-- Always include a direct answer in the first 100 words
-- Use exact question phrases as H2/H3 headings (e.g. "What is Vibe Coding?", "How does Vibe Coding work?")
-- These match exactly what people type in Google → higher chance of snippet
 
 ### 6b-ii. Internal Linking Strategy (MANDATORY)
-Every blog must include exactly:
-- **2–3 links to other MCP blog posts**: use relevant anchor text with keywords
-- **1 link to homepage or a service page** (e.g. `/services`, `/ai-agent-automation-services`, `/`)
+Every blog must include:
+- **2–3 links to other blog posts** — use relevant anchor text with keywords
+- **1 link to homepage or a service page**
 
 Current blogs to link to:
-- `/blog/complete-seo-guide-2026`: for SEO-related topics
-- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026`: for automation topics
-- `/blog/what-is-mcp-model-context-protocol`: for AI/MCP topics
-- `/blog/ai-dealer-intelligence-system`: for B2B/AI topics
+- `/blog/complete-seo-guide-2026` — for SEO-related topics
+- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — for automation topics
+- `/blog/what-is-mcp-model-context-protocol` — for AI/MCP topics
+- `/blog/ai-dealer-intelligence-system` — for B2B/AI topics
+- `/blog/best-web-developer-delhi-ncr-2026` — for web development topics
+
+Service pages to link to:
+- `/ai-chatbot-crm-automation` — for CRM/Zoho/Salesforce blogs
+- `/ai-agent-automation-services` — for automation blogs
+- `/services` — for general service mention
 
 ### 6c. First 100 Words Rule (Strict)
-The first 100 words of every blog are the most important: Google reads them first.
-
-**Must include ALL of these in the first 100 words:**
-1. ✅ Exact main keyword (word-for-word, not paraphrased)
-2. ✅ One-sentence definition of the topic (plain English, under 50 words)
-3. ✅ Why it matters / who it helps (1 sentence)
-4. ✅ What the reader will learn (1 sentence promise)
-
-**Example (topic: "What is Vibe Coding"):**
-> Vibe Coding is a new way of writing software where you describe what you want in plain English, and AI writes the code for you. It helps non-developers build real apps without learning programming. In this guide, you will learn what vibe coding is, how it works, and the best tools to start today.
-
-- No filler phrases like "In today's fast-paced world..." or "Have you ever wondered..."
-- Start strong: first sentence must contain the keyword
-- Do NOT bury the definition in paragraph 3
+Must include ALL of these in first 100 words:
+1. ✅ Exact main keyword
+2. ✅ One-sentence definition (under 50 words)
+3. ✅ Why it matters / who it helps
+4. ✅ What the reader will learn
 
 ### 6d. Image SEO Rule (MANDATORY)
-Every image in the blog must be fully SEO-optimized: Google Images is a free traffic source:
-
 ```html
 <img
   src="https://images.pexels.com/photos/[id]/pexels-photo-[id].jpeg?auto=compress&cs=tinysrgb&w=1200"
-  alt="[main keyword]: [what the image shows, 5–10 words]"
+  alt="[main keyword] — [what the image shows, 5–10 words]"
   width="1200"
   height="630"
   loading="lazy"
 />
 ```
-
-**Rules:**
-- `alt` text MUST include the main keyword + a short description
-  - ✅ `alt="what is vibe coding: developer using AI to write code"`
-  - ❌ `alt="image1"` or `alt="photo"` or blank
-- Always use Pexels images with `?auto=compress&cs=tinysrgb&w=1200` for fast loading
-- Hero image: `loading="eager"` (above the fold, load immediately)
+- Hero image: `loading="eager"`
 - All other images: `loading="lazy"`
-- Add a caption below every image using a `<figcaption>` or styled `<p class="img-caption">`
-- Never use images wider than 1200px
+- Always add `<figcaption>` below every image
 
-### 6e. Content Uniqueness Rule (No AI-Sounding Content)
-Google penalises generic, repetitive, AI-sounding content. Every blog must feel original:
-
-**Banned phrases: never use these:**
+### 6e. Content Uniqueness Rule
+**Banned phrases — never use:**
 - "In today's fast-paced world..."
 - "In this comprehensive guide..."
 - "Whether you're a beginner or expert..."
 - "Let's dive in"
 - "It's worth noting that..."
-- "As we can see..."
 - "In conclusion, it is clear that..."
 
-**What to do instead:**
-- Start with a surprising fact, a question, or a bold statement
-  - ✅ "Most people think you need to know Python to build an app. You don't anymore."
-  - ✅ "Google processed 8.5 billion searches today. Here's how to get your share."
-- Write like you're explaining to a friend: casual but knowledgeable
-- Add your own opinion or recommendation at least once per blog
-- Include 1 unique insight or data point not commonly found (cite it)
-- Vary sentence length: mix short punchy sentences with slightly longer ones
-
-### 6e-i. FAQ Schema Rule (Get Rich Results on Google: MANDATORY)
-Every blog must have a FAQ section with proper JSON-LD schema: this gives you extra space in Google search results (people also ask + expandable answers).
-
-**FAQ Section HTML (place before References section):**
+### 6e-i. FAQ Schema Rule (MANDATORY)
 ```html
 <section class="mdl-faq">
   <h2>Frequently Asked Questions</h2>
   <div class="mdl-faq-item">
-    <h3>Question 1: use exact Google search phrase?</h3>
-    <p>Direct answer in 2–3 sentences. Plain English. No jargon.</p>
-  </div>
-  <div class="mdl-faq-item">
-    <h3>Question 2?</h3>
-    <p>Answer...</p>
+    <h3>Question 1?</h3>
+    <p>Direct answer in 2–3 sentences.</p>
   </div>
 </section>
 ```
-
-**FAQ JSON-LD Schema (add inside existing JSON-LD `@graph` array):**
-```json
-{
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is [main keyword]?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Direct answer in plain English, under 50 words."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does [main keyword] work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Simple explanation..."
-      }
-    }
-  ]
-}
-```
-
-**FAQ Question Rules:**
-- Write questions EXACTLY as people type them in Google (use Google's "People Also Ask" for ideas)
 - Minimum 4 questions, maximum 6
-- Questions must cover: What is it? How does it work? Is it free? Who should use it? What are alternatives?
-- Each answer: 40–80 words: short enough for featured snippets, long enough to be useful
-- Never repeat the same info already in the blog body
-
-### 6e-ii. Content Refresh Rule (Keep Rankings Alive Long-Term)
-Old blogs lose rankings over time if not updated. Google rewards fresh, updated content.
-
-**When to refresh a blog:**
-- Every 3 months: update date, add new info, check broken links
-- When a new tool/version is released that's relevant to the blog topic
-- When the blog drops from page 1 to page 2 in Google Search Console
-
-**What to update during a refresh:**
-1. ✅ Change `dateModified` in JSON-LD to today's date (ISO 8601)
-2. ✅ Update year in title if needed (2025 → 2026)
-3. ✅ Add 1–2 new paragraphs with latest information
-4. ✅ Replace outdated stats or tool prices
-5. ✅ Add new FAQ questions based on current Google searches
-6. ✅ Update internal links: add any new blogs published since last refresh
-7. ✅ Check all external links still work (fix any 404s)
-
-**After refreshing: do all 3 steps automatically:**
-- Commit with message: `"Refresh [blog title]: updated date, added [what was added]"`
-- Push to GitHub → Vercel redeploys
-- Save updated HTML to `C:\Users\Lenovo\Music\`
-
-**Pro tip:** Refreshing an old blog is 5x faster than writing a new one and can recover lost rankings within 7–14 days.
+- 40–80 words per answer
+- Copy EXACT questions from Google "People Also Ask" for your keyword — do not make up generic questions
 
 ### 6f. Publishing Speed Rule
-- **Minimum 1 blog per day**: publishing frequency is the biggest ranking factor
-- Never delay publishing: push to GitHub immediately after each blog is done
-- Speed of indexing depends on publishing frequency: more blogs = faster Google trust
+- **Minimum 1 blog per day**
+- Push to GitHub immediately after every blog
 
-### 6g. Writing Clarity Rule: "Child to Elder" Standard
-Every blog must be understood by ANYONE: a 10-year-old, a housewife, a retired person, OR a tech expert.
+### 6g. Writing Clarity Rule — "Child to Elder" Standard
+- No jargon without explanation
+- Real-world analogies for every technical concept
+- Short sentences — max 20 words
+- Avoid: "leverage", "utilize", "paradigm", "robust", "scalable"
 
-**Rules:**
-- No jargon without explanation. Every technical term must be explained in plain English immediately after
-- Use real-world analogies: compare tech concepts to everyday life:
-  - Example: "Think of an API like a waiter in a restaurant: you order food (request), the kitchen makes it (server), and the waiter brings it back (response)"
-  - Example: "n8n is like Lego blocks for software: you connect pieces together without needing to write code"
-- Short sentences: max 20 words per sentence
-- Every H2 section must start with a 1-line plain English summary before going deeper
-- Avoid: "leverage", "utilize", "paradigm", "robust", "scalable": use simple words instead
+### 6h. Visual Aids
+- Hero image: Pexels (free)
+- 1 image per major H2 section
+- Flow diagrams for "how it works" sections
+- Tools comparison table (MANDATORY for technical blogs):
 
-**Examples to always include:**
-- At least 2 real-world examples per major section
-- Examples must be relatable globally (not India-specific): reference USA, UK, global businesses
-- Show before/after comparisons where possible
-
-### 6h. Visual Aids: Images, Roadmaps & Diagrams
-Every blog must include visual support:
-
-**Images:**
-- Hero image: from Pexels: search `https://www.pexels.com/search/[topic]/` and use a relevant free image
-- Section images: 1 image per major H2 section (from Pexels)
-- Always include: `width`, `height`, `alt` (with keyword), `loading="lazy"`
-
-**Roadmaps / Flow Diagrams (use ASCII or HTML table):**
-- For "how it works" or "step-by-step" topics, always draw a simple flow:
-```
-User → Types question → AI reads tools → Fetches data → Returns answer
-```
-- Or use a simple HTML table as a comparison/roadmap grid
-
-**Tools Section (MANDATORY for technical blogs):**
-Include a "Tools You Need" or "Recommended Tools" section listing:
-- Tool name
-- What it does (1 line, plain English)
-- Free or Paid
-- Link (if applicable)
-
-Example format:
 | Tool | What It Does | Price |
 |---|---|---|
+| Zoho CRM | Manages customer data + automates follow-ups | Free tier available |
+| Salesforce | Enterprise CRM with advanced automation | Paid (from $25/user/month) |
 | n8n | Connects apps without code | Free (self-hosted) |
-| Zapier | Same but easier, cloud-based | Free tier available |
 
 ### 6i. References Section (MANDATORY)
-Every blog must end with a References section before the company CTA:
-
 ```html
 <h2>References & Further Reading</h2>
 <ul>
-  <li><a href="[url]" target="_blank" rel="noopener">Source Name: what it covers</a></li>
-  <!-- 3–5 credible sources: Google, Wikipedia, official tool docs, Moz, Search Engine Journal -->
+  <li><a href="[url]" target="_blank" rel="noopener">Source Name — what it covers</a></li>
 </ul>
 ```
-
 - Minimum 3 references
-- Sources: Google official docs, Wikipedia, Moz, Search Engine Journal, official tool websites
-- Opens in new tab (`target="_blank" rel="noopener"`)
+- Sources: Zoho official docs, Salesforce docs, Google, Wikipedia, Moz, Search Engine Journal
 
-### 6j. Company CTA Section: Mayank Digital Lab (MANDATORY, LAST SECTION)
-Every blog must end with a dedicated branded CTA section promoting Mayank Digital Lab services.
-Place this as the LAST section, after References and before FAQs:
-
+### 6j. Company CTA Section (MANDATORY — LAST SECTION)
 ```html
 <section class="mdl-company-cta">
   <div class="mdl-cta-inner">
-    <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
     <h2>Need Help with [Blog Topic Related Service]?</h2>
     <p>
-      At <strong>Mayank Digital Lab</strong>, we help businesses worldwide grow faster with
-      expert SEO, AI automation, web development, and digital marketing services.
-      Whether you're a startup or an established brand: we build systems that get results.
+      At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with
+      expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing.
+      Whether you're a startup or an established brand — we build systems that get results.
     </p>
     <div class="mdl-cta-services">
       <span>✅ SEO & Content Marketing</span>
       <span>✅ AI Automation & n8n Workflows</span>
+      <span>✅ Zoho CRM & Salesforce Setup</span>
       <span>✅ Website Design & Development</span>
       <span>✅ Performance Marketing (Google & Meta Ads)</span>
       <span>✅ WhatsApp & CRM Automation</span>
@@ -613,7 +462,7 @@ Place this as the LAST section, after References and before FAQs:
 </section>
 ```
 
-Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
+CTA CSS:
 ```css
 .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
 .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
@@ -627,13 +476,24 @@ Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
 .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 ```
 
+---
+
+### 6k. Mobile-First Content Rule (MANDATORY)
+Mobile visitors convert better (2.33% CTR vs 0.24% desktop) — always write mobile-first:
+
+- First paragraph max 3 lines — mobile mein long paras skip ho jaate hain
+- H2 headings conversational rakho — mobile users scan karte hain, read nahi karte
+- CTA button text short rakho: `"Get Free Call →"` not `"Click here to get a free strategy consultation call"`
+- No paragraph longer than 3 lines anywhere in the blog
+
+---
+
 ### 7. Styling Best Practices
-- Responsive: use `clamp()` for fluid font sizes, `max-width: 820px` for article
+- Responsive: `clamp()` for fluid font sizes, `max-width: 820px` for article
 - Reading progress bar at top (fixed, `z-index: 9999`)
 - Table of contents with jump links
 - Code blocks use DM Mono font
 - Callout boxes for tips/warnings
-- CTA section before FAQs
 
 ### 8. Performance Checklist
 - [ ] All images have `width`, `height`, `alt`, `loading="lazy"`
@@ -642,29 +502,11 @@ Add matching CSS for `.mdl-company-cta` in the blog's `<style>` block:
 - [ ] Mobile responsive verified
 - [ ] JSON-LD valid (test at schema.org/validator)
 
-### 8a. Blog Cover Image Rule: UNIQUE image per blog (MANDATORY)
+---
+
+### 8a. Blog Cover Image Rule — UNIQUE image per blog (MANDATORY)
 
 Every blog MUST have its own unique, topic-relevant cover image. Two blogs can NEVER share the same Pexels photo ID.
-
-**Why this matters:** The blog listing page (`/blog`) shows card thumbnails for every post. If two blogs use the same image, the grid looks broken and unprofessional. Google Images also de-duplicates identical images, reducing traffic.
-
-**Step 1: Choose the right image BEFORE writing the blog:**
-- Search Pexels for a keyword matching the blog topic (e.g. "DevOps pipeline", "AI chatbot", "cloud security lock", "coding laptop")
-- Pick an image that is **visually different** from all images already in use (listed below)
-- Use the same Pexels photo ID for both the HTML hero image AND the blog card
-
-**Step 2: Add the image to the blog HTML:**
-- Use the chosen Pexels ID in the hero `<img>` tag inside `data/[slug].html`
-- Also use it in `og:image`, JSON-LD, and `page.tsx` `openGraph.images`
-
-**Step 3: Register the cover in `components/BlogClient.tsx`:**
-After every new blog, add a line to the `coverImages` map:
-```ts
-// One-line description of what the image shows: topic relevance
-"your-new-blog-slug":
-  "https://images.pexels.com/photos/[ID]/pexels-photo-[ID].jpeg?auto=compress&cs=tinysrgb&w=800",
-```
-**NEVER publish a blog without adding its entry here.** Any slug missing from `coverImages` falls through to the generic `DEFAULT_COVER`, making it look identical to other unregistered blogs.
 
 **Current cover image registry (DO NOT reuse these IDs):**
 | Slug | Pexels ID | Shows |
@@ -686,22 +528,27 @@ After every new blog, add a line to the `coverImages` map:
 
 **Update this table every time you add a new blog.**
 
-### 9. Next.js Integration: 3 Files Required Per Blog (MANDATORY)
+After every new blog, add a line to the `coverImages` map in `components/BlogClient.tsx`:
+```ts
+// One-line description of what the image shows — topic relevance
+"your-new-blog-slug":
+  "https://images.pexels.com/photos/[ID]/pexels-photo-[ID].jpeg?auto=compress&cs=tinysrgb&w=800",
+```
 
-Every new blog requires exactly 3 files. Do all 3 automatically:
+---
 
-**File 1: HTML content:** `data/[slug].html`
-The full blog HTML fragment (no html/head/body tags).
+### 9. Next.js Integration — 3 Files Required Per Blog (MANDATORY)
 
-**File 2: Page route:** `app/blog/[slug]/page.tsx`
-Always use this exact pattern (copy for every new blog):
+**File 1 — HTML content:** `data/[slug].html`
+
+**File 2 — Page route:** `app/blog/[slug]/page.tsx`
 ```tsx
 import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Full Blog Title Here: Mayank Digital Lab",
+  title: "Full Blog Title Here — Mayank Digital Labs",
   description: "150–160 char meta description with primary keyword.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/[slug]",
@@ -710,7 +557,7 @@ export const metadata: Metadata = {
     title: "Full Blog Title Here",
     description: "150–160 char meta description with primary keyword.",
     url: "https://www.mayankdigitallabs.in/blog/[slug]",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -739,126 +586,103 @@ export default function BlogSlugPage() {
 }
 ```
 
-Fill in for every blog: `[slug]`, `[id]` (Pexels photo ID), title, description.
-**Never skip `generateMetadata`**: a page.tsx without it is invisible to Google (no `<title>`, no canonical, no og tags in `<head>`).
-
-**File 3: Blog registry:** `data/blogs.ts`
-Add a new entry to the `blogPosts` array:
+**File 3 — Blog registry:** `data/blogs.ts`
 ```ts
 {
   slug: "[slug]",
   title: "Full Blog Title Here",
   description: "150–160 char description with primary keyword.",
-  date: "2026-04-09",          // ISO 8601 format
+  date: "2026-04-28",
   category: "Category Name",
-  readTime: "8 min read",      // estimate based on word count
+  readTime: "8 min read",
   keywords: ["keyword 1", "keyword 2", "keyword 3"],
   featured: false,
   published: true,
 },
 ```
-Set `published: true` so it appears in the blog listing page.
-Never skip this: blog will be invisible on the site without it.
 
-### 9a. generateMetadata Rule: MANDATORY for Every Blog page.tsx
+### 9a. generateMetadata Rule — MANDATORY
+Every `app/blog/[slug]/page.tsx` MUST export a `metadata` const or `generateMetadata` function.
 
-Every `app/blog/[slug]/page.tsx` MUST export a `generateMetadata` function or a `metadata` const. Never create a page.tsx with only `dangerouslySetInnerHTML`: without `generateMetadata`, Next.js never writes `<title>`, `<link rel="canonical">`, or any `<meta og:*>` tags into the HTML `<head>`. Google sees blank metadata and will not confidently index the page.
+### 9b. Domain Consistency Rule — MANDATORY
 
-### 9b. Domain Consistency Rule: MANDATORY, Check Before Every Push
+**Only allowed domain: `www.mayankdigitallabs.in`**
 
-The **only allowed domain** across the entire site is: `www.mayankdigitallabs.in`
+Never use `mayankdigitallab.vercel.app`, `mcpdigital.in`, or any other domain.
 
-Never use `mcpdigital.in`, `mcpdigital.com`, or any other domain anywhere in blog files. Before every `git push`, do a find-and-replace search in your editor for `mcpdigital`: if any result appears, fix it before pushing.
-
-Every blog HTML file must use `www.mayankdigitallabs.in` in ALL of these locations:
+Every blog HTML must use `www.mayankdigitallabs.in` in ALL of these:
 - ✅ `<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/[slug]" />`
 - ✅ `<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/[slug]" />`
 - ✅ JSON-LD `"@id": "https://www.mayankdigitallabs.in/blog/[slug]#article"`
 - ✅ JSON-LD `"mainEntityOfPage": "https://www.mayankdigitallabs.in/blog/[slug]"`
 - ✅ JSON-LD `"author.url": "https://www.mayankdigitallabs.in"`
-- ✅ JSON-LD `"publisher.name": "Mayank Digital Lab"`
-- ✅ JSON-LD breadcrumb `"item"` URLs: all 3 levels
+- ✅ JSON-LD `"publisher.name": "Mayank Digital Labs"`
+- ✅ JSON-LD breadcrumb `"item"` URLs — all 3 levels
 - ✅ `hreflang href="https://www.mayankdigitallabs.in/blog/[slug]"`
-
-Two different domains on the same site causes Google to split ranking signals and stall indexing entirely.
 
 ### 9c. Pre-Push 3-File Verification Checklist (MANDATORY)
 
-Before every `git push`, verify all 3 files are correct. Do not push until all boxes are checked:
+**File 1 — `data/[slug].html`**
+- [ ] Domain is `www.mayankdigitallabs.in` everywhere
+- [ ] No mention of `mayankdigitallab.vercel.app` or `mcpdigital.in` anywhere
+- [ ] Author/Publisher name is `Mayank Digital Labs` in JSON-LD
+- [ ] `datePublished` and `dateModified` set to today's date in ISO 8601
+- [ ] Slug in all URLs matches actual file name exactly
 
-**File 1: `data/[slug].html`**
-- [ ] Domain is `www.mayankdigitallabs.in` in canonical, og:url, JSON-LD, breadcrumbs, hreflang
-- [ ] No mention of `mcpdigital.in` anywhere: search the file before pushing
-- [ ] Author name is `Mayank Digital Lab` in JSON-LD (not "MCP Digital" or any other name)
-- [ ] `datePublished` and `dateModified` are set to today's date in ISO 8601 format
-- [ ] Slug in all URLs matches the actual file name exactly
-
-**File 2: `app/blog/[slug]/page.tsx`**
-- [ ] `generateMetadata` export exists: not just the default page function
-- [ ] Canonical URL in metadata says `www.mayankdigitallabs.in/blog/[slug]`
+**File 2 — `app/blog/[slug]/page.tsx`**
+- [ ] `metadata` export exists
+- [ ] Canonical URL says `www.mayankdigitallabs.in/blog/[slug]`
 - [ ] `og:url` matches canonical exactly
-- [ ] Title is under 60 characters
-- [ ] Description is 150–160 characters
+- [ ] Title under 60 characters
+- [ ] Description 150–160 characters
 
-**File 3: `data/blogs.ts`**
+**File 3 — `data/blogs.ts`**
 - [ ] New entry added to `blogPosts` array
 - [ ] `published: true` is set
-- [ ] `slug` matches the folder name and HTML file name exactly
+- [ ] `slug` matches folder name and HTML file name exactly
 - [ ] `date` is today in `YYYY-MM-DD` format
 
-**After push: always do these 3 steps:**
-1. Open the live blog URL → right-click → View Page Source → confirm canonical says `www.mayankdigitallabs.in`
-2. Go to Search Console → URL Inspection → paste URL → click "Request Indexing"
-3. Go to `search.google.com/test/rich-results` → paste URL → confirm JSON-LD has zero errors
+**After push — always do these 4 steps:**
+1. Open live blog URL → View Page Source → confirm canonical says `www.mayankdigitallabs.in`
+2. Search Console → URL Inspection → paste URL → "Request Indexing"
+3. `search.google.com/test/rich-results` → paste URL → confirm JSON-LD zero errors
+4. Blog URL ko 2–3 relevant Reddit posts / Quora answers mein share karo same day — indexing 10x faster hoti hai
+
+---
 
 ### 10. Deploy After Every Blog (MANDATORY)
-After creating or updating any blog, automatically commit and push to GitHub: do NOT wait for the user to ask:
-
 ```bash
-git add data/[blog-slug].html CLAUDE.md   # or whichever files changed
-git commit -m "Add [blog title]: global SEO, MCP theme, all sections"
+git add data/[blog-slug].html app/blog/[blog-slug]/page.tsx data/blogs.ts
+git commit -m "Add [blog title]: SEO optimized, all sections complete"
 git push origin main
 ```
-
-- **GitHub push triggers Vercel auto-deploy**: site goes live within ~1-2 minutes
-- Always tell the user: "Pushed to GitHub. Vercel will deploy in ~1-2 minutes."
-- Commit message should briefly describe what was added/changed
+Vercel auto-deploys in ~1-2 minutes.
 
 ### 11. Save HTML File to Local Music Folder (MANDATORY)
-After every blog is created or updated and pushed to GitHub, also save a copy of the blog `.html` file to:
-
-```
-C:\Users\Lenovo\Music\
-```
-
-Use Node.js to copy the file:
 ```bash
 node -e "require('fs').copyFileSync('data/[blog-slug].html', 'C:/Users/Lenovo/Music/[blog-slug].html')"
 ```
 
-- For blogs whose HTML lives in a TSX file (not in `/data/`), extract the HTML content and save it as `[blog-slug].html` in the Music folder
-- Always confirm to the user: "HTML file saved to C:\Users\Lenovo\Music\[blog-slug].html"
-
 ---
 
-## 12. Off-Page SEO: Backlink Checklist (One-Time Setup)
-
-Do these once to build high-authority backlinks. Each gives a dofollow link that Google trusts.
-Once completed, update `data/site.ts` with the real profile URLs.
+### 12. Off-Page SEO — Backlink Checklist
 
 | Source | Priority | Status | Action |
 |---|---|---|---|
-| **Google Business Profile** | 🔴 Critical | ❌ Pending | business.google.com → create profile → add website URL |
-| **LinkedIn Company Page** | 🔴 Critical | ❌ Pending | linkedin.com/company → create page → add website URL → connect 50+ people |
-| **Clutch.co** | 🟠 High | ❌ Pending | clutch.co → free agency listing → add website URL (high-DA dofollow) |
-| **GoodFirms.co** | 🟠 High | ❌ Pending | goodfirms.co → free agency listing → high-DA backlink Google trusts |
-| **JustDial** | 🟡 Medium | ❌ Pending | justdial.com → list agency → add website URL |
-| **Sulekha** | 🟡 Medium | ❌ Pending | sulekha.com → list agency → add website URL |
-| **IndiaMART** | 🟡 Medium | ❌ Pending | indiamart.com → list agency → add website URL |
+| **Google Business Profile** | 🔴 Critical | ❌ Pending | business.google.com → add website URL |
+| **LinkedIn Company Page** | 🔴 Critical | ❌ Pending | linkedin.com/company/mayankdigitallabs |
+| **Clutch.co** | 🟠 High | ❌ Pending | Free agency listing → high-DA dofollow |
+| **GoodFirms.co** | 🟠 High | ❌ Pending | Free agency listing → high-DA backlink |
+| **JustDial** | 🟡 Medium | ❌ Pending | List agency → add website URL |
+| **Sulekha** | 🟡 Medium | ❌ Pending | List agency → add website URL |
+| **IndiaMART** | 🟡 Medium | ❌ Pending | List agency → add website URL |
 
-**After completing each listing:**
-1. Get the real profile URL (e.g. `https://linkedin.com/company/mayankdigitallab`)
-2. Update `data/site.ts` → `socialLinks` array with the correct URLs
-3. Commit and push: Vercel deploys automatically
+---
 
-**Why this matters:** Each of these platforms has a Domain Authority (DA) of 70–90+. A backlink from any of them tells Google your site is trusted: which boosts ALL your blog rankings, not just one page.
+### 13. Recommended Blog Topics (Low Competition — Fast Ranking 2026)
+
+All topics from this list have been published. Add new topics here as identified.
+
+---
+
+*Last updated: 2026-04-29 | Domain: www.mayankdigitallabs.in | Brand: Mayank Digital Labs*
