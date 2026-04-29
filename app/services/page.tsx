@@ -71,7 +71,6 @@ const servicesWebPageSchema = {
   isPartOf: { "@id": `${siteConfig.domain}/#website` },
   about: { "@id": `${siteConfig.domain}/#organization` },
   inLanguage: "en",
-  breadcrumb: { "@id": `${siteConfig.domain}/services#breadcrumb` },
   speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2"] }
 };
 

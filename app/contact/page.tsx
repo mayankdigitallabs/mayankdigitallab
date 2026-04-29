@@ -68,8 +68,7 @@ const contactPageSchema = {
     "Contact Mayank Digital Labs to book a free strategy call for SEO, Google Ads, website development, and AI automation. Response within 24 hours.",
   isPartOf: { "@id": `${siteConfig.domain}/#website` },
   about: { "@id": `${siteConfig.domain}/#organization` },
-  inLanguage: "en",
-  breadcrumb: { "@id": `${siteConfig.domain}/contact#breadcrumb` }
+  inLanguage: "en"
 };
 
 const contactLocalBusinessSchema = {

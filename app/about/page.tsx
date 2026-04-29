@@ -116,7 +116,6 @@ const aboutPageSchema = {
   isPartOf: { "@id": `${siteConfig.domain}/#website` },
   about: { "@id": `${siteConfig.domain}/#organization` },
   inLanguage: "en",
-  breadcrumb: { "@id": `${siteConfig.domain}/about#breadcrumb` },
   speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2"] }
 };
 
