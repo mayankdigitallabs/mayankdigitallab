@@ -2,33 +2,7 @@ import Link from "next/link";
 import { getAllBlogPosts, type BlogPost } from "@/data/blogs";
 import { CopyLinkButton } from "@/components/CopyLinkButton";
 import { siteConfig } from "@/data/site";
-
-/* ── Cover image map ── */
-const coverImages: Record<string, string> = {
-  "what-is-mcp-model-context-protocol":
-    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "ai-dealer-intelligence-system":
-    "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "complete-seo-guide-2026":
-    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "n8n-vs-make-vs-zapier-complete-guide-2026":
-    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "cloud-misconfiguration-cost-guide-2026":
-    "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "wordpress-shopify-future-ai-2026":
-    "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "best-ai-tools-for-developers-2026":
-    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=400",
-  "notion-complete-guide-2026":
-    "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400",
-};
-
-function getCover(slug: string): string {
-  return (
-    coverImages[slug] ??
-    "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=400"
-  );
-}
+import { getCoverImage } from "@/lib/coverImages";
 
 function formatDate(d: string): string {
   return new Date(d).toLocaleDateString("en-US", {
@@ -320,6 +294,71 @@ export function BlogPostLayout({ post, html }: Props) {
       color: #d4820a;
       margin-top: auto;
     }
+
+    /* ── Author box ── */
+    .bpl-author {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 24px 40px;
+      border-top: 1px solid #e8dfd4;
+    }
+    .bpl-author-inner {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: #ffffff;
+      border: 1px solid #e8dfd4;
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .bpl-author-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #1a1208;
+      color: #d4820a;
+      font-family: 'Fraunces', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: -1px;
+    }
+    .bpl-author-info { flex: 1; min-width: 0; }
+    .bpl-author-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #d4820a;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .bpl-author-name {
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #1a1208;
+      margin: 0 0 3px;
+    }
+    .bpl-author-role {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: #d4820a;
+      margin: 0 0 10px;
+      display: block;
+    }
+    .bpl-author-bio {
+      font-size: 13px;
+      color: #72665a;
+      line-height: 1.7;
+      margin: 0;
+    }
+    @media (max-width: 480px) {
+      .bpl-author-inner { flex-direction: column; align-items: center; text-align: center; }
+    }
   `;
 
   return (
@@ -390,6 +429,21 @@ export function BlogPostLayout({ post, html }: Props) {
               <CopyLinkButton url={postUrl} />
             </div>
           </div>
+
+          {/* Author box */}
+          <div className="bpl-author">
+            <div className="bpl-author-inner">
+              <div className="bpl-author-avatar">MK</div>
+              <div className="bpl-author-info">
+                <span className="bpl-author-label">About the author</span>
+                <h3 className="bpl-author-name">Mayank Kumar</h3>
+                <span className="bpl-author-role">Founder &amp; Digital Marketing Expert, Mayank Digital Labs</span>
+                <p className="bpl-author-bio">
+                  Mayank is a web developer and digital marketing strategist with 5+ years of experience helping businesses across India, USA, and the UK grow through SEO, AI automation, and custom web development. He founded Mayank Digital Labs to bring enterprise-grade digital solutions to growing businesses.
+                </p>
+              </div>
+            </div>
+          </div>
         </main>
 
         {/* ── Right Sidebar ── */}
@@ -418,7 +472,7 @@ export function BlogPostLayout({ post, html }: Props) {
                 {recentPosts.map((p) => (
                   <Link key={p.slug} href={`/blog/${p.slug}`} className="bpl-recent-item">
                     <img
-                      src={getCover(p.slug)}
+                      src={getCoverImage(p.slug, 400)}
                       alt={p.title}
                       width={64}
                       height={64}
@@ -460,7 +514,7 @@ export function BlogPostLayout({ post, html }: Props) {
               {relatedPosts.map((p) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className="bpl-related-card">
                   <img
-                    src={getCover(p.slug)}
+                    src={getCoverImage(p.slug, 400)}
                     alt={p.title}
                     width={400}
                     height={200}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/site";
@@ -606,9 +606,12 @@ function NewsletterBanner() {
 }
 
 /* ── Main component ── */
+const PAGE_SIZE = 12;
+
 export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [searchTerm, setSearchTerm] = useState("");
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const categories = useMemo(
     () => ["All", ...Array.from(new Set(initialBlogPosts.map((p) => p.category))).sort()],
@@ -644,6 +647,12 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const latestPost = isDefaultView ? sortedPosts[0] ?? null : null;
   const editorsPicks = isDefaultView ? sortedPosts.slice(1, 5) : [];
   const gridPosts = isDefaultView ? sortedPosts.slice(5) : sortedPosts;
+  const visibleGridPosts = gridPosts.slice(0, visibleCount);
+  const hasMore = visibleCount < gridPosts.length;
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [activeCategory, searchTerm]);
 
   const schema = {
     "@context": "https://schema.org",
@@ -869,11 +878,46 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
             </button>
           </div>
         ) : gridPosts.length > 0 || !isDefaultView ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {(isDefaultView ? gridPosts : sortedPosts).map((post) => (
-              <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
-            ))}
-          </div>
+          <>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {visibleGridPosts.map((post) => (
+                <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+              ))}
+            </div>
+
+            {hasMore && (
+              <div style={{ textAlign: "center", marginTop: 40 }}>
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+                  style={{
+                    padding: "12px 32px",
+                    borderRadius: 999,
+                    background: "transparent",
+                    color: C.orange,
+                    border: `1.5px solid ${C.orange}`,
+                    fontSize: 13,
+                    fontWeight: 700,
+                    fontFamily: fontSans,
+                    cursor: "pointer",
+                    transition: "background 0.15s, color 0.15s",
+                  }}
+                  onMouseEnter={(e) => {
+                    const btn = e.currentTarget;
+                    btn.style.background = C.orange;
+                    btn.style.color = "#fff";
+                  }}
+                  onMouseLeave={(e) => {
+                    const btn = e.currentTarget;
+                    btn.style.background = "transparent";
+                    btn.style.color = C.orange;
+                  }}
+                >
+                  Load More ({gridPosts.length - visibleCount} remaining)
+                </button>
+              </div>
+            )}
+          </>
         ) : null}
 
         {/* Newsletter: always shown below content */}
