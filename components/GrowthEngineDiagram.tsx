@@ -70,12 +70,12 @@ const mobileGroups = [
 
 export function GrowthEngineDiagram() {
   return (
-    <section className="relative overflow-hidden bg-[#0d1b4b] py-16 text-white sm:py-20">
-      {/* Dot grid */}
+    <section className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-brand-50/40 py-16 sm:py-20">
+      {/* Subtle dot grid */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
-          backgroundImage: "radial-gradient(circle at 1px 1px, rgba(99,102,241,0.28) 1px, transparent 0)",
+          backgroundImage: "radial-gradient(circle at 1px 1px, rgba(56,93,247,0.10) 1px, transparent 0)",
           backgroundSize: "28px 28px",
         }}
       />
@@ -93,12 +93,12 @@ export function GrowthEngineDiagram() {
       <Container className="relative">
         {/* Heading */}
         <div className="mb-10 text-center">
-          <p className="mb-2 inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-indigo-200">
+          <p className="mb-2 inline-flex items-center gap-2 rounded-full border border-brand-300/50 bg-brand-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-700">
             How It All Connects
           </p>
-          <h2 className="font-heading text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 sm:text-4xl">
             Your complete growth stack,{" "}
-            <span className="bg-gradient-to-r from-indigo-300 to-cyan-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-brand-500 to-cyan-500 bg-clip-text text-transparent">
               one connected system
             </span>
           </h2>

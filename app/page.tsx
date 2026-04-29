@@ -411,7 +411,7 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           WHY US
          ═══════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden py-16 sm:py-20">
+      <section className="relative overflow-hidden bg-white py-16 sm:py-20">
         <Container className="relative">
           <SectionHeading
             eyebrow="Why Mayank Digital Labs"
@@ -487,7 +487,7 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           PRICING OVERVIEW
          ═══════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden py-16 sm:py-20">
+      <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-100/40 to-transparent" />
         <div className="pointer-events-none absolute -right-24 top-28 h-64 w-64 rounded-full bg-brand-200/35 blur-3xl" />
         <Container className="relative">
@@ -529,19 +529,18 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           AI AGENT AUTOMATION
          ═══════════════════════════════════════════════════════════ */}
-      <section id="ai-agent-automation" className="relative overflow-hidden bg-ink-900 py-16 text-white sm:py-20">
-        <div className="pointer-events-none absolute inset-0 bg-hero-grid opacity-80" />
-        <div className="pointer-events-none absolute -left-16 top-10 h-60 w-60 rounded-full bg-brand-500/25 blur-3xl" />
-        <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-brand-400/20 blur-3xl" />
+      <section id="ai-agent-automation" className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-brand-50/30 py-16 sm:py-20">
+        <div className="pointer-events-none absolute -left-16 top-10 h-60 w-60 rounded-full bg-brand-200/40 blur-3xl" />
+        <div className="pointer-events-none absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-brand-100/50 blur-3xl" />
 
         <Container className="relative">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/35 bg-brand-400/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
+          <p className="mb-4 inline-flex rounded-full border border-brand-300/60 bg-brand-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">
             AI Agent Automation
           </p>
-          <h2 className="font-heading text-3xl font-semibold leading-tight text-white sm:text-4xl">
+          <h2 className="font-heading text-3xl font-semibold leading-tight text-ink-900 sm:text-4xl">
             Modern AI Agent Packages for sales, support, and operations
           </h2>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-slate-200 sm:text-base">
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
             Benchmark-aligned with current agency pricing ranges in 2026. Build AI agents that qualify leads,
             automate follow-ups, sync CRM workflows, and improve team response speed.
           </p>
@@ -615,16 +614,16 @@ export default function HomePage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded-2xl border border-slate-700/80 bg-slate-900/60 p-4 shadow-sm transition hover:border-brand-300/70 hover:bg-slate-900"
+                className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md"
               >
-                <p className="text-sm font-semibold text-white">{item.label}</p>
-                <p className="mt-1 text-sm text-slate-300">{item.description}</p>
+                <p className="text-sm font-semibold text-ink-900">{item.label}</p>
+                <p className="mt-1 text-sm text-slate-500">{item.description}</p>
               </Link>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-700/70 bg-slate-900/55 p-4">
-            <p className="text-sm text-slate-200">
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+            <p className="text-sm text-slate-600">
               Need a custom AI scope? We will map stack, integrations, and QA model before final pricing.
             </p>
             <PrimaryLink href="/pricing?category=ai-agent-automation">View Full AI Pricing</PrimaryLink>
@@ -807,8 +806,8 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           TESTIMONIALS
          ═══════════════════════════════════════════════════════════ */}
-      <section id="testimonials" className="relative overflow-hidden py-16 sm:py-20">
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/20 via-brand-50/35 to-white/10" />
+      <section id="testimonials" className="relative overflow-hidden bg-white py-16 sm:py-20">
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-brand-50/20 via-brand-50/35 to-transparent" />
         <div className="pointer-events-none absolute left-12 top-12 h-52 w-52 rounded-full bg-brand-200/30 blur-3xl" />
         <Container className="relative">
           <SectionHeading
@@ -867,7 +866,7 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           NEWSLETTER
          ═══════════════════════════════════════════════════════════ */}
-      <section className="py-16 sm:py-20">
+      <section className="bg-slate-50 py-16 sm:py-20">
         <Container className="space-y-6">
           <SectionHeading
             eyebrow="Newsletter"
