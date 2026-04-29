@@ -1,9 +1,9 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best IDE & Code Editors 2026: Complete Guide: Mayank Digital Lab",
+  title: "Best IDE & Code Editors 2026: Complete Guide",
   description:
     "Best IDE & code editors in 2026: VS Code, JetBrains, Cursor, Vim, Neovim compared. Downloads, features, install steps, vibe coding explained. Global guide.",
   alternates: {

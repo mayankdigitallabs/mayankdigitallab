@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Use Claude with Less Tokens: Guide 2026 — Mayank Digital Lab",
+  title: "How to Use Claude with Less Tokens: Guide 2026",
   description: "Learn how to use Claude AI with fewer tokens and save money. Simple tricks to write better prompts, cut costs, and get smarter answers in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-with-less-tokens-2026",

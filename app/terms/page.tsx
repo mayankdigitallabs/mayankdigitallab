@@ -1,10 +1,10 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions",
-  description: "Terms and conditions for Mayank Digital Labs.",
+  title: "Terms & Conditions | Mayank Digital Labs",
+  description: "Review the terms and conditions governing Mayank Digital Labs digital marketing services, website development, and AI automation engagements.",
   alternates: {
     canonical: "/terms"
   },

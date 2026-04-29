@@ -1,10 +1,10 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Blog 2026: SEO, AI & Automation Guides | Mayank Digital Labs",
+  title: "Digital Marketing Blog 2026 | SEO, AI & Automation",
   description:
     "Expert guides on SEO, AI automation, n8n, MCP integrations, Google Ads, and digital marketing for businesses worldwide. Free, practical advice published daily.",
   keywords: [

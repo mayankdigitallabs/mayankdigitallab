@@ -1,0 +1,41 @@
+import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
+
+export const metadata: Metadata = {
+  title: "Website Cost in Delhi NCR 2026 — Complete Price Breakdown",
+  description: "What does a website cost in Delhi NCR in 2026? Complete price breakdown — basic sites, e-commerce, custom apps. Know what to pay before hiring.",
+  alternates: {
+    canonical: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
+  },
+  openGraph: {
+    title: "Website Cost in Delhi NCR 2026 — Complete Price Breakdown",
+    description: "How much does a website cost in Delhi NCR? Full price guide for basic sites, e-commerce, and custom apps — know before you hire.",
+    url: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
+    siteName: "Mayank Digital Lab",
+    type: "article",
+    locale: "en_US",
+    images: [
+      {
+        url: "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        width: 1200,
+        height: 630,
+        alt: "Website cost Delhi NCR 2026 — pricing and budget planning",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Cost Delhi NCR 2026 — Complete Price Breakdown",
+    description: "How much does a website cost in Delhi NCR? Full price guide for 2026.",
+    images: ["https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+  },
+};
+
+export default function WebsiteCostDelhiNCRPage() {
+  const html = fs.readFileSync(
+    path.join(process.cwd(), "data", "website-cost-delhi-ncr-2026.html"),
+    "utf8"
+  );
+  return <div dangerouslySetInnerHTML={{ __html: html }} />;
+}

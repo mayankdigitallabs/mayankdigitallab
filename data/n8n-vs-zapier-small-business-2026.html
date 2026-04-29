@@ -1,0 +1,459 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--orange:#d4820a;--dark:#1a1208;--cream:#faf6ee;--body:#2a221a;--muted:#72665a}
+body{background:var(--cream);color:var(--body);font-family:'Instrument Sans',sans-serif}
+.mdl-progress{position:fixed;top:0;left:0;height:3px;background:var(--orange);z-index:9999;width:0%;transition:width .1s linear}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.5px}
+.mdl-breadcrumb a{color:var(--orange);text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+article{max-width:820px;margin:0 auto;padding:0 24px 80px}
+h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;color:var(--dark);margin-bottom:16px;font-weight:700}
+h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:var(--dark);margin:48px 0 16px;font-weight:600}
+h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.4rem);color:var(--dark);margin:32px 0 12px;font-weight:600}
+p{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:16px}
+ul,ol{padding-left:20px;margin-bottom:16px}
+li{font-size:16px;line-height:1.75;color:var(--body);margin-bottom:8px}
+.meta-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px;font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)}
+.meta-tag{background:rgba(212,130,10,.12);border:1px solid rgba(212,130,10,.3);color:var(--orange);padding:4px 10px;border-radius:4px}
+.toc{background:#fff;border:1px solid rgba(212,130,10,.25);border-radius:8px;padding:24px 28px;margin:32px 0}
+.toc h2{font-size:1rem;font-family:'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin:0 0 16px;font-weight:500}
+.toc ol{margin:0}
+.toc li{font-size:14px;margin-bottom:8px}
+.toc a{color:var(--orange);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.callout{background:rgba(212,130,10,.08);border-left:3px solid var(--orange);border-radius:0 6px 6px 0;padding:16px 20px;margin:24px 0}
+.callout p{margin:0;font-size:15px}
+.verdict-card{border-radius:8px;padding:24px;margin:16px 0;border:1px solid rgba(212,130,10,.2)}
+.verdict-card.n8n{background:rgba(212,130,10,.06)}
+.verdict-card.zapier{background:rgba(26,18,8,.04)}
+.verdict-card h3{margin:0 0 10px}
+.verdict-card p{margin:0;font-size:15px}
+.verdict-card .tag{font-family:'DM Mono',monospace;font-size:11px;color:var(--orange);letter-spacing:2px;display:block;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+thead{background:var(--dark);color:var(--cream)}
+thead th{padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1px;font-weight:500}
+tbody tr:nth-child(even){background:rgba(212,130,10,.05)}
+td{padding:12px 16px;border-bottom:1px solid rgba(212,130,10,.15);vertical-align:top}
+figcaption{font-size:13px;color:var(--muted);font-family:'DM Mono',monospace;text-align:center;margin-top:8px;margin-bottom:24px}
+.mdl-faq{margin-top:48px}
+.mdl-faq-item{border-bottom:1px solid rgba(212,130,10,.2);padding:20px 0}
+.mdl-faq-item h3{margin:0 0 10px;font-size:1.05rem}
+.mdl-faq-item p{margin:0;font-size:15px}
+.references{margin-top:48px}
+.references ul{list-style:disc}
+.references li{font-size:15px}
+.references a{color:var(--orange)}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+@media(max-width:600px){article{padding:0 16px 60px}.toc{padding:16px}}
+</style>
+
+<div class="mdl-progress" id="mdl-progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026#article",
+      "headline": "n8n vs Zapier for Small Business: Which is Better in 2026?",
+      "description": "n8n vs Zapier for small business compared in 2026. See pricing, features & ease of use. Find which automation tool saves you more money and time.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-04-28T08:00:00+00:00",
+      "dateModified": "2026-04-28T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1500,
+      "timeRequired": "PT8M",
+      "articleSection": "AI & Automation",
+      "keywords": ["n8n vs zapier", "n8n vs zapier small business", "n8n vs zapier 2026", "zapier alternative", "n8n pricing", "zapier pricing 2026", "best automation tool small business"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"n8n vs Zapier for Small Business 2026","item":"https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is n8n better than Zapier for small business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your needs. n8n is free (self-hosted) and more powerful for technical users. Zapier is easier to use and requires zero server setup. For businesses with a developer or IT person, n8n saves significant money. For non-technical teams, Zapier is faster to start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Zapier cost vs n8n?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zapier's free plan allows 100 tasks/month. Paid plans start at $19.99/month (750 tasks) up to $599/month for 100,000 tasks. n8n is free when self-hosted on your own server. n8n Cloud starts at $20/month for 2,500 executions — significantly cheaper than Zapier at scale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is n8n used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "n8n is an open-source workflow automation tool that connects apps and APIs. It's used to build automations like: new lead → CRM entry → email → Slack alert; or Shopify order → invoice → tracking email. It works with 400+ apps and custom APIs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can n8n replace Zapier completely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most automation use cases, yes. n8n supports 400+ integrations and can replicate virtually everything Zapier does, often with more flexibility. The main limitation is that self-hosted n8n requires a server to run on, which Zapier does not."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026" />
+<meta charset="utf-8" />
+<meta name="description" content="n8n vs Zapier for small business compared in 2026. See pricing, features & ease of use. Find which automation tool saves you more money and time." />
+<meta name="keywords" content="n8n vs zapier, n8n vs zapier small business, n8n vs zapier 2026, zapier alternative, n8n pricing, zapier pricing 2026, best automation tool small business, n8n open source" />
+<meta property="og:title" content="n8n vs Zapier for Small Business: Which is Better in 2026?" />
+<meta property="og:description" content="n8n vs Zapier compared for small business in 2026. Pricing, features & ease of use — which saves you more money?" />
+<meta property="og:image" content="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="n8n vs Zapier for Small Business 2026" />
+<meta name="twitter:description" content="n8n vs Zapier compared — pricing, features & which saves small businesses more money in 2026." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>n8n vs Zapier for Small Business 2026</span>
+</nav>
+
+<article lang="en">
+  <div class="meta-bar">
+    <span class="meta-tag">AI & Automation</span>
+    <span>April 28, 2026</span>
+    <span>8 min read</span>
+    <span>Mayank Digital Labs</span>
+  </div>
+
+  <h1>n8n vs Zapier for Small Business: Which is Better in 2026?</h1>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="n8n vs zapier small business — developer comparing automation workflow tools on laptop"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>n8n and Zapier both automate your business workflows — but they're built for very different types of users.</figcaption>
+  </figure>
+
+  <p><strong>n8n vs Zapier</strong> is the top automation debate for small businesses in 2026. Both tools let you connect your apps and automate workflows — but they work very differently and cost very differently. Zapier is the easiest tool to start with. n8n is far cheaper and more powerful, but requires more setup. This guide breaks down pricing, features, ease of use, and real examples — so you can pick the right automation tool for your small business without wasting money.</p>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#overview">Quick Overview: n8n vs Zapier</a></li>
+      <li><a href="#pricing">Pricing Comparison 2026</a></li>
+      <li><a href="#features">Features Comparison</a></li>
+      <li><a href="#ease">Ease of Use</a></li>
+      <li><a href="#examples">Real Automation Examples</a></li>
+      <li><a href="#verdict">Which Should You Choose?</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="overview">Quick Overview: n8n vs Zapier</h2>
+
+  <div class="verdict-card n8n">
+    <span class="tag">N8N</span>
+    <h3>n8n — The Powerful Free Option</h3>
+    <p>Open-source automation tool. Free when self-hosted. 400+ integrations. Needs a server or technical setup. Best for developers and tech-savvy businesses who want unlimited automation without per-task fees.</p>
+  </div>
+
+  <div class="verdict-card zapier">
+    <span class="tag">ZAPIER</span>
+    <h3>Zapier — The Easy No-Code Option</h3>
+    <p>Cloud-based automation tool. Zero setup required. 6,000+ integrations. Pay per task — costs rise fast as you scale. Best for non-technical teams who want to start automating in 30 minutes with zero server management.</p>
+  </div>
+
+  <h2 id="pricing">Pricing Comparison 2026</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Plan</th>
+        <th>Zapier</th>
+        <th>n8n</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Free</td>
+        <td>100 tasks/month</td>
+        <td>Unlimited (self-hosted)</td>
+      </tr>
+      <tr>
+        <td>Starter/Basic</td>
+        <td>$19.99/month (750 tasks)</td>
+        <td>$20/month (2,500 executions)</td>
+      </tr>
+      <tr>
+        <td>Professional</td>
+        <td>$49/month (2,000 tasks)</td>
+        <td>$50/month (10,000 executions)</td>
+      </tr>
+      <tr>
+        <td>Team</td>
+        <td>$69/month (2,000 tasks)</td>
+        <td>$100/month (unlimited users)</td>
+      </tr>
+      <tr>
+        <td>10,000 tasks/month</td>
+        <td>~$299/month</td>
+        <td>~$50/month (n8n Cloud)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <p>💰 <strong>Real savings:</strong> At 10,000 automated tasks per month, Zapier costs $299 vs n8n Cloud's ~$50. That's $2,988/year vs $600/year. n8n saves you $2,388 annually at that scale. Self-hosted n8n is free.</p>
+  </div>
+
+  <h2 id="features">Features Comparison</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th>Zapier</th>
+        <th>n8n</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Integrations</td>
+        <td>6,000+ apps</td>
+        <td>400+ apps + custom APIs</td>
+      </tr>
+      <tr>
+        <td>Self-hosting</td>
+        <td>❌ No</td>
+        <td>✅ Yes (free)</td>
+      </tr>
+      <tr>
+        <td>Custom code (JavaScript/Python)</td>
+        <td>Limited</td>
+        <td>✅ Full support</td>
+      </tr>
+      <tr>
+        <td>Data stays on your server</td>
+        <td>❌ No (Zapier's cloud)</td>
+        <td>✅ Yes (self-hosted)</td>
+      </tr>
+      <tr>
+        <td>Multi-step workflows</td>
+        <td>✅ Yes</td>
+        <td>✅ Yes</td>
+      </tr>
+      <tr>
+        <td>Error handling &amp; retry</td>
+        <td>Basic</td>
+        <td>Advanced</td>
+      </tr>
+      <tr>
+        <td>Setup difficulty</td>
+        <td>Very easy</td>
+        <td>Medium (self-hosted needs server)</td>
+      </tr>
+      <tr>
+        <td>AI/LLM integrations</td>
+        <td>✅ Yes (OpenAI, Claude)</td>
+        <td>✅ Yes (OpenAI, Claude, Ollama)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="ease">Ease of Use</h2>
+
+  <h3>Zapier — Easiest to Start</h3>
+  <p>Sign up → pick trigger app → pick action app → connect them. You can have your first automation running in under 30 minutes. No server, no code, no technical knowledge needed. Zapier is designed for business owners and marketers, not developers.</p>
+
+  <h3>n8n — More Powerful, More Setup</h3>
+  <p>n8n has a visual workflow editor similar to Zapier. The big difference is self-hosting: you need a server (DigitalOcean, Railway, or a local machine) to run n8n for free. Once set up, the workflow editor is intuitive and much more flexible than Zapier. n8n Cloud removes the server requirement but costs money.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="n8n workflow automation example — developer building automated workflow on laptop screen"
+      width="1200"
+      height="630"
+      loading="lazy"
+    />
+    <figcaption>n8n's visual workflow editor lets you build complex automations with branching logic and custom code — far beyond what Zapier supports.</figcaption>
+  </figure>
+
+  <h2 id="examples">Real Automation Examples</h2>
+
+  <h3>Lead to CRM + Email + Slack Alert</h3>
+  <p>Someone fills your contact form → automatically added to Zoho CRM → welcome email sent → Slack message sent to your sales channel. Both n8n and Zapier handle this. In Zapier it takes 20 minutes. In n8n it takes 30 minutes but gives you more control over the data transformation.</p>
+
+  <h3>Shopify Order → Invoice → Shipping Update</h3>
+  <p>New Shopify order → create invoice in QuickBooks → send shipping confirmation email → update spreadsheet. Works in both tools. At 5,000 orders/month, n8n costs $50 and Zapier costs ~$149. n8n wins on price.</p>
+
+  <h3>AI-Powered Content Workflow</h3>
+  <p>New blog brief in Google Sheets → send to Claude AI for SEO outline → output to Notion draft → notify content team in Slack. n8n handles this better because it supports complex data transformation between the AI response and Notion. Zapier's AI integration is simpler but less flexible.</p>
+  <p>For AI-powered automations with n8n, read our <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">complete n8n vs Make vs Zapier guide</a>, or explore our <a href="/ai-agent-automation-services">AI Agent Automation services</a>.</p>
+
+  <h2 id="verdict">Which Should You Choose?</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Your Situation</th>
+        <th>Best Choice</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Non-technical, want to start today</td>
+        <td>Zapier</td>
+      </tr>
+      <tr>
+        <td>Have a developer or IT resource</td>
+        <td>n8n (self-hosted)</td>
+      </tr>
+      <tr>
+        <td>Running 1,000+ tasks/month</td>
+        <td>n8n (much cheaper)</td>
+      </tr>
+      <tr>
+        <td>Need 6,000+ app integrations</td>
+        <td>Zapier</td>
+      </tr>
+      <tr>
+        <td>Data privacy is critical</td>
+        <td>n8n (self-hosted)</td>
+      </tr>
+      <tr>
+        <td>Budget under $20/month</td>
+        <td>n8n Cloud or self-hosted</td>
+      </tr>
+      <tr>
+        <td>Building AI-powered workflows</td>
+        <td>n8n (more flexible)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <p>🏆 <strong>Our recommendation:</strong> Start with Zapier's free plan to test your automation ideas. Once you're running 1,000+ tasks/month, switch to n8n Cloud to cut costs by 70%. If you have a developer, start with self-hosted n8n from day one.</p>
+  </div>
+
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Is n8n better than Zapier for small business?</h3>
+      <p>It depends on your situation. n8n is free when self-hosted and far more powerful for technical users. Zapier is simpler with no setup required. For businesses with a developer, n8n saves significant money at scale. For non-technical teams, Zapier gets you started in 30 minutes with no server management needed.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How much does Zapier cost vs n8n?</h3>
+      <p>Zapier's free plan allows 100 tasks/month. Paid plans start at $19.99/month (750 tasks), scaling to $299/month for 10,000 tasks. n8n is free when self-hosted. n8n Cloud starts at $20/month for 2,500 executions. At 10,000 monthly tasks, n8n costs ~$50 vs Zapier's $299 — an 83% saving.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is n8n used for?</h3>
+      <p>n8n is an open-source workflow automation tool that connects apps and APIs without code. It's used to build automations like: new lead → CRM entry → welcome email → Slack alert, or Shopify order → invoice → shipping notification. It works with 400+ apps plus any custom API.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can n8n replace Zapier completely?</h3>
+      <p>For most automation use cases, yes. n8n supports 400+ integrations and replicates virtually everything Zapier does — often with more flexibility for complex workflows and data transformation. The main gap is Zapier's 6,000 app library, which n8n doesn't match, though n8n supports custom APIs to fill the gaps.</p>
+    </div>
+  </section>
+
+  <section class="references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://n8n.io/pricing/" target="_blank" rel="noopener">n8n Official — Pricing &amp; Plans 2026</a></li>
+      <li><a href="https://zapier.com/pricing" target="_blank" rel="noopener">Zapier Official — Pricing &amp; Plans 2026</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Zapier" target="_blank" rel="noopener">Wikipedia — Zapier Overview</a></li>
+    </ul>
+  </section>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need n8n or Zapier Automation Built for Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<script>
+const bar=document.getElementById('mdl-progress');
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  const pct=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;
+  bar.style.width=pct+'%';
+});
+</script>

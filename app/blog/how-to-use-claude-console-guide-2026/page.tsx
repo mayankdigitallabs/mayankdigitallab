@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Use Claude Console: Step-by-Step Guide 2026 — Mayank Digital Lab",
+  title: "How to Use Claude Console: Step-by-Step Guide 2026",
   description: "Learn how to use Claude Console step by step — so easy even a child can understand. Discover what tasks you can do and how it compares to Claude Chat for token usage.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-console-guide-2026",

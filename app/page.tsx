@@ -47,9 +47,9 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in India | SEO, Ads, AI Automation: Mayank Digital Labs",
+  title: "Digital Marketing Agency India | SEO, AI & Web | Mayank Digital Labs",
   description:
-    "Mayank Digital Labs is a digital marketing agency serving businesses across India with a strong NCR (Delhi, Gurugram, Noida) focus. SEO, Google Ads, Meta Ads, website development, and AI automation. 40+ clients. 4.9★ rated.",
+    "Mayank Digital Labs: SEO, Google Ads, AI automation & web development for businesses in India. 40+ clients, 4.9★ rated. Free strategy call.",
   alternates: { canonical: "/" },
   keywords: [...seoKeywords.home],
   openGraph: {

@@ -1,13 +1,13 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Gallery | Creative Design Work | Mayank Digital Labs",
   description:
-    "Browse Mayank Digital Labs gallery showcasing website designs, social media creatives, ad campaign snapshots, and branding assets.",
+    "See Mayank Digital Labs creative work: website designs, social media creatives, Google Ads visuals, and branding assets for real client campaigns.",
   alternates: {
     canonical: "/gallery"
   },

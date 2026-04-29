@@ -1,9 +1,9 @@
-﻿import { NavItem } from "@/lib/types";
+import { NavItem } from "@/lib/types";
 
 // Edit brand details, links, and contact information here.
 export const siteConfig = {
   brandName: "Mayank Digital Labs",
-  shortBrand: "MDL",
+  shortBrand: "Mayank Digital Labs",
   // TODO: Update to custom domain e.g. https://mayankdigitallabs.com
   domain: "https://www.mayankdigitallabs.in",
   tagline: "Website Development, SEO & AI Automation Agency in India. Based in Gurugram (NCR), serving clients across India and worldwide.",

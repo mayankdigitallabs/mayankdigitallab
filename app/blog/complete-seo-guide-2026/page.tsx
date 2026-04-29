@@ -1,37 +1,33 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import fs from "node:fs";
 import path from "node:path";
-import { getBlogPostBySlug } from "@/data/blogs";
-import { siteConfig } from "@/data/site";
-import { BlogPostLayout } from "@/components/BlogPostLayout";
+import { faqSchemas } from "@/lib/faq-schemas";
 
-export function generateMetadata(): Metadata {
-  const post = getBlogPostBySlug("complete-seo-guide-2026")!;
-  return {
-    title: `${post.title} | Mayank Digital Lab`,
-    description: post.description,
-    keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
-    alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
-    robots: { index: true, follow: true },
-    openGraph: {
-      type: "article",
-      title: post.title,
-      description: post.description,
-      url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab",
-      locale: "en_US",
-      images: [{ url: "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO Guide 2026: keyword research and ranking on Google" }]
-    },
-    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: ["https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200"] }
-  };
-}
+export const metadata: Metadata = {
+  title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step) | Mayank Digital Lab",
+  description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies that actually rank.",
+  keywords: ["SEO guide 2026", "how to rank #1 on Google", "technical SEO", "on-page SEO", "off-page SEO"],
+  alternates: { canonical: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026" },
+  openGraph: {
+    title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step)",
+    description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies.",
+    url: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026",
+    siteName: "Mayank Digital Lab",
+    type: "article",
+    locale: "en_US",
+    images: [{ url: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO guide 2026: analytics dashboard showing ranking data" }],
+  },
+  twitter: { card: "summary_large_image", title: "Complete SEO Guide 2026: How to Rank #1 on Google", description: "Step-by-step SEO guide: keyword research, on-page, technical, and off-page SEO strategies that rank fast in 2026.", images: ["https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+};
 
-export default function CompleteSeoGuidePage() {
-  const html = fs.readFileSync(
-    path.join(process.cwd(), "data", "complete-seo-guide-2026.html"),
-    "utf8"
+export default function BlogPage() {
+  const html = fs.readFileSync(path.join(process.cwd(), "data", "complete-seo-guide-2026.html"), "utf8");
+  const faq = faqSchemas["complete-seo-guide-2026"];
+  return (
+    <>
+      {faq && <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />}
+      <div dangerouslySetInnerHTML={{ __html: html }} />
+    </>
   );
-  const post = getBlogPostBySlug("complete-seo-guide-2026")!;
-  return <BlogPostLayout post={post} html={html} />;
 }
