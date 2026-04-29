@@ -33,10 +33,10 @@ export function Footer() {
 
           <div>
             <h3 className="text-lg font-semibold text-white">Services</h3>
-            <ul className="mt-3 space-y-2 text-sm text-slate-300">
+            <ul className="mt-3 space-y-2 text-sm">
               {services.map((service) => (
                 <li key={service.slug}>
-                  <Link className="transition hover:text-brand-200" href={`/services#${service.slug}`}>
+                  <Link className="text-slate-300 transition hover:text-brand-200" href={`/services#${service.slug}`}>
                     {service.title}
                   </Link>
                 </li>
@@ -46,10 +46,10 @@ export function Footer() {
 
           <div>
             <h3 className="text-lg font-semibold text-white">Resources</h3>
-            <ul className="mt-3 space-y-2 text-sm text-slate-300">
+            <ul className="mt-3 space-y-2 text-sm">
               {footerResources.map((resource) => (
                 <li key={resource.label}>
-                  <Link className="transition hover:text-brand-200" href={resource.href}>
+                  <Link className="text-slate-300 transition hover:text-brand-200" href={resource.href}>
                     {resource.label}
                   </Link>
                 </li>
@@ -66,13 +66,13 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone size={16} className="shrink-0 text-brand-300" />
-                <a href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`} className="transition hover:text-brand-200">
+                <a href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`} className="text-slate-300 transition hover:text-brand-200">
                   {siteConfig.phone}
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={16} className="shrink-0 text-brand-300" />
-                <a href={`mailto:${siteConfig.email}`} className="transition hover:text-brand-200">
+                <a href={`mailto:${siteConfig.email}`} className="text-slate-300 transition hover:text-brand-200">
                   {siteConfig.email}
                 </a>
               </li>
