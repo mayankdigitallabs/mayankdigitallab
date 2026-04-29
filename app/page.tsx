@@ -753,16 +753,18 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           LATEST BLOG: internal linking boost + SEO dwell time
          ═══════════════════════════════════════════════════════════ */}
-      <section className="bg-slate-50 py-16 sm:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-20">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-500/10 to-transparent" />
+        <Container className="relative">
           <SectionHeading
             eyebrow="From the Blog"
             title="Latest insights on SEO, AI & marketing"
             description="Practical guides, tool reviews, and playbooks from our team: updated every week."
+            dark
             action={
               <Link
                 href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 transition hover:text-brand-700"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-brand-300 transition hover:text-brand-200"
               >
                 View All Posts <ArrowRight size={16} />
               </Link>
