@@ -911,19 +911,21 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════
           LOCATION PAGES: Delhi NCR service coverage grid
          ═══════════════════════════════════════════════════════════ */}
-      <section className="bg-white py-16 sm:py-20">
-        <Container>
+      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-20">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-500/10 to-transparent" />
+        <Container className="relative">
           <SectionHeading
             eyebrow="Delhi NCR Coverage"
             title="Digital marketing services across Delhi NCR"
             description="We serve businesses in Noida, Delhi, Faridabad, Ghaziabad, Greater Noida, Dwarka, Rohini, Saket, Indirapuram, and Lajpat Nagar with expert SEO, web development, Google Ads, and social media services."
             align="center"
+            dark
           />
           <div className="space-y-10">
             {locationServices.map((svc) => (
               <div key={svc.slug}>
-                <h3 className="mb-4 font-heading text-lg font-semibold text-ink-900 flex items-center gap-3">
-                  <span className="inline-flex rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-700">
+                <h3 className="mb-4 font-heading text-lg font-semibold text-white flex items-center gap-3">
+                  <span className="inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-200">
                     {svc.shortName}
                   </span>
                   {svc.name} — Delhi NCR
@@ -933,10 +935,10 @@ export default function HomePage() {
                     <Link
                       key={`${svc.slug}-${loc.citySlug}`}
                       href={`/${svc.slug}-${loc.citySlug}`}
-                      className="group flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:bg-white hover:text-brand-700 hover:shadow-sm"
+                      className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-brand-300/60 hover:bg-white/10 hover:text-brand-200"
                     >
                       <span>{svc.shortName} in {loc.city}</span>
-                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-500" />
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-500 transition group-hover:translate-x-0.5 group-hover:text-brand-300" />
                     </Link>
                   ))}
                 </div>
