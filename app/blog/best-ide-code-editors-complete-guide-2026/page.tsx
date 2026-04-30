@@ -3,15 +3,15 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best IDE & Code Editors 2026: Complete Guide",
+  title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
   description:
-    "Best IDE & code editors in 2026: VS Code, JetBrains, Cursor, Vim, Neovim compared. Downloads, features, install steps, vibe coding explained. Global guide.",
+    "Compare 7 best IDEs 2026 — VS Code, JetBrains, Cursor, Vim & Neovim. Find the fastest code editor for your workflow. Free & paid options compared.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
   },
   openGraph: {
-    title: "Best IDE & Code Editors 2026: Complete Comparison Guide [With Install Steps]",
+    title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
     description:
       "VS Code, JetBrains, Cursor, Vim, Neovim & more: full comparison with downloads, features, install guides, and vibe coding explained.",
     url: "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best IDE & Code Editors 2026: Complete Guide",
+    title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
     description:
-      "Full comparison of VS Code, JetBrains, Cursor, Vim & more: with vibe coding explained.",
+      "Compare 7 best IDEs 2026 — VS Code, JetBrains, Cursor, Vim & Neovim. Find the fastest code editor for your workflow. Free & paid options compared.",
     images: [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
