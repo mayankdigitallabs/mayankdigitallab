@@ -776,7 +776,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "err-connection-closed-wordpress-fix-2026",
-    title: "ERR_CONNECTION_CLOSED WordPress Fix: All Causes and Solutions (2026)",
+    title: "ERR_CONNECTION_CLOSED WordPress Fix: 10 Causes and Exact Fixes (2026)",
     description: "ERR_CONNECTION_CLOSED on WordPress? Fix 10 causes fast: DNS conflicts, CNAME loops, SSL errors, GoDaddy and Hostinger hosting issues. Step-by-step guide 2026.",
     date: "2026-05-01",
     category: "Web Development",
