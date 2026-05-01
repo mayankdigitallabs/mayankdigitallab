@@ -183,6 +183,9 @@ const coverImages: Record<string, string> = {
   // Developer comparing platforms on laptop: wordpress vs nextjs
   "wordpress-vs-nextjs-business-website-2026":
     "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer troubleshooting DNS and hosting connection error on laptop: ERR_CONNECTION_CLOSED WordPress fix
+  "err-connection-closed-wordpress-fix-2026":
+    "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
