@@ -192,6 +192,36 @@ const coverImages: Record<string, string> = {
   // Person working on automation network diagram: Claude MCP with n8n advanced automation
   "claude-mcp-n8n-automation-guide-2026":
     "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop showing Anthropic Claude Console homepage: beginners guide
+  "claude-console-beginners-guide-2026":
+    "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Calculator and laptop showing AI cost analysis: Claude Console pricing
+  "claude-console-pricing-guide-2026":
+    "https://images.pexels.com/photos/4386326/pexels-photo-4386326.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer choosing between web interface and code: Claude Console vs API
+  "claude-console-vs-api-difference-2026":
+    "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Three AI model comparison on screens: Haiku vs Sonnet vs Opus
+  "claude-haiku-vs-sonnet-vs-opus-guide-2026":
+    "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Organized AI workspace with files and instructions: Claude Projects feature
+  "claude-projects-feature-kaise-use-karein-2026":
+    "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI generating code on developer screen: Claude se code kaise likhwao
+  "claude-se-code-kaise-likhwao-guide-2026":
+    "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Three AI assistants compared on screen: Claude vs ChatGPT vs Gemini
+  "claude-vs-chatgpt-vs-gemini-comparison-2026":
+    "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Workflow automation with AI on developer screen: n8n aur Claude connect
+  "n8n-aur-claude-connect-automation-guide-2026":
+    "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // 15 powerful use cases displayed on screen: what can you do with Claude Console
+  "what-can-you-do-with-claude-console-2026":
+    "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Claude connecting to real tools and APIs diagram: what is MCP guide
+  "what-is-mcp-model-context-protocol-guide-2026":
+    "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

@@ -1,0 +1,317 @@
+﻿<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<meta charset="utf-8" />
+<meta name="description" content="Claude Console beginners guide — step by step tutorial to set up, send your first prompt, and get results from Anthropic's Claude AI in under 10 minutes." />
+<meta name="keywords" content="Claude Console beginners guide, Claude Console step by step, how to use Claude Console, Claude Console tutorial 2026, getting started Claude Console, Anthropic Console beginner, Claude AI first steps, Claude Console setup guide" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026" />
+<meta property="og:title" content="Claude Console Beginners Guide: Step-by-Step Tutorial (2026)" />
+<meta property="og:description" content="Complete beginner's guide to Claude Console — set up your account, send your first prompt, and get results in under 10 minutes." />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026" />
+<meta property="og:image" content="https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Lab" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Console Beginners Guide — Step by Step 2026" />
+<meta name="twitter:description" content="Set up Claude Console and send your first prompt in under 10 minutes. Beginner-friendly tutorial." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-hero { max-width: 820px; margin: 40px auto 0; padding: 0 24px; }
+  .mdl-hero-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; margin-bottom: 16px; display: block; }
+  .mdl-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.2; margin-bottom: 20px; }
+  .mdl-hero-meta { display: flex; gap: 20px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; flex-wrap: wrap; }
+  .mdl-hero img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; }
+  .img-caption { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; }
+  .mdl-toc { background: #f0e8d8; border-left: 3px solid #d4820a; padding: 24px 28px; border-radius: 6px; max-width: 820px; margin: 0 auto 40px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin-bottom: 12px; }
+  .mdl-toc ol { padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; font-size: 14px; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: #1a1208; margin: 32px 0 12px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; }
+  .mdl-article ul, .mdl-article ol { padding-left: 24px; margin-bottom: 18px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; }
+  .mdl-article strong { color: #1a1208; }
+  .mdl-callout { background: #f0e8d8; border-left: 4px solid #d4820a; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
+  .mdl-callout p { margin: 0; font-size: 15px; }
+  .step-block { background: #fff; border: 1px solid #e8dece; border-radius: 8px; padding: 24px; margin: 16px 0; display: flex; gap: 20px; align-items: flex-start; }
+  .step-num { background: #d4820a; color: #fff; font-family: 'DM Mono', monospace; font-weight: 700; font-size: 14px; min-width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-content h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 8px; }
+  .step-content p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+  .mdl-faq { max-width: 820px; margin: 0 auto; padding: 60px 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8dece; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Instrument Sans', sans-serif; font-size: 16px; font-weight: 600; color: #1a1208; margin-bottom: 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; margin: 0; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026#article",
+      "headline": "Claude Console Beginners Guide: Step-by-Step Tutorial (2026)",
+      "description": "Complete beginner's guide to Claude Console — set up your account, send your first prompt, and get results in under 10 minutes.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://www.mayankdigitallabs.in" },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Lab", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/logo.svg" } },
+      "datePublished": "2026-05-03T08:00:00+00:00",
+      "dateModified": "2026-05-03T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026" },
+      "inLanguage": "en",
+      "wordCount": 1300,
+      "timeRequired": "PT7M",
+      "articleSection": "AI & Automation",
+      "keywords": ["Claude Console beginners guide", "how to use Claude Console", "Claude Console tutorial 2026", "getting started with Claude"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Claude Console Beginners Guide", "item": "https://www.mayankdigitallabs.in/blog/claude-console-beginners-guide-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I get started with Claude Console?", "acceptedAnswer": { "@type": "Answer", "text": "Go to console.anthropic.com, create a free account, and click 'New Prompt'. Type your message and press run. You'll get a response from Claude within seconds." } },
+        { "@type": "Question", "name": "Do I need a credit card to use Claude Console?", "acceptedAnswer": { "@type": "Answer", "text": "You can sign up and explore without a credit card. Once your free credits are used, you'll need to add a payment method to continue." } },
+        { "@type": "Question", "name": "What is a system prompt in Claude Console?", "acceptedAnswer": { "@type": "Answer", "text": "A system prompt is background instruction you give Claude before the conversation starts. It defines Claude's role, tone, and behaviour — like saying 'You are a helpful customer service agent for a UK e-commerce brand.'" } }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
+  <span>Claude Console Beginners Guide</span>
+</nav>
+
+<div class="mdl-hero">
+  <span class="mdl-hero-tag">AI & Automation · 7 min read</span>
+  <h1>Claude Console Beginners Guide: Step-by-Step Tutorial (2026)</h1>
+  <div class="mdl-hero-meta">
+    <span>📅 May 3, 2026</span>
+    <span>✍️ Mayank Digital Lab</span>
+    <span>🌍 Global Guide</span>
+  </div>
+  <img src="https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Claude Console beginners guide step by step — person learning AI tool on laptop" width="1200" height="630" loading="eager" />
+  <p class="img-caption">You don't need a technical background to use Claude Console. This guide gets you started in 10 minutes.</p>
+</div>
+
+<div class="mdl-toc" style="max-width:820px;margin:0 auto 40px;padding:24px 28px;">
+  <div class="mdl-toc-title">Table of Contents</div>
+  <ol>
+    <li><a href="#what-is">What is Claude Console?</a></li>
+    <li><a href="#setup">Step 1–3: Account Setup</a></li>
+    <li><a href="#first-prompt">Step 4–6: Your First Prompt</a></li>
+    <li><a href="#settings">Step 7–9: Key Settings Explained</a></li>
+    <li><a href="#tips">10 Beginner Tips</a></li>
+    <li><a href="#next">What to Do Next</a></li>
+    <li><a href="#references">References</a></li>
+  </ol>
+</div>
+
+<article lang="en" class="mdl-article">
+
+  <p><strong>Claude Console</strong> is Anthropic's official web interface for testing and using Claude AI. Zero coding required. If you know how to type and click a button, you can use it. This step-by-step beginners guide walks you through setting up your account, sending your first prompt, understanding the settings, and getting professional results from Claude in 2026.</p>
+
+  <h2 id="what-is">What is Claude Console?</h2>
+  <p>Claude Console is like a control room for Claude AI. You walk in, type instructions, adjust settings, and get responses — all inside a browser. It's built for everyone: marketers, writers, developers, students, and business owners.</p>
+  <p>Unlike Claude.ai (the consumer chat app), Console gives you access to technical settings like temperature, max tokens, and system prompts. This makes it far more powerful for professional use.</p>
+
+  <h2 id="setup">Steps 1–3: Account Setup</h2>
+
+  <div class="step-block">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h3>Go to console.anthropic.com</h3>
+      <p>Open your browser and visit <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a>. This is the official Anthropic developer portal. Don't confuse it with claude.ai — they're different products.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h3>Create a Free Account</h3>
+      <p>Click "Sign Up". Enter your email and create a password. Anthropic will send a verification email. Click the link to confirm your account. You do not need a credit card to sign up.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h3>Claim Your Free Credits</h3>
+      <p>After verifying your email, Anthropic adds free trial credits to your account. These let you run dozens of test prompts for free before adding a payment method. Check your balance under "Billing" in the left sidebar.</p>
+    </div>
+  </div>
+
+  <h2 id="first-prompt">Steps 4–6: Your First Prompt</h2>
+
+  <div class="step-block">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <h3>Click "Workbench" or "New Prompt"</h3>
+      <p>In the left sidebar, click <strong>Workbench</strong>. This opens the prompt testing environment — a split-screen with a System Prompt box at the top and a User Message box below.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">5</div>
+    <div class="step-content">
+      <h3>Write a System Prompt (Optional but Powerful)</h3>
+      <p>The system prompt is the background instruction you give Claude. Example: <em>"You are a helpful assistant for a UK travel blog. Write in a friendly, informative tone."</em> This shapes how Claude responds to everything you ask.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">6</div>
+    <div class="step-content">
+      <h3>Type Your Message and Click Run</h3>
+      <p>In the user message box, type your request. Example: <em>"Write a 200-word introduction for a blog post about visiting Rome in spring."</em> Click the <strong>Run</strong> button. Claude responds within seconds.</p>
+    </div>
+  </div>
+
+  <div class="mdl-callout">
+    <p>💡 <strong>First-timer tip:</strong> Your first prompt doesn't need to be perfect. Just ask Claude something simple — summarise a paragraph, rewrite a sentence, or explain a topic. Get a feel for how it responds before going deeper.</p>
+  </div>
+
+  <h2 id="settings">Steps 7–9: Key Settings Explained</h2>
+
+  <div class="step-block">
+    <div class="step-num">7</div>
+    <div class="step-content">
+      <h3>Choose Your Model</h3>
+      <p>On the right panel, you'll see a model dropdown. For beginners, select <strong>Claude Sonnet 4</strong>. It's the best balance of quality and cost. See our <a href="/blog/claude-haiku-vs-sonnet-vs-opus-guide-2026">Haiku vs Sonnet vs Opus guide</a> for help choosing.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">8</div>
+    <div class="step-content">
+      <h3>Adjust Temperature</h3>
+      <p>Temperature controls how creative Claude is. <strong>0 = very precise and consistent</strong>. <strong>1 = creative and varied</strong>. For factual tasks, use 0.1–0.3. For creative writing, try 0.7–0.9.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">9</div>
+    <div class="step-content">
+      <h3>Set Max Tokens</h3>
+      <p>Max tokens limits how long Claude's response can be. 500 tokens ≈ 375 words. 2000 tokens ≈ 1500 words. Set this to what you need — don't leave it at max unless necessary, as it affects cost.</p>
+    </div>
+  </div>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Claude Console settings panel — temperature and max tokens for beginners" width="1200" height="630" loading="lazy" />
+    <p class="img-caption">The right panel in Claude Console controls model, temperature, and token limits.</p>
+  </figure>
+
+  <h2 id="tips">10 Beginner Tips for Better Results</h2>
+  <ol>
+    <li>Be specific — <em>"Write a 150-word product description for a portable Bluetooth speaker"</em> beats <em>"write about a speaker"</em></li>
+    <li>Give Claude a role — <em>"You are an experienced SEO copywriter"</em></li>
+    <li>Ask for a specific format — <em>"Respond with a numbered list"</em> or <em>"Use H2 headings"</em></li>
+    <li>Iterate — don't accept the first output. Click Run again or refine your prompt</li>
+    <li>Use examples — show Claude what you want: <em>"Write something like this: [example]"</em></li>
+    <li>Test multiple models — compare Haiku vs Sonnet for the same prompt</li>
+    <li>Save your best prompts externally (Notion, Google Docs) — Console doesn't auto-save</li>
+    <li>Use the token counter to track usage costs</li>
+    <li>Keep system prompts short but specific</li>
+    <li>For coding, always tell Claude the language and framework</li>
+  </ol>
+
+  <h2 id="next">What to Do Next</h2>
+  <p>Once you're comfortable with the basics, explore these next steps:</p>
+  <ul>
+    <li>Generate an API key in the Console and connect Claude to your apps</li>
+    <li>Learn to <a href="/blog/claude-api-integration-guide-beginners-2026">integrate the Claude API</a> into your projects</li>
+    <li>Connect Claude to automation tools — see our <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n automation guide</a></li>
+    <li>Explore <a href="/blog/what-is-mcp-model-context-protocol">Claude MCP (Model Context Protocol)</a> for advanced AI capabilities</li>
+  </ul>
+
+  <h2 id="references">References & Further Reading</h2>
+  <ul>
+    <li><a href="https://docs.anthropic.com" target="_blank" rel="noopener">Anthropic Documentation — complete guides for Console and API</a></li>
+    <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener">Anthropic Prompt Engineering Guide — official best practices</a></li>
+    <li><a href="https://console.anthropic.com" target="_blank" rel="noopener">Claude Console — start here</a></li>
+  </ul>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+    <h2>Ready to Build Something Real with Claude AI?</h2>
+    <p>At <strong>Mayank Digital Lab</strong>, we help businesses go from "I've heard of Claude" to running AI workflows that save hours every week. Let's build it together.</p>
+    <div class="mdl-cta-services">
+      <span>✅ Claude AI Integration</span>
+      <span>✅ Prompt Engineering</span>
+      <span>✅ AI Automation Workflows</span>
+      <span>✅ Website & App Development</span>
+      <span>✅ SEO & Content Strategy</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<div class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item">
+    <h3>How do I get started with Claude Console?</h3>
+    <p>Go to console.anthropic.com, create a free account, verify your email, and click Workbench. Type a message and click Run. You'll have your first Claude response in under 2 minutes.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>Do I need coding skills to use Claude Console?</h3>
+    <p>No. Claude Console is a visual interface — you type prompts and adjust sliders. No code required. Coding only becomes necessary if you want to use the API to build apps.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>What is temperature in Claude Console?</h3>
+    <p>Temperature controls how creative or consistent Claude's responses are. Set it low (0.1–0.3) for factual, consistent outputs. Set it higher (0.6–0.9) for creative, varied writing.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>Can I save my prompts in Claude Console?</h3>
+    <p>The Console has limited saving features. Best practice is to copy your best system prompts into a notes app (Notion, Google Docs) so you don't lose them.</p>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.querySelector('.mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
+<div class="mdl-progress"></div>
