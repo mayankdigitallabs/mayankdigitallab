@@ -1,0 +1,404 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<meta charset="utf-8" />
+<meta name="description" content="Claude API integration guide for beginners 2026 — step by step tutorial with code examples. Learn how to connect Claude API to your app using Python, JavaScript, and REST." />
+<meta name="keywords" content="Claude API integration guide, Claude API for beginners, Anthropic API integration, how to use Claude API, Claude API tutorial 2026, Claude API Python, Claude API JavaScript, Claude API key setup, Anthropic API beginners, Claude API code example" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026" />
+<meta property="og:title" content="Claude API Integration Guide for Beginners — Step by Step 2026" />
+<meta property="og:description" content="Want to integrate Claude AI into your app? This complete beginner's guide covers everything — from API key setup to your first API call, with Python and JavaScript examples." />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026" />
+<meta property="og:image" content="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Lab" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude API Integration Guide for Beginners (2026)" />
+<meta name="twitter:description" content="First Claude API call in 10 minutes — complete beginner's tutorial with Python & JS code." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-hero { max-width: 820px; margin: 40px auto 0; padding: 0 24px; }
+  .mdl-hero-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; margin-bottom: 16px; display: block; }
+  .mdl-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.2; margin-bottom: 20px; }
+  .mdl-hero-meta { display: flex; gap: 20px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; flex-wrap: wrap; }
+  .mdl-hero img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; }
+  .img-caption { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; }
+  .mdl-toc { background: #f0e8d8; border-left: 3px solid #d4820a; padding: 24px 28px; border-radius: 6px; max-width: 820px; margin: 0 auto 40px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin-bottom: 12px; }
+  .mdl-toc ol { padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; font-size: 14px; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: #1a1208; margin: 32px 0 12px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; }
+  .mdl-article ul, .mdl-article ol { padding-left: 24px; margin-bottom: 18px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; }
+  .mdl-article strong { color: #1a1208; }
+  .mdl-callout { background: #f0e8d8; border-left: 4px solid #d4820a; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
+  .mdl-callout p { margin: 0; font-size: 15px; }
+  .code-block { background: #1a1208; color: #f5c97a; font-family: 'DM Mono', monospace; font-size: 13px; border-radius: 8px; padding: 24px; margin: 24px 0; overflow-x: auto; line-height: 1.7; }
+  .code-block .comment { color: #72665a; }
+  .code-block .keyword { color: #d4820a; }
+  .code-block .string { color: #a8d8a8; }
+  .code-lang { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #d4820a; margin-bottom: 8px; display: block; }
+  .step-block { display: flex; gap: 16px; padding: 20px 0; border-bottom: 1px solid #e8dece; }
+  .step-num { font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 700; color: #d4820a; min-width: 48px; line-height: 1; }
+  .step-content h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 8px; }
+  .step-content p { font-size: 15px; line-height: 1.7; margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; }
+  td { padding: 11px 16px; border-bottom: 1px solid #e8dece; }
+  tr:nth-child(even) td { background: #f5efe4; }
+  .mdl-faq { max-width: 820px; margin: 0 auto; padding: 60px 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8dece; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Instrument Sans', sans-serif; font-size: 16px; font-weight: 600; color: #1a1208; margin-bottom: 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; margin: 0; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026#article",
+      "headline": "Claude API Integration Guide for Beginners — Step by Step 2026",
+      "description": "Want to integrate Claude AI into your app? Complete beginner's guide with API key setup, Python, JavaScript code examples, and best practices.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://www.mayankdigitallabs.in" },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Lab", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/logo.svg" } },
+      "datePublished": "2026-05-03T08:00:00+00:00",
+      "dateModified": "2026-05-03T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026" },
+      "inLanguage": "en",
+      "wordCount": 1700,
+      "timeRequired": "PT9M",
+      "articleSection": "Developer Guide",
+      "keywords": ["Claude API integration", "Anthropic API beginners", "Claude API tutorial 2026", "Claude API Python", "Claude API JavaScript"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Claude API Integration Guide", "item": "https://www.mayankdigitallabs.in/blog/claude-api-integration-guide-beginners-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What do you need for Claude API?", "acceptedAnswer": { "@type": "Answer", "text": "To use the Claude API, you need an Anthropic Console account and an API key. Then install the Python or JavaScript SDK or make REST calls directly." } },
+        { "@type": "Question", "name": "Is Claude API free?", "acceptedAnswer": { "@type": "Answer", "text": "Claude API uses usage-based pricing — you are charged per token. New accounts get free credits for testing. Production use follows a pay-per-token model." } },
+        { "@type": "Question", "name": "Which Claude API model is best for beginners?", "acceptedAnswer": { "@type": "Answer", "text": "For beginners, claude-haiku-4-5 is recommended — it is the fastest and cheapest model. Once comfortable, try claude-sonnet-4-6 which offers a balance of speed and intelligence." } },
+        { "@type": "Question", "name": "What is a system prompt in Claude API?", "acceptedAnswer": { "@type": "Answer", "text": "A system prompt is a hidden instruction that defines Claude's role and behavior. For example: 'You are a helpful customer support agent for XYZ company. Always be polite and concise.' It is silently set at the start of every conversation." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<div class="mdl-progress" id="progressBar"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
+  <span>Claude API Integration Guide</span>
+</nav>
+
+<div class="mdl-hero">
+  <span class="mdl-hero-tag">Developer Guide · 9 min read</span>
+  <h1>Claude API Integration Guide for Beginners — Step by Step 2026</h1>
+  <div class="mdl-hero-meta">
+    <span>📅 May 3, 2026</span>
+    <span>✍️ Mayank Digital Lab</span>
+    <span>💻 Code Examples Included</span>
+  </div>
+  <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Claude API integration guide for beginners — code examples Python JavaScript" width="1200" height="630" loading="eager" />
+  <p class="img-caption">Integrate Claude API into your app — get your first working response in 10 minutes.</p>
+</div>
+
+<div class="mdl-toc" style="max-width:820px;margin:0 auto 40px;padding:24px 28px;">
+  <div class="mdl-toc-title">Table of Contents</div>
+  <ol>
+    <li><a href="#what-is-api">What is Claude API?</a></li>
+    <li><a href="#setup">Set Up Your API Key</a></li>
+    <li><a href="#python">Python Integration Example</a></li>
+    <li><a href="#javascript">JavaScript Integration Example</a></li>
+    <li><a href="#concepts">Key Concepts — Models, Tokens, System Prompts</a></li>
+    <li><a href="#best-practices">Best Practices for Production</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</div>
+
+<article lang="en" class="mdl-article">
+
+  <p><strong>Claude API</strong> is Anthropic's official interface that lets you integrate Claude AI into your applications, websites, and automations. This guide takes you from zero to your first working API call — no prior API experience required. Both Python and JavaScript examples are included.</p>
+
+  <h2 id="what-is-api">What is Claude API?</h2>
+  <p>Claude.ai is a web interface — open it in a browser and chat. But if you want to use Claude <em>inside your own product</em> — your website, app, chatbot, or automation tool — you need the <strong>Claude API</strong>.</p>
+  <p>The API is a "door" that lets your code communicate with Claude. You send a request (like a message), Claude processes it, and a response comes back — programmatically, in real time.</p>
+
+  <table>
+    <thead>
+      <tr><th>Feature</th><th>Claude.ai (Web)</th><th>Claude API</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Usage</td><td>Manually in browser</td><td>Programmatically from code</td></tr>
+      <tr><td>Automation</td><td>❌ Manual only</td><td>✅ Fully automated</td></tr>
+      <tr><td>Custom Integration</td><td>❌ Not possible</td><td>✅ Any app/platform</td></tr>
+      <tr><td>Pricing</td><td>Monthly subscription</td><td>Pay per token (usage-based)</td></tr>
+      <tr><td>Best For</td><td>Personal use</td><td>Building products</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="setup">Set Up Your API Key</h2>
+
+  <div class="step-block">
+    <div class="step-num">01</div>
+    <div class="step-content">
+      <h3>Create an Anthropic Console Account</h3>
+      <p>Go to console.anthropic.com. Sign up with your email. New accounts receive free API credits for testing.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">02</div>
+    <div class="step-content">
+      <h3>Generate an API Key</h3>
+      <p>In the Console, go to the "API Keys" section. Click "Create Key". Copy the key — it is shown only once. Save it safely.</p>
+    </div>
+  </div>
+
+  <div class="step-block">
+    <div class="step-num">03</div>
+    <div class="step-content">
+      <h3>Store the Key in an Environment Variable</h3>
+      <p>Never paste the key directly into your code. Use an environment variable:<br>In your <code>.env</code> file: <code>ANTHROPIC_API_KEY=sk-ant-...</code></p>
+    </div>
+  </div>
+
+  <div class="mdl-callout">
+    <p>⚠️ <strong>Security Warning:</strong> Never push your API key to GitHub or any public code. If it is exposed by accident, immediately revoke the key in the Console and create a new one.</p>
+  </div>
+
+  <h2 id="python">Python Integration — First API Call</h2>
+
+  <p>First, install the Anthropic Python SDK:</p>
+  <span class="code-lang">Terminal</span>
+  <div class="code-block">pip install anthropic</div>
+
+  <p>Now make your first API call:</p>
+  <span class="code-lang">Python</span>
+  <div class="code-block"><span class="comment"># basic_claude_call.py</span>
+<span class="keyword">import</span> anthropic
+<span class="keyword">import</span> os
+
+<span class="comment"># Initialize the client</span>
+client = anthropic.Anthropic(
+    api_key=os.environ.get(<span class="string">"ANTHROPIC_API_KEY"</span>)
+)
+
+<span class="comment"># Send a message to Claude</span>
+message = client.messages.create(
+    model=<span class="string">"claude-sonnet-4-6"</span>,
+    max_tokens=1024,
+    messages=[
+        {<span class="string">"role"</span>: <span class="string">"user"</span>, <span class="string">"content"</span>: <span class="string">"Hello Claude! Tell me about API calls in Python."</span>}
+    ]
+)
+
+<span class="comment"># Print the response</span>
+print(message.content[0].text)</div>
+
+  <p>With a system prompt (to give Claude a custom role):</p>
+  <span class="code-lang">Python — With System Prompt</span>
+  <div class="code-block">message = client.messages.create(
+    model=<span class="string">"claude-sonnet-4-6"</span>,
+    max_tokens=1024,
+    system=<span class="string">"You are a helpful customer support agent for Mayank Digital Lab. Always respond in clear English. Be friendly and concise."</span>,
+    messages=[
+        {<span class="string">"role"</span>: <span class="string">"user"</span>, <span class="string">"content"</span>: <span class="string">"When will my order arrive?"</span>}
+    ]
+)
+
+print(message.content[0].text)</div>
+
+  <p>Multi-turn conversation (with chat history):</p>
+  <span class="code-lang">Python — Multi-turn Chat</span>
+  <div class="code-block">conversation_history = []
+
+<span class="keyword">def</span> chat(user_message):
+    conversation_history.append({
+        <span class="string">"role"</span>: <span class="string">"user"</span>,
+        <span class="string">"content"</span>: user_message
+    })
+
+    response = client.messages.create(
+        model=<span class="string">"claude-sonnet-4-6"</span>,
+        max_tokens=1024,
+        messages=conversation_history
+    )
+
+    assistant_reply = response.content[0].text
+    conversation_history.append({
+        <span class="string">"role"</span>: <span class="string">"assistant"</span>,
+        <span class="string">"content"</span>: assistant_reply
+    })
+
+    <span class="keyword">return</span> assistant_reply
+
+<span class="comment"># Use it</span>
+print(chat(<span class="string">"My name is Mayank."</span>))
+print(chat(<span class="string">"What is my name?"</span>))  <span class="comment"># Claude will remember!</span></div>
+
+  <h2 id="javascript">JavaScript Integration</h2>
+
+  <span class="code-lang">Terminal</span>
+  <div class="code-block">npm install @anthropic-ai/sdk</div>
+
+  <span class="code-lang">JavaScript (Node.js)</span>
+  <div class="code-block"><span class="keyword">import</span> Anthropic <span class="keyword">from</span> <span class="string">'@anthropic-ai/sdk'</span>;
+
+<span class="keyword">const</span> client = <span class="keyword">new</span> Anthropic({
+  apiKey: process.env.ANTHROPIC_API_KEY
+});
+
+<span class="keyword">async function</span> askClaude(userMessage) {
+  <span class="keyword">const</span> message = <span class="keyword">await</span> client.messages.create({
+    model: <span class="string">'claude-sonnet-4-6'</span>,
+    max_tokens: 1024,
+    system: <span class="string">'You are a helpful AI assistant. Respond concisely.'</span>,
+    messages: [
+      { role: <span class="string">'user'</span>, content: userMessage }
+    ]
+  });
+
+  <span class="keyword">return</span> message.content[0].text;
+}
+
+<span class="comment">// Use it</span>
+askClaude(<span class="string">'Hello! Give me 3 best use cases of the Claude API.'</span>)
+  .then(response => console.log(response));</div>
+
+  <h2 id="concepts">Key Concepts — Important to Understand</h2>
+
+  <h3>Models</h3>
+  <p>Anthropic has three main models in the Claude 4 family:</p>
+  <table>
+    <thead>
+      <tr><th>Model</th><th>Speed</th><th>Cost</th><th>Best For</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>claude-haiku-4-5</td><td>⚡ Fastest</td><td>💚 Cheapest</td><td>Simple tasks, high volume</td></tr>
+      <tr><td>claude-sonnet-4-6</td><td>🏃 Fast</td><td>💛 Mid-range</td><td>Most production use cases</td></tr>
+      <tr><td>claude-opus-4-6</td><td>🧠 Slower</td><td>🔴 Premium</td><td>Complex reasoning, research</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Tokens</h3>
+  <p>Claude processes text in "tokens" — roughly 1 token ≈ ¾ of an English word. The API charges for input tokens + output tokens. The <strong>max_tokens</strong> parameter lets you control how long the response can be.</p>
+
+  <h3>System Prompt</h3>
+  <p>A system prompt is a hidden instruction that defines Claude's role. The user does not see it — it only gives instructions to Claude. Proper use of system prompts is the foundation of production-grade AI apps.</p>
+
+  <h3>Temperature</h3>
+  <p>Temperature (0-1) controls creativity. <strong>0</strong> = deterministic, consistent responses (best for factual tasks). <strong>1</strong> = more creative, varied responses (best for creative writing). Default is 1.</p>
+
+  <h2 id="best-practices">Best Practices for Production</h2>
+
+  <div class="mdl-callout">
+    <p>✅ <strong>Error Handling:</strong> API calls can fail. Always use try-catch and implement retry logic for rate limit errors.</p>
+  </div>
+
+  <div class="mdl-callout">
+    <p>✅ <strong>Rate Limits:</strong> Anthropic sets rate limits per account. For high-volume apps, implement batching and add delays.</p>
+  </div>
+
+  <div class="mdl-callout">
+    <p>✅ <strong>Cost Monitoring:</strong> Monitor the usage dashboard in the Console. To avoid unexpected costs, set a reasonable max_tokens and reduce unnecessary API calls.</p>
+  </div>
+
+  <div class="mdl-callout">
+    <p>✅ <strong>Streaming:</strong> Use streaming for long responses — users see the response being typed in real time, no need to wait for the complete response.</p>
+  </div>
+
+</article>
+
+<section class="mdl-faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>What do you need for Claude API?</h3>
+    <p>To use the Claude API, you need an Anthropic Console account and an API key. Then install the Python or JavaScript SDK or make REST calls directly. Basic programming knowledge is helpful.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is Claude API free?</h3>
+    <p>Claude API uses usage-based pricing — you are charged per token. New accounts get free credits for testing. Production use follows a pay-per-token model.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Which Claude API model is best for beginners?</h3>
+    <p>For beginners, claude-haiku-4-5 is recommended — it is the fastest and cheapest model. Once comfortable, try claude-sonnet-4-6 which offers a balance of speed and intelligence.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What is a system prompt in Claude API?</h3>
+    <p>A system prompt is a hidden instruction that defines Claude's role and behavior. For example: "You are a helpful customer support agent for XYZ company." It is silently set at the start of every conversation.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How do you use the Claude API in Node.js?</h3>
+    <p>Install the SDK with <code>npm install @anthropic-ai/sdk</code>. Then create a client with <code>new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })</code>. Make API calls with <code>client.messages.create()</code>. The complete code is in the JavaScript example above.</p>
+  </div>
+</section>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">Mayank Digital Lab · AI Integration Experts</span>
+    <h2>Need Help with Claude API Integration?</h2>
+    <p>From your first API call to production-grade AI integration — our team can help you smoothly integrate Claude into your product. Custom chatbots, automation workflows — everything covered.</p>
+    <div class="mdl-cta-services">
+      <span>Claude API Integration</span>
+      <span>AI Chatbots</span>
+      <span>n8n Workflows</span>
+      <span>AI Automation</span>
+      <span>Website Dev</span>
+      <span>SEO</span>
+    </div>
+    <a href="https://www.mayankdigitallabs.in/contact#lead-form" class="mdl-cta-btn">Book Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment · 30 min session · Real advice, no sales pitch</p>
+  </div>
+</section>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.documentElement;
+    const scrolled = el.scrollTop / (el.scrollHeight - el.clientHeight) * 100;
+    document.getElementById('progressBar').style.width = scrolled + '%';
+  });
+</script>

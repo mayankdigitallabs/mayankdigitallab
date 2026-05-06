@@ -186,6 +186,12 @@ const coverImages: Record<string, string> = {
   // Developer troubleshooting DNS and hosting connection error on laptop: ERR_CONNECTION_CLOSED WordPress fix
   "err-connection-closed-wordpress-fix-2026":
     "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer typing API code on laptop: Claude API integration guide for beginners
+  "claude-api-integration-guide-beginners-2026":
+    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person working on automation network diagram: Claude MCP with n8n advanced automation
+  "claude-mcp-n8n-automation-guide-2026":
+    "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
