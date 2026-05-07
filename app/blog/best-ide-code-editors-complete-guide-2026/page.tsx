@@ -3,19 +3,19 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
+  title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
   description:
-    "Compare 7 best IDEs 2026 — VS Code, JetBrains, Cursor, Vim & Neovim. Find the fastest code editor for your workflow. Free & paid options compared.",
+    "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find which code editor fits your workflow in under 5 minutes. Free & paid.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
   },
   openGraph: {
-    title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
+    title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
     description:
-      "VS Code, JetBrains, Cursor, Vim, Neovim & more: full comparison with downloads, features, install guides, and vibe coding explained.",
+      "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find which code editor fits your workflow in under 5 minutes. Free & paid.",
     url: "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -23,15 +23,15 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "best IDE code editors 2026: developer writing code on screen",
+        alt: "VS Code vs JetBrains vs Cursor 2026 — best IDE comparison",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "7 Best IDEs & Code Editors 2026: VS Code vs JetBrains vs Vim",
+    title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
     description:
-      "Compare 7 best IDEs 2026 — VS Code, JetBrains, Cursor, Vim & Neovim. Find the fastest code editor for your workflow. Free & paid options compared.",
+      "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find your right code editor in 5 minutes. Free & paid.",
     images: [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
