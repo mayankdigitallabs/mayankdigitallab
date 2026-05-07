@@ -1,8 +1,9 @@
-﻿<!-- Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
+<!-- SEO Meta Tags -->
 <meta charset="utf-8" />
 <meta name="description" content="n8n aur Claude ko connect kaise karein — complete Hindi/English guide 2026. n8n workflows mein Claude AI integrate karo aur powerful automation banao without code." />
 <meta name="keywords" content="n8n aur Claude connect, n8n Claude integration, n8n automation Claude guide, n8n Claude API, n8n AI automation 2026, n8n Claude workflow, Claude n8n setup, n8n Anthropic node, n8n AI agent workflow, n8n Claude tutorial Hindi" />
@@ -21,65 +22,229 @@
 <meta name="twitter:image" content="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
 <style>
+  /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
-  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
-  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+
+  :root {
+    --orange: #d4820a;
+    --brown-dark: #1a1208;
+    --cream: #faf6ee;
+    --body-text: #2a221a;
+    --muted: #72665a;
+    --accent-light: #f5c97a;
+    --border: rgba(212,130,10,0.2);
+  }
+
+  body { background: var(--cream); color: var(--body-text); }
+
+  /* ── Progress Bar ── */
+  #mdl-progress {
+    position: fixed; top: 0; left: 0; height: 3px;
+    background: linear-gradient(90deg, var(--orange), var(--accent-light));
+    width: 0%; z-index: 9999; transition: width 0.1s linear;
+  }
+
+  /* ── Breadcrumb ── */
+  .mdl-breadcrumb {
+    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    color: var(--muted); letter-spacing: 0.5px;
+  }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
   .mdl-breadcrumb a:hover { text-decoration: underline; }
   .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
-  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
-  .mdl-hero { max-width: 820px; margin: 40px auto 0; padding: 0 24px; }
-  .mdl-hero-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; margin-bottom: 16px; display: block; }
-  .mdl-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.2; margin-bottom: 20px; }
-  .mdl-hero-meta { display: flex; gap: 20px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; flex-wrap: wrap; }
-  .mdl-hero img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; }
-  .img-caption { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; }
-  .mdl-toc { background: #f0e8d8; border-left: 3px solid #d4820a; padding: 24px 28px; border-radius: 6px; max-width: 820px; margin: 0 auto 40px; }
-  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin-bottom: 12px; }
+
+  /* ── Article Wrapper ── */
+  article.mdl-blog {
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
+  }
+
+  /* ── Hero ── */
+  .mdl-hero {
+    margin: 32px 0 48px; border-radius: 12px; overflow: hidden;
+    position: relative;
+  }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px;
+    letter-spacing: 0.4px;
+  }
+  .mdl-hero-meta {
+    display: flex; gap: 20px; align-items: center;
+    margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .mdl-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
+  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+
+  /* ── Typography ── */
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+  p { margin-bottom: 20px; }
+  strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+
+  /* ── Intro highlight ── */
+  .mdl-intro-highlight {
+    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
+    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
+    font-size: 17px; line-height: 1.75;
+  }
+
+  /* ── TOC ── */
+  .mdl-toc {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 28px 32px; margin: 40px 0 48px;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
+  }
   .mdl-toc ol { padding-left: 20px; }
   .mdl-toc li { margin-bottom: 8px; }
-  .mdl-toc a { color: #d4820a; text-decoration: none; font-size: 14px; }
-  .mdl-article { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
-  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
-  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: #1a1208; margin: 32px 0 12px; }
-  .mdl-article p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; }
-  .mdl-article ul, .mdl-article ol { padding-left: 24px; margin-bottom: 18px; }
-  .mdl-article li { font-size: 16px; line-height: 1.8; margin-bottom: 8px; }
-  .mdl-article a { color: #d4820a; }
-  .mdl-article strong { color: #1a1208; }
-  .mdl-callout { background: #f0e8d8; border-left: 4px solid #d4820a; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
-  .mdl-callout p { margin: 0; font-size: 15px; }
-  .flow-diagram { background: #1a1208; color: #faf6ee; border-radius: 8px; padding: 24px; margin: 24px 0; font-family: 'DM Mono', monospace; font-size: 14px; line-height: 2.2; }
-  .flow-node { display: inline-block; background: rgba(212,130,10,0.2); border: 1px solid #d4820a; color: #f5c97a; padding: 6px 16px; border-radius: 6px; margin: 4px; }
-  .flow-arrow { color: #d4820a; font-size: 18px; margin: 0 8px; }
-  .workflow-card { background: #f0e8d8; border-radius: 8px; padding: 20px 24px; margin: 16px 0; border-left: 4px solid #d4820a; }
-  .workflow-card h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-toc a:hover { text-decoration: underline; }
+
+  /* ── Steps ── */
+  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
+  .mdl-step {
+    counter-increment: step-counter; position: relative;
+    padding: 24px 24px 24px 72px; margin-bottom: 20px;
+    background: #fff; border-radius: 10px; border: 1px solid var(--border);
+  }
+  .mdl-step::before {
+    content: counter(step-counter);
+    position: absolute; left: 20px; top: 22px;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--orange); color: #fff;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+  .mdl-step p { margin-bottom: 0; font-size: 15px; }
+
+  /* ── Callout ── */
+  .mdl-callout {
+    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
+    font-size: 15px;
+  }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+
+  /* ── Comparison Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th {
+    background: var(--brown-dark); color: var(--cream);
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 1px;
+    padding: 14px 18px; text-align: left;
+  }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  .tick { color: #2a9d2a; font-weight: 700; }
+  .cross { color: #c0392b; }
+
+  /* ── Bullet Lists ── */
+  ul, ol { padding-left: 24px; margin-bottom: 20px; }
+  li { margin-bottom: 8px; }
+
+  /* ── Code / Mono Tags ── */
+  code {
+    font-family: 'DM Mono', monospace; font-size: 14px;
+    background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px;
+    color: #8B3A00;
+  }
+
+  /* ── Section Image ── */
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 6px;
+  }
+
+  /* ── Workflow Cards ── */
+  .workflow-card { background: rgba(212,130,10,0.06); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 16px 0; }
+  .workflow-card h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; margin-top: 0; }
   .workflow-card p { font-size: 15px; line-height: 1.6; margin: 0; }
-  .step-block { display: flex; gap: 16px; padding: 20px 0; border-bottom: 1px solid #e8dece; }
-  .step-num { font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 700; color: #d4820a; min-width: 48px; line-height: 1; }
-  .step-content h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 8px; }
-  .step-content p { font-size: 15px; line-height: 1.7; margin: 0; }
-  table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
-  th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; }
-  td { padding: 11px 16px; border-bottom: 1px solid #e8dece; }
-  tr:nth-child(even) td { background: #f5efe4; }
-  .mdl-faq { max-width: 820px; margin: 0 auto; padding: 60px 24px; }
-  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
-  .mdl-faq-item { border-bottom: 1px solid #e8dece; padding: 20px 0; }
-  .mdl-faq-item h3 { font-family: 'Instrument Sans', sans-serif; font-size: 16px; font-weight: 600; color: #1a1208; margin-bottom: 8px; }
-  .mdl-faq-item p { font-size: 15px; line-height: 1.7; margin: 0; }
+
+  /* ── Flow Diagram ── */
+  .flow-diagram { background: var(--brown-dark); color: var(--cream); border-radius: 8px; padding: 24px; margin: 24px 0; font-family: 'DM Mono', monospace; font-size: 14px; line-height: 2.2; }
+  .flow-node { display: inline-block; background: rgba(212,130,10,0.2); border: 1px solid var(--orange); color: var(--accent-light); padding: 6px 16px; border-radius: 6px; margin: 4px; }
+  .flow-arrow { color: var(--orange); font-size: 18px; margin: 0 8px; }
+
+  /* ── FAQ ── */
+  .mdl-faq { margin: 60px 0 40px; }
+  .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item {
+    border-bottom: 1px solid var(--border); padding: 20px 0;
+  }
+  .mdl-faq-item h3 {
+    font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark);
+    margin-top: 0;
+  }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
+
+  /* ── References ── */
+  .mdl-references { margin: 48px 0; }
+  .mdl-references h2 { margin-top: 0; }
+  .mdl-references ul { font-size: 15px; }
+
+  /* ── Company CTA ── */
   .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
   .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
-  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
   .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
   .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
   .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
   .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+
+  /* ── Responsive ── */
+  @media (max-width: 600px) {
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-toc { padding: 20px; }
+    .mdl-step { padding-left: 60px; }
+  }
 </style>
 
+<script>
+  window.addEventListener('scroll', function() {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const scrollTop = window.scrollY;
+    const docHeight = document.body.scrollHeight - window.innerHeight;
+    el.style.width = (scrollTop / docHeight * 100) + '%';
+  });
+</script>
+
+<!-- ══ JSON-LD SCHEMA ══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,11 +254,16 @@
       "@id": "https://www.mayankdigitallabs.in/blog/n8n-aur-claude-connect-automation-guide-2026#article",
       "headline": "n8n aur Claude ko Connect Kaise Karein — Complete Automation Guide 2026",
       "description": "n8n mein Claude AI integrate karo — automatic email drafting, lead scoring, content generation, support automation. Step-by-step Hindi/English guide.",
-      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
       "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://www.mayankdigitallabs.in" },
       "publisher": { "@type": "Organization", "name": "Mayank Digital Lab", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/logo.svg" } },
       "datePublished": "2026-05-03T08:00:00+00:00",
-      "dateModified": "2026-05-03T08:00:00+00:00",
+      "dateModified": "2026-05-07T08:00:00+00:00",
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/n8n-aur-claude-connect-automation-guide-2026" },
       "inLanguage": "en",
       "wordCount": 1700,
@@ -112,52 +282,91 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "n8n kya hai?", "acceptedAnswer": { "@type": "Answer", "text": "n8n ek open-source workflow automation tool hai — Zapier jaisa lekin free aur self-hostable. Isme 400+ app integrations hain aur aap visual interface se complex automations bana sakte ho bina code likhe." } },
-        { "@type": "Question", "name": "n8n mein Claude kaise integrate karein?", "acceptedAnswer": { "@type": "Answer", "text": "n8n mein Claude integrate karne ke liye Anthropic node ya HTTP Request node use karo. Credentials mein apni Anthropic API key add karo. Phir workflow mein Claude node add karo, model select karo, message configure karo aur chain karo doosre apps ke saath." } },
-        { "@type": "Question", "name": "n8n free hai kya?", "acceptedAnswer": { "@type": "Answer", "text": "n8n self-hosted version completely free hai — open source hai. Cloud version (n8n.cloud) ka free tier limited executions ke saath available hai. Claude API usage alag se charge hogi Anthropic ki rate se." } },
-        { "@type": "Question", "name": "n8n Claude se kaunse tasks automate kar sakte hain?", "acceptedAnswer": { "@type": "Answer", "text": "n8n + Claude se email responses generate karo, lead scoring karo, social media content banao, support tickets categorize karo, documents summarize karo, data extract karo — practically koi bhi text-based task automate ho sakta hai." } }
+        {
+          "@type": "Question",
+          "name": "n8n kya hai?",
+          "acceptedAnswer": { "@type": "Answer", "text": "n8n ek open-source workflow automation tool hai — Zapier jaisa lekin free aur self-hostable. Isme 400+ app integrations hain aur aap visual interface se complex automations bana sakte ho bina code likhe." }
+        },
+        {
+          "@type": "Question",
+          "name": "n8n mein Claude kaise integrate karein?",
+          "acceptedAnswer": { "@type": "Answer", "text": "n8n mein Claude integrate karne ke liye Anthropic node ya HTTP Request node use karo. Credentials mein apni Anthropic API key add karo. Phir workflow mein Claude node add karo, model select karo, message configure karo aur chain karo doosre apps ke saath." }
+        },
+        {
+          "@type": "Question",
+          "name": "n8n free hai kya?",
+          "acceptedAnswer": { "@type": "Answer", "text": "n8n self-hosted version completely free hai — open source hai. Cloud version (n8n.cloud) ka free tier limited executions ke saath available hai. Claude API usage alag se charge hogi Anthropic ki rate se." }
+        },
+        {
+          "@type": "Question",
+          "name": "n8n Claude se kaunse tasks automate kar sakte hain?",
+          "acceptedAnswer": { "@type": "Answer", "text": "n8n + Claude se email responses generate karo, lead scoring karo, social media content banao, support tickets categorize karo, documents summarize karo, data extract karo — practically koi bhi text-based task automate ho sakta hai." }
+        },
+        {
+          "@type": "Question",
+          "name": "n8n mein Claude ka output next node mein kaise use karein?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Claude node ke baad ka output {{ $json.text }} ya {{ $json.content[0].text }} expression se access hota hai. JSON format mein output chahiye to Claude ko specifically JSON respond karne ke liye prompt karo, phir JSON Parse node se structured data extract karo." }
+        }
       ]
     }
   ]
 }
 </script>
 
-<div class="mdl-progress" id="progressBar"></div>
+<!-- ══ PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
 
+<!-- ══ BREADCRUMB ══ -->
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
-  <a href="/">Home</a><span aria-hidden="true"> › </span>
-  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
   <span>n8n + Claude Guide</span>
 </nav>
 
-<div class="mdl-hero">
-  <span class="mdl-hero-tag">AI Automation · 9 min read</span>
-  <h1>n8n aur Claude ko Connect Kaise Karein — Complete Automation Guide 2026</h1>
-  <div class="mdl-hero-meta">
-    <span>📅 May 3, 2026</span>
-    <span>✍️ Mayank Digital Lab</span>
-    <span>🤖 No-Code Automation</span>
+<!-- ══ ARTICLE ══ -->
+<article class="mdl-blog" lang="en">
+
+  <!-- Hero Meta -->
+  <div style="margin-top: 40px;">
+    <div class="mdl-hero-meta">
+      <span class="mdl-tag">AI &amp; Automation</span>
+      <span class="mdl-date">May 3, 2026 · 9 min read</span>
+    </div>
+
+    <h1>n8n aur Claude ko Connect Kaise Karein — Complete Automation Guide 2026</h1>
   </div>
-  <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="n8n aur Claude ko connect karne ka guide — AI automation workflow 2026" width="1200" height="630" loading="eager" />
-  <p class="img-caption">n8n + Claude = aapka personal AI automation team — emails, leads, content, sab automatic.</p>
-</div>
 
-<div class="mdl-toc" style="max-width:820px;margin:0 auto 40px;padding:24px 28px;">
-  <div class="mdl-toc-title">Table of Contents</div>
-  <ol>
-    <li><a href="#kya-hai">n8n aur Claude — Ek Saath Kyun?</a></li>
-    <li><a href="#prerequisites">Kya Chahiye Pehle</a></li>
-    <li><a href="#setup">n8n mein Claude Connect Karo</a></li>
-    <li><a href="#workflows">5 Powerful Workflow Examples</a></li>
-    <li><a href="#tips">Pro Tips</a></li>
-    <li><a href="#comparison">n8n vs Zapier for AI Workflows</a></li>
-    <li><a href="#faq">FAQ</a></li>
-  </ol>
-</div>
+  <!-- Hero Image -->
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="n8n aur Claude ko connect karne ka guide — AI automation workflow 2026"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">n8n + Claude = aapka personal AI automation team — emails, leads, content, sab automatic.</p>
+  </div>
 
-<article lang="en" class="mdl-article">
+  <!-- Intro -->
+  <div class="mdl-intro-highlight">
+    <strong>n8n aur Claude</strong> ka combination 2026 ka most powerful no-code AI automation stack hai. n8n ek open-source automation platform hai jo 400+ apps ko connect karta hai, aur Claude Anthropic ka intelligent AI model hai. Dono ko connect karo aur aap practically koi bhi text-based task fully automate kar sakte ho — emails, lead scoring, content generation, customer support — sab kuch.
+  </div>
 
-  <p><strong>n8n aur Claude</strong> ka combination 2026 ka most powerful no-code AI automation stack hai. n8n ek open-source automation platform hai jo 400+ apps ko connect karta hai, aur Claude Anthropic ka intelligent AI model hai. Dono ko connect karo aur aap practically koi bhi text-based task fully automate kar sakte ho — emails, lead scoring, content generation, customer support — sab kuch.</p>
+  <!-- TOC -->
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
+    <ol>
+      <li><a href="#kya-hai">n8n aur Claude — Ek Saath Kyun?</a></li>
+      <li><a href="#prerequisites">Kya Chahiye Pehle</a></li>
+      <li><a href="#setup">n8n mein Claude Connect Karo</a></li>
+      <li><a href="#workflows">5 Powerful Workflow Examples</a></li>
+      <li><a href="#tips">Pro Tips</a></li>
+      <li><a href="#comparison">n8n vs Zapier for AI Workflows</a></li>
+    </ol>
+  </nav>
 
   <h2 id="kya-hai">n8n aur Claude — Ek Saath Kyun?</h2>
   <p>Socho ek scenario: Ek new lead tumhare CRM mein aata hai. Tumhe usse analyze karna hai, personalized welcome email draft karni hai, Slack mein sales team ko notify karna hai, aur ek follow-up task create karni hai. Manually yeh sab 15-20 minutes ka kaam hai.</p>
@@ -179,178 +388,185 @@
   </ul>
 
   <div class="mdl-callout">
-    <p>💡 <strong>n8n naya hai tumhare liye?</strong> n8n.io par free account banao. Koi credit card nahi chahiye. Cloud version ek click setup hai — koi server management nahi.</p>
+    <span class="mdl-callout-icon">💡</span>
+    <strong>n8n naya hai tumhare liye?</strong> n8n.io par free account banao. Koi credit card nahi chahiye. Cloud version ek click setup hai — koi server management nahi. Aur Claude Console ke baare mein jaanne ke liye, hamara <a href="/blog/how-to-use-claude-console-guide-2026">Claude Console step-by-step guide</a> padho.
   </div>
 
   <h2 id="setup">n8n mein Claude Connect Karo — Step by Step</h2>
 
-  <div class="step-block">
-    <div class="step-num">01</div>
-    <div class="step-content">
+  <p>Yeh exact steps follow karo — ek ek karke. Koi bhi kar sakta hai yeh setup.</p>
+
+  <div class="mdl-steps">
+
+    <div class="mdl-step">
       <h3>n8n mein New Workflow Banao</h3>
       <p>n8n dashboard mein "+ New Workflow" click karo. Canvas open hoga jahan nodes drag-drop kar sakte ho.</p>
     </div>
-  </div>
 
-  <div class="step-block">
-    <div class="step-num">02</div>
-    <div class="step-content">
+    <div class="mdl-step">
       <h3>Anthropic Node Search Karo</h3>
       <p>Canvas mein "+" click karo ya search bar mein "Anthropic" ya "Claude" type karo. n8n ka built-in Anthropic node select karo.</p>
     </div>
-  </div>
 
-  <div class="step-block">
-    <div class="step-num">03</div>
-    <div class="step-content">
+    <div class="mdl-step">
       <h3>API Credentials Add Karo</h3>
       <p>Node mein "Credentials" field mein "Create New Credential" click karo. Type karo "Anthropic API" aur apni API key paste karo. Save karo.</p>
     </div>
-  </div>
 
-  <div class="step-block">
-    <div class="step-num">04</div>
-    <div class="step-content">
+    <div class="mdl-step">
       <h3>Model aur Prompt Configure Karo</h3>
       <p>Node settings mein: Model choose karo (claude-sonnet-4-6 recommended). System message add karo (Claude ka role define karo). User message mein dynamic data inject karo — n8n expressions use karo jaise <code>{{ $json.email }}</code>.</p>
     </div>
-  </div>
 
-  <div class="step-block">
-    <div class="step-num">05</div>
-    <div class="step-content">
+    <div class="mdl-step">
       <h3>Claude Node ko Other Nodes se Connect Karo</h3>
       <p>Claude node ke output ko doosre nodes se connect karo — Gmail, Slack, Notion, Airtable, ya koi bhi app. Claude ka response <code>{{ $json.text }}</code> ya <code>{{ $json.content }}</code> se access hoga.</p>
     </div>
-  </div>
 
-  <div class="step-block">
-    <div class="step-num">06</div>
-    <div class="step-content">
+    <div class="mdl-step">
       <h3>Test aur Activate Karo</h3>
       <p>"Test Workflow" click karo. Har node ka output check karo. Sab theek lage to "Activate" toggle on karo — workflow ab live hai!</p>
     </div>
+
   </div>
 
   <h2 id="workflows">5 Powerful Workflow Examples</h2>
 
   <div class="workflow-card">
-    <h3>🎯 Workflow 1 — Smart Lead Email Automation</h3>
+    <h3>Workflow 1 — Smart Lead Email Automation</h3>
     <p><strong>Trigger:</strong> New row in Google Sheets (lead form data) → <strong>Claude:</strong> Lead analyze karo, personalized email draft karo → <strong>Gmail:</strong> Email send karo → <strong>HubSpot/Notion:</strong> Lead status update karo.</p>
   </div>
 
   <div class="workflow-card">
-    <h3>📱 Workflow 2 — Social Media Content Factory</h3>
+    <h3>Workflow 2 — Social Media Content Factory</h3>
     <p><strong>Trigger:</strong> Schedule (every Monday 9am) → <strong>Claude:</strong> Week ke liye 5 LinkedIn posts generate karo → <strong>Buffer/Hootsuite:</strong> Posts schedule karo → <strong>Slack:</strong> Content calendar share karo team ke saath.</p>
   </div>
 
   <div class="workflow-card">
-    <h3>🎧 Workflow 3 — Automated Support Ticket Handler</h3>
+    <h3>Workflow 3 — Automated Support Ticket Handler</h3>
     <p><strong>Trigger:</strong> New email in Gmail (support inbox) → <strong>Claude:</strong> Email categorize karo, urgency assess karo, response draft karo → <strong>Zendesk/Freshdesk:</strong> Ticket create/update karo → <strong>Slack:</strong> High priority alerts bhejo.</p>
   </div>
 
   <div class="workflow-card">
-    <h3>📊 Workflow 4 — Daily Business Intelligence Report</h3>
+    <h3>Workflow 4 — Daily Business Intelligence Report</h3>
     <p><strong>Trigger:</strong> Daily schedule (8am) → <strong>Google Analytics/Sheets:</strong> Yesterday's data pull karo → <strong>Claude:</strong> Data analyze karo, insights generate karo, action items suggest karo → <strong>Email/Slack:</strong> Morning briefing send karo.</p>
   </div>
 
   <div class="workflow-card">
-    <h3>🛒 Workflow 5 — E-commerce Product Description Generator</h3>
+    <h3>Workflow 5 — E-commerce Product Description Generator</h3>
     <p><strong>Trigger:</strong> New product added in Shopify → <strong>Claude:</strong> SEO-optimized product description generate karo → <strong>Shopify:</strong> Description automatically update karo → <strong>Slack:</strong> Team ko notify karo.</p>
   </div>
 
   <h2 id="tips">Pro Tips for n8n + Claude</h2>
 
   <div class="mdl-callout">
-    <p>⚡ <strong>Dynamic Prompts Use Karo:</strong> Claude ke prompt mein n8n expressions inject karo. <code>Analyze this lead: Name: {{ $json.name }}, Company: {{ $json.company }}, Message: {{ $json.message }}</code> — yeh Claude ko actual data ke saath kaam karne deta hai.</p>
+    <span class="mdl-callout-icon">⚡</span>
+    <strong>Dynamic Prompts Use Karo:</strong> Claude ke prompt mein n8n expressions inject karo. <code>Analyze this lead: Name: {{ $json.name }}, Company: {{ $json.company }}, Message: {{ $json.message }}</code> — yeh Claude ko actual data ke saath kaam karne deta hai.
   </div>
 
   <div class="mdl-callout">
-    <p>⚡ <strong>System Prompt Mein Role Define Karo:</strong> System message mein Claude ko specific role do: "You are a sales analyst for a B2B SaaS company. Always output in JSON format with fields: score (1-10), reason, recommended_action."</p>
+    <span class="mdl-callout-icon">⚡</span>
+    <strong>System Prompt Mein Role Define Karo:</strong> System message mein Claude ko specific role do: "You are a sales analyst for a B2B SaaS company. Always output in JSON format with fields: score (1-10), reason, recommended_action."
   </div>
 
   <div class="mdl-callout">
-    <p>⚡ <strong>JSON Output Request Karo:</strong> Agar Claude ka output agle node mein data ki tarah use karna hai, prompt mein specifically bolo: "Respond ONLY with valid JSON. No explanation." Phir n8n mein JSON Parse node use karo.</p>
+    <span class="mdl-callout-icon">⚡</span>
+    <strong>JSON Output Request Karo:</strong> Agar Claude ka output agle node mein data ki tarah use karna hai, prompt mein specifically bolo: "Respond ONLY with valid JSON. No explanation." Phir n8n mein JSON Parse node use karo.
   </div>
 
   <div class="mdl-callout">
-    <p>⚡ <strong>Error Handling Add Karo:</strong> Claude API call kabhi kabhi fail ho sakti hai. n8n mein "Error Trigger" node add karo aur failure cases handle karo — retry logic ya fallback workflow.</p>
+    <span class="mdl-callout-icon">⚡</span>
+    <strong>Error Handling Add Karo:</strong> Claude API call kabhi kabhi fail ho sakti hai. n8n mein "Error Trigger" node add karo aur failure cases handle karo — retry logic ya fallback workflow.
   </div>
 
   <h2 id="comparison">n8n vs Zapier for AI Workflows</h2>
 
-  <table>
-    <thead>
-      <tr><th>Feature</th><th>n8n</th><th>Zapier</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Price</td><td>✅ Free self-hosted</td><td>💰 Paid plans from $20/mo</td></tr>
-      <tr><td>Claude/AI Support</td><td>✅ Native Anthropic node</td><td>⚠️ Via webhooks/HTTP</td></tr>
-      <tr><td>Complex Logic</td><td>✅ Advanced — loops, conditions</td><td>⚠️ Limited</td></tr>
-      <tr><td>Data Privacy</td><td>✅ Self-host option</td><td>❌ Cloud only</td></tr>
-      <tr><td>Learning Curve</td><td>Medium</td><td>Easy</td></tr>
-      <tr><td>App Integrations</td><td>400+</td><td>5000+</td></tr>
-      <tr><td>Best For</td><td>Power users, AI workflows</td><td>Simple automations, non-tech users</td></tr>
-    </tbody>
-  </table>
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr><th>Feature</th><th>n8n</th><th>Zapier</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Price</td><td><span class="tick">✓</span> Free self-hosted</td><td>Paid plans from $20/mo</td></tr>
+        <tr><td>Claude/AI Support</td><td><span class="tick">✓</span> Native Anthropic node</td><td>Via webhooks/HTTP only</td></tr>
+        <tr><td>Complex Logic</td><td><span class="tick">✓</span> Advanced — loops, conditions</td><td>Limited</td></tr>
+        <tr><td>Data Privacy</td><td><span class="tick">✓</span> Self-host option</td><td><span class="cross">✗</span> Cloud only</td></tr>
+        <tr><td>Learning Curve</td><td>Medium</td><td>Easy</td></tr>
+        <tr><td>App Integrations</td><td>400+</td><td>5000+</td></tr>
+        <tr><td>Best For</td><td>Power users, AI workflows</td><td>Simple automations, non-tech users</td></tr>
+      </tbody>
+    </table>
+  </div>
 
   <div class="mdl-callout">
-    <p>🏆 <strong>Verdict:</strong> AI-heavy automations ke liye n8n clear winner hai — better Claude integration, free self-hosting, aur much more flexible logic handling. Agar sirf simple two-step zaps chahiye aur budget hai, Zapier bhi kaam karta hai.</p>
+    <span class="mdl-callout-icon">🏆</span>
+    <strong>Verdict:</strong> AI-heavy automations ke liye n8n clear winner hai — better Claude integration, free self-hosting, aur much more flexible logic handling. Agar sirf simple two-step zaps chahiye aur budget hai, Zapier bhi kaam karta hai.
   </div>
+
+  <!-- References -->
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.lmanthropicclaude/" target="_blank" rel="noopener">n8n Docs — Anthropic Claude Node Official Documentation</a></li>
+      <li><a href="https://docs.anthropic.com/en/api/getting-started" target="_blank" rel="noopener">Anthropic API Documentation — Getting Started with Claude API</a></li>
+      <li><a href="https://n8n.io/workflows/" target="_blank" rel="noopener">n8n Workflow Templates — Community Automation Examples</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Workflow_automation" target="_blank" rel="noopener">Wikipedia — Workflow Automation: Background and Context</a></li>
+    </ul>
+  </section>
+
+  <!-- Company CTA -->
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Lab · n8n + Claude Experts</span>
+      <h2>Apne Business ke liye n8n + Claude Automation Chahiye?</h2>
+      <p>
+        Humare paas <strong>n8n + Claude</strong> se dozens of client automations build karne ka experience hai. Lead generation se leke customer support tak — hum tumhare specific use case ke liye custom workflow build karte hain.
+      </p>
+      <div class="mdl-cta-services">
+        <span>n8n Workflows</span>
+        <span>Claude Integration</span>
+        <span>AI Automation</span>
+        <span>AI Chatbots</span>
+        <span>SEO</span>
+        <span>Website Dev</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Book Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment · 30 min session · We'll map your automation opportunities</p>
+    </div>
+  </section>
+
+  <!-- Pre-FAQ keyword paragraph -->
+  <p>Whether you are setting up your first <strong>n8n Claude integration</strong> or building advanced <strong>n8n AI automation 2026</strong> workflows for your business, the combination of n8n's visual workflow engine and Claude's intelligence is unmatched. With the right <strong>n8n Claude workflow</strong> setup using your <strong>Anthropic API key</strong>, you can automate virtually any text-based business process — fully without code.</p>
+
+  <!-- FAQs -->
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>n8n kya hai?</h3>
+      <p>n8n ek open-source workflow automation tool hai — Zapier jaisa lekin free aur self-hostable. Isme 400+ app integrations hain aur aap visual interface se complex automations bana sakte ho bina code likhe.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>n8n mein Claude kaise integrate karein?</h3>
+      <p>n8n mein Claude integrate karne ke liye Anthropic node ya HTTP Request node use karo. Credentials mein apni Anthropic API key add karo. Phir workflow mein Claude node add karo, model select karo, message configure karo aur chain karo doosre apps ke saath.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>n8n free hai kya?</h3>
+      <p>n8n self-hosted version completely free hai — open source hai. Cloud version (n8n.cloud) ka free tier limited executions ke saath available hai. Claude API usage alag se charge hogi Anthropic ki rate se.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>n8n Claude se kaunse tasks automate kar sakte hain?</h3>
+      <p>n8n + Claude se email responses generate karo, lead scoring karo, social media content banao, support tickets categorize karo, documents summarize karo, data extract karo — practically koi bhi text-based task automate ho sakta hai.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>n8n mein Claude ka output next node mein kaise use karein?</h3>
+      <p>Claude node ke baad ka output <code>{{ $json.text }}</code> ya <code>{{ $json.content[0].text }}</code> expression se access hota hai. JSON format mein output chahiye to Claude ko specifically JSON respond karne ke liye prompt karo, phir JSON Parse node se structured data extract karo.</p>
+    </div>
+
+  </section>
 
 </article>
-
-<section class="mdl-faq" id="faq">
-  <h2>Frequently Asked Questions</h2>
-
-  <div class="mdl-faq-item">
-    <h3>n8n kya hai?</h3>
-    <p>n8n ek open-source workflow automation tool hai — Zapier jaisa lekin free aur self-hostable. Isme 400+ app integrations hain aur aap visual interface se complex automations bana sakte ho bina code likhe.</p>
-  </div>
-
-  <div class="mdl-faq-item">
-    <h3>n8n mein Claude kaise integrate karein?</h3>
-    <p>n8n mein Claude integrate karne ke liye Anthropic node ya HTTP Request node use karo. Credentials mein apni Anthropic API key add karo. Phir workflow mein Claude node add karo, model select karo, message configure karo aur chain karo doosre apps ke saath.</p>
-  </div>
-
-  <div class="mdl-faq-item">
-    <h3>n8n free hai kya?</h3>
-    <p>n8n self-hosted version completely free hai — open source hai. Cloud version (n8n.cloud) ka free tier limited executions ke saath available hai. Claude API usage alag se charge hogi Anthropic ki rate se.</p>
-  </div>
-
-  <div class="mdl-faq-item">
-    <h3>n8n Claude se kaunse tasks automate kar sakte hain?</h3>
-    <p>n8n + Claude se email responses generate karo, lead scoring karo, social media content banao, support tickets categorize karo, documents summarize karo, data extract karo — practically koi bhi text-based task automate ho sakta hai.</p>
-  </div>
-
-  <div class="mdl-faq-item">
-    <h3>n8n mein Claude ka output next node mein kaise use karein?</h3>
-    <p>Claude node ke baad ka output <code>{{ $json.text }}</code> ya <code>{{ $json.content[0].text }}</code> expression se access hota hai. JSON format mein output chahiye to Claude ko specifically JSON respond karne ke liye prompt karo, phir JSON Parse node se structured data extract karo.</p>
-  </div>
-</section>
-
-<section class="mdl-company-cta">
-  <div class="mdl-cta-inner">
-    <span class="mdl-cta-tag">Mayank Digital Lab · n8n + Claude Experts</span>
-    <h2>Apne Business ke liye n8n + Claude Automation Chahiye?</h2>
-    <p>Humare paas n8n + Claude se dozens of client automations build karne ka experience hai. Lead generation se leke customer support tak — hum tumhare specific use case ke liye custom workflow build karte hain.</p>
-    <div class="mdl-cta-services">
-      <span>n8n Workflows</span>
-      <span>Claude Integration</span>
-      <span>AI Automation</span>
-      <span>AI Chatbots</span>
-      <span>SEO</span>
-      <span>Website Dev</span>
-    </div>
-    <a href="https://www.mayankdigitallabs.in/contact#lead-form" class="mdl-cta-btn">Book Free Strategy Call →</a>
-    <p class="mdl-cta-sub">No commitment · 30 min session · We'll map your automation opportunities</p>
-  </div>
-</section>
-
-<script>
-  window.addEventListener('scroll', () => {
-    const el = document.documentElement;
-    const scrolled = el.scrollTop / (el.scrollHeight - el.clientHeight) * 100;
-    document.getElementById('progressBar').style.width = scrolled + '%';
-  });
-</script>
