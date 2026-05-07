@@ -70,8 +70,127 @@ Agar kisi blog ke impressions 200+ hain par CTR 0.5% se kam hai — us blog ko u
 5. Search Console → URL Inspection → "Request Indexing"
 
 **Priority blogs to refresh right now:**
-- `/blog/best-ide-code-editors-complete-guide-2026` — 637 impressions, 0.16% CTR ← fix this first
-- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — 297 impressions, 0% CTR
+- `/blog/best-ide-code-editors-complete-guide-2026` — 637 impressions, 0.16% CTR ✅ DONE 2026-05-07
+- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — 297 impressions, 0% CTR ← fix next
+
+---
+
+## STEP 0c — Full Site SEO Audit Results (2026-05-07)
+
+**Audit scope:** 69 blog HTML files | **10 fully pass, 59 have issues**
+
+### ✅ All 69 files pass these (no action needed)
+- Canonical URLs → all use `www.mayankdigitallabs.in`
+- JSON-LD Article + FAQPage schema
+- Breadcrumb HTML (`class="mdl-breadcrumb"`)
+- FAQ section HTML (`class="mdl-faq"`)
+- CTA section (`class="mdl-company-cta"`)
+- hreflang tag (`hreflang="x-default"`)
+- dateModified in JSON-LD
+- Internal links (2+ per blog)
+
+### 🔴 CRITICAL — Fix in batches (impacts SERP CTR directly)
+
+**45 files: meta description outside 150–160 chars**
+Files to fix (shorten or expand to exactly 150–160 chars):
+- ai-dealer-intelligence-system (138)
+- chatgpt-vs-claude-vs-gemini-comparison-2026 (144)
+- claude-console-pricing-guide-2026 (141)
+- claude-haiku-vs-sonnet-vs-opus-guide-2026 (149)
+- claude-vs-chatgpt-vs-gemini-comparison-2026 (147)
+- cloud-misconfiguration-cost-guide-2026 (147)
+- custom-website-development-greater-noida-2026 (146)
+- ecommerce-development-noida-2026 (135)
+- gurugram-business-seo-guide-2026 (141)
+- how-to-use-claude-with-less-tokens-2026 (134)
+- landing-page-design-delhi-2026 (141)
+- n8n-vs-zapier-small-business-2026 (145)
+- salesforce-automation-small-business-2026 (148)
+- salesforce-vs-zoho-crm-2026 (149)
+- salesforce-vs-zoho-crm-small-business-2026 (149)
+- shopify-developer-faridabad-2026 (140)
+- website-cost-delhi-ncr-2026 (145)
+- website-vs-instagram-page-business-2026 (136)
+- what-can-you-do-with-claude-console-2026 (145)
+- what-is-mcp-model-context-protocol-guide-2026 (140)
+- wordpress-shopify-future-ai-2026 (133)
+- zoho-automation-business-guide-2026 (148)
+- zoho-crm-automation-small-business-2026 (144)
+- claude-api-integration-guide-beginners-2026 (171 — too long)
+- claude-console-vs-api-difference-2026 (161 — too long)
+- claude-mcp-n8n-automation-guide-2026 (161 — too long)
+- claude-mcp-shopify-wordpress-connector-guide-2026 (176 — too long)
+- claude-projects-feature-kaise-use-karein-2026 (189 — too long)
+- claude-se-code-kaise-likhwao-guide-2026 (162 — too long)
+- facebook-ads-local-business-guide-2026 (169 — too long)
+- facebook-ads-vs-google-ads-comparison-2026 (162 — too long)
+- how-much-does-a-website-cost-in-india-2026 (166 — too long)
+- how-to-do-affiliate-marketing-with-hostinger-2026 (170 — too long)
+- how-to-use-claude-console-guide-2026 (168 — too long)
+- n8n-aur-claude-connect-automation-guide-2026 (165 — too long)
+- n8n-mcp-guide-2026 (164 — too long)
+- vibe-coding-ai-assisted-development-guide-2026 (177 — too long)
+- web-developer-south-delhi-2026 (167 — too long)
+- what-is-ai-automation-small-business-2026 (167 — too long)
+- what-is-claude-mythos-ai-security-2026 (187 — too long)
+- what-is-mcp-model-context-protocol (238 — CRITICAL, way over)
+- what-is-rag-retrieval-augmented-generation-2026 (182 — too long)
+- wordpress-vs-nextjs-business-website-2026 (163 — too long)
+- best-ide-code-editors-complete-guide-2026 (164 — too long, fix with next refresh)
+- notion-complete-guide-2026 (check)
+
+**34 files: og:title exceeds 60 characters (Google truncates on SERP)**
+Files to fix (shorten og:title to ≤60 chars):
+- ai-dealer-intelligence-system (74)
+- claude-api-integration-guide-beginners-2026 (62)
+- claude-console-pricing-guide-2026 (74)
+- claude-haiku-vs-sonnet-vs-opus-guide-2026 (66)
+- claude-mcp-shopify-wordpress-connector-guide-2026 (71)
+- claude-projects-feature-kaise-use-karein-2026 (63)
+- cloud-misconfiguration-cost-guide-2026 (66)
+- complete-seo-guide-2026 (64)
+- custom-website-development-greater-noida-2026 (63)
+- ecommerce-development-noida-2026 (65)
+- facebook-ads-local-business-guide-2026 (76)
+- how-ai-chatbot-works-customer-service-2026 (62)
+- how-to-build-personal-brand-social-media-2026 (68)
+- how-to-do-affiliate-marketing-with-hostinger-2026 (61)
+- how-to-get-first-client-digital-marketing-agency-2026 (66)
+- how-to-get-google-reviews-fast-2026 (71)
+- local-seo-checklist-small-business-2026 (76)
+- n8n-aur-claude-connect-automation-guide-2026 (73)
+- n8n-vs-make-vs-zapier-complete-guide-2026 (62)
+- notion-complete-guide-2026 (64)
+- salesforce-automation-small-business-2026 (68)
+- salesforce-vs-zoho-crm-2026 (67)
+- salesforce-vs-zoho-crm-small-business-2026 (64)
+- web-developer-south-delhi-2026 (64)
+- website-vs-instagram-page-business-2026 (69)
+- what-can-you-do-with-claude-console-2026 (65)
+- what-is-ai-automation-small-business-2026 (61)
+- what-is-claude-mythos-ai-security-2026 (62)
+- what-is-crm-automation-guide-2026 (65)
+- what-is-mcp-model-context-protocol-guide-2026 (74)
+- what-is-rag-retrieval-augmented-generation-2026 (67)
+- why-website-not-showing-on-google-2026 (70)
+- wordpress-vs-nextjs-business-website-2026 (72)
+- zoho-automation-business-guide-2026 (69)
+
+### 🟡 MEDIUM — Fix when convenient
+
+**6 files missing reading progress bar (`id="mdl-progress"`):**
+- claude-console-beginners-guide-2026
+- claude-console-pricing-guide-2026
+- claude-console-vs-api-difference-2026
+- claude-haiku-vs-sonnet-vs-opus-guide-2026
+- claude-projects-feature-kaise-use-karein-2026
+- claude-se-code-kaise-likhwao-guide-2026
+
+**1 file missing og:title entirely:**
+- err-connection-closed-wordpress-fix-2026
+
+### ✅ 10 files fully passing (no changes needed)
+`agentic-ai-devops-guide-2026`, `best-web-developer-delhi-ncr-2026`, `deploy-wordpress-vercel-guide-2026`, `docker-vs-xampp-vs-laragon-local-dev-2026`, `web-design-agency-ghaziabad-2026`, `website-cost-gurugram-2025`, `website-development-company-delhi-ncr-2026`, `website-losing-customers-first-5-seconds-2026`, `will-ai-replace-software-engineers-2026`, `wordpress-developer-noida-2026`
 
 ---
 
