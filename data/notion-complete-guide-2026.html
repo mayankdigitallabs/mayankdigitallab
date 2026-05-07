@@ -1,7 +1,7 @@
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <!-- SEO Meta Tags -->
 <meta charset="utf-8" />
@@ -14,6 +14,7 @@
 <meta property="og:url" content="https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026" />
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
 <meta property="og:image" content="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Notion Complete Guide 2026: Setup, AI Features, and Alternatives" />
@@ -21,30 +22,30 @@
 <meta name="twitter:image" content="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
 <style>
+  /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
     --orange: #d4820a;
-    --dark: #1a1208;
+    --brown-dark: #1a1208;
     --cream: #faf6ee;
-    --body: #2a221a;
+    --body-text: #2a221a;
     --muted: #72665a;
-    --orange-light: rgba(212,130,10,0.12);
-    --orange-border: rgba(212,130,10,0.3);
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
   }
 
-  body { background: var(--cream); color: var(--body); font-family: 'Instrument Sans', sans-serif; }
+  body { background: var(--cream); color: var(--body-text); }
 
-  /* Reading Progress Bar */
-  .mdl-progress {
+  /* ── Progress Bar ── */
+  #mdl-progress {
     position: fixed; top: 0; left: 0; height: 3px;
-    background: var(--orange); width: 0%; z-index: 9999;
-    transition: width 0.15s linear;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
   }
 
-  /* Breadcrumb */
+  /* ── Breadcrumb ── */
   .mdl-breadcrumb {
-    max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
     font-family: 'DM Mono', monospace; font-size: 12px;
     color: var(--muted); letter-spacing: 0.5px;
   }
@@ -52,155 +53,172 @@
   .mdl-breadcrumb a:hover { text-decoration: underline; }
   .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
 
-  /* Hero */
+  /* ── Article Wrapper ── */
+  article.mdl-blog {
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
+  }
+
+  /* ── Hero ── */
   .mdl-hero {
-    max-width: 820px; margin: 40px auto 0; padding: 0 24px;
+    margin: 32px 0 48px; border-radius: 12px; overflow: hidden;
+    position: relative;
   }
-  .mdl-hero-tag {
-    display: inline-block; font-family: 'DM Mono', monospace;
-    font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
-    color: var(--orange); background: var(--orange-light);
-    border: 1px solid var(--orange-border); padding: 4px 12px;
-    border-radius: 3px; margin-bottom: 20px;
-  }
-  .mdl-hero h1 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 700; line-height: 1.18;
-    color: var(--dark); margin-bottom: 18px;
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px;
+    letter-spacing: 0.4px;
   }
   .mdl-hero-meta {
-    display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
-    font-size: 13px; color: var(--muted);
-    font-family: 'DM Mono', monospace; margin-bottom: 32px;
+    display: flex; gap: 20px; align-items: center;
+    margin-bottom: 20px; flex-wrap: wrap;
   }
-  .mdl-hero-meta span { display: flex; align-items: center; gap: 6px; }
-
-  /* Hero image */
-  .mdl-hero-img {
-    width: 100%; border-radius: 10px; display: block;
-    margin-bottom: 12px; object-fit: cover;
-  }
-  .mdl-img-caption {
-    font-size: 12px; color: var(--muted); font-family: 'DM Mono', monospace;
-    text-align: center; margin-bottom: 40px;
-  }
-
-  /* Article body */
-  .mdl-article {
-    max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
-  }
-  .mdl-article h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.4rem, 3.5vw, 1.9rem);
-    font-weight: 700; color: var(--dark);
-    margin: 48px 0 16px;
-  }
-  .mdl-article h3 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
-    font-weight: 700; color: var(--dark);
-    margin: 30px 0 12px;
-  }
-  .mdl-article p {
-    font-size: 16px; line-height: 1.78;
-    color: var(--body); margin-bottom: 18px;
-  }
-  .mdl-article ul, .mdl-article ol {
-    padding-left: 22px; margin-bottom: 20px;
-  }
-  .mdl-article li {
-    font-size: 16px; line-height: 1.75;
-    color: var(--body); margin-bottom: 8px;
-  }
-  .mdl-article a { color: var(--orange); text-decoration: underline; }
-  .mdl-article a:hover { color: #b86e08; }
-  .mdl-article strong { color: var(--dark); font-weight: 600; }
-
-  /* TOC */
-  .mdl-toc {
-    background: var(--orange-light); border: 1px solid var(--orange-border);
-    border-radius: 8px; padding: 24px 28px; margin: 0 0 40px;
-  }
-  .mdl-toc-title {
+  .mdl-tag {
     font-family: 'DM Mono', monospace; font-size: 11px;
     letter-spacing: 2px; text-transform: uppercase;
-    color: var(--orange); margin-bottom: 14px;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
   }
-  .mdl-toc ol { padding-left: 18px; }
-  .mdl-toc li { margin-bottom: 6px; }
-  .mdl-toc a {
-    font-size: 14px; color: var(--body);
-    text-decoration: none; font-weight: 500;
-  }
-  .mdl-toc a:hover { color: var(--orange); }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
 
-  /* Callout box */
+  /* ── Typography ── */
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+  p { margin-bottom: 20px; }
+  strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+
+  /* ── Intro highlight ── */
+  .mdl-intro-highlight {
+    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
+    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
+    font-size: 17px; line-height: 1.75;
+  }
+
+  /* ── TOC ── */
+  .mdl-toc {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 28px 32px; margin: 40px 0 48px;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
+  }
+  .mdl-toc ol { padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-toc a:hover { text-decoration: underline; }
+
+  /* ── Steps ── */
+  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
+  .mdl-step {
+    counter-increment: step-counter; position: relative;
+    padding: 24px 24px 24px 72px; margin-bottom: 20px;
+    background: #fff; border-radius: 10px; border: 1px solid var(--border);
+  }
+  .mdl-step::before {
+    content: counter(step-counter);
+    position: absolute; left: 20px; top: 22px;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--orange); color: #fff;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+  .mdl-step p { margin-bottom: 0; font-size: 15px; }
+
+  /* ── Callout ── */
   .mdl-callout {
-    background: var(--orange-light); border-left: 3px solid var(--orange);
-    border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 28px 0;
+    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
+    font-size: 15px;
   }
-  .mdl-callout p { margin: 0; font-size: 15px; }
-  .mdl-callout strong { color: var(--orange); }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
 
-  /* Comparison table */
-  .mdl-table-wrap { overflow-x: auto; margin: 24px 0 32px; }
-  .mdl-table {
-    width: 100%; border-collapse: collapse;
-    font-size: 14px; font-family: 'Instrument Sans', sans-serif;
-  }
-  .mdl-table th {
-    background: var(--dark); color: #faf6ee;
-    padding: 12px 16px; text-align: left;
+  /* ── Comparison Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th {
+    background: var(--brown-dark); color: var(--cream);
     font-family: 'DM Mono', monospace; font-size: 12px;
-    letter-spacing: 0.5px; text-transform: uppercase;
+    text-transform: uppercase; letter-spacing: 1px;
+    padding: 14px 18px; text-align: left;
   }
-  .mdl-table td {
-    padding: 11px 16px; border-bottom: 1px solid rgba(212,130,10,0.15);
-    color: var(--body); vertical-align: top;
-  }
-  .mdl-table tr:last-child td { border-bottom: none; }
-  .mdl-table tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
 
-  /* FAQ */
-  .mdl-faq { margin: 48px 0; }
-  .mdl-faq > h2 { margin-bottom: 24px; }
-  .mdl-faq-item {
-    border: 1px solid var(--orange-border); border-radius: 8px;
-    padding: 20px 24px; margin-bottom: 14px;
-    background: #fff8f0;
-  }
-  .mdl-faq-item h3 {
-    font-family: 'Fraunces', serif; font-size: 1.05rem;
-    color: var(--dark); margin: 0 0 10px; font-weight: 700;
-  }
-  .mdl-faq-item p { font-size: 15px; margin: 0; line-height: 1.7; }
+  /* ── Bullet Lists ── */
+  ul, ol { padding-left: 24px; margin-bottom: 20px; }
+  li { margin-bottom: 8px; }
 
-  /* References */
-  .mdl-references { margin: 48px 0 0; }
-  .mdl-references h2 { margin-bottom: 16px; }
-  .mdl-references ul { list-style: disc; padding-left: 20px; }
-  .mdl-references li { margin-bottom: 8px; font-size: 15px; }
+  /* ── Section Image ── */
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 6px;
+  }
 
-  /* Company CTA */
+  /* ── FAQ ── */
+  .mdl-faq { margin: 60px 0 40px; }
+  .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .mdl-faq-item h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark); margin-top: 0; }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
+
+  /* ── References ── */
+  .mdl-references { margin: 48px 0; }
+  .mdl-references h2 { margin-top: 0; }
+  .mdl-references ul { font-size: 15px; }
+
+  /* ── Company CTA ── */
   .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
   .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
-  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
   .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
   .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
   .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
   .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 
-  @media (max-width: 640px) {
-    .mdl-hero { padding: 0 16px; }
-    .mdl-article { padding: 0 16px 40px; }
+  /* ── Responsive ── */
+  @media (max-width: 600px) {
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-toc { padding: 20px; }
+    .mdl-step { padding-left: 60px; }
   }
 </style>
 
-<!-- JSON-LD Schema -->
+<script>
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
+</script>
+
+<!-- ══ JSON-LD SCHEMA ══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -218,19 +236,19 @@
       },
       "author": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.mayankdigitallabs.in/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
         }
       },
       "datePublished": "2026-04-25T08:00:00+00:00",
-      "dateModified": "2026-04-25T08:00:00+00:00",
+      "dateModified": "2026-05-07T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026"
@@ -244,24 +262,9 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.mayankdigitallabs.in/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://www.mayankdigitallabs.in/blog"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Notion Complete Guide 2026",
-          "item": "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026"
-        }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Notion Complete Guide 2026", "item": "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026" }
       ]
     },
     {
@@ -313,10 +316,10 @@
 }
 </script>
 
-<!-- Reading progress bar -->
-<div class="mdl-progress" id="mdl-progress"></div>
+<!-- ══ PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
 
-<!-- Breadcrumb -->
+<!-- ══ BREADCRUMB ══ -->
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
   <a href="/">Home</a>
   <span aria-hidden="true"> › </span>
@@ -325,32 +328,38 @@
   <span>Notion Complete Guide 2026</span>
 </nav>
 
-<!-- Hero -->
-<header class="mdl-hero">
-  <span class="mdl-hero-tag">Productivity &amp; Tools</span>
-  <h1>Notion Complete Guide 2026: Setup, AI Features, and Alternatives</h1>
-  <div class="mdl-hero-meta">
-    <span>📅 April 25, 2026</span>
-    <span>⏱ 9 min read</span>
-    <span>✍️ Mayank Digital Lab</span>
-  </div>
-  <img
-    src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    alt="Notion complete guide 2026: open notebook and laptop on a clean desk workspace"
-    width="1200"
-    height="630"
-    loading="eager"
-    class="mdl-hero-img"
-  />
-  <p class="mdl-img-caption">Notion turns your browser into a clean, organised workspace — no app-switching needed.</p>
-</header>
+<!-- ══ ARTICLE ══ -->
+<article class="mdl-blog" lang="en">
 
-<!-- Article -->
-<article class="mdl-article" lang="en">
+  <!-- Hero Meta -->
+  <div style="margin-top: 40px;">
+    <div class="mdl-hero-meta">
+      <span class="mdl-tag">Productivity &amp; Tools</span>
+      <span class="mdl-date">April 25, 2026 · 9 min read</span>
+    </div>
+    <h1>Notion Complete Guide 2026: Setup, AI Features, and Alternatives</h1>
+  </div>
+
+  <!-- Hero Image -->
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Notion complete guide 2026: open notebook and laptop on a clean desk workspace"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+  </div>
+  <p class="mdl-hero-caption">Notion turns your browser into a clean, organised workspace — no app-switching needed.</p>
+
+  <!-- Intro -->
+  <div class="mdl-intro-highlight">
+    <strong>Notion</strong> is an all-in-one workspace where you can write notes, manage projects, build databases, and run your entire team — all in one tab. Think of it as a single app that replaces Evernote, Trello, Google Docs, and a spreadsheet, combined. In 2026, over 30 million people use Notion worldwide. In this guide, you will learn exactly what Notion is, how to set it up from scratch, which plan is right for you, and whether the new Notion AI features are worth paying for.
+  </div>
 
   <!-- TOC -->
   <nav class="mdl-toc" aria-label="Table of contents">
-    <p class="mdl-toc-title">TABLE OF CONTENTS</p>
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
     <ol>
       <li><a href="#what-is-notion">What Is Notion?</a></li>
       <li><a href="#how-notion-works">How Notion Works</a></li>
@@ -364,88 +373,79 @@
     </ol>
   </nav>
 
-  <!-- Introduction -->
-  <p>
-    <strong>Notion</strong> is an all-in-one workspace where you can write notes, manage projects, build databases, and run your entire team — all in one tab. Think of it as a single app that replaces Evernote, Trello, Google Docs, and a spreadsheet, combined. In 2026, over 30 million people use Notion worldwide. In this guide, you will learn exactly what Notion is, how to set it up from scratch, which plan is right for you, and whether the new Notion AI features are worth paying for.
-  </p>
-
-  <p>
-    Most people who sign up for Notion feel overwhelmed in the first 10 minutes. There is too much on the screen. This guide cuts through that confusion and shows you only what matters.
-  </p>
+  <p>Most people who sign up for Notion feel overwhelmed in the first 10 minutes. There is too much on the screen. This guide cuts through that confusion and shows you only what matters.</p>
 
   <!-- Section 1 -->
   <h2 id="what-is-notion">What Is Notion?</h2>
-  <p>
-    Notion is a productivity app built around one idea: everything you need should live in one place. Instead of keeping tasks in one app, notes in another, and project boards in a third, Notion brings them all together into a flexible workspace.
-  </p>
-  <p>
-    Here is a simple analogy. Imagine a physical office desk. On it, you have:
-  </p>
+  <p>Notion is a productivity app built around one idea: everything you need should live in one place. Instead of keeping tasks in one app, notes in another, and project boards in a third, Notion brings them all together into a flexible workspace.</p>
+  <p>Here is a simple analogy. Imagine a physical office desk. On it, you have:</p>
   <ul>
     <li>A notebook for writing ideas</li>
     <li>A whiteboard for planning projects</li>
     <li>A filing cabinet for storing documents</li>
     <li>A calendar for deadlines</li>
   </ul>
-  <p>
-    Notion is the digital version of that entire desk. You can build all of the above inside one browser tab.
-  </p>
+  <p>Notion is the digital version of that entire desk. You can build all of the above inside one browser tab.</p>
 
   <div class="mdl-callout">
-    <p><strong>Key fact:</strong> Notion was founded in 2016 in San Francisco. As of 2024, it was valued at $10 billion and is used by teams at Nike, Figma, Pixar, and thousands of startups worldwide.</p>
+    <span class="mdl-callout-icon">💡</span>
+    <strong>Key fact:</strong> Notion was founded in 2016 in San Francisco. As of 2024, it was valued at $10 billion and is used by teams at Nike, Figma, Pixar, and thousands of startups worldwide.
   </div>
 
   <!-- Section 2 -->
   <h2 id="how-notion-works">How Notion Works</h2>
-  <p>
-    Notion is built around two simple things: <strong>pages</strong> and <strong>blocks</strong>.
-  </p>
+  <p>Notion is built around two simple things: <strong>pages</strong> and <strong>blocks</strong>.</p>
 
   <h3>Pages</h3>
-  <p>
-    Every document in Notion is a "page." A page can contain anything — text, images, tables, checklists, videos, code. You can nest pages inside pages, like folders inside folders.
-  </p>
+  <p>Every document in Notion is a "page." A page can contain anything — text, images, tables, checklists, videos, code. You can nest pages inside pages, like folders inside folders.</p>
 
   <h3>Blocks</h3>
-  <p>
-    Everything you add to a page is a "block." A paragraph is a block. A heading is a block. A table, a to-do list, an image — all blocks. You drag and drop blocks to rearrange them. There are over 50 block types in Notion.
-  </p>
+  <p>Everything you add to a page is a "block." A paragraph is a block. A heading is a block. A table, a to-do list, an image — all blocks. You drag and drop blocks to rearrange them. There are over 50 block types in Notion.</p>
 
   <p>Here is how a typical Notion workflow looks:</p>
 
   <div class="mdl-callout">
-    <p>You open Notion → Create a new page → Add a heading block → Add to-do list blocks → Add a database block to track tasks → Share the page with your team → Done.</p>
+    <span class="mdl-callout-icon">🔗</span>
+    You open Notion → Create a new page → Add a heading block → Add to-do list blocks → Add a database block to track tasks → Share the page with your team → Done.
   </div>
 
-  <p>
-    It sounds simple, but this flexibility is what makes Notion powerful. You are not forced into any fixed layout. You design it the way your brain works.
-  </p>
+  <p>It sounds simple, but this flexibility is what makes Notion powerful. You are not forced into any fixed layout. You design it the way your brain works.</p>
 
   <!-- Section 3 -->
   <h2 id="notion-setup">How to Set Up Notion (Step-by-Step)</h2>
-  <p>
-    Setting up Notion for the first time takes about 10 minutes. Here is the fastest way:
-  </p>
-  <ol>
-    <li><strong>Go to notion.so</strong> and click "Get Notion free." Sign up with your Google account or email.</li>
-    <li><strong>Choose your use case</strong> — Notion will ask if you are using it for personal tasks, a team, or school. Pick one. You can change it later.</li>
-    <li><strong>Start with a template.</strong> Don't build from scratch. Click "Templates" in the left sidebar. Pick a "Personal Dashboard," "Project Tracker," or "Weekly Planner" — whichever matches your first use case.</li>
-    <li><strong>Customise the template.</strong> Click any text on the template and start editing. Replace the placeholder content with your own tasks, goals, or notes.</li>
-    <li><strong>Add your first database.</strong> Click the "+" button inside any page and type "/table." This creates a simple table. Add columns like "Task," "Status," and "Due Date" to turn it into a project tracker.</li>
+  <p>Setting up Notion for the first time takes about 10 minutes. Here is the fastest way:</p>
+
+  <ol class="mdl-steps">
+    <div class="mdl-step">
+      <h3>Go to notion.so and Sign Up</h3>
+      <p>Click "Get Notion free." Sign up with your Google account or email. You'll be up and running in under a minute.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Choose Your Use Case</h3>
+      <p>Notion will ask if you are using it for personal tasks, a team, or school. Pick one. You can change it later — this just customises the initial templates shown to you.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Start with a Template</h3>
+      <p>Don't build from scratch. Click "Templates" in the left sidebar. Pick a "Personal Dashboard," "Project Tracker," or "Weekly Planner" — whichever matches your first use case.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Customise the Template</h3>
+      <p>Click any text on the template and start editing. Replace the placeholder content with your own tasks, goals, or notes. This is your foundation.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Add Your First Database</h3>
+      <p>Click the "+" button inside any page and type "/table." This creates a simple table. Add columns like "Task," "Status," and "Due Date" to turn it into a project tracker.</p>
+    </div>
   </ol>
 
-  <p>
-    That is your foundation. Most Notion beginners make the mistake of trying to build the perfect system on day one. Don't. Start with one template, use it for a week, then slowly add more pages.
-  </p>
+  <p>That is your foundation. Most Notion beginners make the mistake of trying to build the perfect system on day one. Don't. Start with one template, use it for a week, then slowly add more pages.</p>
 
   <!-- Section 4 -->
   <h2 id="free-vs-paid">Notion Free vs Paid Plans</h2>
-  <p>
-    Notion's pricing is straightforward. Here is what each plan actually gives you:
-  </p>
+  <p>Notion's pricing is straightforward. Here is what each plan actually gives you:</p>
 
   <div class="mdl-table-wrap">
-    <table class="mdl-table">
+    <table>
       <thead>
         <tr>
           <th>Plan</th>
@@ -483,15 +483,11 @@
     </table>
   </div>
 
-  <p>
-    <strong>Our recommendation:</strong> Start with the free plan. It is genuinely useful for individuals. If you are working with a team of 3 or more people, the Plus plan at $10/user/month is the sweet spot — it removes all the annoying limits.
-  </p>
+  <p><strong>Our recommendation:</strong> Start with the free plan. It is genuinely useful for individuals. If you are working with a team of 3 or more people, the Plus plan at $10/user/month is the sweet spot — it removes all the annoying limits.</p>
 
   <!-- Section 5 -->
   <h2 id="notion-ai">Notion AI: What It Does and Is It Worth It?</h2>
-  <p>
-    In 2023, Notion added a built-in AI assistant called <strong>Notion AI</strong>. It costs an extra $8 per user per month (on top of any plan). Here is what it actually does:
-  </p>
+  <p>In 2023, Notion added a built-in AI assistant called <strong>Notion AI</strong>. It costs an extra $8 per user per month (on top of any plan). Here is what it actually does:</p>
 
   <ul>
     <li><strong>Summarise long pages</strong> — paste in a 2,000-word meeting transcript and get a 5-bullet summary in 3 seconds</li>
@@ -503,63 +499,48 @@
   </ul>
 
   <div class="mdl-callout">
-    <p><strong>Is it worth $8/month?</strong> If you use Notion daily for writing or project management — yes. The summarise and action-item features alone save 20–30 minutes per day for busy teams. If you only use Notion for personal notes, skip it.</p>
+    <span class="mdl-callout-icon">💡</span>
+    <strong>Is it worth $8/month?</strong> If you use Notion daily for writing or project management — yes. The summarise and action-item features alone save 20–30 minutes per day for busy teams. If you only use Notion for personal notes, skip it.
   </div>
 
-  <p>
-    For a deeper look at how AI tools are changing the way people work, read our guide on <a href="/blog/what-is-mcp-model-context-protocol">how MCP (Model Context Protocol) connects AI to your tools</a> — the same technology that powers next-generation AI workspaces.
-  </p>
+  <p>For a deeper look at how AI tools are changing the way people work, read our guide on <a href="/blog/what-is-mcp-model-context-protocol">how MCP (Model Context Protocol) connects AI to your tools</a> — the same technology that powers next-generation AI workspaces. Also see our <a href="/blog/how-to-use-claude-console-guide-2026">Claude Console guide</a> if you want to build your own AI-powered productivity assistant.</p>
 
   <!-- Section 6 -->
   <h2 id="use-cases">Best Use Cases for Notion in 2026</h2>
-  <p>
-    Notion works for almost any use case, but it shines most in these five areas:
-  </p>
+  <p>Notion works for almost any use case, but it shines most in these five areas:</p>
 
   <h3>1. Personal Knowledge Base (Second Brain)</h3>
-  <p>
-    Save articles, ideas, book notes, and research in one organised place. Build a searchable library of everything you learn. Many writers and researchers use Notion as their "second brain."
-  </p>
+  <p>Save articles, ideas, book notes, and research in one organised place. Build a searchable library of everything you learn. Many writers and researchers use Notion as their "second brain."</p>
 
   <h3>2. Project Management for Small Teams</h3>
-  <p>
-    Use a Kanban board (like Trello) inside Notion to manage projects. Move tasks from "To Do" to "In Progress" to "Done." Unlike Trello, you can add detailed pages, files, and notes inside each task card.
-  </p>
+  <p>Use a Kanban board (like Trello) inside Notion to manage projects. Move tasks from "To Do" to "In Progress" to "Done." Unlike Trello, you can add detailed pages, files, and notes inside each task card.</p>
 
   <h3>3. Company Wiki</h3>
-  <p>
-    Create a shared knowledge hub where your team documents SOPs, onboarding guides, brand guidelines, and FAQs. Notion wikis save hours of repeated questions in Slack or WhatsApp.
-  </p>
+  <p>Create a shared knowledge hub where your team documents SOPs, onboarding guides, brand guidelines, and FAQs. Notion wikis save hours of repeated questions in Slack or WhatsApp.</p>
 
   <h3>4. Content Calendar</h3>
-  <p>
-    Marketers and content teams love Notion for planning blog posts, social media content, and YouTube videos. Create a database with columns for Title, Platform, Status, and Publish Date — then view it as a calendar.
-  </p>
+  <p>Marketers and content teams love Notion for planning blog posts, social media content, and YouTube videos. Create a database with columns for Title, Platform, Status, and Publish Date — then view it as a calendar.</p>
 
   <h3>5. Client CRM (Simple)</h3>
-  <p>
-    For freelancers and small agencies, Notion can work as a lightweight CRM. Track clients, project status, invoices, and communication history — all in one database. If you want a full AI-powered CRM, check out our guide on <a href="/blog/ai-dealer-intelligence-system">AI-based business intelligence systems</a>.
-  </p>
+  <p>For freelancers and small agencies, Notion can work as a lightweight CRM. Track clients, project status, invoices, and communication history — all in one database. If you want a full AI-powered CRM, check out our guide on <a href="/blog/ai-dealer-intelligence-system">AI-based business intelligence systems</a>.</p>
 
-  <img
-    src="https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    alt="Notion use cases 2026: team collaborating on a shared digital workspace"
-    width="1200"
-    height="630"
-    loading="lazy"
-    class="mdl-hero-img"
-    style="margin: 24px 0 8px;"
-  />
+  <div class="mdl-section-img">
+    <img
+      src="https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Notion use cases 2026: team collaborating on a shared digital workspace"
+      width="1200"
+      height="630"
+      loading="lazy"
+    />
+  </div>
   <p class="mdl-img-caption">Teams use Notion as a shared workspace — replacing dozens of disconnected apps with one organised system.</p>
 
   <!-- Section 7 -->
   <h2 id="alternatives">Top Notion Alternatives in 2026</h2>
-  <p>
-    Notion is great, but it is not perfect for everyone. Here are the best alternatives depending on your needs:
-  </p>
+  <p>Notion is great, but it is not perfect for everyone. Here are the best alternatives depending on your needs:</p>
 
   <div class="mdl-table-wrap">
-    <table class="mdl-table">
+    <table>
       <thead>
         <tr>
           <th>Tool</th>
@@ -603,16 +584,13 @@
     </table>
   </div>
 
-  <p>
-    <strong>Bottom line:</strong> If you want an easy, all-in-one tool — Notion is the winner. If you need powerful project management, try ClickUp. If you are privacy-conscious and work alone, Obsidian is unbeatable.
-  </p>
+  <p><strong>Bottom line:</strong> If you want an easy, all-in-one tool — Notion is the winner. If you need powerful project management, try ClickUp. If you are privacy-conscious and work alone, Obsidian is unbeatable.</p>
 
-  <p>
-    If you are building workflows and automations to connect Notion with other tools, read our guide on <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n vs Make vs Zapier</a> — these automation tools can sync Notion databases with your CRM, email, and more automatically.
-  </p>
+  <p>If you are building workflows and automations to connect Notion with other tools, read our guide on <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n vs Make vs Zapier</a> — these automation tools can sync Notion databases with your CRM, email, and more automatically.</p>
 
   <div class="mdl-callout">
-    <p><strong>Our pick for 2026:</strong> Notion remains the best all-rounder for individuals and small teams. The new AI features, better mobile app, and improved offline mode make it more capable than ever. Start free and upgrade only when you hit the limits.</p>
+    <span class="mdl-callout-icon">💡</span>
+    <strong>Our pick for 2026:</strong> Notion remains the best all-rounder for individuals and small teams. The new AI features, better mobile app, and improved offline mode make it more capable than ever. Start free and upgrade only when you hit the limits.
   </div>
 
   <!-- References -->
@@ -620,7 +598,7 @@
     <h2>References &amp; Further Reading</h2>
     <ul>
       <li><a href="https://www.notion.so/pricing" target="_blank" rel="noopener">Notion Official Pricing — notion.so</a></li>
-      <li><a href="https://www.notion.so/help/guides" target="_blank" rel="noopener">Notion Help & Guides — Official Documentation</a></li>
+      <li><a href="https://www.notion.so/help/guides" target="_blank" rel="noopener">Notion Help &amp; Guides — Official Documentation</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Notion_(productivity_software)" target="_blank" rel="noopener">Notion (productivity software) — Wikipedia</a></li>
       <li><a href="https://obsidian.md" target="_blank" rel="noopener">Obsidian — local-first note-taking alternative</a></li>
       <li><a href="https://clickup.com" target="_blank" rel="noopener">ClickUp — project management alternative to Notion</a></li>
@@ -630,10 +608,10 @@
   <!-- Company CTA -->
   <section class="mdl-company-cta">
     <div class="mdl-cta-inner">
-      <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
       <h2>Need Help Setting Up Your Team's Digital Workspace?</h2>
       <p>
-        At <strong>Mayank Digital Lab</strong>, we help businesses worldwide grow faster with
+        At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with
         expert SEO, AI automation, web development, and digital marketing services.
         Whether you're a startup or an established brand — we build systems that get results.
       </p>
@@ -648,6 +626,9 @@
       <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
     </div>
   </section>
+
+  <!-- Pre-FAQ keyword paragraph -->
+  <p>Looking for the best <strong>Notion guide 2026</strong>? Whether you are exploring <strong>what is Notion</strong> for the first time or trying to decide between <strong>Notion free vs paid</strong> plans, this guide covers everything you need to make the right decision. From <strong>Notion setup</strong> basics to advanced <strong>Notion AI</strong> features and the top <strong>Notion alternatives</strong>, you now have everything to get started and grow.</p>
 
   <!-- FAQ -->
   <section class="mdl-faq" id="faq">
@@ -680,19 +661,3 @@
   </section>
 
 </article>
-
-<!-- Progress bar JS -->
-<script>
-  (function () {
-    var bar = document.getElementById("mdl-progress");
-    if (!bar) return;
-    function update() {
-      var scrollTop = window.scrollY || document.documentElement.scrollTop;
-      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      var pct = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
-      bar.style.width = pct + "%";
-    }
-    window.addEventListener("scroll", update, { passive: true });
-    update();
-  })();
-</script>

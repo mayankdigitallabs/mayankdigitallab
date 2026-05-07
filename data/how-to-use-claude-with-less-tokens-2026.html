@@ -1,7 +1,7 @@
 <!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <!-- SEO Meta Tags -->
 <meta charset="utf-8" />
@@ -15,36 +15,35 @@
 <meta property="og:image" content="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:site_name" content="Mayank Digital Lab" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="How to Use Claude with Less Tokens: Complete Guide 2026" />
 <meta name="twitter:description" content="How to use Claude with less tokens — 6 proven tips to reduce Claude API tokens by 50%, cut costs, and write sharper prompts in 2026." />
 <meta name="twitter:image" content="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
 <style>
+  /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
     --orange: #d4820a;
-    --dark: #1a1208;
+    --brown-dark: #1a1208;
     --cream: #faf6ee;
     --body-text: #2a221a;
     --muted: #72665a;
-    --accent-light: #f5c97a;
-    --surface: #f0e9dc;
-    --border: rgba(212,130,10,0.2);
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
   }
 
   body { background: var(--cream); color: var(--body-text); }
 
-  /* Progress Bar */
+  /* ── Progress Bar ── */
   #mdl-progress {
     position: fixed; top: 0; left: 0; height: 3px;
-    background: linear-gradient(90deg, var(--orange), var(--accent-light));
-    width: 0%; z-index: 9999; transition: width 0.1s linear;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
   }
 
-  /* Breadcrumb */
+  /* ── Breadcrumb ── */
   .mdl-breadcrumb {
     max-width: 820px; margin: 28px auto 0; padding: 0 24px;
     font-family: 'DM Mono', monospace; font-size: 12px;
@@ -54,277 +53,188 @@
   .mdl-breadcrumb a:hover { text-decoration: underline; }
   .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
 
-  /* Article Layout */
+  /* ── Article Wrapper ── */
   article.mdl-blog {
-    max-width: 820px; margin: 0 auto; padding: 0 24px 80px;
-    font-family: 'Instrument Sans', sans-serif;
-    font-size: 17px; line-height: 1.75; color: var(--body-text);
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
   }
 
-  /* Hero */
-  .mdl-hero { margin: 36px 0 40px; }
-  .mdl-hero-tag {
-    display: inline-block; font-family: 'DM Mono', monospace;
-    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
-    color: var(--orange); border: 1px solid var(--border);
-    padding: 4px 12px; border-radius: 3px; margin-bottom: 20px;
+  /* ── Hero ── */
+  .mdl-hero {
+    margin: 32px 0 48px; border-radius: 12px; overflow: hidden;
+    position: relative;
   }
-  .mdl-hero h1 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 900; line-height: 1.15;
-    color: var(--dark); margin-bottom: 20px;
-  }
-  .mdl-hero-meta {
-    display: flex; align-items: center; gap: 20px;
-    font-family: 'DM Mono', monospace; font-size: 12px;
-    color: var(--muted); flex-wrap: wrap; margin-bottom: 28px;
-  }
-  .mdl-hero-meta span { display: flex; align-items: center; gap: 6px; }
-  .mdl-hero-img {
-    width: 100%; border-radius: 10px; overflow: hidden;
-    border: 1px solid var(--border); margin-bottom: 12px;
-  }
-  .mdl-hero-img img { width: 100%; height: auto; display: block; }
-  .img-caption {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    color: var(--muted); text-align: center; margin-bottom: 0;
-    letter-spacing: 0.3px;
-  }
-
-  /* TOC */
-  .mdl-toc {
-    background: var(--surface); border-left: 3px solid var(--orange);
-    border-radius: 0 8px 8px 0; padding: 24px 28px;
-    margin: 36px 0; font-size: 15px;
-  }
-  .mdl-toc h2 {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 3px; text-transform: uppercase;
-    color: var(--orange); margin-bottom: 14px;
-    font-weight: 500; border: none; padding: 0;
-  }
-  .mdl-toc ol { padding-left: 20px; }
-  .mdl-toc li { margin-bottom: 6px; }
-  .mdl-toc a { color: var(--body-text); text-decoration: none; }
-  .mdl-toc a:hover { color: var(--orange); text-decoration: underline; }
-
-  /* Headings */
-  article.mdl-blog h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.4rem, 3.5vw, 1.9rem);
-    font-weight: 700; color: var(--dark);
-    margin: 52px 0 16px; padding-top: 8px;
-    border-bottom: 1px solid var(--border); padding-bottom: 10px;
-  }
-  article.mdl-blog h3 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-    font-weight: 700; color: var(--dark); margin: 32px 0 12px;
-  }
-  article.mdl-blog p { margin-bottom: 18px; }
-  article.mdl-blog ul, article.mdl-blog ol {
-    padding-left: 22px; margin-bottom: 18px;
-  }
-  article.mdl-blog li { margin-bottom: 8px; }
-  article.mdl-blog strong { color: var(--dark); font-weight: 600; }
-  article.mdl-blog a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
-  article.mdl-blog a:hover { color: #b86e08; }
-
-  /* Intro definition box */
-  .mdl-definition {
-    background: linear-gradient(135deg, #fff8ee 0%, var(--surface) 100%);
-    border: 1px solid var(--border); border-radius: 8px;
-    padding: 22px 26px; margin: 24px 0 32px;
-    font-size: 17px; line-height: 1.7;
-  }
-
-  /* Callout boxes */
-  .mdl-tip, .mdl-warning, .mdl-info {
-    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
-    font-size: 15px; line-height: 1.65;
-  }
-  .mdl-tip {
-    background: rgba(212,130,10,0.08);
-    border-left: 4px solid var(--orange);
-  }
-  .mdl-tip strong, .mdl-warning strong, .mdl-info strong {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 2px; text-transform: uppercase;
-    display: block; margin-bottom: 6px;
-  }
-  .mdl-tip strong { color: var(--orange); }
-  .mdl-warning {
-    background: rgba(180,30,30,0.06);
-    border-left: 4px solid #c0392b;
-  }
-  .mdl-warning strong { color: #c0392b; }
-  .mdl-info {
-    background: rgba(39,110,241,0.07);
-    border-left: 4px solid #2763ef;
-  }
-  .mdl-info strong { color: #2763ef; }
-
-  /* Code blocks */
-  pre, code {
-    font-family: 'DM Mono', monospace; font-size: 13.5px;
-    background: #1a1208; color: #f5c97a;
-    border-radius: 6px;
-  }
-  pre { padding: 20px 24px; overflow-x: auto; margin: 24px 0; line-height: 1.6; }
-  code { padding: 2px 7px; border-radius: 3px; }
-  pre code { background: none; padding: 0; color: inherit; }
-
-  /* Tables */
-  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; }
-  table {
-    width: 100%; border-collapse: collapse;
-    font-size: 15px; font-family: 'Instrument Sans', sans-serif;
-  }
-  th {
-    background: var(--dark); color: var(--accent-light);
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 1.5px; text-transform: uppercase;
-    padding: 12px 16px; text-align: left;
-  }
-  td { padding: 11px 16px; border-bottom: 1px solid var(--border); }
-  tr:last-child td { border-bottom: none; }
-  tr:nth-child(even) td { background: var(--surface); }
-
-  /* Video embed */
-  .mdl-video-wrap {
-    margin: 32px 0; border-radius: 10px; overflow: hidden;
-    border: 1px solid var(--border); aspect-ratio: 16/9;
-  }
-  .mdl-video-wrap iframe { width: 100%; height: 100%; border: none; display: block; }
-  .mdl-video-caption {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.3px;
-  }
-
-  /* Flow diagram */
-  .mdl-flow {
-    background: var(--dark); border-radius: 10px;
-    padding: 28px 24px; margin: 28px 0; overflow-x: auto;
-  }
-  .mdl-flow-row {
-    display: flex; align-items: center; justify-content: center;
-    flex-wrap: wrap; gap: 10px; margin-bottom: 10px;
-  }
-  .mdl-flow-box {
-    background: rgba(212,130,10,0.2); border: 1px solid var(--orange);
-    color: var(--accent-light); font-family: 'DM Mono', monospace;
-    font-size: 12px; padding: 8px 16px; border-radius: 6px;
-    letter-spacing: 0.5px; white-space: nowrap;
-  }
-  .mdl-flow-arrow {
-    color: var(--orange); font-size: 18px; font-weight: bold; flex-shrink: 0;
-  }
-
-  /* Numbered steps */
-  .mdl-steps { list-style: none; padding: 0; margin: 24px 0; counter-reset: steps; }
-  .mdl-steps li {
-    counter-increment: steps;
-    padding: 16px 18px 16px 58px; position: relative;
-    margin-bottom: 12px; background: var(--surface);
-    border-radius: 8px; border: 1px solid var(--border);
-  }
-  .mdl-steps li::before {
-    content: counter(steps);
-    position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
-    width: 28px; height: 28px; border-radius: 50%;
-    background: var(--orange); color: white;
-    font-family: 'DM Mono', monospace; font-size: 13px; font-weight: 500;
-    display: flex; align-items: center; justify-content: center;
-  }
-
-  /* Section image */
-  .mdl-section-img { margin: 28px 0; }
-  .mdl-section-img img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; }
-  .mdl-section-img figcaption {
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
     font-family: 'DM Mono', monospace; font-size: 11px;
     color: var(--muted); text-align: center; margin-top: 8px;
+    letter-spacing: 0.4px;
+  }
+  .mdl-hero-meta {
+    display: flex; gap: 20px; align-items: center;
+    margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .mdl-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
+  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+
+  /* ── Typography ── */
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+  p { margin-bottom: 20px; }
+  strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+
+  /* ── Intro highlight ── */
+  .mdl-intro-highlight {
+    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
+    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
+    font-size: 17px; line-height: 1.75;
   }
 
-  /* FAQ */
-  .mdl-faq { margin: 52px 0 0; }
-  .mdl-faq > h2 { margin-top: 0 !important; }
+  /* ── TOC ── */
+  .mdl-toc {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 28px 32px; margin: 40px 0 48px;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
+  }
+  .mdl-toc ol { padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-toc a:hover { text-decoration: underline; }
+
+  /* ── Steps ── */
+  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
+  .mdl-step {
+    counter-increment: step-counter; position: relative;
+    padding: 24px 24px 24px 72px; margin-bottom: 20px;
+    background: #fff; border-radius: 10px; border: 1px solid var(--border);
+  }
+  .mdl-step::before {
+    content: counter(step-counter);
+    position: absolute; left: 20px; top: 22px;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--orange); color: #fff;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+  .mdl-step p { margin-bottom: 0; font-size: 15px; }
+
+  /* ── Callout ── */
+  .mdl-callout {
+    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
+    font-size: 15px;
+  }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+
+  /* ── Comparison Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th {
+    background: var(--brown-dark); color: var(--cream);
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 1px;
+    padding: 14px 18px; text-align: left;
+  }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+
+  /* ── Bullet Lists ── */
+  ul, ol { padding-left: 24px; margin-bottom: 20px; }
+  li { margin-bottom: 8px; }
+
+  /* ── Code / Mono Tags ── */
+  code {
+    font-family: 'DM Mono', monospace; font-size: 14px;
+    background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px;
+    color: #8B3A00;
+  }
+  pre {
+    background: #1a1208; color: #f5c97a;
+    border-radius: 8px; padding: 20px 24px;
+    overflow-x: auto; margin: 24px 0; line-height: 1.6;
+    font-family: 'DM Mono', monospace; font-size: 13.5px;
+  }
+  pre code { background: none; padding: 0; color: inherit; }
+
+  /* ── Section Image ── */
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 6px;
+  }
+
+  /* ── FAQ ── */
+  .mdl-faq { margin: 60px 0 40px; }
+  .mdl-faq h2 { margin-top: 0; }
   .mdl-faq-item {
-    border: 1px solid var(--border); border-radius: 8px;
-    padding: 20px 24px; margin-bottom: 14px;
-    background: white;
+    border-bottom: 1px solid var(--border); padding: 20px 0;
   }
   .mdl-faq-item h3 {
-    font-family: 'Fraunces', serif; font-size: 1.05rem;
-    color: var(--dark); margin: 0 0 10px; font-weight: 700;
+    font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark);
+    margin-top: 0;
   }
-  .mdl-faq-item p { margin: 0; font-size: 15px; color: var(--body-text); }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
 
-  /* References */
-  .mdl-references { margin: 48px 0 0; }
-  .mdl-references h2 { margin-top: 0 !important; }
-  .mdl-references ul { list-style: disc; padding-left: 20px; }
-  .mdl-references li { margin-bottom: 8px; font-size: 15px; }
+  /* ── References ── */
+  .mdl-references { margin: 48px 0; }
+  .mdl-references h2 { margin-top: 0; }
+  .mdl-references ul { font-size: 15px; }
 
-  /* Company CTA */
-  .mdl-company-cta {
-    background: var(--dark); color: var(--cream);
-    padding: 60px 24px; margin: 60px 0 0;
-    border-radius: 12px;
-  }
+  /* ── Company CTA ── */
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
-  .mdl-cta-tag {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 3px; text-transform: uppercase;
-    color: var(--orange); display: block; margin-bottom: 16px;
-  }
-  .mdl-cta-inner h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.6rem, 4vw, 2.4rem);
-    color: var(--cream); margin-bottom: 16px;
-    border: none !important; padding: 0 !important;
-  }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
-  .mdl-cta-services {
-    display: flex; flex-wrap: wrap; gap: 10px;
-    justify-content: center; margin-bottom: 32px;
-  }
-  .mdl-cta-services span {
-    background: rgba(212,130,10,0.15);
-    border: 1px solid rgba(212,130,10,0.3);
-    color: var(--accent-light); font-size: 13px;
-    padding: 6px 14px; border-radius: 4px;
-    font-family: 'DM Mono', monospace;
-  }
-  .mdl-cta-btn {
-    display: inline-block; background: var(--orange);
-    color: white !important; font-weight: 700;
-    padding: 14px 32px; border-radius: 6px;
-    text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
-    transition: background 0.2s;
-  }
+  .mdl-cta-inner p strong { color: #faf6ee; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
-  .mdl-cta-sub { font-size: 13px; color: var(--muted); margin: 0; }
-  .mdl-cta-inner p strong { color: var(--cream); }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 
+  /* ── Responsive ── */
   @media (max-width: 600px) {
     article.mdl-blog { padding: 0 16px 60px; }
-    .mdl-hero h1 { font-size: 1.8rem; }
-    .mdl-flow-row { justify-content: flex-start; }
-    .mdl-steps li { padding-left: 50px; }
+    .mdl-toc { padding: 20px; }
+    .mdl-step { padding-left: 60px; }
   }
 </style>
 
-<!-- ══ READING PROGRESS BAR ══ -->
-<div id="mdl-progress"></div>
 <script>
-  window.addEventListener('scroll', () => {
-    const el = document.getElementById('mdl-progress');
-    if (!el) return;
-    const scrolled = window.scrollY;
-    const total = document.body.scrollHeight - window.innerHeight;
-    el.style.width = Math.min((scrolled / total) * 100, 100) + '%';
-  });
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
 </script>
 
 <!-- ══ JSON-LD SCHEMA ══ -->
@@ -345,19 +255,19 @@
       },
       "author": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.mayankdigitallabs.in/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
         }
       },
       "datePublished": "2026-04-19T08:00:00+00:00",
-      "dateModified": "2026-04-30T08:00:00+00:00",
+      "dateModified": "2026-05-07T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.mayankdigitallabs.in/blog/how-to-use-claude-with-less-tokens-2026"
@@ -425,6 +335,9 @@
 }
 </script>
 
+<!-- ══ PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
+
 <!-- ══ BREADCRUMB ══ -->
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
   <a href="/">Home</a>
@@ -434,38 +347,38 @@
   <span>How to Use Claude with Less Tokens</span>
 </nav>
 
-<!-- ══ BLOG ARTICLE ══ -->
+<!-- ══ ARTICLE ══ -->
 <article class="mdl-blog" lang="en">
 
-  <!-- HERO -->
-  <div class="mdl-hero">
-    <span class="mdl-hero-tag">AI & Automation · 8 min read</span>
-    <h1>How to Use Claude with Less Tokens: Complete Guide 2026</h1>
+  <!-- Hero Meta -->
+  <div style="margin-top: 40px;">
     <div class="mdl-hero-meta">
-      <span>📅 April 19, 2026</span>
-      <span>✍️ Mayank Digital Lab</span>
-      <span>🏷️ Claude AI · Prompt Engineering</span>
+      <span class="mdl-tag">AI &amp; Automation</span>
+      <span class="mdl-date">April 19, 2026 · 8 min read</span>
     </div>
-    <div class="mdl-hero-img">
-      <img
-        src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200"
-        alt="how to use Claude with less tokens — Claude token optimization tips, person typing a concise prompt on a laptop"
-        width="1200"
-        height="630"
-        loading="eager"
-      />
-    </div>
-    <p class="img-caption">Smarter prompts = fewer tokens = lower cost. Here's how to do it right.</p>
+    <h1>How to Use Claude with Less Tokens: Complete Guide 2026</h1>
   </div>
 
-  <!-- INTRO DEFINITION -->
-  <div class="mdl-definition">
-    <p><strong>Using Claude with less tokens</strong> means writing prompts that are short, clear, and direct — so Claude gives you great answers without wasting words (or money). Every token costs money when you use the Claude API. This guide shows you exactly how to cut token usage by 30–60% without losing answer quality. You will learn the best prompt tricks, settings, and habits to save time and money in 2026.</p>
+  <!-- Hero Image -->
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="how to use Claude with less tokens — Claude token optimization tips, person typing a concise prompt on a laptop"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+  </div>
+  <p class="mdl-hero-caption">Smarter prompts = fewer tokens = lower cost. Here's how to do it right.</p>
+
+  <!-- Intro -->
+  <div class="mdl-intro-highlight">
+    <strong>Using Claude with less tokens</strong> means writing prompts that are short, clear, and direct — so Claude gives you great answers without wasting words (or money). Every token costs money when you use the Claude API. This guide shows you exactly how to cut token usage by 30–60% without losing answer quality. You will learn the best prompt tricks, settings, and habits to save time and money in 2026.
   </div>
 
   <!-- TOC -->
-  <nav class="mdl-toc" aria-label="Table of Contents">
-    <h2>📋 Table of Contents</h2>
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
     <ol>
       <li><a href="#what-is-token">What Is a Token in Claude?</a></li>
       <li><a href="#why-it-matters">Why Token Usage Matters (and Costs Real Money)</a></li>
@@ -483,9 +396,9 @@
   <p>Before you can save tokens, you need to understand what they are.</p>
   <p>Think of tokens like puzzle pieces. Claude does not read whole words — it reads tiny chunks of text called tokens. One token is roughly 3–4 characters long, which works out to about 0.75 of a word. So 100 words ≈ 130 tokens.</p>
 
-  <div class="mdl-tip">
-    <strong>💡 Quick Example</strong>
-    "Hello, how are you today?" = 7 tokens. "Hi, how r u?" = 6 tokens. Same meaning. One token saved. Multiply that by 10,000 API calls a month — it adds up fast.
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">💡</span>
+    <strong>Quick Example:</strong> "Hello, how are you today?" = 7 tokens. "Hi, how r u?" = 6 tokens. Same meaning. One token saved. Multiply that by 10,000 API calls a month — it adds up fast.
   </div>
 
   <p>Claude counts tokens in <strong>two directions</strong>:</p>
@@ -544,8 +457,8 @@
     <li>❌ "As an AI language model, please..." → ✅ Just ask the question</li>
   </ul>
 
-  <div class="mdl-tip">
-    <strong>💡 Pro Tip</strong>
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">💡</span>
     Every word in your prompt is a token you are paying for. Remove anything that does not change the answer. A 60-word prompt that is crystal clear will beat a 150-word prompt every time.
   </div>
 
@@ -578,7 +491,7 @@ Task: write product description, max 60 words</code></pre>
     <table>
       <thead><tr><th>Task</th><th>Best Model</th><th>Why</th></tr></thead>
       <tbody>
-        <tr><td>Simple Q&A, summaries</td><td>Haiku</td><td>Fast, cheap, accurate</td></tr>
+        <tr><td>Simple Q&amp;A, summaries</td><td>Haiku</td><td>Fast, cheap, accurate</td></tr>
         <tr><td>Blog writing, analysis</td><td>Sonnet</td><td>Balanced quality/cost</td></tr>
         <tr><td>Complex reasoning, coding</td><td>Opus/Sonnet</td><td>Needs full power</td></tr>
       </tbody>
@@ -589,17 +502,7 @@ Task: write product description, max 60 words</code></pre>
   <p>If you are using the Claude API, your system prompt runs on every single call. A 500-word system prompt × 10,000 daily calls = millions of wasted tokens per month.</p>
   <p>Keep system prompts under 100 words. Include only what Claude actually needs to behave correctly for your use case. Remove anything that is already Claude's default behaviour.</p>
 
-  <!-- VIDEO EMBED -->
-  <div class="mdl-video-wrap">
-    <iframe
-      src="https://www.youtube.com/embed/T9aRN5JkmL8"
-      title="How to Write Better Claude Prompts and Save Tokens — Tutorial 2026"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen
-      loading="lazy"
-    ></iframe>
-  </div>
-  <p class="mdl-video-caption">📺 Watch: Claude prompt engineering tips — reduce tokens and cut API costs</p>
+  <p>Once you master token efficiency, the next step is learning the full Claude developer platform. Our <a href="/blog/how-to-use-claude-console-guide-2026">Claude Console step-by-step guide</a> shows you how to test, measure, and control token usage in the Anthropic developer dashboard.</p>
 
   <!-- SECTION 4 -->
   <h2 id="advanced-tricks">Advanced Token-Saving Tricks</h2>
@@ -622,18 +525,6 @@ John Smith and his email is john@example.com..."
   <h3>Technique 3: Summarise Long Context Before Sending</h3>
   <p>If you have a long document and want Claude to analyse it, do not send the whole document. First summarise it using a cheap Haiku call, then send the summary to a more capable model.</p>
 
-  <div class="mdl-flow">
-    <div class="mdl-flow-row">
-      <span class="mdl-flow-box">Long Document</span>
-      <span class="mdl-flow-arrow">→</span>
-      <span class="mdl-flow-box">Haiku Summary (cheap)</span>
-      <span class="mdl-flow-arrow">→</span>
-      <span class="mdl-flow-box">Sonnet Analysis (accurate)</span>
-      <span class="mdl-flow-arrow">→</span>
-      <span class="mdl-flow-box">Final Answer</span>
-    </div>
-  </div>
-
   <p>This two-step approach can reduce total tokens by 60–70% on document-heavy tasks.</p>
 
   <h3>Technique 4: Limit Max Tokens in the API Call</h3>
@@ -647,8 +538,7 @@ John Smith and his email is john@example.com..."
 
   <p>If you are generating a tweet, set <code>max_tokens: 80</code>. If you are writing a blog intro, set <code>max_tokens: 300</code>. Never leave it at the default 4096 when you only need 150 words.</p>
 
-  <!-- SECTION IMAGE -->
-  <figure class="mdl-section-img">
+  <div class="mdl-section-img">
     <img
       src="https://images.pexels.com/photos/6804580/pexels-photo-6804580.jpeg?auto=compress&cs=tinysrgb&w=1200"
       alt="reduce Claude API tokens — developer setting max_tokens in Claude API code to cut costs"
@@ -656,8 +546,8 @@ John Smith and his email is john@example.com..."
       height="630"
       loading="lazy"
     />
-    <figcaption>Setting max_tokens in the API is one of the easiest wins for reducing Claude costs.</figcaption>
-  </figure>
+  </div>
+  <p class="mdl-img-caption">Setting max_tokens in the API is one of the easiest wins for reducing Claude costs.</p>
 
   <!-- SECTION 5 -->
   <h2 id="tools">Tools That Help You Optimize Claude AI Usage and Reduce API Costs</h2>
@@ -683,24 +573,38 @@ John Smith and his email is john@example.com..."
   <p>Most people waste tokens without realising it. Here are the biggest mistakes — and what to do instead.</p>
 
   <ol class="mdl-steps">
-    <li><strong>Pasting entire documents:</strong> Send only the relevant section, not the whole file. Use a summariser first.</li>
-    <li><strong>Asking Claude to "think step by step" when you do not need reasoning:</strong> Chain-of-thought prompts increase output length dramatically. Only use them for complex logic tasks.</li>
-    <li><strong>Using Claude Opus for everything:</strong> Opus is 5× more expensive than Sonnet. Use it only for hard reasoning tasks.</li>
-    <li><strong>Leaving conversation history uncapped:</strong> Long chat histories accumulate thousands of tokens per call. Trim or summarise history every 10 turns.</li>
-    <li><strong>Re-sending the same context every message:</strong> Use system prompts for static info. User messages should only contain what is new.</li>
+    <div class="mdl-step">
+      <h3>Pasting Entire Documents</h3>
+      <p>Send only the relevant section, not the whole file. Use a summariser first to distil long content before sending it to a capable model.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Using Chain-of-Thought When You Don't Need It</h3>
+      <p>Chain-of-thought prompts increase output length dramatically. Only use "think step by step" for complex logic tasks — never for simple lookups or short answers.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Using Claude Opus for Everything</h3>
+      <p>Opus is 5× more expensive than Sonnet. Use it only for hard reasoning tasks. Switch to Haiku for summaries, translations, and formatting jobs.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Leaving Conversation History Uncapped</h3>
+      <p>Long chat histories accumulate thousands of tokens per call. Trim or summarise history every 10 turns to keep costs in check.</p>
+    </div>
+    <div class="mdl-step">
+      <h3>Re-Sending the Same Context Every Message</h3>
+      <p>Use system prompts for static info. User messages should only contain what is new — not repeated background that Claude already knows from earlier in the thread.</p>
+    </div>
   </ol>
 
-  <div class="mdl-warning">
-    <strong>⚠️ Warning</strong>
-    The biggest token waste in production apps is an uncapped conversation history. After 20 exchanges, you may be sending 5,000+ tokens of old chat before even getting to the new question. Always implement history truncation.
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">⚠️</span>
+    <strong>Warning:</strong> The biggest token waste in production apps is an uncapped conversation history. After 20 exchanges, you may be sending 5,000+ tokens of old chat before even getting to the new question. Always implement history truncation.
   </div>
 
   <p>If you are building AI automations and want to learn how Claude connects to external tools, read our deep-dive on <a href="/blog/what-is-mcp-model-context-protocol">Model Context Protocol (MCP) for Claude</a> — the standard that lets Claude use tools efficiently without bloating context.</p>
 
   <p>For businesses using Claude in B2B workflows, see how others are applying it in our <a href="/blog/ai-dealer-intelligence-system">AI dealer intelligence system</a> case study.</p>
 
-  <!-- SECOND SECTION IMAGE -->
-  <figure class="mdl-section-img">
+  <div class="mdl-section-img">
     <img
       src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1200"
       alt="Claude API cost reduction — analytics dashboard showing Claude token usage and monthly API spend"
@@ -708,24 +612,24 @@ John Smith and his email is john@example.com..."
       height="630"
       loading="lazy"
     />
-    <figcaption>Monitor your Claude token usage in the Anthropic Console to spot expensive calls early.</figcaption>
-  </figure>
+  </div>
+  <p class="mdl-img-caption">Monitor your Claude token usage in the Anthropic Console to spot expensive calls early.</p>
 
   <!-- COMPANY CTA -->
   <section class="mdl-company-cta">
     <div class="mdl-cta-inner">
-      <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
       <h2>Need Help Building Efficient Claude AI Systems?</h2>
       <p>
-        At <strong>Mayank Digital Lab</strong>, we help businesses worldwide cut AI costs and build smarter automations using Claude, n8n, and custom workflows.
+        At <strong>Mayank Digital Labs</strong>, we help businesses worldwide cut AI costs and build smarter automations using Claude, n8n, and custom workflows.
         Whether you are scaling a chatbot or building full AI pipelines — we make it cost-effective and fast.
       </p>
       <div class="mdl-cta-services">
-        <span>✅ SEO & Content Marketing</span>
-        <span>✅ AI Automation & n8n Workflows</span>
-        <span>✅ Website Design & Development</span>
-        <span>✅ Performance Marketing (Google & Meta Ads)</span>
-        <span>✅ WhatsApp & CRM Automation</span>
+        <span>✅ SEO &amp; Content Marketing</span>
+        <span>✅ AI Automation &amp; n8n Workflows</span>
+        <span>✅ Website Design &amp; Development</span>
+        <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+        <span>✅ WhatsApp &amp; CRM Automation</span>
       </div>
       <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
       <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
@@ -734,7 +638,7 @@ John Smith and his email is john@example.com..."
 
   <!-- REFERENCES -->
   <section class="mdl-references" id="references">
-    <h2>References & Further Reading</h2>
+    <h2>References &amp; Further Reading</h2>
     <ul>
       <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener">Anthropic — Official Prompt Engineering Guide</a></li>
       <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching" target="_blank" rel="noopener">Anthropic — Prompt Caching Documentation</a></li>
