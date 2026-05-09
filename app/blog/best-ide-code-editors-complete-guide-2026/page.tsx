@@ -3,17 +3,15 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
-  description:
-    "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find which code editor fits your workflow in under 5 minutes. Free & paid.",
+  title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
+  description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
   },
   openGraph: {
-    title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
-    description:
-      "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find which code editor fits your workflow in under 5 minutes. Free & paid.",
+    title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
+    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
     url: "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -29,9 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VS Code vs JetBrains vs Cursor 2026 — Which Is Best?",
-    description:
-      "VS Code, JetBrains, Cursor & Vim compared — speed, AI features & cost 2026. Find your right code editor in 5 minutes. Free & paid.",
+    title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
+    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
     images: [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

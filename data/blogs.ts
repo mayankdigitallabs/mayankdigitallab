@@ -91,7 +91,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "claude-mcp-shopify-wordpress-connector-guide-2026",
     title: "Claude MCP Connector for Shopify & WordPress: Full Setup Guide 2026",
-    description: "Claude MCP connectors for Shopify and WordPress explained: full setup guide, advantages, disadvantages, and real use cases. Start automating your store or site with AI in 2026.",
+    description: "Claude MCP connector for Shopify and WordPress in 2026: setup steps, real use cases, pricing impact, and automation workflow tips for faster ecommerce operations.",
     date: "2026-04-11",
     category: "AI & Automation",
     readTime: "8 min read",
@@ -344,7 +344,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "notion-complete-guide-2026",
     title: "Notion Complete Guide 2026: Setup, AI Features, and Alternatives",
-    description: "Notion complete guide 2026: what Notion is, how to set it up, free vs paid plans, AI features, and top alternatives. Learn everything in plain English.",
+    description: "Notion guide 2026 for beginners: setup steps, AI features, free vs paid pricing, and top alternatives to build a better productivity workflow.",
     date: "2026-04-25",
     category: "Productivity & Tools",
     readTime: "9 min read",
@@ -425,7 +425,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "docker-vs-xampp-vs-laragon-local-dev-2026",
     title: "Docker vs XAMPP vs Laragon: Which Local Development Environment Should You Choose in 2026?",
-    description: "Docker vs XAMPP vs Laragon: which local development environment is best in 2026? Full comparison of speed, setup, pros, cons, and who should use each tool.",
+    description: "Docker vs XAMPP vs Laragon in 2026: compare setup time, performance, and developer workflow to choose the best local environment for your projects.",
     date: "2026-04-20",
     category: "Web Development",
     readTime: "9 min read",

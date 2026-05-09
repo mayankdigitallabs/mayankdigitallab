@@ -8,10 +8,10 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("claude-mcp-shopify-wordpress-connector-guide-2026")!;
   return {
-    title: `${post.title} | Mayank Digital Lab`,
+    title: `${post.title} | Mayank Digital Labs`,
     description: post.description,
     keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
+    authors: [{ name: "Mayank Digital Labs" }],
     alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
     robots: { index: true, follow: true },
     openGraph: {
@@ -19,7 +19,7 @@ export function generateMetadata(): Metadata {
       title: post.title,
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab",
+      siteName: "Mayank Digital Labs",
       locale: "en_US",
       images: [
         {
@@ -49,3 +49,4 @@ export default function ClaudeMcpShopifyWordpressPage() {
   const post = getBlogPostBySlug("claude-mcp-shopify-wordpress-connector-guide-2026")!;
   return <BlogPostLayout post={post} html={html} />;
 }
+

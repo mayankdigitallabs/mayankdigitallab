@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Docker vs XAMPP vs Laragon: Best Dev Setup 2026 | Mayank Digital Labs",
-  description: "Docker vs XAMPP vs Laragon: which local development environment is best in 2026? Full comparison of speed, setup, pros, cons, and who should use each tool.",
+  title: "Docker vs XAMPP vs Laragon 2026: Which Local Setup Is Best?",
+  description: "Docker vs XAMPP vs Laragon in 2026: compare setup time, performance, and developer workflow to choose the best local environment for your projects.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/docker-vs-xampp-vs-laragon-local-dev-2026",
   },
   openGraph: {
-    title: "Docker vs XAMPP vs Laragon: Best Local Dev Environment 2026",
-    description: "Docker vs XAMPP vs Laragon: which local development environment is best in 2026? Full comparison of speed, setup, pros, cons, and who should use each tool.",
+    title: "Docker vs XAMPP vs Laragon 2026: Which Local Setup Is Best?",
+    description: "Docker vs XAMPP vs Laragon in 2026: compare setup time, performance, and developer workflow to choose the best local environment for your projects.",
     url: "https://www.mayankdigitallabs.in/blog/docker-vs-xampp-vs-laragon-local-dev-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Docker vs XAMPP vs Laragon: Best Local Dev Environment 2026",
-    description: "Full comparison: Docker vs XAMPP vs Laragon — speed, setup, pros, cons, and which one to pick in 2026.",
+    title: "Docker vs XAMPP vs Laragon 2026: Which Local Setup Is Best?",
+    description: "Docker vs XAMPP vs Laragon in 2026: compare setup time, performance, and developer workflow to choose the best local environment for your projects.",
     images: ["https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
