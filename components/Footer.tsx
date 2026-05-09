@@ -94,24 +94,22 @@ export function Footer() {
                 );
               })}
             </div>
-            <div className="mt-4">
-              <a
-                href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <img
-                  src="https://www.showmelocal.com/showmelocal-member-39914659"
-                  style={{ width: "120px" }}
-                  alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
-                />
-              </a>
-            </div>
           </div>
         </div>
 
-        <div className="mt-12 border-t border-slate-700 pt-6 text-sm text-slate-400">
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-slate-700 pt-6 text-sm text-slate-400">
           <p>&copy; {new Date().getFullYear()} Mayank Digital Labs. All rights reserved.</p>
+          <a
+            href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="https://www.showmelocal.com/showmelocal-member-39914659"
+              style={{ width: "96px" }}
+              alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
+            />
+          </a>
         </div>
       </Container>
     </footer>
