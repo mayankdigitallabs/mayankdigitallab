@@ -24,6 +24,7 @@ export async function generateMetadata(
   return {
     title: page.metaTitle,
     description: page.metaDesc,
+    robots: { index: true, follow: true },
     keywords: [
       `${page.service.titleKeyword} ${page.location.city}`,
       `${page.service.shortName} ${page.location.city}`,
@@ -176,6 +177,21 @@ export default async function LocationServicePage(
     { slug: `${otherService.slug}-${loc.citySlug}`, label: `${otherService.name} in ${loc.city}`, city: loc.city },
   ];
 
+  const pageFaqs = [
+    {
+      q: `How quickly can I start getting leads from ${svc.name} in ${loc.city}?`,
+      a: `Most ${svc.shortName} campaigns show early movement in 2 to 4 weeks, and stronger lead flow after consistent optimization over 60 to 90 days.`,
+    },
+    {
+      q: `Do you provide services only in ${loc.city} or across India?`,
+      a: `We serve businesses across India and worldwide, with local execution playbooks for ${loc.city} and Delhi NCR markets.`,
+    },
+    {
+      q: `How do I know your ${svc.shortName} strategy is working?`,
+      a: `You get transparent reporting on rankings, traffic, leads, and conversion quality, with clear monthly action plans tied to business outcomes.`,
+    },
+  ];
+
   // JSON-LD
   const schema = {
     "@context": "https://schema.org",
@@ -209,6 +225,33 @@ export default async function LocationServicePage(
           { "@type": "ListItem", position: 3, name: `${svc.name} in ${loc.city}`, item: page.canonicalUrl },
         ],
       },
+      {
+        "@type": "Service",
+        "@id": `${page.canonicalUrl}#service`,
+        name: `${svc.name} in ${loc.city}`,
+        serviceType: svc.name,
+        areaServed: {
+          "@type": "City",
+          name: loc.city
+        },
+        provider: {
+          "@type": "Organization",
+          name: siteConfig.brandName,
+          url: siteConfig.domain
+        },
+        url: page.canonicalUrl
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: pageFaqs.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a
+          }
+        }))
+      }
     ],
   };
 
@@ -248,7 +291,7 @@ export default async function LocationServicePage(
               Get Free Consultation
             </a>
             <Link href="/contact" className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10">
-              View Pricing
+              Book Strategy Call
             </Link>
           </div>
 
@@ -334,6 +377,21 @@ export default async function LocationServicePage(
                 </div>
                 <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
               </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* FAQ section for local intent + rich results */}
+        <section className="mt-14">
+          <h2 className="font-heading text-2xl font-semibold text-ink-900 mb-5">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-4">
+            {pageFaqs.map((item) => (
+              <div key={item.q} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="font-semibold text-ink-900 mb-2">{item.q}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{item.a}</p>
+              </div>
             ))}
           </div>
         </section>
