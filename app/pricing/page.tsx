@@ -1,147 +1,186 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-import { Suspense } from "react";
-import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
-import { PricingTabs } from "@/components/PricingTabs";
-import { Container } from "@/components/ui/Container";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { PrimaryLink } from "@/components/ui/PrimaryLink";
-import { pricingSections } from "@/data/pricing";
-import { internalLinkGroups, seoKeywords } from "@/data/seo";
-import { siteConfig } from "@/data/site";
+import React from 'react';
 
-export const metadata: Metadata = {
-  title: "Pricing 2026: SEO, Ads & AI Packages | Mayank Digital Labs",
-  description:
-    "Transparent USD + INR pricing for website development, SEO retainers, Google Ads, Meta Ads, social media, email marketing, and AI agent automation. No hidden charges.",
-  keywords: [...seoKeywords.pricing],
-  alternates: {
-    canonical: "/pricing"
-  },
-  openGraph: {
-    title: "Pricing | Mayank Digital Labs",
-    description:
-      "Explore website, SEO, ads, email, and AI agent automation pricing packages with clear deliverables and support ranges.",
-    url: `${siteConfig.domain}/pricing`,
-    type: "website",
-    images: [
-      {
-        url: "/icon-512.png",
-        width: 512,
-        height: 512,
-        alt: "Mayank Digital Labs pricing"
-      }
-    ]
-  }
-};
-
-const pricingCatalogSchema = {
-  "@context": "https://schema.org",
-  "@type": "OfferCatalog",
-  name: "Mayank Digital Labs Pricing Catalog",
-  itemListElement: pricingSections.map((section, sectionIndex) => ({
-    "@type": "OfferCatalog",
-    name: section.label,
-    position: sectionIndex + 1,
-    itemListElement: section.plans.map((plan, planIndex) => ({
-      "@type": "ListItem",
-      position: planIndex + 1,
-      name: plan.name,
-      description: `${plan.price}. ${plan.audience}`
-    }))
-  }))
-};
-
-export default function PricingPage() {
+const PricingPage = () => {
   return (
-    <div>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingCatalogSchema) }}
-      />
+    <>
+      {/* AI Lead Capture Starter Section */}
+      <header className="hero">
+        <div className="container">
+          <h1>AI Lead Capture Starter</h1>
+          <p>Never miss a lead again. Turn your website and WhatsApp into a 24/7 intelligent sales assistant.</p>
+          <a href="/contact" className="btn">Launch Your AI Starter →</a>
+        </div>
+      </header>
 
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Pricing Plans
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Transparent digital marketing pricing for global businesses
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            Choose a package by growth stage or request a custom quote. Every plan includes clear deliverables,
-            communication rhythm, actionable reporting, and optional AI automation extensions.
-          </p>
-          <p className="mt-2 text-sm text-slate-300">
-            Plans are listed in USD + INR. Final invoicing is available in your preferred billing currency.
-          </p>
-        </Container>
+      <section className="container">
+        <div className="problem-box">
+          <h3>The Problem</h3>
+          <p>You spend money on ads, but leads come in at 2 AM. You're too busy to reply instantly, and by the time you do, they've already messaged your competitor.</p>
+        </div>
+        <div className="solution-box">
+          <h3>The Solution</h3>
+          <p>An intelligent, lightweight AI assistant that greets, qualifies, and captures information from every visitor instantly, 24/7/365.</p>
+        </div>
       </section>
 
-      <section className="py-16 sm:py-20">
-        <Container>
-          <SectionHeading
-            eyebrow="Packages"
-            title="Select a service category to view pricing and inclusions"
-            description="Pricing reflects realistic 2026 market ranges for high-quality agency work, including AI automation, graphic design, and UI/UX systems."
-          />
-          <div className="mb-5">
-            <CurrencyToggle />
-            <p className="mt-2 text-xs text-slate-500">Switch currency view: USD or INR.</p>
+      <section className="container">
+        <h2 style={{ textAlign: 'center' }}>What's Inside the Starter Pack?</h2>
+        <div className="feature-grid">
+          <div className="feature-card">
+            <span className="feature-icon">🤖</span>
+            <h3>Omnichannel Presence</h3>
+            <p>Deploy a custom-trained AI assistant on both your Website and WhatsApp simultaneously.</p>
           </div>
-          <div className="mb-6 flex flex-wrap gap-2">
-            {seoKeywords.pricing.slice(0, 10).map((keyword) => (
-              <span
-                key={keyword}
-                className="rounded-full border border-slate-200 bg-slate-50/80 px-3 py-1 text-xs font-medium text-slate-600"
-              >
-                {keyword}
-              </span>
-            ))}
+          <div className="feature-card">
+            <span className="feature-icon">🎯</span>
+            <h3>Smart Qualification</h3>
+            <p>The AI asks the right questions (Budget, Intent, Timeline) to separate hot leads from window shoppers.</p>
           </div>
-          <Suspense
-            fallback={
-              <div className="rounded-3xl border border-slate-200 bg-white p-6 text-sm text-slate-500 shadow-soft sm:p-8">
-                Loading pricing categories...
-              </div>
-            }
-          >
-            <PricingTabs />
-          </Suspense>
-
-          <div className="mt-8 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-            <h3 className="text-lg font-semibold text-ink-900">Related internal pages</h3>
-            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-              {internalLinkGroups.pricing.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  className="rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:text-brand-700"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </div>
+          <div className="feature-card">
+            <span className="feature-icon">🔄</span>
+            <h3>CRM Sync</h3>
+            <p>Automatically push lead details straight into your Google Sheets or existing CRM.</p>
           </div>
-        </Container>
+        </div>
       </section>
 
-      <section className="bg-white py-16 sm:py-20">
-        <Container className="grid gap-8 rounded-3xl border border-slate-200 bg-mist-100 p-8 shadow-sm sm:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
-          <div>
-            <h2 className="font-heading text-3xl font-semibold text-ink-900 sm:text-4xl">
-              Not sure which plan is right for you?
-            </h2>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              Get a custom bundle based on your goals, category competition, and team bandwidth. We will map the
-              right channel mix and recommend a practical monthly budget.
-            </p>
-          </div>
-          <div className="flex justify-start lg:justify-end">
-            <PrimaryLink href="/contact#lead-form">Get Custom Package</PrimaryLink>
-          </div>
-        </Container>
+      <section className="container">
+        <div className="case-study">
+          <h2>Real-World Success</h2>
+          <p><strong>The Client:</strong> A boutique Dental Clinic in Delhi NCR.</p>
+          <p><strong>The Challenge:</strong> Losing potential patients due to delayed responses on WhatsApp after clinic hours.</p>
+          <p><strong>The Result:</strong></p>
+          <div className="result">35% Increase in Appointments</div>
+        </div>
       </section>
-    </div>
+
+      <section className="cta-section">
+        <div className="container">
+          <h2>Ready to start capturing leads?</h2>
+          <p>Get your AI Lead Capture Starter deployed in less than 7 days.</p>
+          <a href="/contact" className="btn" style={{ background: 'white', color: 'var(--orange)' }}>Get Started Now</a>
+        </div>
+      </section>
+
+      {/* AI Growth Automation Section */}
+      <header className="hero" style={{ backgroundColor: '#2c1e12' }}>
+        <div className="container">
+          <h1 style={{ color: '#f5c97a' }}>AI Growth Automation</h1>
+          <p style={{ color: '#d4820a' }}>Build an automated sales machine that works while you sleep. From first click to booked meeting.</p>
+          <a href="/contact" className="btn">Scale My Growth →</a>
+        </div>
+      </header>
+
+      <section className="container">
+        <div className="problem-box">
+          <h3>The Problem</h3>
+          <p>Your sales team is overwhelmed. Follow-ups are inconsistent, appointments are missed, and valuable data is lost in messy spreadsheets.</p>
+        </div>
+        <div className="solution-box">
+          <h3>The Solution</h3>
+          <p>A multi-channel "Growth Engine" that orchestrates the entire customer journey—from first interaction to a confirmed meeting.</p>
+        </div>
+      </section>
+
+      <section className="container">
+        <h2 style={{ textAlign: 'center' }}>The Growth Engine Breakdown</h2>
+        <div className="feature-grid">
+          <div className="feature-card">
+            <span className="feature-icon">🌐</span>
+            <h3>Multi-Channel Brain</h3>
+            <p>A unified AI that communicates across Web, WhatsApp, and Email without losing context.</p>
+          </div>
+          <div className="feature-card">
+            <span className="feature-icon">📅</span>
+            <h3>Auto-Booking</h3>
+            <p>Direct integration with Calendly or your internal calendar to book meetings instantly.</p>
+          </div>
+          <div className="feature-card">
+            <span className="feature-icon">🧠</span>
+            <h3>Knowledge Integration</h3>
+            <p>We feed your company docs, PDFs, and past transcripts into the AI for expert-level responses.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="container">
+        <div className="case-study" style={{ background: '#d4820a' }}>
+          <h2 style={{ color: 'white' }}>Success Story</h2>
+          <p style={{ color: 'white' }}><strong>The Client:</strong> A mid-sized Real Estate Agency.</p>
+          <p style={{ color: 'white' }}><strong>The Challenge:</strong> Agents spending 4 hours a day on manual WhatsApp follow-ups.</p>
+          <p style={{ color: 'white' }}><strong>The Result:</strong></p>
+          <div className="result" style={{ background: 'white', color: '#d4820a' }}>50% Increase in Lead-to-Meeting Conversion</div>
+        </div>
+      </section>
+
+      <section className="cta-section">
+        <div className="container">
+          <h2>Ready to automate your sales?</h2>
+          <p>Scale your operations without increasing your headcount.</p>
+          <a href="/contact" className="btn">Get a Free Strategy Call</a>
+        </div>
+      </section>
+
+      {/* AI Revenue Ops Partner Section */}
+      <header className="hero" style={{ background: 'linear-gradient(135deg, #1a1208 0%, #3d2b1f 100%)' }}>
+        <div className="container">
+          <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3rem)' }}>AI Revenue Ops Partner</h1>
+          <p>The ultimate intelligence layer for your revenue team. Bespoke, multi-agent AI systems built for scale.</p>
+          <a href="/contact" className="btn">Request an Executive Roadmap →</a>
+        </div>
+      </header>
+
+      <section className="container">
+        <div className="problem-box">
+          <h3>The Problem</h3>
+          <p>Siloed data, inefficient sales cycles, and the inability to track how AI is actually impacting your bottom line.</p>
+        </div>
+        <div className="solution-box">
+          <h3>The Solution</h3>
+          <p>We become your outsourced "AI Revenue Operations" department, building custom ecosystems that manage high-value sales cycles.</p>
+        </div>
+      </section>
+
+      <section className="container">
+        <h2 style={{ textAlign: 'center' }}>Enterprise-Grade Capabilities</h2>
+        <div className="feature-grid">
+          <div className="feature-card">
+            <span className="feature-icon">🤖</span>
+            <h3>Multi-Agent Architecture</h3>
+            <p>Specialized AI agents that communicate with each other (Research → Outreach → CRM Update).</p>
+          </div>
+          <div className="feature-card">
+            <span className="feature-icon">🔌</span>
+            <h3>Deep Ecosystem Sync</h3>
+            <p>Bi-directional, real-time integration with Salesforce, Zoho, Zendesk, and your internal databases.</p>
+          </div>
+          <div className="feature-card">
+            <span className="feature-icon">📊</span>
+            <h3>Executive Dashboards</h3>
+            <p>Real-time visibility into AI-driven revenue, accuracy rates, and ROI bottlenecks.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="container">
+        <div className="case-study" style={{ background: '#1a1208', border: '1px solid var(--orange)' }}>
+          <h2 style={{ color: 'var(--orange)' }}>Enterprise Case Study</h2>
+          <p><strong>The Client:</strong> Global SaaS Company.</p>
+          <p><strong>The Challenge:</strong> Low conversion from Trial to Paid due to manual, slow sales handoffs.</p>
+          <p><strong>The Result:</strong></p>
+          <div className="result" style={{ background: 'var(--orange)', color: 'white' }}>22% Increase in Annual Recurring Revenue (ARR)</div>
+        </div>
+      </section>
+
+      <section className="cta-section" style={{ background: 'var(--dark-brown)', border: '2px solid var(--orange)' }}>
+        <div className="container">
+          <h2 style={{ color: 'white' }}>Transform your Revenue Operations</h2>
+          <p style={{ color: '#b5a89a' }}>Build the future of your enterprise with bespoke AI systems.</p>
+          <a href="/contact" className="btn">Book a Consultation</a>
+        </div>
+      </section>
+    </>
   );
-}
+};
+
+export default PricingPage;

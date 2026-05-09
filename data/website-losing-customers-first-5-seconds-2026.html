@@ -1,7 +1,7 @@
-﻿<!-- Google Fonts -->
+<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <!-- SEO Meta Tags -->
 <meta charset="utf-8" />
@@ -12,7 +12,7 @@
 <meta property="og:title" content="Why Your Website Is Losing Customers in the First 5 Seconds" />
 <meta property="og:description" content="Your website is losing customers in the first 5 seconds. Learn the 7 biggest reasons visitors leave instantly and how to fix each one for more leads and sales." />
 <meta property="og:url" content="https://www.mayankdigitallabs.in/blog/website-losing-customers-first-5-seconds-2026" />
-<meta property="og:site_name" content="Mayank Digital Lab" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200" />
@@ -22,223 +22,147 @@
 <meta name="twitter:image" content="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
 <style>
+  /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-  .mdl-blog-wrap {
-    font-family: 'Instrument Sans', sans-serif;
-    color: #2a221a;
-    background: #faf6ee;
-    line-height: 1.75;
+  :root {
+    --orange: #d4820a;
+    --brown-dark: #1a1208;
+    --cream: #faf6ee;
+    --body-text: #2a221a;
+    --muted: #72665a;
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
   }
 
-  /* Reading Progress Bar */
-  .mdl-progress {
-    position: fixed;
-    top: 0; left: 0;
-    height: 3px;
-    background: #d4820a;
-    width: 0%;
-    z-index: 9999;
-    transition: width 0.1s linear;
+  body { background: var(--cream); color: var(--body-text); }
+
+  /* ── Progress Bar ── */
+  #mdl-progress {
+    position: fixed; top: 0; left: 0; height: 3px;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
   }
 
-  /* Breadcrumb */
+  /* ── Breadcrumb ── */
   .mdl-breadcrumb {
-    max-width: 820px;
-    margin: 24px auto 0;
-    padding: 0 24px;
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    color: #72665a;
-    letter-spacing: 0.5px;
+    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    color: var(--muted); letter-spacing: 0.5px;
   }
-  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
   .mdl-breadcrumb a:hover { text-decoration: underline; }
   .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
 
-  /* Hero */
+  /* ── Article Wrapper ── */
+  article.mdl-blog {
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
+  }
+
+  /* ── Hero ── */
   .mdl-hero {
-    max-width: 820px;
-    margin: 32px auto 0;
-    padding: 0 24px;
+    margin: 32px 0 0; border-radius: 12px; overflow: hidden;
+    position: relative;
+  }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px;
+    letter-spacing: 0.4px;
   }
   .mdl-hero-meta {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
+    display: flex; gap: 20px; align-items: center;
+    margin-bottom: 20px; flex-wrap: wrap; margin-top: 40px;
   }
   .mdl-tag {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    background: rgba(212,130,10,0.12);
-    color: #d4820a;
-    padding: 4px 10px;
-    border-radius: 3px;
-    border: 1px solid rgba(212,130,10,0.25);
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
   }
-  .mdl-readtime {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    color: #72665a;
-  }
-  .mdl-hero h1 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 700;
-    color: #1a1208;
-    line-height: 1.2;
-    margin-bottom: 20px;
-  }
-  .mdl-hero-intro {
-    font-size: 18px;
-    color: #4a3c30;
-    line-height: 1.7;
-    margin-bottom: 28px;
-    border-left: 3px solid #d4820a;
-    padding-left: 18px;
-  }
-  .mdl-hero-img {
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-    margin-bottom: 36px;
-    display: block;
-  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
 
-  /* Article Body */
-  .mdl-article {
-    max-width: 820px;
-    margin: 0 auto;
-    padding: 0 24px;
+  /* ── Typography ── */
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
   }
-
-  /* TOC */
-  .mdl-toc {
-    background: #f0ebe0;
-    border: 1px solid rgba(212,130,10,0.2);
-    border-radius: 8px;
-    padding: 24px 28px;
-    margin: 0 0 44px;
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
   }
-  .mdl-toc-title {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: #d4820a;
-    margin-bottom: 14px;
-  }
-  .mdl-toc ol { padding-left: 18px; }
-  .mdl-toc li { margin-bottom: 6px; }
-  .mdl-toc a {
-    color: #4a3c30;
-    text-decoration: none;
-    font-size: 14px;
-    font-family: 'Instrument Sans', sans-serif;
-  }
-  .mdl-toc a:hover { color: #d4820a; text-decoration: underline; }
-
-  /* Typography */
-  .mdl-article h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
-    font-weight: 700;
-    color: #1a1208;
-    margin: 48px 0 16px;
-    line-height: 1.3;
-  }
-  .mdl-article h3 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
-    font-weight: 600;
-    color: #2a221a;
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
     margin: 32px 0 12px;
   }
-  .mdl-article p {
-    font-size: 16px;
-    color: #2a221a;
-    line-height: 1.8;
-    margin-bottom: 20px;
-  }
-  .mdl-article ul, .mdl-article ol {
-    padding-left: 22px;
-    margin-bottom: 20px;
-  }
-  .mdl-article li {
-    font-size: 16px;
-    color: #2a221a;
-    line-height: 1.75;
-    margin-bottom: 8px;
-  }
-  .mdl-article strong { color: #1a1208; }
-  .mdl-article a { color: #d4820a; text-decoration: none; }
-  .mdl-article a:hover { text-decoration: underline; }
+  p { margin-bottom: 20px; }
+  strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
 
-  /* Callout boxes */
+  /* ── Intro highlight ── */
+  .mdl-intro-highlight {
+    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
+    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
+    font-size: 17px; line-height: 1.75;
+  }
+
+  /* ── TOC ── */
+  .mdl-toc {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 28px 32px; margin: 40px 0 48px;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
+  }
+  .mdl-toc ol { padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-toc a:hover { text-decoration: underline; }
+
+  /* ── Callout ── */
   .mdl-callout {
-    border-radius: 8px;
-    padding: 20px 24px;
-    margin: 28px 0;
+    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
     font-size: 15px;
-    line-height: 1.7;
   }
-  .mdl-callout-tip {
-    background: rgba(212,130,10,0.08);
-    border-left: 4px solid #d4820a;
-    color: #3a2c1a;
-  }
-  .mdl-callout-warning {
-    background: rgba(220,50,50,0.06);
-    border-left: 4px solid #c0392b;
-    color: #3a1a1a;
-  }
-  .mdl-callout-stat {
-    background: #1a1208;
-    color: #faf6ee;
-    border-radius: 8px;
-    padding: 24px 28px;
-    margin: 28px 0;
-    text-align: center;
-  }
-  .mdl-callout-stat .stat-number {
-    font-family: 'Fraunces', serif;
-    font-size: 3rem;
-    font-weight: 700;
-    color: #d4820a;
-    display: block;
-    line-height: 1;
-    margin-bottom: 8px;
-  }
-  .mdl-callout-stat .stat-label {
-    font-size: 14px;
-    color: #b5a89a;
-    font-family: 'DM Mono', monospace;
-  }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
 
-  /* Section image */
-  .mdl-section-img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    margin: 24px 0;
-    display: block;
+  /* ── Comparison Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th {
+    background: var(--brown-dark); color: var(--cream);
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 1px;
+    padding: 14px 18px; text-align: left;
   }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  .good { color: #27ae60; font-weight: 700; }
+  .bad { color: #c0392b; }
+
+  /* ── Bullet Lists ── */
+  ul, ol { padding-left: 24px; margin-bottom: 20px; }
+  li { margin-bottom: 8px; }
+
+  /* ── Section Image ── */
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
   .mdl-img-caption {
-    font-size: 13px;
-    color: #72665a;
-    font-family: 'DM Mono', monospace;
-    text-align: center;
-    margin-top: -16px;
-    margin-bottom: 24px;
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 6px;
   }
 
-  /* Numbered mistake cards */
+  /* ── Numbered mistake cards ── */
   .mdl-mistake {
-    border: 1px solid rgba(212,130,10,0.2);
+    border: 1px solid var(--border);
     border-radius: 10px;
     padding: 28px 28px 20px;
     margin-bottom: 36px;
@@ -249,7 +173,7 @@
     position: absolute;
     top: -14px;
     left: 24px;
-    background: #d4820a;
+    background: var(--orange);
     color: #fff;
     font-family: 'DM Mono', monospace;
     font-size: 11px;
@@ -264,80 +188,86 @@
     font-size: 1.15rem;
   }
 
-  /* Before/After table */
-  .mdl-comparison {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 24px 0;
-    font-size: 14px;
-  }
-  .mdl-comparison th {
+  /* ── Stat callout ── */
+  .mdl-callout-stat {
     background: #1a1208;
     color: #faf6ee;
-    padding: 12px 16px;
-    text-align: left;
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin: 28px 0;
+    text-align: center;
+  }
+  .mdl-callout-stat .stat-number {
+    font-family: 'Fraunces', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--orange);
+    display: block;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .mdl-callout-stat .stat-label {
+    font-size: 14px;
+    color: #b5a89a;
     font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 1px;
   }
-  .mdl-comparison td {
-    padding: 12px 16px;
-    border-bottom: 1px solid rgba(212,130,10,0.1);
-    vertical-align: top;
-    line-height: 1.6;
-  }
-  .mdl-comparison tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
-  .mdl-comparison .bad { color: #c0392b; }
-  .mdl-comparison .good { color: #27ae60; }
 
-  /* FAQ */
-  .mdl-faq { margin: 48px 0 40px; }
-  .mdl-faq h2 { margin-top: 0 !important; }
+  /* ── FAQ ── */
+  .mdl-faq { margin: 60px 0 40px; }
+  .mdl-faq h2 { margin-top: 0; }
   .mdl-faq-item {
-    border-bottom: 1px solid rgba(212,130,10,0.15);
-    padding: 20px 0;
+    border-bottom: 1px solid var(--border); padding: 20px 0;
   }
   .mdl-faq-item h3 {
-    font-family: 'Instrument Sans', sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-    color: #1a1208;
-    margin: 0 0 10px !important;
-    line-height: 1.5;
+    font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark);
+    margin-top: 0;
   }
-  .mdl-faq-item p {
-    font-size: 15px;
-    color: #4a3c30;
-    margin-bottom: 0 !important;
-  }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
 
-  /* References */
-  .mdl-references { margin: 40px 0; }
-  .mdl-references h2 { margin-top: 0 !important; }
-  .mdl-references ul { list-style: disc; padding-left: 22px; }
-  .mdl-references li { margin-bottom: 8px; }
-  .mdl-references a { color: #d4820a; }
+  /* ── References ── */
+  .mdl-references { margin: 48px 0; }
+  .mdl-references h2 { margin-top: 0; }
+  .mdl-references ul { font-size: 15px; }
 
-  /* Company CTA */
+  /* ── Related Articles ── */
+  .mdl-related { margin: 40px 0; }
+  .mdl-related h2 { font-family: 'Fraunces', serif; font-size: 1.4rem; color: var(--brown-dark); margin-bottom: 12px; }
+  .mdl-related ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .mdl-related ul li { background: var(--cream); border: 1px solid #e8ddd1; border-radius: 6px; padding: 10px 14px; }
+  .mdl-related ul li a { font-family: 'Instrument Sans', sans-serif; font-size: 14px; color: var(--orange); text-decoration: none; font-weight: 600; }
+  .mdl-related ul li a:hover { text-decoration: underline; }
+
+  /* ── Company CTA ── */
   .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
   .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
-  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
-  .mdl-cta-inner strong { color: #faf6ee; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
   .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
   .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
   .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
   .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 
+  /* ── Responsive ── */
   @media (max-width: 600px) {
-    .mdl-hero, .mdl-article { padding: 0 16px; }
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-toc { padding: 20px; }
     .mdl-mistake { padding: 24px 16px 16px; }
   }
 </style>
 
-<!-- JSON-LD Schema -->
+<script>
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
+</script>
+
+<!-- ══ JSON-LD SCHEMA ══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -355,19 +285,19 @@
       },
       "author": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.mayankdigitallabs.in/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
         }
       },
       "datePublished": "2026-04-13T08:00:00+00:00",
-      "dateModified": "2026-04-13T08:00:00+00:00",
+      "dateModified": "2026-05-07T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.mayankdigitallabs.in/blog/website-losing-customers-first-5-seconds-2026"
@@ -420,116 +350,119 @@
 }
 </script>
 
-<!-- Reading Progress Bar -->
-<div class="mdl-progress" id="mdl-progress"></div>
+<!-- ══ PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
 
-<div class="mdl-blog-wrap" lang="en">
+<!-- ══ BREADCRUMB ══ -->
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Website Losing Customers in 5 Seconds</span>
+</nav>
 
-  <!-- Breadcrumb -->
-  <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
-    <a href="/">Home</a>
-    <span aria-hidden="true"> › </span>
-    <a href="/blog">Blog</a>
-    <span aria-hidden="true"> › </span>
-    <span>Website Losing Customers in 5 Seconds</span>
-  </nav>
+<!-- ══ ARTICLE ══ -->
+<article class="mdl-blog" lang="en">
 
-  <!-- Hero -->
+  <!-- Hero Meta -->
+  <div class="mdl-hero-meta">
+    <span class="mdl-tag">Web Development &amp; UX</span> · <span class="mdl-date">April 2026 · 8 min read</span>
+  </div>
+
+  <h1>Why Your Website Is Losing Customers in the First 5 Seconds (2026)</h1>
+
+  <!-- Hero Image -->
   <div class="mdl-hero">
-    <div class="mdl-hero-meta">
-      <span class="mdl-tag">Web Development &amp; UX</span>
-      <span class="mdl-readtime">8 min read · April 13, 2026</span>
-    </div>
-    <h1>Why Your Website Is Losing Customers in the First 5 Seconds (2026)</h1>
-    <p class="mdl-hero-intro">
-      Your website is losing customers in the first 5 seconds: not because your product is bad, but because your website is making a terrible first impression. Most business owners don't realise this is happening. This guide shows you the 7 biggest reasons visitors leave instantly and exactly how to fix each one.
-    </p>
     <img
       src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200"
       alt="website losing customers: frustrated user on laptop with poor website experience"
       width="1200"
       height="630"
       loading="eager"
-      class="mdl-hero-img"
     />
   </div>
+  <p class="mdl-hero-caption">A slow, unclear, or poorly designed website sends visitors to your competitors before they read a single word · Photo: Pexels</p>
 
-  <!-- Article -->
-  <article class="mdl-article" itemscope itemtype="https://schema.org/Article">
+  <!-- Intro -->
+  <div class="mdl-intro-highlight">
+    Your <strong>website is losing customers in the first 5 seconds</strong>: not because your product is bad, but because your website is making a terrible first impression. Most business owners don't realise this is happening. This guide shows you the 7 biggest reasons visitors leave instantly and exactly how to fix each one.
+  </div>
 
-    <!-- TOC -->
-    <nav class="mdl-toc" aria-label="Table of Contents">
-      <p class="mdl-toc-title">In This Article</p>
-      <ol>
-        <li><a href="#the-5-second-rule">The 5-Second Rule: What the Data Actually Shows</a></li>
-        <li><a href="#slow-loading">Mistake 1: Slow Loading Speed</a></li>
-        <li><a href="#unclear-message">Mistake 2: No Clear Message Above the Fold</a></li>
-        <li><a href="#mobile-broken">Mistake 3: Broken Mobile Experience</a></li>
-        <li><a href="#no-trust">Mistake 4: Nothing That Builds Trust</a></li>
-        <li><a href="#no-cta">Mistake 5: Weak or Hidden Call-to-Action</a></li>
-        <li><a href="#visual-clutter">Mistake 6: Visual Clutter and Overwhelming Design</a></li>
-        <li><a href="#wrong-traffic">Mistake 7: Sending the Wrong People to the Wrong Page</a></li>
-        <li><a href="#quick-fix-checklist">Quick Fix Checklist</a></li>
-        <li><a href="#faq">Frequently Asked Questions</a></li>
-      </ol>
-    </nav>
+  <!-- TOC -->
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
+    <ol>
+      <li><a href="#the-5-second-rule">The 5-Second Rule: What the Data Actually Shows</a></li>
+      <li><a href="#slow-loading">Mistake 1: Slow Loading Speed</a></li>
+      <li><a href="#unclear-message">Mistake 2: No Clear Message Above the Fold</a></li>
+      <li><a href="#mobile-broken">Mistake 3: Broken Mobile Experience</a></li>
+      <li><a href="#no-trust">Mistake 4: Nothing That Builds Trust</a></li>
+      <li><a href="#no-cta">Mistake 5: Weak or Hidden Call-to-Action</a></li>
+      <li><a href="#visual-clutter">Mistake 6: Visual Clutter and Overwhelming Design</a></li>
+      <li><a href="#wrong-traffic">Mistake 7: Sending the Wrong People to the Wrong Page</a></li>
+      <li><a href="#quick-fix-checklist">Quick Fix Checklist</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
 
+  <p>
+    Most people think they're losing customers because of price, competition, or not enough ads. Wrong. The data tells a different story. <strong>53% of mobile users leave a website if it takes longer than 3 seconds to load.</strong> Add a confusing layout, no clear message, and a site that looks broken on a phone: and you've lost the customer before they even read your first sentence.
+  </p>
+  <p>
+    The good news? Every single mistake in this list is fixable. Some can be done today, in under an hour.
+  </p>
+
+  <h2 id="the-5-second-rule">The 5-Second Rule: What the Data Actually Shows</h2>
+  <p>
+    Research from Microsoft found that the average human attention span online is about 8 seconds. But for websites, users make their "stay or leave" decision in roughly 3–5 seconds. You don't get a second chance to make a first impression.
+  </p>
+
+  <div class="mdl-callout-stat">
+    <span class="stat-number">0.05s</span>
+    <span class="stat-label">Time it takes for a visitor to form their first opinion of your website: that's 50 milliseconds (Source: Taylor &amp; Francis research)</span>
+  </div>
+
+  <p>
+    In that tiny window, a visitor subconsciously asks: <em>Does this site look trustworthy? Does it load fast? Does it tell me what I need to know?</em> If the answer to any of these is "no": they're gone. And they usually don't come back.
+  </p>
+  <p>
+    Here are the 7 most common reasons websites fail that first impression test: and what to do about each one.
+  </p>
+
+  <h2 id="slow-loading">The 7 Reasons Your Website Is Losing Customers</h2>
+
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 01</span>
+    <h3>Slow Loading Speed</h3>
     <p>
-      Most people think they're losing customers because of price, competition, or not enough ads. Wrong. The data tells a different story. <strong>53% of mobile users leave a website if it takes longer than 3 seconds to load.</strong> Add a confusing layout, no clear message, and a site that looks broken on a phone: and you've lost the customer before they even read your first sentence.
+      This is the number one killer. Every extra second your site takes to load, you lose approximately 7% of your conversions. A site that takes 5 seconds to load loses <strong>38% more visitors</strong> than one that loads in 1 second.
     </p>
     <p>
-      The good news? Every single mistake in this list is fixable. Some can be done today, in under an hour.
+      Think of it like a shop door that takes 5 seconds to open. Most people just walk away and find somewhere else.
     </p>
+    <p><strong>How to check your speed:</strong> Go to <a href="https://pagespeed.web.dev" target="_blank" rel="noopener">pagespeed.web.dev</a> and enter your URL. Google gives you a score from 0–100. Aim for 80+ on mobile.</p>
+    <p><strong>Quick fixes:</strong></p>
+    <ul>
+      <li>Compress all images before uploading (use tools like Squoosh or TinyPNG)</li>
+      <li>Remove unused plugins or scripts</li>
+      <li>Use a fast hosting provider: avoid shared hosting for business sites</li>
+      <li>Enable browser caching and use a CDN (Content Delivery Network)</li>
+    </ul>
+  </div>
 
-    <h2 id="the-5-second-rule">The 5-Second Rule: What the Data Actually Shows</h2>
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 02</span>
+    <h3 id="unclear-message">No Clear Message Above the Fold</h3>
     <p>
-      Research from Microsoft found that the average human attention span online is about 8 seconds. But for websites, users make their "stay or leave" decision in roughly 3–5 seconds. You don't get a second chance to make a first impression.
-    </p>
-
-    <div class="mdl-callout-stat">
-      <span class="stat-number">0.05s</span>
-      <span class="stat-label">Time it takes for a visitor to form their first opinion of your website: that's 50 milliseconds (Source: Taylor &amp; Francis research)</span>
-    </div>
-
-    <p>
-      In that tiny window, a visitor subconsciously asks: <em>Does this site look trustworthy? Does it load fast? Does it tell me what I need to know?</em> If the answer to any of these is "no": they're gone. And they usually don't come back.
+      "Above the fold" means what a visitor sees before they scroll. If your headline doesn't immediately tell them <em>what you do, who you help, and why they should care</em>: they leave.
     </p>
     <p>
-      Here are the 7 most common reasons websites fail that first impression test: and what to do about each one.
+      Most websites make the mistake of leading with something like <em>"Welcome to our website"</em> or a vague tagline like <em>"Innovation for the future."</em> That says nothing.
     </p>
 
-    <h2 id="slow-loading">The 7 Reasons Your Website Is Losing Customers</h2>
-
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 01</span>
-      <h3>Slow Loading Speed</h3>
-      <p>
-        This is the number one killer. Every extra second your site takes to load, you lose approximately 7% of your conversions. A site that takes 5 seconds to load loses <strong>38% more visitors</strong> than one that loads in 1 second.
-      </p>
-      <p>
-        Think of it like a shop door that takes 5 seconds to open. Most people just walk away and find somewhere else.
-      </p>
-      <p><strong>How to check your speed:</strong> Go to <a href="https://pagespeed.web.dev" target="_blank" rel="noopener">pagespeed.web.dev</a> and enter your URL. Google gives you a score from 0–100. Aim for 80+ on mobile.</p>
-      <p><strong>Quick fixes:</strong></p>
-      <ul>
-        <li>Compress all images before uploading (use tools like Squoosh or TinyPNG)</li>
-        <li>Remove unused plugins or scripts</li>
-        <li>Use a fast hosting provider: avoid shared hosting for business sites</li>
-        <li>Enable browser caching and use a CDN (Content Delivery Network)</li>
-      </ul>
-    </div>
-
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 02</span>
-      <h3 id="unclear-message">No Clear Message Above the Fold</h3>
-      <p>
-        "Above the fold" means what a visitor sees before they scroll. If your headline doesn't immediately tell them <em>what you do, who you help, and why they should care</em>: they leave.
-      </p>
-      <p>
-        Most websites make the mistake of leading with something like <em>"Welcome to our website"</em> or a vague tagline like <em>"Innovation for the future."</em> That says nothing.
-      </p>
-
-      <table class="mdl-comparison">
+    <div class="mdl-table-wrap">
+      <table>
         <tr>
           <th>❌ Bad headline</th>
           <th>✅ Good headline</th>
@@ -547,119 +480,123 @@
           <td class="good">"Plumbing Emergency? We're in Your Area in 60 Minutes: Guaranteed."</td>
         </tr>
       </table>
-
-      <p><strong>The formula:</strong> [What you do] + [Who you help] + [The result they get]. Put this as your H1 headline. Every word should earn its place.</p>
     </div>
 
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 03</span>
-      <h3 id="mobile-broken">Broken Mobile Experience</h3>
-      <p>
-        Over 60% of all web traffic now comes from mobile phones. If your website looks squished, has tiny buttons, or requires zooming to read text: you're losing more than half your potential customers before they start.
-      </p>
-      <p>
-        Google also ranks mobile-first. A bad mobile experience directly hurts your SEO rankings, which means fewer people find you in the first place.
-      </p>
-      <p><strong>Test it right now:</strong> Pick up your phone and open your website. Ask yourself honestly: Can you read everything easily? Do the buttons work without zooming? Does the layout look intentional?</p>
-      <p><strong>What to fix:</strong></p>
-      <ul>
-        <li>Use a responsive design that adapts to all screen sizes</li>
-        <li>Make buttons at least 44px tall: easy to tap with a thumb</li>
-        <li>Use a minimum font size of 16px for body text on mobile</li>
-        <li>Remove pop-ups that cover the full screen on mobile (Google penalises these)</li>
-      </ul>
-    </div>
+    <p><strong>The formula:</strong> [What you do] + [Who you help] + [The result they get]. Put this as your H1 headline. Every word should earn its place.</p>
+  </div>
 
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 03</span>
+    <h3 id="mobile-broken">Broken Mobile Experience</h3>
+    <p>
+      Over 60% of all web traffic now comes from mobile phones. If your website looks squished, has tiny buttons, or requires zooming to read text: you're losing more than half your potential customers before they start.
+    </p>
+    <p>
+      Google also ranks mobile-first. A bad mobile experience directly hurts your SEO rankings, which means fewer people find you in the first place.
+    </p>
+    <p><strong>Test it right now:</strong> Pick up your phone and open your website. Ask yourself honestly: Can you read everything easily? Do the buttons work without zooming? Does the layout look intentional?</p>
+    <p><strong>What to fix:</strong></p>
+    <ul>
+      <li>Use a responsive design that adapts to all screen sizes</li>
+      <li>Make buttons at least 44px tall: easy to tap with a thumb</li>
+      <li>Use a minimum font size of 16px for body text on mobile</li>
+      <li>Remove pop-ups that cover the full screen on mobile (Google penalises these)</li>
+    </ul>
+  </div>
+
+  <div class="mdl-section-img">
     <img
       src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200"
       alt="website losing customers on mobile: person frustrated looking at phone screen"
       width="1200"
       height="630"
       loading="lazy"
-      class="mdl-section-img"
     />
-    <p class="mdl-img-caption">More than 60% of web traffic is mobile. A broken mobile experience is costing you customers daily.</p>
+  </div>
+  <p class="mdl-img-caption">More than 60% of web traffic is mobile. A broken mobile experience is costing you customers daily.</p>
 
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 04</span>
-      <h3 id="no-trust">Nothing That Builds Trust</h3>
-      <p>
-        Visitors don't know you. They've just landed on your site from a search result or an ad. Their default emotion is skepticism: "Is this real? Can I trust these people with my money?"
-      </p>
-      <p>
-        If your site has no reviews, no client logos, no case studies, and no visible team or contact information: their skepticism wins and they leave.
-      </p>
-      <p><strong>Trust signals that actually work:</strong></p>
-      <ul>
-        <li><strong>Real testimonials</strong>: with a name, photo, and company if possible</li>
-        <li><strong>Client logos</strong>: even 3–4 recognisable logos build credibility instantly</li>
-        <li><strong>Exact numbers</strong>: "We've helped 200+ businesses" beats "We help businesses"</li>
-        <li><strong>Visible contact info</strong>: a real phone number and address reduces fear</li>
-        <li><strong>Security badges</strong>: SSL certificate, payment logos if applicable</li>
-      </ul>
-
-      <div class="mdl-callout mdl-callout-tip">
-        <strong>Pro tip:</strong> One specific, believable testimonial ("We got 43 new leads in the first month") is 10x more powerful than three vague ones ("Great service, highly recommend!"). Specificity = credibility.
-      </div>
-    </div>
-
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 05</span>
-      <h3 id="no-cta">Weak or Hidden Call-to-Action</h3>
-      <p>
-        A call-to-action (CTA) is the button or link that tells visitors what to do next. "Book a Call", "Get a Free Quote", "Start Your Free Trial." If your CTA is buried at the bottom of the page, tiny, or blends into the background: visitors don't know what step to take next. So they take no step at all.
-      </p>
-      <p><strong>Rules for a strong CTA:</strong></p>
-      <ul>
-        <li>It should be visible without scrolling (above the fold)</li>
-        <li>Use action words: "Get", "Start", "Book", "Download": not "Submit" or "Click here"</li>
-        <li>Make it contrast with the page background: it should be impossible to miss</li>
-        <li>Tell them what happens next: "Book a Free 30-Min Call" beats just "Contact Us"</li>
-      </ul>
-    </div>
-
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 06</span>
-      <h3 id="visual-clutter">Visual Clutter and Overwhelming Design</h3>
-      <p>
-        Imagine walking into a shop where every wall is covered in posters, there are 12 different signs pointing in different directions, and someone is playing music while another person is handing you leaflets. You'd walk out.
-      </p>
-      <p>
-        Cluttered websites do exactly this. Too many fonts, too many colors, animations everywhere, five different banners competing for attention: the brain gives up and leaves.
-      </p>
-      <p><strong>Design principles that keep visitors on your site:</strong></p>
-      <ul>
-        <li>Use maximum 2 fonts: one for headings, one for body text</li>
-        <li>Stick to a palette of 2–3 brand colours</li>
-        <li>Use white space generously: empty space is not wasted space, it guides the eye</li>
-        <li>One goal per page: every element should push the visitor toward ONE action</li>
-      </ul>
-    </div>
-
-    <div class="mdl-mistake">
-      <span class="mdl-mistake-num">Mistake 07</span>
-      <h3 id="wrong-traffic">Sending the Wrong People to the Wrong Page</h3>
-      <p>
-        Sometimes the website isn't the problem: the traffic is. If someone searches "affordable web designer for restaurants" and they land on your generic homepage talking about enterprise solutions, they'll leave in 2 seconds. The page simply doesn't match what they were looking for.
-      </p>
-      <p>
-        This is called a "relevance gap": and it's one of the most overlooked conversion killers in digital marketing.
-      </p>
-      <p><strong>How to fix it:</strong></p>
-      <ul>
-        <li>Create specific landing pages for specific audiences (restaurants, dentists, e-commerce, etc.)</li>
-        <li>Match your ad headline to your landing page headline: word for word if possible</li>
-        <li>Use Google Search Console to see which search terms bring visitors to which pages</li>
-        <li>Don't send all traffic to your homepage: send it to the most relevant page</li>
-      </ul>
-    </div>
-
-    <h2 id="quick-fix-checklist">Your Quick Fix Checklist: Do This Today</h2>
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 04</span>
+    <h3 id="no-trust">Nothing That Builds Trust</h3>
     <p>
-      You don't need to rebuild your entire website to stop losing customers. Start with these high-impact, low-effort fixes:
+      Visitors don't know you. They've just landed on your site from a search result or an ad. Their default emotion is skepticism: "Is this real? Can I trust these people with my money?"
     </p>
+    <p>
+      If your site has no reviews, no client logos, no case studies, and no visible team or contact information: their skepticism wins and they leave.
+    </p>
+    <p><strong>Trust signals that actually work:</strong></p>
+    <ul>
+      <li><strong>Real testimonials</strong>: with a name, photo, and company if possible</li>
+      <li><strong>Client logos</strong>: even 3–4 recognisable logos build credibility instantly</li>
+      <li><strong>Exact numbers</strong>: "We've helped 200+ businesses" beats "We help businesses"</li>
+      <li><strong>Visible contact info</strong>: a real phone number and address reduces fear</li>
+      <li><strong>Security badges</strong>: SSL certificate, payment logos if applicable</li>
+    </ul>
 
-    <table class="mdl-comparison">
+    <div class="mdl-callout">
+      <span class="mdl-callout-icon">💡</span>
+      <strong>Pro tip:</strong> One specific, believable testimonial ("We got 43 new leads in the first month") is 10x more powerful than three vague ones ("Great service, highly recommend!"). Specificity = credibility.
+    </div>
+  </div>
+
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 05</span>
+    <h3 id="no-cta">Weak or Hidden Call-to-Action</h3>
+    <p>
+      A call-to-action (CTA) is the button or link that tells visitors what to do next. "Book a Call", "Get a Free Quote", "Start Your Free Trial." If your CTA is buried at the bottom of the page, tiny, or blends into the background: visitors don't know what step to take next. So they take no step at all.
+    </p>
+    <p><strong>Rules for a strong CTA:</strong></p>
+    <ul>
+      <li>It should be visible without scrolling (above the fold)</li>
+      <li>Use action words: "Get", "Start", "Book", "Download": not "Submit" or "Click here"</li>
+      <li>Make it contrast with the page background: it should be impossible to miss</li>
+      <li>Tell them what happens next: "Book a Free 30-Min Call" beats just "Contact Us"</li>
+    </ul>
+  </div>
+
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 06</span>
+    <h3 id="visual-clutter">Visual Clutter and Overwhelming Design</h3>
+    <p>
+      Imagine walking into a shop where every wall is covered in posters, there are 12 different signs pointing in different directions, and someone is playing music while another person is handing you leaflets. You'd walk out.
+    </p>
+    <p>
+      Cluttered websites do exactly this. Too many fonts, too many colors, animations everywhere, five different banners competing for attention: the brain gives up and leaves.
+    </p>
+    <p><strong>Design principles that keep visitors on your site:</strong></p>
+    <ul>
+      <li>Use maximum 2 fonts: one for headings, one for body text</li>
+      <li>Stick to a palette of 2–3 brand colours</li>
+      <li>Use white space generously: empty space is not wasted space, it guides the eye</li>
+      <li>One goal per page: every element should push the visitor toward ONE action</li>
+    </ul>
+  </div>
+
+  <div class="mdl-mistake">
+    <span class="mdl-mistake-num">Mistake 07</span>
+    <h3 id="wrong-traffic">Sending the Wrong People to the Wrong Page</h3>
+    <p>
+      Sometimes the website isn't the problem: the traffic is. If someone searches "affordable web designer for restaurants" and they land on your generic homepage talking about enterprise solutions, they'll leave in 2 seconds. The page simply doesn't match what they were looking for.
+    </p>
+    <p>
+      This is called a "relevance gap": and it's one of the most overlooked conversion killers in digital marketing.
+    </p>
+    <p><strong>How to fix it:</strong></p>
+    <ul>
+      <li>Create specific landing pages for specific audiences (restaurants, dentists, e-commerce, etc.)</li>
+      <li>Match your ad headline to your landing page headline: word for word if possible</li>
+      <li>Use Google Search Console to see which search terms bring visitors to which pages</li>
+      <li>Don't send all traffic to your homepage: send it to the most relevant page</li>
+    </ul>
+  </div>
+
+  <h2 id="quick-fix-checklist">Your Quick Fix Checklist: Do This Today</h2>
+  <p>
+    You don't need to rebuild your entire website to stop losing customers. Start with these high-impact, low-effort fixes:
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
       <tr>
         <th>Fix</th>
         <th>Time Required</th>
@@ -696,105 +633,94 @@
         <td class="good">Very High</td>
       </tr>
     </table>
+  </div>
 
-    <div class="mdl-callout mdl-callout-warning">
-      <strong>Warning:</strong> Don't try to fix everything at once. Pick the top 2–3 issues from your site, fix those, then measure results. Making 10 changes at once means you won't know which one actually worked.
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">⚠️</span>
+    <strong>Warning:</strong> Don't try to fix everything at once. Pick the top 2–3 issues from your site, fix those, then measure results. Making 10 changes at once means you won't know which one actually worked.
+  </div>
+
+  <p>
+    If you want a full conversion-focused website audit or need a new site built from scratch, our team at <a href="/services">Mayank Digital Labs</a> specialises in exactly this. We've helped businesses across industries stop losing customers and start converting them.
+  </p>
+  <p>
+    Also worth reading: our guide on <a href="/blog/complete-seo-guide-2026">complete SEO strategy for 2026</a>: because even the best website won't grow if the right people can't find it. And if you're exploring AI tools to speed up your workflow, our <a href="/blog/how-to-use-claude-console-guide-2026">step-by-step Claude Console guide</a> shows you how to automate content and support tasks at scale.
+  </p>
+
+  <!-- References -->
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/" target="_blank" rel="noopener">Google Think: Mobile Page Speed Industry Benchmarks</a></li>
+      <li><a href="https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/" target="_blank" rel="noopener">Nielsen Norman Group: How Long Do Users Stay on Web Pages?</a></li>
+      <li><a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">Google PageSpeed Insights: Documentation</a></li>
+      <li><a href="https://moz.com/learn/seo/conversion-rate-optimization" target="_blank" rel="noopener">Moz: Conversion Rate Optimisation Guide</a></li>
+      <li><a href="https://web.dev/performance/" target="_blank" rel="noopener">web.dev: Core Web Vitals &amp; Performance</a></li>
+    </ul>
+  </section>
+
+  <!-- Related Articles -->
+  <section class="mdl-related">
+    <h2>Related Articles &amp; Resources</h2>
+    <ul>
+      <li><a href="/blog/complete-seo-guide-2026">Complete SEO Guide 2026: How to Rank #1 on Google</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
+      <li><a href="/blog/website-vs-instagram-page-business-2026">Website vs Instagram Page: Which is Better?</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
+      <li><a href="/blog/website-cost-gurugram-2025">Website Cost in Gurugram 2025: Real Price Breakdown</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
+      <li><a href="/services">Our Digital Marketing Services</a> <span style="font-size:11px;color:#72665a;">→ Service</span></li>
+    </ul>
+  </section>
+
+  <!-- Company CTA -->
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Is Your Website Losing Customers Right Now?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we audit, redesign, and rebuild websites that actually convert visitors into leads and sales. Whether it's a speed fix, a full redesign, or a conversion strategy: we build systems that get results.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Conversion-Focused Web Design</span>
+        <span>✅ SEO &amp; Content Marketing</span>
+        <span>✅ UI/UX Audit &amp; Redesign</span>
+        <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+        <span>✅ AI Automation &amp; Lead Generation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Website Audit →</a>
+      <p class="mdl-cta-sub">No commitment. We'll show you exactly what's costing you customers.</p>
+    </div>
+  </section>
+
+  <!-- Pre-FAQ keyword paragraph -->
+  <p>If your <strong>website is losing customers</strong> before they scroll, fixing your <strong>website bounce rate</strong> starts with the fundamentals: speed, clarity, and mobile performance. These <strong>website UX mistakes</strong> are extremely common, but every one of them is fixable. Once you start improving <strong>website conversions</strong>, the impact on your revenue compounds fast.</p>
+
+  <!-- FAQ -->
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>Why is my website losing customers so fast?</h3>
+      <p>Visitors leave within 5 seconds mainly due to slow loading speed, unclear messaging, a bad mobile experience, or a design that doesn't build trust. Fix load time first: it's the single biggest factor in visitor retention.</p>
     </div>
 
-    <p>
-      If you want a full conversion-focused website audit or need a new site built from scratch, our team at <a href="/services">Mayank Digital Lab</a> specialises in exactly this. We've helped businesses across industries stop losing customers and start converting them. You can also explore our <a href="/ui-ux-design-services">UI/UX design services</a> for a deeper look at conversion-focused design.
-    </p>
-    <p>
-      Also worth reading: our guide on <a href="/blog/complete-seo-guide-2026">complete SEO strategy for 2026</a>: because even the best website won't grow if the right people can't find it.
-    </p>
+    <div class="mdl-faq-item">
+      <h3>What is a good bounce rate for a website?</h3>
+      <p>A bounce rate below 40% is excellent. Between 40–60% is average. Above 70% means visitors are leaving without engaging: your page likely has a speed, design, or relevance problem that needs fixing urgently.</p>
+    </div>
 
-    <!-- References -->
-    <section class="mdl-references">
-      <h2>References &amp; Further Reading</h2>
-      <ul>
-        <li><a href="https://www.thinkwithgoogle.com/marketing-strategies/app-and-mobile/mobile-page-speed-new-industry-benchmarks/" target="_blank" rel="noopener">Google Think: Mobile Page Speed Industry Benchmarks</a></li>
-        <li><a href="https://www.nngroup.com/articles/how-long-do-users-stay-on-web-pages/" target="_blank" rel="noopener">Nielsen Norman Group: How Long Do Users Stay on Web Pages?</a></li>
-        <li><a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">Google PageSpeed Insights: Documentation</a></li>
-        <li><a href="https://moz.com/learn/seo/conversion-rate-optimization" target="_blank" rel="noopener">Moz: Conversion Rate Optimisation Guide</a></li>
-        <li><a href="https://web.dev/performance/" target="_blank" rel="noopener">web.dev: Core Web Vitals &amp; Performance</a></li>
-      </ul>
-    </section>
+    <div class="mdl-faq-item">
+      <h3>How do I stop visitors from leaving my website immediately?</h3>
+      <p>Improve load speed, add a clear headline that tells visitors exactly what you do, make your CTA button obvious, and ensure the site looks great on mobile. These 4 fixes alone can cut bounce rate significantly within days.</p>
+    </div>
 
-    <!-- Company CTA -->
-    
-<!-- ══ RELATED ARTICLES ══ -->
-<section class="mdl-related" style="max-width:820px;margin:40px auto 0;padding:0 24px 0;">
-  <h2 style="font-family:'Fraunces',serif;font-size:1.4rem;color:#1a1208;margin-bottom:12px;">Related Articles &amp; Resources</h2>
-  <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;">
-    <li><a href="/blog/complete-seo-guide-2026">Complete SEO Guide 2026: How to Rank #1 on Google</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/blog/website-vs-instagram-page-business-2026">Website vs Instagram Page: Which is Better?</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/blog/website-cost-gurugram-2025">Website Cost in Gurugram 2025: Real Price Breakdown</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/services">Our Digital Marketing Services</a> <span style="font-size:11px;color:#72665a;">→ Service</span></li>
-  </ul>
-</section>
-<style>
-.mdl-related ul li a{font-family:'Instrument Sans',sans-serif;font-size:14px;color:#d4820a;text-decoration:none;font-weight:600;}
-.mdl-related ul li a:hover{text-decoration:underline;}
-.mdl-related ul li{background:#faf6ee;border:1px solid #e8ddd1;border-radius:6px;padding:10px 14px;}
-</style>
+    <div class="mdl-faq-item">
+      <h3>How long does it take to make a good first impression online?</h3>
+      <p>Research shows users form an opinion about a website in just 50 milliseconds. You have less than a second to make a visual impression, and about 3–5 seconds to convince them to stay and read further.</p>
+    </div>
 
-<section class="mdl-company-cta">
-      <div class="mdl-cta-inner">
-        <span class="mdl-cta-tag">Mayank Digital</span>
-        <h2>Is Your Website Losing Customers Right Now?</h2>
-        <p>
-          At <strong>Mayank Digital Lab</strong>, we audit, redesign, and rebuild websites that actually convert visitors into leads and sales. Whether it's a speed fix, a full redesign, or a conversion strategy: we build systems that get results.
-        </p>
-        <div class="mdl-cta-services">
-          <span>✅ Conversion-Focused Web Design</span>
-          <span>✅ SEO &amp; Content Marketing</span>
-          <span>✅ UI/UX Audit &amp; Redesign</span>
-          <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
-          <span>✅ AI Automation &amp; Lead Generation</span>
-        </div>
-        <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Website Audit →</a>
-        <p class="mdl-cta-sub">No commitment. We'll show you exactly what's costing you customers.</p>
-      </div>
-    </section>
+    <div class="mdl-faq-item">
+      <h3>Does website design really affect sales?</h3>
+      <p>Yes: significantly. Studies show 75% of consumers judge a company's credibility based on its website design. A poorly designed site can cut your conversion rate by 50% or more, even if your product or service is excellent.</p>
+    </div>
+  </section>
 
-    <!-- FAQ -->
-    <section class="mdl-faq">
-      <h2 id="faq">Frequently Asked Questions</h2>
-      <div class="mdl-faq-item">
-        <h3>Why is my website losing customers so fast?</h3>
-        <p>Visitors leave within 5 seconds mainly due to slow loading speed, unclear messaging, a bad mobile experience, or a design that doesn't build trust. Fix load time first: it's the single biggest factor in visitor retention.</p>
-      </div>
-      <div class="mdl-faq-item">
-        <h3>What is a good bounce rate for a website?</h3>
-        <p>A bounce rate below 40% is excellent. Between 40–60% is average. Above 70% means visitors are leaving without engaging: your page likely has a speed, design, or relevance problem that needs fixing urgently.</p>
-      </div>
-      <div class="mdl-faq-item">
-        <h3>How do I stop visitors from leaving my website immediately?</h3>
-        <p>Improve load speed, add a clear headline that tells visitors exactly what you do, make your CTA button obvious, and ensure the site looks great on mobile. These 4 fixes alone can cut bounce rate significantly within days.</p>
-      </div>
-      <div class="mdl-faq-item">
-        <h3>How long does it take to make a good first impression online?</h3>
-        <p>Research shows users form an opinion about a website in just 50 milliseconds. You have less than a second to make a visual impression, and about 3–5 seconds to convince them to stay and read further.</p>
-      </div>
-      <div class="mdl-faq-item">
-        <h3>Does website design really affect sales?</h3>
-        <p>Yes: significantly. Studies show 75% of consumers judge a company's credibility based on its website design. A poorly designed site can cut your conversion rate by 50% or more, even if your product or service is excellent.</p>
-      </div>
-    </section>
-
-  </article>
-</div>
-
-<script>
-  (function() {
-    var bar = document.getElementById('mdl-progress');
-    if (!bar) return;
-    function updateProgress() {
-      var scrollTop = window.scrollY || document.documentElement.scrollTop;
-      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-      bar.style.width = Math.min(pct, 100) + '%';
-    }
-    window.addEventListener('scroll', updateProgress, { passive: true });
-  })();
-</script>
+</article>

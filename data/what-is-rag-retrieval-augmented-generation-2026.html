@@ -1,7 +1,7 @@
-﻿<!-- Google Fonts -->
+<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <!-- SEO Meta Tags -->
 <meta charset="utf-8" />
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026" />
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
-<meta property="og:site_name" content="Mayank Digital Lab" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="What is RAG? Retrieval-Augmented Generation Explained Simply (2026)" />
 <meta name="twitter:description" content="RAG explained so simply a child can understand it: with real examples, AI agent use cases, and the best alternatives in 2026." />
@@ -27,13 +27,12 @@
 
   :root {
     --orange: #d4820a;
-    --dark: #1a1208;
+    --brown-dark: #1a1208;
     --cream: #faf6ee;
     --body-text: #2a221a;
     --muted: #72665a;
-    --accent-light: #f5c97a;
-    --surface: #f0e8d8;
-    --border: #e2d5c3;
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
   }
 
   body { background: var(--cream); color: var(--body-text); }
@@ -41,8 +40,7 @@
   /* ── Progress Bar ── */
   #mdl-progress {
     position: fixed; top: 0; left: 0; height: 3px;
-    background: linear-gradient(90deg, var(--orange), var(--accent-light));
-    width: 0%; z-index: 9999; transition: width 0.1s linear;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
   }
 
   /* ── Breadcrumb ── */
@@ -57,222 +55,175 @@
 
   /* ── Article Wrapper ── */
   article.mdl-blog {
-    max-width: 820px; margin: 0 auto; padding: 0 24px 80px;
-    font-family: 'Instrument Sans', sans-serif;
-    font-size: 17px; line-height: 1.75; color: var(--body-text);
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
   }
 
   /* ── Hero ── */
-  .mdl-hero { margin: 36px 0 48px; }
-  .mdl-hero-tag {
-    display: inline-block; font-family: 'DM Mono', monospace;
-    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
-    color: var(--orange); background: rgba(212,130,10,0.1);
-    border: 1px solid rgba(212,130,10,0.25);
-    padding: 4px 12px; border-radius: 3px; margin-bottom: 20px;
+  .mdl-hero {
+    margin: 32px 0 48px; border-radius: 12px; overflow: hidden;
+    position: relative;
   }
-  .mdl-hero h1 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(2rem, 5vw, 3.2rem);
-    font-weight: 700; line-height: 1.15;
-    color: var(--dark); margin-bottom: 20px;
-    letter-spacing: -0.5px;
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px;
+    letter-spacing: 0.4px;
   }
   .mdl-hero-meta {
-    display: flex; gap: 20px; flex-wrap: wrap; align-items: center;
-    font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted);
-    margin-bottom: 32px;
+    display: flex; gap: 20px; align-items: center;
+    margin-bottom: 20px; flex-wrap: wrap;
   }
-  .mdl-hero-meta span { display: flex; align-items: center; gap: 6px; }
+  .mdl-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
+  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
 
-  .mdl-hero-img {
-    width: 100%; border-radius: 10px; display: block;
-    box-shadow: 0 8px 32px rgba(26,18,8,0.12);
+  /* ── Typography ── */
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
   }
-  .img-caption {
-    font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted);
-    text-align: center; margin-top: 10px; letter-spacing: 0.3px;
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+  p { margin-bottom: 20px; }
+  strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+
+  /* ── Intro highlight ── */
+  .mdl-intro-highlight {
+    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
+    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
+    font-size: 17px; line-height: 1.75;
   }
 
   /* ── TOC ── */
   .mdl-toc {
-    background: var(--surface); border-left: 3px solid var(--orange);
-    border-radius: 0 8px 8px 0; padding: 24px 28px;
-    margin: 40px 0; font-size: 15px;
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 28px 32px; margin: 40px 0 48px;
   }
   .mdl-toc-title {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 2px; text-transform: uppercase;
-    color: var(--muted); margin-bottom: 14px;
+    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
   }
   .mdl-toc ol { padding-left: 20px; }
   .mdl-toc li { margin-bottom: 8px; }
-  .mdl-toc a { color: var(--orange); text-decoration: none; font-weight: 500; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
   .mdl-toc a:hover { text-decoration: underline; }
 
-  /* ── Headings ── */
-  article.mdl-blog h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.4rem, 3.5vw, 1.9rem);
-    font-weight: 700; color: var(--dark);
-    margin: 52px 0 16px; line-height: 1.25;
-    padding-top: 8px; border-top: 1px solid var(--border);
+  /* ── Steps ── */
+  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
+  .mdl-step {
+    counter-increment: step-counter; position: relative;
+    padding: 24px 24px 24px 72px; margin-bottom: 20px;
+    background: #fff; border-radius: 10px; border: 1px solid var(--border);
   }
-  article.mdl-blog h3 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
-    font-weight: 600; color: var(--dark);
-    margin: 32px 0 12px;
+  .mdl-step::before {
+    content: counter(step-counter);
+    position: absolute; left: 20px; top: 22px;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--orange); color: #fff;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
   }
+  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+  .mdl-step p { margin-bottom: 0; font-size: 15px; }
 
-  /* ── Paragraphs & Lists ── */
-  article.mdl-blog p { margin-bottom: 18px; }
-  article.mdl-blog ul, article.mdl-blog ol {
-    padding-left: 24px; margin-bottom: 20px;
-  }
-  article.mdl-blog li { margin-bottom: 8px; line-height: 1.7; }
-  article.mdl-blog strong { color: var(--dark); font-weight: 600; }
-  article.mdl-blog a { color: var(--orange); text-decoration: none; font-weight: 500; }
-  article.mdl-blog a:hover { text-decoration: underline; }
-
-  /* ── Callout / Tip Box ── */
+  /* ── Callout ── */
   .mdl-callout {
-    background: rgba(212,130,10,0.08); border: 1px solid rgba(212,130,10,0.3);
+    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
     border-radius: 8px; padding: 18px 22px; margin: 28px 0;
+    font-size: 15px;
   }
-  .mdl-callout-label {
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+
+  /* ── Comparison Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th {
+    background: var(--brown-dark); color: var(--cream);
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 1px;
+    padding: 14px 18px; text-align: left;
+  }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+
+  /* ── Bullet Lists ── */
+  ul, ol { padding-left: 24px; margin-bottom: 20px; }
+  li { margin-bottom: 8px; }
+
+  /* ── Section Image ── */
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption {
     font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 2px; text-transform: uppercase;
-    color: var(--orange); margin-bottom: 8px; display: block;
+    color: var(--muted); text-align: center; margin-top: 6px;
   }
-  .mdl-callout p { margin: 0; font-size: 15px; }
-
-  /* ── Analogy Box ── */
-  .mdl-analogy {
-    background: var(--dark); color: var(--accent-light);
-    border-radius: 10px; padding: 24px 28px; margin: 32px 0;
-    font-style: italic; font-size: 16px; line-height: 1.7;
-    position: relative;
-  }
-  .mdl-analogy::before {
-    content: '"'; font-family: 'Fraunces', serif; font-size: 60px;
-    color: var(--orange); position: absolute; top: -10px; left: 20px;
-    line-height: 1;
-  }
-
-  /* ── Flow Diagram ── */
-  .mdl-flow {
-    display: flex; flex-wrap: wrap; gap: 0; align-items: center;
-    margin: 28px 0; background: var(--surface);
-    border-radius: 8px; padding: 20px 24px; overflow-x: auto;
-  }
-  .mdl-flow-step {
-    background: var(--dark); color: var(--accent-light);
-    font-family: 'DM Mono', monospace; font-size: 12px;
-    padding: 8px 14px; border-radius: 6px; white-space: nowrap;
-    letter-spacing: 0.3px;
-  }
-  .mdl-flow-arrow {
-    color: var(--orange); font-size: 20px; padding: 0 10px;
-    font-weight: 700;
-  }
-
-  /* ── Table ── */
-  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; }
-  .mdl-table {
-    width: 100%; border-collapse: collapse;
-    font-size: 15px; font-family: 'Instrument Sans', sans-serif;
-  }
-  .mdl-table th {
-    background: var(--dark); color: var(--accent-light);
-    font-family: 'DM Mono', monospace; font-size: 12px;
-    letter-spacing: 1px; text-transform: uppercase;
-    padding: 12px 16px; text-align: left;
-  }
-  .mdl-table td { padding: 11px 16px; border-bottom: 1px solid var(--border); }
-  .mdl-table tr:nth-child(even) td { background: var(--surface); }
-  .mdl-table td:first-child { font-weight: 600; color: var(--dark); }
 
   /* ── FAQ ── */
-  .mdl-faq { margin: 60px 0 0; }
-  .mdl-faq > h2 { border-top: none; }
+  .mdl-faq { margin: 60px 0 40px; }
+  .mdl-faq h2 { margin-top: 0; }
   .mdl-faq-item {
-    border-bottom: 1px solid var(--border); padding: 22px 0;
+    border-bottom: 1px solid var(--border); padding: 20px 0;
   }
   .mdl-faq-item h3 {
-    font-family: 'Fraunces', serif; font-size: 1.1rem;
-    color: var(--dark); margin-bottom: 10px; font-weight: 600;
+    font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark);
+    margin-top: 0;
   }
-  .mdl-faq-item p { color: var(--muted); margin: 0; font-size: 15px; line-height: 1.7; }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
 
   /* ── References ── */
-  .mdl-references h2 { border-top: 1px solid var(--border); }
-  .mdl-references ul { list-style: none; padding: 0; }
-  .mdl-references li { margin-bottom: 10px; padding-left: 16px; position: relative; }
-  .mdl-references li::before {
-    content: '→'; color: var(--orange); position: absolute; left: 0;
-    font-size: 13px;
-  }
-  .mdl-references a { color: var(--orange); font-size: 15px; }
+  .mdl-references { margin: 48px 0; }
+  .mdl-references h2 { margin-top: 0; }
+  .mdl-references ul { font-size: 15px; }
 
   /* ── Company CTA ── */
-  .mdl-company-cta {
-    background: var(--dark); color: var(--cream);
-    padding: 60px 24px; margin: 60px 0 0;
-    border-radius: 12px;
-  }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
-  .mdl-cta-tag {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 3px; text-transform: uppercase;
-    color: var(--orange); display: block; margin-bottom: 16px;
-  }
-  .mdl-cta-inner h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(1.6rem, 4vw, 2.4rem);
-    color: var(--cream); margin-bottom: 16px;
-    border-top: none; padding-top: 0;
-  }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
-  .mdl-cta-services {
-    display: flex; flex-wrap: wrap; gap: 10px;
-    justify-content: center; margin-bottom: 32px;
-  }
-  .mdl-cta-services span {
-    background: rgba(212,130,10,0.15);
-    border: 1px solid rgba(212,130,10,0.3);
-    color: var(--accent-light); font-size: 13px;
-    padding: 6px 14px; border-radius: 4px;
-    font-family: 'DM Mono', monospace;
-  }
-  .mdl-cta-btn {
-    display: inline-block; background: var(--orange);
-    color: #fff !important; font-weight: 700;
-    padding: 14px 32px; border-radius: 6px;
-    text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
-  }
+  .mdl-cta-inner p strong { color: #faf6ee; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
-  .mdl-cta-sub { font-size: 13px; color: var(--muted); margin: 0; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
 
+  /* ── Responsive ── */
   @media (max-width: 600px) {
-    .mdl-flow { gap: 8px; }
-    .mdl-flow-arrow { padding: 0 4px; }
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-toc { padding: 20px; }
+    .mdl-step { padding-left: 60px; }
   }
 </style>
 
-<!-- Reading progress script -->
-<div id="mdl-progress"></div>
 <script>
-  window.addEventListener('scroll', function() {
-    var el = document.getElementById('mdl-progress');
-    if (!el) return;
-    var scrollTop = window.scrollY;
-    var docHeight = document.body.scrollHeight - window.innerHeight;
-    el.style.width = (scrollTop / docHeight * 100) + '%';
-  });
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
 </script>
 
-<!-- ── JSON-LD SCHEMA ── -->
+<!-- ══ JSON-LD SCHEMA ══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -290,19 +241,19 @@
       },
       "author": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "url": "https://www.mayankdigitallabs.in"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "Mayank Digital Lab",
+        "name": "Mayank Digital Labs",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.mayankdigitallabs.in/logo.svg"
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
         }
       },
       "datePublished": "2026-04-17T08:00:00+00:00",
-      "dateModified": "2026-04-17T08:00:00+00:00",
+      "dateModified": "2026-05-07T08:00:00+00:00",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026"
@@ -316,24 +267,9 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.mayankdigitallabs.in/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://www.mayankdigitallabs.in/blog"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "What is RAG? Guide 2026",
-          "item": "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026"
-        }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "What is RAG? Guide 2026", "item": "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026" }
       ]
     },
     {
@@ -385,7 +321,7 @@
 }
 </script>
 
-<!-- ── BREADCRUMB ── -->
+<!-- ══ BREADCRUMB ══ -->
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
   <a href="/">Home</a>
   <span aria-hidden="true"> › </span>
@@ -394,38 +330,42 @@
   <span>What is RAG? Guide 2026</span>
 </nav>
 
-<!-- ── MAIN ARTICLE ── -->
+<!-- ══ PROGRESS BAR ══ -->
+<div id="mdl-progress"></div>
+
+<!-- ══ ARTICLE ══ -->
 <article class="mdl-blog" lang="en">
 
-  <!-- Hero -->
-  <div class="mdl-hero">
-    <span class="mdl-hero-tag">AI &amp; Automation</span>
-    <h1>What is RAG? Retrieval-Augmented Generation Explained Simply (2026)</h1>
+  <!-- Hero Meta -->
+  <div style="margin-top: 40px;">
     <div class="mdl-hero-meta">
-      <span>📅 April 17, 2026</span>
-      <span>⏱ 9 min read</span>
-      <span>✍ Mayank Digital Lab</span>
+      <span class="mdl-tag">AI &amp; Automation</span>
+      <span class="mdl-date">April 2026 · 9 min read</span>
     </div>
-    <figure>
-      <img
-        src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200"
-        alt="what is RAG retrieval augmented generation: professional using AI to search documents and knowledge base"
-        width="1200" height="630"
-        loading="eager"
-        class="mdl-hero-img"
-      />
-      <figcaption class="img-caption">RAG lets AI search your documents before answering: like giving it a brain upgrade.</figcaption>
-    </figure>
+
+    <h1>What is RAG? Retrieval-Augmented Generation Explained Simply (2026)</h1>
   </div>
 
-  <!-- Intro -->
-  <p>
-    <strong>RAG (Retrieval-Augmented Generation)</strong> is a way to make AI smarter by giving it a library to search before it answers your question. Instead of guessing from memory, the AI finds the right pages first: then gives you an answer. It helps developers, businesses, and anyone building AI products get accurate, up-to-date responses without retraining the entire model. In this guide, you'll learn exactly how RAG works, why AI agents depend on it, and whether it's still the best choice in 2026.
-  </p>
+  <!-- Hero Image -->
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="what is RAG retrieval augmented generation: professional using AI to search documents and knowledge base"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+  </div>
+  <p class="mdl-hero-caption">RAG lets AI search your documents before answering: like giving it a brain upgrade · Photo: Pexels</p>
+
+  <!-- Intro Highlight -->
+  <div class="mdl-intro-highlight">
+    <strong>RAG (Retrieval-Augmented Generation)</strong> is a way to make AI smarter by giving it a library to search before it answers your question. Instead of guessing from memory, the AI finds the right pages first — then gives you an answer. It helps developers, businesses, and anyone building AI products get accurate, up-to-date responses without retraining the entire model. In this guide, you'll learn exactly how RAG works, why AI agents depend on it, and whether it's still the best choice in 2026.
+  </div>
 
   <!-- TOC -->
-  <div class="mdl-toc">
-    <p class="mdl-toc-title">Table of Contents</p>
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
     <ol>
       <li><a href="#what-is-rag">What is RAG? The Simple Explanation</a></li>
       <li><a href="#how-rag-works">How RAG Works: Step by Step</a></li>
@@ -437,15 +377,16 @@
       <li><a href="#references">References</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
     </ol>
-  </div>
+  </nav>
 
   <!-- Section 1 -->
   <h2 id="what-is-rag">What is RAG? The Simple Explanation</h2>
   <p>Imagine you hired a very smart assistant. But this assistant has one problem: they only know what they learned in school. They don't know anything about your company, your products, or what happened last week.</p>
   <p>That's exactly the problem with AI models like ChatGPT or Claude out of the box. They were trained on data up to a certain date. After that: they go blank.</p>
 
-  <div class="mdl-analogy">
-    Think of RAG like giving your AI a search engine attached to a private library. Before it answers, it walks to the shelf, finds the right book, opens to the right page, reads it: and THEN gives you an answer. No more guessing. No more outdated facts.
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">💡</span>
+    <p>Think of RAG like giving your AI a search engine attached to a private library. Before it answers, it walks to the shelf, finds the right book, opens to the right page, reads it — and THEN gives you an answer. No more guessing. No more outdated facts.</p>
   </div>
 
   <p><strong>RAG</strong> stands for <strong>Retrieval-Augmented Generation</strong>. Let's break it down word by word:</p>
@@ -454,49 +395,57 @@
     <li><strong>Augmented</strong>: this information is added to (augments) the AI's context</li>
     <li><strong>Generation</strong>: the AI then generates a response using both its own knowledge AND what it just retrieved</li>
   </ul>
-  <p>The result? An AI that can answer questions about YOUR specific documents, data, or knowledge base: accurately and in real time.</p>
+  <p>The result? An AI that can answer questions about YOUR specific documents, data, or knowledge base — accurately and in real time.</p>
 
   <!-- Section 2 -->
   <h2 id="how-rag-works">How RAG Works: Step by Step</h2>
   <p>RAG works in two phases. First, you prepare your knowledge base. Then, when a user asks something, the system searches that base and answers with the found information.</p>
 
   <h3>Phase 1: Preparing the Knowledge Base (One Time)</h3>
-  <ol>
-    <li><strong>Collect your documents</strong>: PDFs, Word files, web pages, databases, product manuals: anything your AI should know about</li>
-    <li><strong>Split them into chunks</strong>: break each document into small pieces (like paragraphs)</li>
-    <li><strong>Convert chunks into vectors</strong>: a special math format that captures the "meaning" of each chunk (using an embedding model)</li>
-    <li><strong>Store in a vector database</strong>: save all these vectors in a searchable database like Pinecone or ChromaDB</li>
+  <ol class="mdl-steps">
+    <li class="mdl-step">
+      <div class="mdl-step-body">
+        <h3>Collect your documents</h3>
+        <p>PDFs, Word files, web pages, databases, product manuals — anything your AI should know about.</p>
+      </div>
+    </li>
+    <li class="mdl-step">
+      <div class="mdl-step-body">
+        <h3>Split them into chunks</h3>
+        <p>Break each document into small pieces (like paragraphs) that are easy to search.</p>
+      </div>
+    </li>
+    <li class="mdl-step">
+      <div class="mdl-step-body">
+        <h3>Convert chunks into vectors</h3>
+        <p>Use an embedding model to convert each chunk into a special math format that captures meaning.</p>
+      </div>
+    </li>
+    <li class="mdl-step">
+      <div class="mdl-step-body">
+        <h3>Store in a vector database</h3>
+        <p>Save all these vectors in a searchable database like Pinecone or ChromaDB.</p>
+      </div>
+    </li>
   </ol>
 
   <h3>Phase 2: Answering a Question (Every Time)</h3>
-  <div class="mdl-flow">
-    <div class="mdl-flow-step">User asks question</div>
-    <div class="mdl-flow-arrow">→</div>
-    <div class="mdl-flow-step">Question → Vector</div>
-    <div class="mdl-flow-arrow">→</div>
-    <div class="mdl-flow-step">Search DB for matches</div>
-    <div class="mdl-flow-arrow">→</div>
-    <div class="mdl-flow-step">Top chunks retrieved</div>
-    <div class="mdl-flow-arrow">→</div>
-    <div class="mdl-flow-step">AI reads + answers</div>
-  </div>
-
   <ol>
-    <li><strong>User types a question</strong>: for example: "What is our refund policy?"</li>
-    <li><strong>Question becomes a vector</strong>: the question is converted to the same math format as the chunks</li>
-    <li><strong>Database is searched</strong>: the system finds the 3–5 most "similar" chunks to the question</li>
-    <li><strong>Chunks are sent to the AI</strong>: along with the original question as context</li>
-    <li><strong>AI generates the answer</strong>: using the retrieved chunks as its source of truth</li>
+    <li><strong>User types a question</strong> — for example: "What is our refund policy?"</li>
+    <li><strong>Question becomes a vector</strong> — the question is converted to the same math format as the chunks</li>
+    <li><strong>Database is searched</strong> — the system finds the 3–5 most "similar" chunks to the question</li>
+    <li><strong>Chunks are sent to the AI</strong> — along with the original question as context</li>
+    <li><strong>AI generates the answer</strong> — using the retrieved chunks as its source of truth</li>
   </ol>
 
   <div class="mdl-callout">
-    <span class="mdl-callout-label">💡 Key Insight</span>
-    <p>The AI never "memorizes" your documents. It just gets shown the right pages at the right time: every single query. This is why RAG is so powerful: you can update your documents any time and the AI automatically knows the new information.</p>
+    <span class="mdl-callout-icon">💡</span>
+    <p><strong>Key Insight:</strong> The AI never "memorizes" your documents. It just gets shown the right pages at the right time — every single query. This is why RAG is so powerful: you can update your documents any time and the AI automatically knows the new information.</p>
   </div>
 
   <!-- Section 3 -->
   <h2 id="rag-ai-agents">How AI Agents Use RAG</h2>
-  <p>An AI agent is not just a chatbot: it's an AI that can <em>take actions</em>. It can search the web, send emails, update databases, and make decisions. RAG is the memory layer that makes AI agents actually useful.</p>
+  <p>An AI agent is not just a chatbot — it's an AI that can <em>take actions</em>. It can search the web, send emails, update databases, and make decisions. RAG is the memory layer that makes AI agents actually useful.</p>
   <p>Without RAG, an agent is like a brilliant employee who forgot everything that happened at the company before today. With RAG, the agent can access:</p>
   <ul>
     <li>Your entire product catalogue</li>
@@ -507,38 +456,38 @@
   </ul>
 
   <h3>Real Agent Example: Customer Support Bot</h3>
-  <p>A UK e-commerce company builds a support agent. Without RAG, it gives generic answers. With RAG connected to their returns policy, order database, and FAQ docs: it gives accurate, specific answers to every customer. Response time drops from 4 hours to 4 seconds.</p>
+  <p>A UK e-commerce company builds a support agent. Without RAG, it gives generic answers. With RAG connected to their returns policy, order database, and FAQ docs — it gives accurate, specific answers to every customer. Response time drops from 4 hours to 4 seconds.</p>
 
-  <p>To learn more about how AI agents work in automation pipelines, check out our guide on <a href="/blog/what-is-mcp-model-context-protocol">What is MCP (Model Context Protocol)</a>: the standard that helps agents connect to tools and data.</p>
+  <p>To learn more about how AI agents work in automation pipelines, check out our guide on <a href="/blog/what-is-mcp-model-context-protocol">What is MCP (Model Context Protocol)</a> — the standard that helps agents connect to tools and data. You can also read our deep dive on <a href="/blog/how-to-use-claude-console-guide-2026">how to use Claude Console</a> to see how to test and deploy AI agents in practice.</p>
 
   <!-- Section 4 -->
   <h2 id="rag-use-cases">Real-World Uses of RAG</h2>
-  <p>RAG is not a research toy anymore: it's powering production systems across industries worldwide. Here are the most common and impactful use cases:</p>
+  <p>RAG is not a research toy anymore — it's powering production systems across industries worldwide. Here are the most common and impactful use cases:</p>
 
   <h3>1. Customer Support &amp; Chatbots</h3>
-  <p>Companies plug their help docs, product manuals, and FAQs into a RAG system. The chatbot gives precise answers: not hallucinated ones. Used by companies like Intercom, Zendesk, and thousands of startups.</p>
+  <p>Companies plug their help docs, product manuals, and FAQs into a RAG system. The chatbot gives precise answers — not hallucinated ones. Used by companies like Intercom, Zendesk, and thousands of startups.</p>
 
   <h3>2. Legal &amp; Compliance Research</h3>
-  <p>Law firms in the US and UK use RAG to search thousands of case files and regulations. A lawyer asks: "What past rulings support this argument?": and gets sourced answers in seconds instead of hours.</p>
+  <p>Law firms in the US and UK use RAG to search thousands of case files and regulations. A lawyer asks: "What past rulings support this argument?" — and gets sourced answers in seconds instead of hours.</p>
 
   <h3>3. Internal Knowledge Base (Enterprise Search)</h3>
-  <p>Companies like Salesforce and Microsoft have built internal RAG tools so employees can ask questions across thousands of internal documents: HR policies, technical guides, project reports: all in plain English.</p>
+  <p>Companies like Salesforce and Microsoft have built internal RAG tools so employees can ask questions across thousands of internal documents — HR policies, technical guides, project reports — all in plain English.</p>
 
   <h3>4. Healthcare: Clinical Decision Support</h3>
-  <p>RAG systems help doctors search through medical literature and patient records to make faster, better-informed decisions. The AI doesn't guess: it retrieves from verified medical sources.</p>
+  <p>RAG systems help doctors search through medical literature and patient records to make faster, better-informed decisions. The AI doesn't guess — it retrieves from verified medical sources.</p>
 
   <h3>5. Education &amp; Tutoring</h3>
-  <p>EdTech platforms build RAG-powered tutors that answer student questions based on their specific curriculum and textbooks: not generic internet content.</p>
+  <p>EdTech platforms build RAG-powered tutors that answer student questions based on their specific curriculum and textbooks — not generic internet content.</p>
 
   <h3>6. Financial Analysis</h3>
   <p>Investment analysts use RAG to search earnings reports, filings, and market data. The AI reads 200-page reports in milliseconds and surfaces the exact paragraph the analyst needs.</p>
 
   <!-- Section 5 -->
   <h2 id="rag-tools">Tools You Need to Build a RAG System</h2>
-  <p>You don't need to build RAG from scratch. A standard RAG stack has three layers: and there are excellent free and paid tools for each:</p>
+  <p>You don't need to build RAG from scratch. A standard RAG stack has three layers — and there are excellent free and paid tools for each:</p>
 
   <div class="mdl-table-wrap">
-    <table class="mdl-table">
+    <table>
       <thead>
         <tr>
           <th>Layer</th>
@@ -582,44 +531,44 @@
 
   <!-- Section 6 -->
   <h2 id="rag-alternatives">RAG Alternatives in 2026: Are They Better?</h2>
-  <p>RAG is not the only way to give AI better knowledge. Here are the main alternatives: and an honest comparison:</p>
+  <p>RAG is not the only way to give AI better knowledge. Here are the main alternatives — and an honest comparison:</p>
 
   <h3>1. Fine-Tuning</h3>
   <p>Fine-tuning means retraining an AI model on your specific data so it "bakes in" the knowledge permanently. Think of it as teaching the AI directly, not giving it a library card.</p>
   <ul>
-    <li><strong>✅ Good for:</strong> Teaching a specific writing style, tone, or domain expertise</li>
-    <li><strong>❌ Bad for:</strong> Frequently updated information: you'd need to retrain constantly</li>
-    <li><strong>Cost:</strong> Expensive: $100s to $1000s per training run</li>
+    <li><strong>Good for:</strong> Teaching a specific writing style, tone, or domain expertise</li>
+    <li><strong>Bad for:</strong> Frequently updated information — you'd need to retrain constantly</li>
+    <li><strong>Cost:</strong> Expensive — $100s to $1000s per training run</li>
   </ul>
   <p><strong>Verdict:</strong> Fine-tuning and RAG are complementary, not competing. Use fine-tuning for how the AI speaks; use RAG for what it knows.</p>
 
   <h3>2. GraphRAG (Microsoft)</h3>
-  <p>GraphRAG is a newer approach developed by Microsoft Research. Instead of searching through chunks of text, it builds a knowledge graph: a map of how different facts, entities, and concepts are connected.</p>
+  <p>GraphRAG is a newer approach developed by Microsoft Research. Instead of searching through chunks of text, it builds a knowledge graph — a map of how different facts, entities, and concepts are connected.</p>
   <ul>
-    <li><strong>✅ Better for:</strong> Complex questions that require reasoning across multiple related topics</li>
-    <li><strong>❌ Harder to:</strong> Build and maintain: requires more engineering effort</li>
+    <li><strong>Better for:</strong> Complex questions that require reasoning across multiple related topics</li>
+    <li><strong>Harder to:</strong> Build and maintain — requires more engineering effort</li>
     <li><strong>Use case:</strong> Large enterprise knowledge bases where relationships between information matter</li>
   </ul>
-  <p><strong>Verdict:</strong> GraphRAG is genuinely more powerful for complex reasoning: but standard RAG handles 90% of real-world use cases perfectly well.</p>
+  <p><strong>Verdict:</strong> GraphRAG is genuinely more powerful for complex reasoning — but standard RAG handles 90% of real-world use cases perfectly well.</p>
 
   <h3>3. Long-Context Models (e.g., Gemini 1.5 Pro, Claude 3.5)</h3>
-  <p>Some new AI models can read entire books in a single prompt: up to 1 million tokens (roughly 700,000 words). The idea: just dump all your documents in and let the AI figure it out.</p>
+  <p>Some new AI models can read entire books in a single prompt — up to 1 million tokens (roughly 700,000 words). The idea: just dump all your documents in and let the AI figure it out.</p>
   <ul>
-    <li><strong>✅ Simpler:</strong> No database, no embedding pipeline to build</li>
-    <li><strong>❌ Very expensive:</strong> Processing 1 million tokens per query costs a lot</li>
-    <li><strong>❌ Slower:</strong> Reading 700,000 words per query adds latency</li>
+    <li><strong>Simpler:</strong> No database, no embedding pipeline to build</li>
+    <li><strong>Very expensive:</strong> Processing 1 million tokens per query costs a lot</li>
+    <li><strong>Slower:</strong> Reading 700,000 words per query adds latency</li>
   </ul>
   <p><strong>Verdict:</strong> Useful for one-off research tasks. Not practical for production applications with many users.</p>
 
   <h3>4. Agentic Memory Systems (MemGPT, Mem0)</h3>
-  <p>These systems give AI agents a persistent, structured memory: similar to how humans remember past conversations. They layer RAG on top of additional memory management logic.</p>
+  <p>These systems give AI agents a persistent, structured memory — similar to how humans remember past conversations. They layer RAG on top of additional memory management logic.</p>
   <ul>
-    <li><strong>✅ Best for:</strong> Long-running personal AI assistants that need to remember your preferences over time</li>
-    <li><strong>❌ Overkill for:</strong> Simple document Q&amp;A use cases</li>
+    <li><strong>Best for:</strong> Long-running personal AI assistants that need to remember your preferences over time</li>
+    <li><strong>Overkill for:</strong> Simple document Q&amp;A use cases</li>
   </ul>
 
   <div class="mdl-table-wrap">
-    <table class="mdl-table">
+    <table>
       <thead>
         <tr>
           <th>Approach</th>
@@ -668,15 +617,15 @@
   <p>RAG was introduced in a 2020 paper by researchers at Facebook AI (Meta). So yes, the concept is about 6 years old. But here's the thing: so is the iPhone's concept of a touchscreen. Age doesn't mean irrelevance.</p>
 
   <div class="mdl-callout">
-    <span class="mdl-callout-label">📊 Data Point</span>
-    <p>According to a 2025 survey by Databricks, over 60% of enterprise AI deployments use some form of RAG. It's not fading: it's becoming the default.</p>
+    <span class="mdl-callout-icon">📊</span>
+    <p>According to a 2025 survey by Databricks, over 60% of enterprise AI deployments use some form of RAG. It's not fading — it's becoming the default.</p>
   </div>
 
   <p>Here's why RAG is still the most practical choice in 2026:</p>
   <ul>
-    <li><strong>Cost-efficient:</strong> You don't retrain models: you just update a database. Saving companies millions.</li>
+    <li><strong>Cost-efficient:</strong> You don't retrain models — you just update a database. Saving companies millions.</li>
     <li><strong>Updatable in real time:</strong> Add a new document and the AI knows it immediately. Fine-tuning takes days.</li>
-    <li><strong>Transparent:</strong> You can show exactly which document the AI pulled its answer from: critical for compliance and trust.</li>
+    <li><strong>Transparent:</strong> You can show exactly which document the AI pulled its answer from — critical for compliance and trust.</li>
     <li><strong>Works with any LLM:</strong> RAG is model-agnostic. Switch from GPT to Claude to Llama without rebuilding your knowledge base.</li>
     <li><strong>Reduces hallucinations:</strong> Grounding answers in real documents dramatically cuts down on AI making things up.</li>
   </ul>
@@ -687,11 +636,22 @@
 
   <p>Want to understand how AI systems like RAG connect to external tools? Read our deep dive on <a href="/blog/what-is-mcp-model-context-protocol">What is MCP (Model Context Protocol)</a> and see how the two work together in modern AI agent stacks.</p>
 
+  <div class="mdl-section-img">
+    <img
+      src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="RAG system architecture: documents feeding into vector database connecting to AI model"
+      width="1200"
+      height="630"
+      loading="lazy"
+    />
+  </div>
+  <p class="mdl-img-caption">RAG combines retrieval precision with generative AI power: the best of both worlds · Photo: Pexels</p>
+
   <!-- References -->
   <section class="mdl-references">
     <h2 id="references">References &amp; Further Reading</h2>
     <ul>
-      <li><a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener">Lewis et al. (2020): Original RAG Paper on arXiv: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"</a></li>
+      <li><a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener">Lewis et al. (2020): Original RAG Paper on arXiv — "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"</a></li>
       <li><a href="https://microsoft.github.io/graphrag/" target="_blank" rel="noopener">Microsoft GraphRAG: Official Documentation and Research Overview</a></li>
       <li><a href="https://www.pinecone.io/learn/retrieval-augmented-generation/" target="_blank" rel="noopener">Pinecone: What is RAG? Comprehensive Technical Guide</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation" target="_blank" rel="noopener">Wikipedia: Retrieval-Augmented Generation Overview</a></li>
@@ -699,32 +659,15 @@
     </ul>
   </section>
 
-  <!-- CTA -->
-  
-<!-- ══ RELATED ARTICLES ══ -->
-<section class="mdl-related" style="max-width:820px;margin:40px auto 0;padding:0 24px 0;">
-  <h2 style="font-family:'Fraunces',serif;font-size:1.4rem;color:#1a1208;margin-bottom:12px;">Related Articles &amp; Resources</h2>
-  <ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px;">
-    <li><a href="/blog/what-is-mcp-model-context-protocol">What is MCP (Model Context Protocol)? Complete Guide</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/blog/chatgpt-vs-claude-vs-gemini-comparison-2026">ChatGPT vs Claude vs Gemini: Definitive Comparison 2026</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/blog/n8n-mcp-guide-2026">n8n-MCP: Complete Beginner Guide 2026</a> <span style="font-size:11px;color:#72665a;">→ Read more</span></li>
-    <li><a href="/ai-agent-automation-services">AI Agent Automation Services</a> <span style="font-size:11px;color:#72665a;">→ Service</span></li>
-  </ul>
-</section>
-<style>
-.mdl-related ul li a{font-family:'Instrument Sans',sans-serif;font-size:14px;color:#d4820a;text-decoration:none;font-weight:600;}
-.mdl-related ul li a:hover{text-decoration:underline;}
-.mdl-related ul li{background:#faf6ee;border:1px solid #e8ddd1;border-radius:6px;padding:10px 14px;}
-</style>
-
-<section class="mdl-company-cta">
+  <!-- Company CTA -->
+  <section class="mdl-company-cta">
     <div class="mdl-cta-inner">
-      <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
       <h2>Need Help Building a RAG-Powered AI Agent?</h2>
       <p>
-        At <strong>Mayank Digital Lab</strong>, we help businesses worldwide build custom AI agents,
+        At <strong>Mayank Digital Labs</strong>, we help businesses worldwide build custom AI agents,
         RAG pipelines, and automation workflows that actually work. Whether you want a smart chatbot,
-        an internal knowledge base, or a full AI-powered product: we've built it before.
+        an internal knowledge base, or a full AI-powered product — we've built it before.
       </p>
       <div class="mdl-cta-services">
         <span>✅ Custom RAG &amp; AI Agent Development</span>
@@ -738,6 +681,9 @@
     </div>
   </section>
 
+  <!-- Pre-FAQ keyword paragraph -->
+  <p>Whether you are learning about <strong>retrieval augmented generation</strong> for the first time or evaluating <strong>RAG alternatives 2026</strong> for a production system, understanding how RAG works gives you a significant edge. From <strong>RAG AI agent</strong> pipelines to enterprise knowledge bases, this technology continues to power the most reliable AI systems in the world. Once you know <strong>how RAG works</strong>, you can build smarter, cheaper, and more accurate AI products than ever before.</p>
+
   <!-- FAQs -->
   <section class="mdl-faq">
     <h2 id="faq">Frequently Asked Questions</h2>
@@ -749,17 +695,17 @@
 
     <div class="mdl-faq-item">
       <h3>How does RAG work step by step?</h3>
-      <p>First, your documents are split into small chunks and stored as vectors in a database. When a user asks a question, RAG searches for the most relevant chunks, passes them to the AI as context, and the AI generates an answer based on that retrieved information: not from memory alone.</p>
+      <p>First, your documents are split into small chunks and stored as vectors in a database. When a user asks a question, RAG searches for the most relevant chunks, passes them to the AI as context, and the AI generates an answer based on that retrieved information — not from memory alone.</p>
     </div>
 
     <div class="mdl-faq-item">
       <h3>Is RAG better than fine-tuning?</h3>
-      <p>For most businesses, yes. RAG is cheaper, faster to update, and easier to maintain. Fine-tuning is better when you want to change how the AI writes or speaks: not just what it knows. In most cases, you should start with RAG before considering fine-tuning.</p>
+      <p>For most businesses, yes. RAG is cheaper, faster to update, and easier to maintain. Fine-tuning is better when you want to change how the AI writes or speaks — not just what it knows. In most cases, you should start with RAG before considering fine-tuning.</p>
     </div>
 
     <div class="mdl-faq-item">
       <h3>Is RAG still relevant in 2026?</h3>
-      <p>Absolutely. RAG is more widely deployed than ever. While alternatives like GraphRAG and long-context models exist, standard RAG remains the most practical and cost-effective solution for the vast majority of AI applications. It's a mature, trusted technology: not a dying one.</p>
+      <p>Absolutely. RAG is more widely deployed than ever. While alternatives like GraphRAG and long-context models exist, standard RAG remains the most practical and cost-effective solution for the vast majority of AI applications. It's a mature, trusted technology — not a dying one.</p>
     </div>
 
     <div class="mdl-faq-item">
