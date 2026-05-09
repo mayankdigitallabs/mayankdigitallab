@@ -94,6 +94,19 @@ export function Footer() {
                 );
               })}
             </div>
+            <div className="mt-4">
+              <a
+                href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img
+                  src="https://www.showmelocal.com/showmelocal-member-39914659"
+                  style={{ width: "120px" }}
+                  alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
+                />
+              </a>
+            </div>
           </div>
         </div>
 
@@ -101,7 +114,6 @@ export function Footer() {
           <p>&copy; {new Date().getFullYear()} Mayank Digital Labs. All rights reserved.</p>
         </div>
       </Container>
-      <a href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram" target="_blank"><img src="https://www.showmelocal.com/showmelocal-member-39914659" style={{width: "200px"}} alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana" /></a>
     </footer>
   );
 }
