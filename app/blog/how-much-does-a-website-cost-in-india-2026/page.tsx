@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How Much Does a Website Cost in India 2026? Full Guide",
-  description: "Website cost in India 2026: from ₹5,000 landing pages to ₹5 lakh custom builds. Full breakdown of WordPress, eCommerce & custom website prices.",
+  title: "Website Cost in India 2026: Pricing by Type, Features & Scope",
+  description: "Website cost in India 2026 explained: pricing by business type, feature set, and tech stack with realistic budget ranges for startups and SMEs.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-much-does-a-website-cost-in-india-2026",
   },
   openGraph: {
-    title: "How Much Does a Website Cost in India 2026? Full Price Guide",
-    description: "Real website cost breakdown for India 2026 — from ₹5,000 landing pages to ₹5 lakh custom builds. Includes WordPress, eCommerce & custom costs.",
+    title: "Website Cost in India 2026: Pricing by Type, Features & Scope",
+    description: "Website cost in India 2026 explained: pricing by business type, feature set, and tech stack with realistic budget ranges for startups and SMEs.",
     url: "https://www.mayankdigitallabs.in/blog/how-much-does-a-website-cost-in-india-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How Much Does a Website Cost in India 2026?",
-    description: "Real website cost breakdown for India 2026. From ₹5,000 to ₹5 lakh — know what you're paying for.",
+    title: "Website Cost in India 2026: Pricing by Type, Features & Scope",
+    description: "Website cost in India 2026 explained: pricing by business type, feature set, and tech stack with realistic budget ranges for startups and SMEs.",
     images: ["https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

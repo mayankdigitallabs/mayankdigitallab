@@ -3,19 +3,17 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Deploy WordPress on Vercel in 2026 — Complete Guide",
-  description:
-    "Learn how to deploy WordPress on Vercel in 2026. Step-by-step guide using WordPress as headless CMS with Next.js frontend deployed on Vercel — free and fast.",
+  title: "Deploy WordPress on Vercel 2026: Step-by-Step Setup Guide",
+  description: "Deploy WordPress on Vercel in 2026 with this step-by-step guide. Learn hosting setup, performance tips, and common issues to avoid in production.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/deploy-wordpress-vercel-guide-2026",
   },
   openGraph: {
-    title: "How to Deploy WordPress on Vercel in 2026 — Complete Guide",
-    description:
-      "Learn how to deploy WordPress on Vercel in 2026. Step-by-step guide using WordPress as headless CMS with Next.js frontend deployed on Vercel — free and fast.",
+    title: "Deploy WordPress on Vercel 2026: Step-by-Step Setup Guide",
+    description: "Deploy WordPress on Vercel in 2026 with this step-by-step guide. Learn hosting setup, performance tips, and common issues to avoid in production.",
     url: "https://www.mayankdigitallabs.in/blog/deploy-wordpress-vercel-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -29,9 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Deploy WordPress on Vercel in 2026 — Complete Guide",
-    description:
-      "Step-by-step guide to deploying WordPress on Vercel using headless CMS + Next.js.",
+    title: "Deploy WordPress on Vercel 2026: Step-by-Step Setup Guide",
+    description: "Deploy WordPress on Vercel in 2026 with this step-by-step guide. Learn hosting setup, performance tips, and common issues to avoid in production.",
     images: [
       "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

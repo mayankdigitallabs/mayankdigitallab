@@ -3,19 +3,17 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Cloud Misconfiguration Security: Complete Guide 2026",
-  description:
-    "Cloud misconfiguration security is the #1 cause of cloud data breaches in 2026. Learn what it is, real examples, how to fix it, and the best tools to stay protected.",
+  title: "Cloud Misconfiguration Security 2026: Fix Risks Before Breach",
+  description: "Cloud misconfiguration security guide 2026: find top risks, real breach patterns, and practical fixes to secure AWS, Azure, and GCP environments fast.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/cloud-misconfiguration-security-guide-2026",
   },
   openGraph: {
-    title: "Cloud Misconfiguration Security: Complete Guide 2026",
-    description:
-      "Cloud misconfiguration security is the #1 cause of cloud data breaches in 2026. Learn what it is, real examples, how to fix it, and the best tools to stay protected.",
+    title: "Cloud Misconfiguration Security 2026: Fix Risks Before Breach",
+    description: "Cloud misconfiguration security guide 2026: find top risks, real breach patterns, and practical fixes to secure AWS, Azure, and GCP environments fast.",
     url: "https://www.mayankdigitallabs.in/blog/cloud-misconfiguration-security-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -29,9 +27,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cloud Misconfiguration Security: Complete Guide 2026",
-    description:
-      "Cloud misconfiguration is the #1 cause of cloud data breaches. Learn how to find and fix it before it costs you.",
+    title: "Cloud Misconfiguration Security 2026: Fix Risks Before Breach",
+    description: "Cloud misconfiguration security guide 2026: find top risks, real breach patterns, and practical fixes to secure AWS, Azure, and GCP environments fast.",
     images: [
       "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

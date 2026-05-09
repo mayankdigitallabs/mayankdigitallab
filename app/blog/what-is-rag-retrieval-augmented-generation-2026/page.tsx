@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is RAG? Retrieval-Augmented Generation Guide 2026",
-  description: "RAG explained simply: what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
+  title: "What Is RAG? Retrieval-Augmented Generation Guide 2026",
+  description: "What is RAG in AI? Learn retrieval-augmented generation with simple examples, architecture basics, and real use cases for chatbots and enterprise apps.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026",
   },
   openGraph: {
-    title: "What is RAG? Retrieval-Augmented Generation Explained Simply (2026)",
-    description: "RAG explained simply: what it is, how it works, how AI agents use it, and whether newer alternatives like GraphRAG are better in 2026.",
+    title: "What Is RAG? Retrieval-Augmented Generation Guide 2026",
+    description: "What is RAG in AI? Learn retrieval-augmented generation with simple examples, architecture basics, and real use cases for chatbots and enterprise apps.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "What is RAG? Retrieval-Augmented Generation Explained Simply (2026)",
-    description: "RAG explained simply: how it works, AI agent use cases, real-world examples, and the best alternatives in 2026.",
+    title: "What Is RAG? Retrieval-Augmented Generation Guide 2026",
+    description: "What is RAG in AI? Learn retrieval-augmented generation with simple examples, architecture basics, and real use cases for chatbots and enterprise apps.",
     images: ["https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

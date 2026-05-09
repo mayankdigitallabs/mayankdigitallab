@@ -79,8 +79,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "n8n-mcp-guide-2026",
-    title: "n8n MCP Server: Let Claude AI Build Workflows 2026",
-    description: "n8n MCP server lets Claude AI create & run your n8n workflows automatically — no code needed. Connect in 5 minutes. Free setup guide with real examples. 2026.",
+    title: "n8n MCP Server 2026: Connect Claude to Build Workflows Faster",
+    description: "n8n MCP server guide 2026: connect Claude to n8n, generate workflows faster, and automate tasks with practical setup steps and security best practices.",
     date: "2026-04-11",
     category: "AI & Automation",
     readTime: "8 min read",
@@ -90,7 +90,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "claude-mcp-shopify-wordpress-connector-guide-2026",
-    title: "Claude MCP Connector for Shopify & WordPress: Full Setup Guide 2026",
+    title: "Claude MCP Connector for Shopify & WordPress (2026 Setup Guide)",
     description: "Claude MCP connector for Shopify and WordPress in 2026: setup steps, real use cases, pricing impact, and automation workflow tips for faster ecommerce operations.",
     date: "2026-04-11",
     category: "AI & Automation",
@@ -142,8 +142,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "agentic-ai-devops-guide-2026",
-    title: "Agentic AI in DevOps: Complete Beginner's Guide 2026",
-    description: "Agentic AI in DevOps lets AI agents independently build, test, fix, and deploy software. Learn how it works, top tools in 2026, and how to get started safely.",
+    title: "Agentic AI in DevOps 2026: Practical Guide for Faster Delivery",
+    description: "Agentic AI in DevOps guide 2026: use AI agents for testing, incident response, and CI/CD optimization with practical workflows and control guardrails.",
     date: "2026-04-16",
     category: "AI & Automation",
     readTime: "8 min read",
@@ -859,8 +859,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "claude-console-pricing-guide-2026",
-    title: "Claude Console Pricing — How Much Does It Cost? Free Plan Explained (2026)",
-    description: "Everything about Claude Console pricing in 2026 — what's free, token costs, and how to estimate your monthly bill.",
+    title: "Claude Console Pricing 2026: Plans, Costs & Best Option by Use",
+    description: "Claude Console pricing 2026 explained: compare free and paid plans, token costs, and usage limits to choose the best option for your workflow.",
     date: "2026-05-03",
     category: "AI & Automation",
     readTime: "7 min read",
@@ -998,8 +998,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "what-can-you-do-with-claude-console-2026",
-    title: "What Can You Do with Claude Console? 15 Powerful Use Cases (2026)",
-    description: "Discover 15 powerful things you can do with Claude Console in 2026 — writing, coding, automation, research, and more.",
+    title: "What Can You Do with Claude Console in 2026? Real Use Cases",
+    description: "What can you do with Claude Console in 2026? Explore practical use cases for writing, coding, analysis, and workflow automation with clear examples.",
     date: "2026-05-03",
     category: "AI & Automation",
     readTime: "7 min read",

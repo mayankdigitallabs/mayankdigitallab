@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Hostinger Affiliate Marketing Guide 2026: Mayank Digital Lab",
-  description: "Learn how to do affiliate marketing with Hostinger in 2026. Step-by-step guide to earn passive income: commissions, strategies, and real tips for beginners.",
+  title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
+  description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
   },
   openGraph: {
-    title: "Hostinger Affiliate Marketing Guide 2026: Earn Passive Income",
-    description: "Step-by-step guide to earn passive income with Hostinger affiliate marketing in 2026. Commissions, strategies, and real tips for beginners.",
+    title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
+    description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hostinger Affiliate Marketing Guide 2026",
-    description: "Earn passive income promoting Hostinger. Complete step-by-step affiliate guide for beginners in 2026.",
+    title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
+    description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
     images: ["https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
