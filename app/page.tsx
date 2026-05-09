@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   title: "Digital Marketing Agency India | SEO, AI & Web | Mayank Digital Labs",
   description:
     "Mayank Digital Labs: SEO, Google Ads, AI automation & web development for businesses in India. 40+ clients, 4.9★ rated. Free strategy call.",
-  alternates: { canonical: "https://www.mayankdigitallabs.in/" },
+  alternates: { canonical: "/" },
   keywords: [...seoKeywords.home],
   openGraph: {
     title: "Digital Marketing Agency in India | Mayank Digital Labs",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://www.mayankdigitallabs.in/og-image.png",  // ✅ Fix
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Mayank Digital Labs: Digital Marketing Agency in India (NCR focus)",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     title: "Digital Marketing Agency in India | Mayank Digital Labs",
     description:
       "SEO, Google Ads, Meta Ads, websites & AI automation for businesses across India, with a strong NCR focus. Free strategy call.",
-    images: ["https://www.mayankdigitallabs.in/og-image.png"],
+    images: ["/og-image.png"],
   },
 };
 
