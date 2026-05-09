@@ -21,15 +21,15 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconResolver } from "@/components/IconResolver";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services: SEO, Ads & AI | Mayank Digital Labs",
+  title: "Digital Marketing Services in India | SEO, Ads, Websites & AI",
   description:
-    "Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, social media, email marketing, graphic design, and AI automation services for businesses worldwide. Starting from $85/month.",
+    "Digital marketing services in India: SEO, Google Ads, Meta Ads, website development, social media, email automation, design, and AI automation services.",
   keywords: [...seoKeywords.services],
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Digital Marketing Services: SEO, Ads, Websites & AI | Mayank Digital Labs",
+    title: "Digital Marketing Services in India | SEO, Ads, Websites & AI",
     description:
-      "SEO, Google Ads, Meta Ads, website development, social media, and AI automation for global growth. 9 service lines. Starting from $85/month.",
+      "SEO, Google Ads, Meta Ads, website development, and AI automation services for global business growth with India delivery expertise.",
     url: `${siteConfig.domain}/services`,
     type: "website",
     locale: "en_US",
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Digital Marketing Services by Mayank Digital Labs: SEO, Ads, Websites, AI Automation",
+        alt: "Digital Marketing Services by Mayank Digital Labs",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Services | Mayank Digital Labs",
+    title: "Digital Marketing Services in India | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, websites & AI automation for global businesses. Starting from $85/month.",
+      "SEO, Google Ads, Meta Ads, websites, and AI automation services for businesses in India and worldwide.",
     images: ["/og-image.png"],
   },
 };

@@ -47,15 +47,15 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency India | SEO, AI & Web | Mayank Digital Labs",
+  title: "Digital Marketing Agency in India | SEO, Google Ads, Web & AI",
   description:
-    "Mayank Digital Labs: SEO, Google Ads, AI automation & web development for businesses in India. 40+ clients, 4.9★ rated. Free strategy call.",
+    "Digital marketing agency in India for SEO, Google Ads, website development, and AI automation. Gurugram-based team serving businesses across India and worldwide.",
   alternates: { canonical: "/" },
   keywords: [...seoKeywords.home],
   openGraph: {
-    title: "Digital Marketing Agency in India | Mayank Digital Labs",
+    title: "Digital Marketing Agency in India | SEO, Ads, Web & AI",
     description:
-      "Pan-India digital marketing agency with NCR (Delhi, Gurugram, Noida) focus. SEO, Google Ads, Meta Ads, website development, and AI automation. 4.9★ rated. Free strategy call.",
+      "Digital marketing agency in India with NCR focus (Gurugram, Noida, Delhi). SEO, Google Ads, Meta Ads, website development, and AI automation services.",
     url: siteConfig.domain,
     type: "website",
     locale: "en_US",
@@ -64,15 +64,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Mayank Digital Labs: Digital Marketing Agency in India (NCR focus)",
+        alt: "Mayank Digital Labs: Digital Marketing Agency in India",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in India | Mayank Digital Labs",
+    title: "Digital Marketing Agency in India | SEO, Ads, Web & AI",
     description:
-      "SEO, Google Ads, Meta Ads, websites & AI automation for businesses across India, with a strong NCR focus. Free strategy call.",
+      "SEO, Google Ads, Meta Ads, websites, and AI automation for businesses across India with strong NCR execution.",
     images: ["/og-image.png"],
   },
 };

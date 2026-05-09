@@ -8,9 +8,9 @@ import { contactFaqs } from "@/data/faqs";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Mayank Digital Labs: Free Strategy Call for SEO, Ads & Websites",
+  title: "Contact Digital Marketing Agency in Gurugram | Free Strategy Call",
   description:
-    "Book a free strategy call with Mayank Digital Labs, Gurugram. Get expert help with SEO, Google Ads, website development, and AI automation for your business. Response within 24 hours.",
+    "Contact our digital marketing agency in Gurugram for SEO, Google Ads, website development, and AI automation. Book a free strategy call today.",
   keywords: [
     "contact digital marketing agency gurugram",
     "hire seo agency gurugram",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact Mayank Digital Labs: Free Strategy Call",
+    title: "Contact SEO & Ads Agency in Gurugram | Mayank Digital Labs",
     description:
-      "Book a free strategy call for SEO, Google Ads, website development, and AI automation. Response within 24 hours. Based in Gurugram, serving clients worldwide.",
+      "Talk to our Gurugram team for SEO, Google Ads, website, and automation support. Free strategy call and response within 24 hours.",
     url: `${siteConfig.domain}/contact`,
     type: "website",
     locale: "en_US",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Mayank Digital Labs",
+    title: "Contact Digital Marketing Agency in Gurugram",
     description:
-      "Book a free strategy call for SEO, ads, websites & AI automation. Response within 24 hours.",
+      "Book your free strategy call for SEO, ads, websites, and AI automation with our Gurugram team.",
     images: ["/og-image.png"],
   },
 };
