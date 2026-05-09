@@ -1,17 +1,16 @@
 <!-- Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-<!-- SEO Meta Tags -->
 <meta charset="utf-8" />
 <meta name="description" content="Claude MCP (Model Context Protocol) explained for beginners — what it is, how it works, and why it makes Claude 10x more powerful in 2026." />
 <meta name="keywords" content="Claude MCP, Model Context Protocol, what is MCP Claude, MCP beginners guide, Claude MCP tutorial 2026, Anthropic MCP explained, MCP AI tools, Claude MCP tools integration, MCP protocol guide, Claude AI tools 2026" />
-<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026" />
-<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026" />
+<link rel="canonical" href="https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026" />
 <meta property="og:title" content="Claude MCP Explained: What is Model Context Protocol? Beginners Guide 2026" />
 <meta property="og:description" content="MCP (Model Context Protocol) lets Claude connect to real tools — databases, files, apps, and APIs. Full beginner's guide with examples." />
-<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026" />
+<meta property="og:url" content="https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026" />
 <meta property="og:image" content="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
@@ -22,243 +21,72 @@
 <meta name="twitter:image" content="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
 <style>
-  /* ── Reset & Base ── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --orange: #d4820a;
-    --brown-dark: #1a1208;
-    --cream: #faf6ee;
-    --body-text: #2a221a;
-    --muted: #72665a;
-    --accent-light: #f5c97a;
-    --border: rgba(212,130,10,0.2);
-  }
-
-  body { background: var(--cream); color: var(--body-text); }
-
-  /* ── Progress Bar ── */
-  #mdl-progress {
-    position: fixed; top: 0; left: 0; height: 3px;
-    background: linear-gradient(90deg, var(--orange), var(--accent-light));
-    width: 0%; z-index: 9999; transition: width 0.1s linear;
-  }
-
-  /* ── Breadcrumb ── */
-  .mdl-breadcrumb {
-    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
-    font-family: 'DM Mono', monospace; font-size: 12px;
-    color: var(--muted); letter-spacing: 0.5px;
-  }
-  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
   .mdl-breadcrumb a:hover { text-decoration: underline; }
   .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
-
-  /* ── Article Wrapper ── */
-  article.mdl-blog {
-    max-width: 820px; margin: 0 auto;
-    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
-    font-size: 17px; line-height: 1.8; color: var(--body-text);
-  }
-
-  /* ── Hero ── */
-  .mdl-hero {
-    margin: 32px 0 48px; border-radius: 12px; overflow: hidden;
-    position: relative;
-  }
-  .mdl-hero img { width: 100%; height: auto; display: block; }
-  .mdl-hero-caption {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    color: var(--muted); text-align: center; margin-top: 8px;
-    letter-spacing: 0.4px;
-  }
-  .mdl-hero-meta {
-    display: flex; gap: 20px; align-items: center;
-    margin-bottom: 20px; flex-wrap: wrap;
-  }
-  .mdl-tag {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    letter-spacing: 2px; text-transform: uppercase;
-    color: var(--orange); background: rgba(212,130,10,0.1);
-    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
-  }
-  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
-
-  /* ── Typography ── */
-  h1 {
-    font-family: 'Fraunces', serif; font-weight: 800;
-    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
-    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
-  }
-  h2 {
-    font-family: 'Fraunces', serif; font-weight: 600;
-    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
-    margin: 52px 0 16px; line-height: 1.3;
-  }
-  h3 {
-    font-family: 'Fraunces', serif; font-weight: 600;
-    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
-    margin: 32px 0 12px;
-  }
-  p { margin-bottom: 20px; }
-  strong { color: var(--brown-dark); font-weight: 700; }
-  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
-  a:hover { color: #b86e08; }
-
-  /* ── Intro highlight ── */
-  .mdl-intro-highlight {
-    background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange);
-    padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px;
-    font-size: 17px; line-height: 1.75;
-  }
-
-  /* ── TOC ── */
-  .mdl-toc {
-    background: #fff; border: 1px solid var(--border); border-radius: 10px;
-    padding: 28px 32px; margin: 40px 0 48px;
-  }
-  .mdl-toc-title {
-    font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase;
-    letter-spacing: 2px; color: var(--muted); margin-bottom: 16px;
-  }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-hero { max-width: 820px; margin: 40px auto 0; padding: 0 24px; }
+  .mdl-hero-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; margin-bottom: 16px; display: block; }
+  .mdl-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.2; margin-bottom: 20px; }
+  .mdl-hero-meta { display: flex; gap: 20px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; flex-wrap: wrap; }
+  .mdl-hero img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; }
+  .img-caption { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; margin-bottom: 32px; }
+  .mdl-toc { background: #f0e8d8; border-left: 3px solid #d4820a; padding: 24px 28px; border-radius: 6px; max-width: 820px; margin: 0 auto 40px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin-bottom: 12px; }
   .mdl-toc ol { padding-left: 20px; }
   .mdl-toc li { margin-bottom: 8px; }
-  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
-  .mdl-toc a:hover { text-decoration: underline; }
-
-  /* ── Steps ── */
-  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
-  .mdl-step {
-    counter-increment: step-counter; position: relative;
-    padding: 24px 24px 24px 72px; margin-bottom: 20px;
-    background: #fff; border-radius: 10px; border: 1px solid var(--border);
-  }
-  .mdl-step::before {
-    content: counter(step-counter);
-    position: absolute; left: 20px; top: 22px;
-    width: 36px; height: 36px; border-radius: 50%;
-    background: var(--orange); color: #fff;
-    font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
-  .mdl-step p { margin-bottom: 0; font-size: 15px; }
-
-  /* ── Callout ── */
-  .mdl-callout {
-    background: rgba(212,130,10,0.06); border: 1px solid var(--border);
-    border-radius: 8px; padding: 18px 22px; margin: 28px 0;
-    font-size: 15px;
-  }
-  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
-
-  /* ── Comparison Table ── */
-  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  th {
-    background: var(--brown-dark); color: var(--cream);
-    font-family: 'DM Mono', monospace; font-size: 12px;
-    text-transform: uppercase; letter-spacing: 1px;
-    padding: 14px 18px; text-align: left;
-  }
-  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
-  tr:last-child td { border-bottom: none; }
-  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
-  .tick { color: #2a9d2a; font-weight: 700; }
-  .cross { color: #c0392b; }
-
-  /* ── Bullet Lists ── */
-  ul, ol { padding-left: 24px; margin-bottom: 20px; }
-  li { margin-bottom: 8px; }
-
-  /* ── Code / Mono Tags ── */
-  code {
-    font-family: 'DM Mono', monospace; font-size: 14px;
-    background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px;
-    color: #8B3A00;
-  }
-
-  /* ── Section Image ── */
-  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
-  .mdl-section-img img { width: 100%; height: auto; display: block; }
-  .mdl-img-caption {
-    font-family: 'DM Mono', monospace; font-size: 11px;
-    color: var(--muted); text-align: center; margin-top: 6px;
-  }
-
-  /* ── Flow Diagram ── */
-  .flow-diagram { background: var(--brown-dark); color: var(--cream); border-radius: 8px; padding: 24px; margin: 24px 0; font-family: 'DM Mono', monospace; font-size: 14px; text-align: center; line-height: 2; }
-  .flow-arrow { color: var(--orange); font-size: 20px; }
-
-  /* ── FAQ ── */
-  .mdl-faq { margin: 60px 0 40px; }
-  .mdl-faq h2 { margin-top: 0; }
-  .mdl-faq-item {
-    border-bottom: 1px solid var(--border); padding: 20px 0;
-  }
-  .mdl-faq-item h3 {
-    font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark);
-    margin-top: 0;
-  }
-  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
-
-  /* ── References ── */
-  .mdl-references { margin: 48px 0; }
-  .mdl-references h2 { margin-top: 0; }
-  .mdl-references ul { font-size: 15px; }
-
-  /* ── Company CTA ── */
+  .mdl-toc a { color: #d4820a; text-decoration: none; font-size: 14px; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: #1a1208; margin: 32px 0 12px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; }
+  .mdl-article ul, .mdl-article ol { padding-left: 24px; margin-bottom: 18px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; }
+  .mdl-article strong { color: #1a1208; }
+  .mdl-callout { background: #f0e8d8; border-left: 4px solid #d4820a; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
+  .mdl-callout p { margin: 0; font-size: 15px; }
+  .flow-diagram { background: #1a1208; color: #faf6ee; border-radius: 8px; padding: 24px; margin: 24px 0; font-family: 'DM Mono', monospace; font-size: 14px; text-align: center; line-height: 2; }
+  .flow-arrow { color: #d4820a; font-size: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; }
+  td { padding: 11px 16px; border-bottom: 1px solid #e8dece; }
+  tr:nth-child(even) td { background: #f5efe4; }
+  .mdl-faq { max-width: 820px; margin: 0 auto; padding: 60px 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8dece; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Instrument Sans', sans-serif; font-size: 16px; font-weight: 600; color: #1a1208; margin-bottom: 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; margin: 0; }
   .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
   .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
   .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
-  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
   .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
-  .mdl-cta-inner p strong { color: #faf6ee; }
   .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
   .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
   .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
   .mdl-cta-btn:hover { background: #b86e08; }
   .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
-
-  /* ── Responsive ── */
-  @media (max-width: 600px) {
-    article.mdl-blog { padding: 0 16px 60px; }
-    .mdl-toc { padding: 20px; }
-    .mdl-step { padding-left: 60px; }
-  }
 </style>
 
-<script>
-  window.addEventListener('scroll', function() {
-    const el = document.getElementById('mdl-progress');
-    if (!el) return;
-    const scrollTop = window.scrollY;
-    const docHeight = document.body.scrollHeight - window.innerHeight;
-    el.style.width = (scrollTop / docHeight * 100) + '%';
-  });
-</script>
-
-<!-- ══ JSON-LD SCHEMA ══ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "@id": "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026#article",
+      "@id": "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026#article",
       "headline": "Claude MCP Explained: What is Model Context Protocol? Beginners Guide 2026",
       "description": "MCP (Model Context Protocol) lets Claude connect to real tools — databases, files, apps, and APIs. Full beginner's guide with examples.",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "width": 1200,
-        "height": 630
-      },
-      "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://www.mayankdigitallabs.in" },
-      "publisher": { "@type": "Organization", "name": "Mayank Digital Lab", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/logo.svg" } },
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Organization", "name": "Mayank Digital Lab", "url": "https://mayankdigitallab.vercel.app" },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Lab", "logo": { "@type": "ImageObject", "url": "https://mayankdigitallab.vercel.app/logo.svg" } },
       "datePublished": "2026-05-03T08:00:00+00:00",
-      "dateModified": "2026-05-07T08:00:00+00:00",
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026" },
+      "dateModified": "2026-05-03T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026" },
       "inLanguage": "en",
       "wordCount": 1500,
       "timeRequired": "PT8M",
@@ -268,99 +96,58 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Claude MCP Guide", "item": "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol-guide-2026" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mayankdigitallab.vercel.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mayankdigitallab.vercel.app/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Claude MCP Guide", "item": "https://mayankdigitallab.vercel.app/blog/what-is-mcp-model-context-protocol-guide-2026" }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is MCP (Model Context Protocol)?",
-          "acceptedAnswer": { "@type": "Answer", "text": "MCP is an open standard created by Anthropic that lets Claude AI connect to external tools, databases, and APIs. Instead of just answering from memory, Claude can actively use tools to fetch real data and take actions." }
-        },
-        {
-          "@type": "Question",
-          "name": "How does Claude MCP work?",
-          "acceptedAnswer": { "@type": "Answer", "text": "An MCP server exposes tools (like search, file read, database query) to Claude. When you ask Claude something that needs external data, it calls the relevant tool, gets the result, and uses that in its response." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is MCP free to use?",
-          "acceptedAnswer": { "@type": "Answer", "text": "MCP is an open standard — free to implement. You pay for Claude API usage (tokens) when Claude runs your MCP-powered workflows. Some third-party MCP servers may have their own pricing." }
-        },
-        {
-          "@type": "Question",
-          "name": "What tools can Claude use with MCP?",
-          "acceptedAnswer": { "@type": "Answer", "text": "With MCP, Claude can connect to databases, file systems, web search, GitHub, Slack, Google Drive, email, calendars, custom APIs, and many more — any tool that has an MCP server built for it." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need coding skills to use Claude MCP?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Some basic technical knowledge helps — especially for installation and configuration. But Anthropic's Claude Desktop makes it much easier to get started without deep programming knowledge." }
-        }
+        { "@type": "Question", "name": "What is MCP (Model Context Protocol)?", "acceptedAnswer": { "@type": "Answer", "text": "MCP is an open standard created by Anthropic that lets Claude AI connect to external tools, databases, and APIs. Instead of just answering from memory, Claude can actively use tools to fetch real data and take actions." } },
+        { "@type": "Question", "name": "How does Claude MCP work?", "acceptedAnswer": { "@type": "Answer", "text": "An MCP server exposes tools (like search, file read, database query) to Claude. When you ask Claude something that needs external data, it calls the relevant tool, gets the result, and uses that in its response." } },
+        { "@type": "Question", "name": "Is MCP free to use?", "acceptedAnswer": { "@type": "Answer", "text": "MCP is an open standard — free to implement. You pay for Claude API usage (tokens) when Claude runs your MCP-powered workflows. Some third-party MCP servers may have their own pricing." } },
+        { "@type": "Question", "name": "What tools can Claude use with MCP?", "acceptedAnswer": { "@type": "Answer", "text": "With MCP, Claude can connect to databases, file systems, web search, GitHub, Slack, Google Drive, email, calendars, custom APIs, and many more — any tool that has an MCP server built for it." } }
       ]
     }
   ]
 }
 </script>
 
-<!-- ══ PROGRESS BAR ══ -->
-<div id="mdl-progress"></div>
-
-<!-- ══ BREADCRUMB ══ -->
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
-  <a href="/">Home</a>
-  <span aria-hidden="true"> › </span>
-  <a href="/blog">Blog</a>
-  <span aria-hidden="true"> › </span>
+  <a href="/">Home</a><span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
   <span>Claude MCP Guide</span>
 </nav>
 
-<!-- ══ ARTICLE ══ -->
-<article class="mdl-blog" lang="en">
-
-  <!-- Hero Meta -->
-  <div style="margin-top: 40px;">
-    <div class="mdl-hero-meta">
-      <span class="mdl-tag">AI &amp; Automation</span>
-      <span class="mdl-date">May 3, 2026 · 8 min read</span>
-    </div>
-
-    <h1>Claude MCP Explained: What is Model Context Protocol? Beginners Guide 2026</h1>
+<div class="mdl-hero">
+  <span class="mdl-hero-tag">AI & Automation · 8 min read</span>
+  <h1>Claude MCP Explained: What is Model Context Protocol? Beginners Guide 2026</h1>
+  <div class="mdl-hero-meta">
+    <span>📅 May 3, 2026</span>
+    <span>✍️ Mayank Digital Lab</span>
+    <span>🌍 Global Guide</span>
   </div>
+  <img src="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Claude MCP Model Context Protocol explained — AI connecting to tools and databases" width="1200" height="630" loading="eager" />
+  <p class="img-caption">MCP is the upgrade that turns Claude from a chatbot into a genuine AI agent.</p>
+</div>
 
-  <!-- Hero Image -->
-  <div class="mdl-hero">
-    <img
-      src="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200"
-      alt="Claude MCP Model Context Protocol explained — AI connecting to tools and databases"
-      width="1200"
-      height="630"
-      loading="eager"
-    />
-    <p class="mdl-hero-caption">MCP is the upgrade that turns Claude from a chatbot into a genuine AI agent.</p>
-  </div>
+<div class="mdl-toc" style="max-width:820px;margin:0 auto 40px;padding:24px 28px;">
+  <div class="mdl-toc-title">Table of Contents</div>
+  <ol>
+    <li><a href="#what-is-mcp">What is MCP?</a></li>
+    <li><a href="#how-it-works">How Does MCP Work?</a></li>
+    <li><a href="#why-matters">Why Does MCP Matter?</a></li>
+    <li><a href="#examples">Real MCP Use Cases</a></li>
+    <li><a href="#tools">Popular MCP Tools in 2026</a></li>
+    <li><a href="#get-started">How to Get Started with MCP</a></li>
+    <li><a href="#references">References</a></li>
+  </ol>
+</div>
 
-  <!-- Intro -->
-  <div class="mdl-intro-highlight">
-    <strong>Claude MCP (Model Context Protocol)</strong> is an open standard created by Anthropic that allows Claude AI to connect to external tools, databases, and applications — and use them in real time. Without MCP, Claude only knows what's in its training data. With MCP, Claude can search the web, read your files, query databases, and take actions. This guide explains what MCP is, how it works, and why it matters in 2026.
-  </div>
+<article lang="en" class="mdl-article">
 
-  <!-- TOC -->
-  <nav class="mdl-toc" aria-label="Table of contents">
-    <p class="mdl-toc-title">📋 What You'll Learn</p>
-    <ol>
-      <li><a href="#what-is-mcp">What is MCP?</a></li>
-      <li><a href="#how-it-works">How Does MCP Work?</a></li>
-      <li><a href="#why-matters">Why Does MCP Matter?</a></li>
-      <li><a href="#examples">Real MCP Use Cases</a></li>
-      <li><a href="#tools">Popular MCP Tools in 2026</a></li>
-      <li><a href="#get-started">How to Get Started with MCP</a></li>
-    </ol>
-  </nav>
+  <p><strong>Claude MCP (Model Context Protocol)</strong> is an open standard created by Anthropic that allows Claude AI to connect to external tools, databases, and applications — and use them in real time. Without MCP, Claude only knows what's in its training data. With MCP, Claude can search the web, read your files, query databases, and take actions. This guide explains what MCP is, how it works, and why it matters in 2026.</p>
 
   <h2 id="what-is-mcp">What is MCP?</h2>
   <p>Imagine you hired a brilliant consultant. They're incredibly smart but they've been living off-grid for 2 years with no phone, no internet, no updates. They can advise you brilliantly — but only based on what they knew before they went off-grid.</p>
@@ -391,8 +178,7 @@
   </ul>
 
   <div class="mdl-callout">
-    <span class="mdl-callout-icon">💡</span>
-    <strong>Plain English analogy:</strong> MCP is like a USB port for AI. The AI is the computer. The tools (GitHub, Slack, Google Drive) are the USB devices. MCP is the standard connector that makes them all plug in and work.
+    <p>💡 <strong>Plain English analogy:</strong> MCP is like a USB port for AI. The AI is the computer. The tools (GitHub, Slack, Google Drive) are the USB devices. MCP is the standard connector that makes them all plug in and work.</p>
   </div>
 
   <h2 id="why-matters">Why Does MCP Matter?</h2>
@@ -408,8 +194,6 @@
     <li>Run code and see the results</li>
   </ul>
 
-  <p>Before building MCP integrations, it helps to understand Claude's developer tools. Read our <a href="/blog/how-to-use-claude-console-guide-2026">complete Claude Console guide</a> to learn how to get your API key and test Claude prompts — the foundation you need before adding MCP capabilities.</p>
-
   <h2 id="examples">Real MCP Use Cases</h2>
 
   <h3>1. Customer Support Agent</h3>
@@ -424,127 +208,86 @@
   <p>See how these use cases connect with automation tools in our guide: <a href="/blog/n8n-aur-claude-connect-automation-guide-2026">How to Connect n8n and Claude for AI Automation</a>.</p>
 
   <h2 id="tools">Popular MCP Tools in 2026</h2>
-
-  <div class="mdl-table-wrap">
-    <table>
-      <thead>
-        <tr><th>MCP Server</th><th>What It Does</th><th>Free?</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>GitHub MCP</td><td>Read/write to GitHub repos, issues, PRs</td><td>Free (open source)</td></tr>
-        <tr><td>Filesystem MCP</td><td>Read/write files on your local machine</td><td>Free</td></tr>
-        <tr><td>Web Search MCP</td><td>Search the internet in real time</td><td>Free (with API key)</td></tr>
-        <tr><td>Slack MCP</td><td>Read and send Slack messages</td><td>Free tier available</td></tr>
-        <tr><td>PostgreSQL MCP</td><td>Query your database with Claude</td><td>Free</td></tr>
-        <tr><td>Google Drive MCP</td><td>Access and edit Google Docs/Sheets</td><td>Free (with Google auth)</td></tr>
-      </tbody>
-    </table>
-  </div>
+  <table>
+    <tr><th>MCP Server</th><th>What It Does</th><th>Free?</th></tr>
+    <tr><td>GitHub MCP</td><td>Read/write to GitHub repos, issues, PRs</td><td>Free (open source)</td></tr>
+    <tr><td>Filesystem MCP</td><td>Read/write files on your local machine</td><td>Free</td></tr>
+    <tr><td>Web Search MCP</td><td>Search the internet in real time</td><td>Free (with API key)</td></tr>
+    <tr><td>Slack MCP</td><td>Read and send Slack messages</td><td>Free tier available</td></tr>
+    <tr><td>PostgreSQL MCP</td><td>Query your database with Claude</td><td>Free</td></tr>
+    <tr><td>Google Drive MCP</td><td>Access and edit Google Docs/Sheets</td><td>Free (with Google auth)</td></tr>
+  </table>
 
   <h2 id="get-started">How to Get Started with MCP</h2>
+  <ol>
+    <li><strong>Get a Claude API key</strong> from <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a></li>
+    <li><strong>Install Claude Desktop</strong> — Anthropic's desktop app that supports MCP natively</li>
+    <li><strong>Browse the MCP server registry</strong> at <a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener">github.com/modelcontextprotocol</a></li>
+    <li><strong>Install a server</strong> — e.g. the Filesystem MCP to let Claude access your files</li>
+    <li><strong>Configure Claude Desktop</strong> to connect to that MCP server</li>
+    <li><strong>Start using Claude with real tools</strong> — no extra code needed</li>
+  </ol>
 
-  <div class="mdl-steps">
-
-    <div class="mdl-step">
-      <h3>Get a Claude API Key</h3>
-      <p>Visit <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> and create your free account. Navigate to Settings → API Keys → Create Key. Copy it somewhere safe.</p>
-    </div>
-
-    <div class="mdl-step">
-      <h3>Install Claude Desktop</h3>
-      <p>Download Anthropic's Claude Desktop app — it supports MCP natively. This is the easiest way to start experimenting without writing code.</p>
-    </div>
-
-    <div class="mdl-step">
-      <h3>Browse the MCP Server Registry</h3>
-      <p>Go to <a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener">github.com/modelcontextprotocol</a> to browse available MCP servers. Pick one that matches your use case — Filesystem MCP is the easiest starting point.</p>
-    </div>
-
-    <div class="mdl-step">
-      <h3>Install a Server</h3>
-      <p>Follow the server's README instructions to install it. Most MCP servers install with a single npm or pip command. No complex setup required for popular ones.</p>
-    </div>
-
-    <div class="mdl-step">
-      <h3>Configure Claude Desktop</h3>
-      <p>Add the MCP server to Claude Desktop's configuration file. The file is usually at <code>~/.config/claude/config.json</code> on Mac/Linux. Add the server path and restart Claude Desktop.</p>
-    </div>
-
-    <div class="mdl-step">
-      <h3>Start Using Claude with Real Tools</h3>
-      <p>Open a conversation in Claude Desktop. Try asking Claude to read a file, search the web, or query a database — watch it use the tools automatically. No extra code needed from you.</p>
-    </div>
-
-  </div>
-
-  <div class="mdl-section-img">
+  <figure>
     <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="MCP tools integration — Claude AI connecting to databases and applications" width="1200" height="630" loading="lazy" />
-    <p class="mdl-img-caption">With MCP, Claude stops being a chatbot and becomes a connected AI agent that can take real actions.</p>
-  </div>
+    <p class="img-caption">With MCP, Claude stops being a chatbot and becomes a connected AI agent that can take real actions.</p>
+  </figure>
 
   <p>For deeper automation, combine MCP with n8n workflows — see our <a href="/blog/claude-mcp-n8n-automation-guide-2026">Claude MCP with n8n Automation Guide</a>.</p>
 
-  <!-- References -->
-  <section class="mdl-references">
-    <h2>References &amp; Further Reading</h2>
-    <ul>
-      <li><a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">modelcontextprotocol.io — official MCP documentation and spec</a></li>
-      <li><a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener">GitHub: MCP Servers — open source registry of available MCP tools</a></li>
-      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/tool-use" target="_blank" rel="noopener">Anthropic Docs: Tool Use — how Claude uses external tools</a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Application_programming_interface" target="_blank" rel="noopener">Wikipedia: API — background on how external integrations work</a></li>
-    </ul>
-  </section>
-
-  <!-- Company CTA -->
-  <section class="mdl-company-cta">
-    <div class="mdl-cta-inner">
-      <span class="mdl-cta-tag">MAYANK DIGITAL</span>
-      <h2>Want to Build MCP-Powered AI Systems for Your Business?</h2>
-      <p>At <strong>Mayank Digital Lab</strong>, we design and implement Claude MCP integrations that connect AI to your real business tools — CRMs, databases, support systems, and more.</p>
-      <div class="mdl-cta-services">
-        <span>✅ Claude MCP Integration</span>
-        <span>✅ AI Agent Development</span>
-        <span>✅ n8n Workflow Automation</span>
-        <span>✅ API &amp; Tool Integration</span>
-        <span>✅ SEO &amp; Content Strategy</span>
-      </div>
-      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
-      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
-    </div>
-  </section>
-
-  <!-- Pre-FAQ keyword paragraph -->
-  <p>Whether you are reading this as a complete beginner to <strong>Claude MCP</strong> or looking to deepen your understanding of <strong>Model Context Protocol</strong> in 2026, the core idea is simple: MCP gives Claude the ability to use real tools. The <strong>MCP beginners guide</strong> above covers exactly what you need — from the analogy to the practical steps. With the right <strong>Claude MCP tools integration</strong>, your AI stops being a static chatbot and becomes a connected, action-taking agent.</p>
-
-  <!-- FAQs -->
-  <section class="mdl-faq">
-    <h2>Frequently Asked Questions</h2>
-
-    <div class="mdl-faq-item">
-      <h3>What is MCP (Model Context Protocol)?</h3>
-      <p>MCP is an open standard created by Anthropic. It lets Claude AI connect to external tools — databases, files, apps, web search — and use them to answer questions and take actions in real time.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>How does Claude MCP work?</h3>
-      <p>You set up an MCP server for a tool (like GitHub or a database). Claude connects to that server when it needs that tool. Claude calls it, gets data back, and uses it in its response — all automatically.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>Is Claude MCP free?</h3>
-      <p>MCP is an open standard — free to use and build on. You pay for Claude API token usage as normal. Individual MCP servers may have their own costs, but many popular ones are free and open source.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>Do I need coding skills to use Claude MCP?</h3>
-      <p>Some basic technical knowledge helps — especially for installation and configuration. But Anthropic's Claude Desktop makes it much easier to get started without deep programming knowledge.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>What tools can Claude use with MCP?</h3>
-      <p>With MCP, Claude can connect to GitHub, Slack, Google Drive, PostgreSQL databases, local file systems, web search APIs, Notion, and hundreds of other services — anything that has an MCP server available for it.</p>
-    </div>
-
-  </section>
-
+  <h2 id="references">References & Further Reading</h2>
+  <ul>
+    <li><a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">modelcontextprotocol.io — official MCP documentation and spec</a></li>
+    <li><a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener">GitHub: MCP Servers — open source registry of available MCP tools</a></li>
+    <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/tool-use" target="_blank" rel="noopener">Anthropic Docs: Tool Use — how Claude uses external tools</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Application_programming_interface" target="_blank" rel="noopener">Wikipedia: API — background on how external integrations work</a></li>
+  </ul>
 </article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL</span>
+    <h2>Want to Build MCP-Powered AI Systems for Your Business?</h2>
+    <p>At <strong>Mayank Digital Lab</strong>, we design and implement Claude MCP integrations that connect AI to your real business tools — CRMs, databases, support systems, and more.</p>
+    <div class="mdl-cta-services">
+      <span>✅ Claude MCP Integration</span>
+      <span>✅ AI Agent Development</span>
+      <span>✅ n8n Workflow Automation</span>
+      <span>✅ API & Tool Integration</span>
+      <span>✅ SEO & Content Strategy</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<div class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item">
+    <h3>What is MCP (Model Context Protocol)?</h3>
+    <p>MCP is an open standard created by Anthropic. It lets Claude AI connect to external tools — databases, files, apps, web search — and use them to answer questions and take actions in real time.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>How does Claude MCP work?</h3>
+    <p>You set up an MCP server for a tool (like GitHub or a database). Claude connects to that server when it needs that tool. Claude calls it, gets data back, and uses it in its response — all automatically.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>Is Claude MCP free?</h3>
+    <p>MCP is an open standard — free to use and build on. You pay for Claude API token usage as normal. Individual MCP servers may have their own costs, but many popular ones are free and open source.</p>
+  </div>
+  <div class="mdl-faq-item">
+    <h3>Do I need coding skills to use Claude MCP?</h3>
+    <p>Some basic technical knowledge helps — especially for installation and configuration. But Anthropic's Claude Desktop makes it much easier to get started without deep programming knowledge.</p>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.querySelector('.mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
+<div class="mdl-progress"></div>
