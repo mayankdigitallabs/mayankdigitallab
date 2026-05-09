@@ -106,7 +106,7 @@ export function Footer() {
           >
             <img
               src="https://www.showmelocal.com/showmelocal-member-39914659"
-              style={{ width: "96px" }}
+              style={{ width: "72px" }}
               alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
             />
           </a>
