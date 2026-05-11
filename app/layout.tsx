@@ -226,7 +226,7 @@ export default function RootLayout({
         <meta name="msvalidate.01" content="6143500606CEAE10B0723A4684D27EC2" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
-        <!-- Google tag (gtag.js) -->
+        {/* Google tag (gtag.js) */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-9YYF3Z53X0"></script>
         <script>
           window.dataLayer = window.dataLayer || [];
