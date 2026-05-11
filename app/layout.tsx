@@ -227,13 +227,13 @@ export default function RootLayout({
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
         <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPFKX4B91E"></script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-9YYF3Z53X0"></script>
         <script>
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
 
-          gtag('config', 'G-KPFKX4B91E');
+          gtag('config', 'G-9YYF3Z53X0');
         </script>
       </head>
       <body className={`${heading.variable} ${body.variable} font-body`}>
