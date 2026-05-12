@@ -10,6 +10,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Invalid email address." }, { status: 400 });
   }
 
+  if (!process.env.GMAIL_USER || !process.env.GMAIL_APP_PASSWORD) {
+    console.error("[NEWSLETTER] Missing GMAIL_USER or GMAIL_APP_PASSWORD env vars");
+    return NextResponse.json({ error: "Email not configured on server." }, { status: 500 });
+  }
+
   const subscribedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
   try {
@@ -33,8 +38,9 @@ export async function POST(req: NextRequest) {
       `,
     });
   } catch (err) {
-    console.error("[NEWSLETTER] Email send failed:", err);
-    return NextResponse.json({ error: "Failed to process subscription." }, { status: 500 });
+    const message = err instanceof Error ? err.message : String(err);
+    console.error("[NEWSLETTER] Email send failed:", message);
+    return NextResponse.json({ error: `Email error: ${message}` }, { status: 500 });
   }
 
   return NextResponse.json({ success: true });

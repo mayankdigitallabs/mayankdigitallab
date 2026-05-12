@@ -13,6 +13,11 @@ export async function POST(req: NextRequest) {
     }
   }
 
+  if (!process.env.GMAIL_USER || !process.env.GMAIL_APP_PASSWORD) {
+    console.error("[CONTACT] Missing GMAIL_USER or GMAIL_APP_PASSWORD env vars");
+    return NextResponse.json({ error: "Email not configured on server." }, { status: 500 });
+  }
+
   const { fullName, businessName, email, phone, website, budget, services, message } = body;
   const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
@@ -53,8 +58,9 @@ export async function POST(req: NextRequest) {
       `,
     });
   } catch (err) {
-    console.error("[CONTACT] Email send failed:", err);
-    return NextResponse.json({ error: "Failed to send email." }, { status: 500 });
+    const message = err instanceof Error ? err.message : String(err);
+    console.error("[CONTACT] Email send failed:", message);
+    return NextResponse.json({ error: `Email error: ${message}` }, { status: 500 });
   }
 
   return NextResponse.json({ success: true });
