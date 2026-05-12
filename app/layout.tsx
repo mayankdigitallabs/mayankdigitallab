@@ -8,6 +8,7 @@ import { BackToTop } from "@/components/BackToTop";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CurrencyModeProvider } from "@/components/currency/CurrencyModeProvider";
 import { siteConfig } from "@/data/site";
+import { Analytics } from "@vercel/analytics/next";
 
 const heading = Sora({
   variable: "--font-sora",
@@ -246,6 +247,7 @@ export default function RootLayout({
             <Footer />
             <BackToTop />
             <WhatsAppButton />
+            <Analytics />
           </div>
         </CurrencyModeProvider>
       </body>
