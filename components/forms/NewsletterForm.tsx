@@ -25,6 +25,7 @@ export function NewsletterForm() {
 
     setSubmitting(true);
     setError("");
+    setSubmitted(false);
 
     try {
       const res = await fetch("/api/newsletter", {
