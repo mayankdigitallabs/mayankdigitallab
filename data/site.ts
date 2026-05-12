@@ -65,6 +65,7 @@ export const footerResources = [
   { label: "AI Lead Follow-Up Automation", href: "/ai-lead-qualification-follow-up-automation" },
   { label: "Graphic Design Services", href: "/graphic-design-services" },
   { label: "UI/UX Design Services", href: "/ui-ux-design-services" },
+  { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
   { label: "FAQs", href: "/faqs" },
   { label: "Privacy Policy", href: "/privacy-policy" },
