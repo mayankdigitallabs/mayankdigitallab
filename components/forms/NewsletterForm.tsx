@@ -4,16 +4,17 @@ import { FormEvent, useState } from "react";
 
 export function NewsletterForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
     const name = formData.get("name")?.toString().trim() ?? "";
     const email = formData.get("email")?.toString().trim() ?? "";
 
-    if (!name || !email) {
-      setError("Please enter your name and email.");
+    if (!email) {
+      setError("Please enter your email.");
       return;
     }
 
@@ -22,9 +23,29 @@ export function NewsletterForm() {
       return;
     }
 
-    setSubmitted(true);
+    setSubmitting(true);
     setError("");
-    event.currentTarget.reset();
+
+    try {
+      const res = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email }),
+      });
+
+      if (!res.ok) {
+        const data = await res.json();
+        setError(data.error ?? "Something went wrong. Please try again.");
+        return;
+      }
+
+      setSubmitted(true);
+      event.currentTarget.reset();
+    } catch {
+      setError("Network error. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -49,9 +70,10 @@ export function NewsletterForm() {
         />
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-xl bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-800"
+          disabled={submitting}
+          className="inline-flex items-center justify-center rounded-xl bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-800 disabled:opacity-60"
         >
-          Subscribe
+          {submitting ? "Subscribing…" : "Subscribe"}
         </button>
       </form>
       {error ? <p className="mt-3 text-sm text-rose-600">{error}</p> : null}

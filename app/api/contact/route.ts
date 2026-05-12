@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
+import { transporter } from "@/lib/mailer";
 
-const WEBHOOK = process.env.CONTACT_WEBHOOK_URL;
+const TO = process.env.GMAIL_USER ?? "";
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
@@ -12,18 +13,48 @@ export async function POST(req: NextRequest) {
     }
   }
 
-  console.log("[LEAD FORM]", JSON.stringify({ ...body, submittedAt: new Date().toISOString() }));
+  const { fullName, businessName, email, phone, website, budget, services, message } = body;
+  const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
-  if (WEBHOOK && WEBHOOK !== "PASTE_YOUR_APPS_SCRIPT_URL_HERE") {
-    try {
-      await fetch(WEBHOOK, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...body, submittedAt: new Date().toISOString(), source: "Website Lead Form" }),
-      });
-    } catch (err) {
-      console.error("[LEAD FORM] Webhook delivery failed:", err);
-    }
+  try {
+    await transporter.sendMail({
+      from: `"Mayank Digital Labs Website" <${TO}>`,
+      to: TO,
+      replyTo: email,
+      subject: `🔔 New Lead: ${fullName} from ${businessName}`,
+      html: `
+        <div style="font-family:sans-serif;max-width:600px;margin:0 auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
+          <div style="background:#1a1208;padding:24px 32px">
+            <h1 style="color:#d4820a;margin:0;font-size:20px">New Lead from Website</h1>
+            <p style="color:#9ca3af;margin:4px 0 0;font-size:13px">${submittedAt} IST</p>
+          </div>
+          <div style="padding:32px;background:#fff">
+            <table style="width:100%;border-collapse:collapse;font-size:14px">
+              <tr><td style="padding:8px 0;color:#64748b;width:140px">Name</td><td style="padding:8px 0;color:#1e293b;font-weight:600">${fullName}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Business</td><td style="padding:8px 0;color:#1e293b;font-weight:600">${businessName}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Email</td><td style="padding:8px 0"><a href="mailto:${email}" style="color:#d4820a">${email}</a></td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Phone</td><td style="padding:8px 0;color:#1e293b"><a href="tel:${phone}" style="color:#d4820a">${phone}</a></td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Website</td><td style="padding:8px 0;color:#1e293b">${website || "—"}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Budget</td><td style="padding:8px 0;color:#1e293b">${budget}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Services</td><td style="padding:8px 0;color:#1e293b">${Array.isArray(services) ? services.join(", ") : services || "—"}</td></tr>
+            </table>
+            ${message ? `
+            <div style="margin-top:20px;padding:16px;background:#f8fafc;border-radius:8px;border-left:3px solid #d4820a">
+              <p style="margin:0 0 6px;font-size:12px;color:#64748b;text-transform:uppercase;letter-spacing:0.05em">Message</p>
+              <p style="margin:0;color:#1e293b;font-size:14px;line-height:1.6">${message}</p>
+            </div>` : ""}
+            <div style="margin-top:24px">
+              <a href="mailto:${email}?subject=Re: Your enquiry at Mayank Digital Labs" style="display:inline-block;background:#d4820a;color:#fff;text-decoration:none;padding:12px 24px;border-radius:8px;font-weight:600;font-size:14px">
+                Reply to ${fullName} →
+              </a>
+            </div>
+          </div>
+        </div>
+      `,
+    });
+  } catch (err) {
+    console.error("[CONTACT] Email send failed:", err);
+    return NextResponse.json({ error: "Failed to send email." }, { status: 500 });
   }
 
   return NextResponse.json({ success: true });
