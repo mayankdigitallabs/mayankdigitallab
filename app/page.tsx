@@ -21,6 +21,7 @@ import { HeroSlider } from "@/components/HeroSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
 import { ScaleWithConfidence } from "@/components/ScaleWithConfidence";
+import { HomePricingSection } from "@/components/HomePricingSection";
 import { ServiceCard } from "@/components/ServiceCard";
 import { ProjectCard } from "@/components/ProjectCard";
 import { TestimonialsSlider } from "@/components/TestimonialsSlider";
@@ -456,44 +457,9 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          PRICING OVERVIEW: compact category grid
+          PRICING: tabs + cards (same UI as /pricing page)
          ═══════════════════════════════════════════════════════════ */}
-      <section className="bg-slate-50 py-16 sm:py-20">
-        <Container>
-          <SectionHeading
-            eyebrow="Transparent Pricing"
-            title="Plans for every stage of growth"
-            description="Clear scope, no hidden fees, no lock-ins. Click any category to see full plan details and inclusions."
-            align="center"
-          />
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              { id: "website-packages",    label: "Website Packages",     from: "From ₹7,999",        desc: "Landing pages to e-commerce builds" },
-              { id: "seo-retainers",       label: "SEO Retainers",        from: "₹9,999/month",       desc: "Monthly ranking and traffic growth" },
-              { id: "ads-management",      label: "Google & Meta Ads",    from: "₹9,999/month",       desc: "Performance campaigns for ROI" },
-              { id: "social-media",        label: "Social Media",         from: "₹7,999/month",       desc: "Instagram and LinkedIn management" },
-              { id: "email-marketing",     label: "Email Marketing",      from: "₹6,999/month",       desc: "Campaigns and automation flows" },
-              { id: "graphic-design",      label: "Graphic Design",       from: "From ₹14,999",       desc: "Brand identity and social creatives" },
-              { id: "ui-ux-design",        label: "UI/UX Design",         from: "From ₹24,999",       desc: "User flows and product UI systems" },
-              { id: "ai-agent-automation", label: "AI Automation",        from: "Setup ₹49,999+",     desc: "Lead bots, CRM sync, follow-ups" },
-            ].map((item) => (
-              <Link
-                key={item.id}
-                href={`/pricing?category=${item.id}`}
-                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-400 hover:shadow-md"
-              >
-                <p className="text-sm font-semibold text-slate-900 group-hover:text-brand-700">{item.label}</p>
-                <p className="mt-1 text-xs text-slate-500">{item.desc}</p>
-                <p className="mt-auto pt-4 font-mono text-lg font-bold text-brand-600">{item.from}</p>
-                <span className="mt-2 text-xs font-semibold text-brand-600 group-hover:underline">See plans →</span>
-              </Link>
-            ))}
-          </div>
-          <p className="mt-8 text-center text-sm text-slate-500">
-            Free strategy consultation · No hidden charges · Multi-currency billing (INR &amp; USD)
-          </p>
-        </Container>
-      </section>
+      <HomePricingSection />
 
       {/* ═══════════════════════════════════════════════════════════
           AI AGENT AUTOMATION
