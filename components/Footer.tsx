@@ -94,14 +94,14 @@ export function Footer() {
                 );
               })}
             </div>
-            <div className="mt-4 flex items-center gap-3">
+            <div className="mt-4 flex flex-wrap items-center gap-3">
               <a href="/checkout" aria-label="Pay with Razorpay">
                 <img
                   src="/razorpay-badge.svg"
                   alt="Pay with Razorpay"
-                  width="130"
-                  height="32"
-                  className="h-8 w-auto opacity-90 hover:opacity-100"
+                  width="140"
+                  height="36"
+                  className="h-9 w-auto"
                 />
               </a>
               <a
@@ -111,11 +111,11 @@ export function Footer() {
                 aria-label="Mayank Digital Labs on ShowMeLocal"
               >
                 <img
-                  src="/showmelocal-badge.png"
-                  width="60"
-                  height="28"
-                  alt="Mayank Digital Labs on ShowMeLocal"
-                  className="h-7 w-auto opacity-90 hover:opacity-100"
+                  src="/showmelocal-badge.svg"
+                  alt="Listed on ShowMeLocal"
+                  width="100"
+                  height="36"
+                  className="h-9 w-auto"
                 />
               </a>
             </div>
