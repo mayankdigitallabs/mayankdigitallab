@@ -4,7 +4,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   BarChart3,
-  Bot,
   CheckCircle2,
   Rocket,
   ShieldCheck,
@@ -13,7 +12,6 @@ import {
   Target,
   TrendingUp,
   Users,
-  Workflow,
   Zap,
   Award,
   Clock,
@@ -24,27 +22,22 @@ import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
 import { ScaleWithConfidence } from "@/components/ScaleWithConfidence";
 import { ServiceCard } from "@/components/ServiceCard";
-import { PricingCard } from "@/components/PricingCard";
 import { ProjectCard } from "@/components/ProjectCard";
 import { TestimonialsSlider } from "@/components/TestimonialsSlider";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
-import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
-import { PriceText } from "@/components/currency/PriceText";
 import { Container } from "@/components/ui/Container";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { homeFaqs } from "@/data/faqs";
 import { homeAiAutomationPlans, homePricingSummary } from "@/data/home";
-import { pricingSections } from "@/data/pricing";
 import { projects } from "@/data/projects";
 import { internalLinkGroups, seoKeywords } from "@/data/seo";
 import { locations, locationServices } from "@/data/location-pages";
 import { highlightCards, services } from "@/data/services";
 import { getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
-import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in India | SEO, Google Ads, Web & AI",
@@ -143,26 +136,6 @@ const highlightDesigns = [
   },
 ];
 
-const aiPlanDesigns = [
-  {
-    icon: Bot,
-    surface: "from-slate-900 via-[#0b1f47] to-[#12255f]",
-    ring: "ring-brand-300/40",
-    iconWrap: "from-brand-500 to-blue-500",
-  },
-  {
-    icon: Workflow,
-    surface: "from-slate-900 via-[#16234a] to-[#23356a]",
-    ring: "ring-cyan-300/45",
-    iconWrap: "from-cyan-500 to-blue-500",
-  },
-  {
-    icon: Sparkles,
-    surface: "from-slate-900 via-[#231f51] to-[#2e2b73]",
-    ring: "ring-violet-300/45",
-    iconWrap: "from-violet-500 to-brand-500",
-  },
-];
 
 const homeFaqSchema = {
   "@context": "https://schema.org",
@@ -237,9 +210,6 @@ const homeOfferCatalogSchema = {
   },
 };
 
-const designPricingSections = pricingSections.filter(
-  (section) => section.id === "graphic-design" || section.id === "ui-ux-design"
-);
 
 export default function HomePage() {
   const latestBlogs = getAllBlogPosts()
@@ -486,44 +456,42 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          PRICING OVERVIEW
+          PRICING OVERVIEW: compact category grid
          ═══════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-100/40 to-transparent" />
-        <div className="pointer-events-none absolute -right-24 top-28 h-64 w-64 rounded-full bg-brand-200/35 blur-3xl" />
-        <Container className="relative">
+      <section className="bg-slate-50 py-16 sm:py-20">
+        <Container>
           <SectionHeading
-            eyebrow="Pricing Overview"
+            eyebrow="Transparent Pricing"
             title="Plans for every stage of growth"
-            description="Transparent pricing with clear deliverables. Multi-currency billing options are available."
+            description="Clear scope, no hidden fees, no lock-ins. Click any category to see full plan details and inclusions."
             align="center"
           />
-          <div className="mb-5 flex justify-center">
-            <div className="text-center">
-              <CurrencyToggle />
-              <p className="mt-2 text-xs text-slate-500">Switch pricing view: USD or INR.</p>
-            </div>
-          </div>
-          <div className="mb-8 grid gap-3 sm:grid-cols-3">
-            {["Free strategy consultation", "No hidden charges", "Outcome-driven deliverables"].map((point) => (
-              <div
-                key={point}
-                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200/80 bg-white/80 px-4 py-3 text-sm font-medium text-slate-700 shadow-sm"
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { id: "website-packages",    label: "Website Packages",     from: "From ₹7,999",        desc: "Landing pages to e-commerce builds" },
+              { id: "seo-retainers",       label: "SEO Retainers",        from: "₹9,999/month",       desc: "Monthly ranking and traffic growth" },
+              { id: "ads-management",      label: "Google & Meta Ads",    from: "₹9,999/month",       desc: "Performance campaigns for ROI" },
+              { id: "social-media",        label: "Social Media",         from: "₹7,999/month",       desc: "Instagram and LinkedIn management" },
+              { id: "email-marketing",     label: "Email Marketing",      from: "₹6,999/month",       desc: "Campaigns and automation flows" },
+              { id: "graphic-design",      label: "Graphic Design",       from: "From ₹14,999",       desc: "Brand identity and social creatives" },
+              { id: "ui-ux-design",        label: "UI/UX Design",         from: "From ₹24,999",       desc: "User flows and product UI systems" },
+              { id: "ai-agent-automation", label: "AI Automation",        from: "Setup ₹49,999+",     desc: "Lead bots, CRM sync, follow-ups" },
+            ].map((item) => (
+              <Link
+                key={item.id}
+                href={`/pricing?category=${item.id}`}
+                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-400 hover:shadow-md"
               >
-                <CheckCircle2 className="h-4 w-4 text-brand-600" />
-                {point}
-              </div>
+                <p className="text-sm font-semibold text-slate-900 group-hover:text-brand-700">{item.label}</p>
+                <p className="mt-1 text-xs text-slate-500">{item.desc}</p>
+                <p className="mt-auto pt-4 font-mono text-lg font-bold text-brand-600">{item.from}</p>
+                <span className="mt-2 text-xs font-semibold text-brand-600 group-hover:underline">See plans →</span>
+              </Link>
             ))}
           </div>
-          <div className="grid gap-5 lg:grid-cols-2 xl:grid-cols-4">
-            {homePricingSummary.map((plan) => (
-              <PricingCard
-                key={plan.name}
-                plan={{ ...plan, cta: "View Full Pricing & Inclusions" }}
-                href="/pricing"
-              />
-            ))}
-          </div>
+          <p className="mt-8 text-center text-sm text-slate-500">
+            Free strategy consultation · No hidden charges · Multi-currency billing (INR &amp; USD)
+          </p>
         </Container>
       </section>
 
@@ -545,54 +513,6 @@ export default function HomePage() {
             Benchmark-aligned with current agency pricing ranges in 2026. Build AI agents that qualify leads,
             automate follow-ups, sync CRM workflows, and improve team response speed.
           </p>
-
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            {homeAiAutomationPlans.map((plan, index) => {
-              const design = aiPlanDesigns[index % aiPlanDesigns.length];
-              const Icon = design.icon;
-
-              return (
-                <article
-                  key={plan.name}
-                  className={`relative overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-br ${design.surface} p-6 shadow-[0_14px_40px_rgba(5,9,24,0.4)] ring-1 ${design.ring} backdrop-blur`}
-                >
-                  <div className="pointer-events-none absolute -right-8 -top-10 h-24 w-24 rounded-full bg-white/10 blur-2xl" />
-
-                  <div className="relative">
-                    <div className="mb-4 flex items-center justify-between gap-3">
-                      <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-white">
-                        {plan.badge}
-                      </span>
-                      <span
-                        className={`inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br text-white ${design.iconWrap}`}
-                      >
-                        <Icon className="h-5 w-5" />
-                      </span>
-                    </div>
-                    <h3 className="text-xl font-semibold text-white">{plan.name}</h3>
-                    <p className="mt-2 text-sm text-slate-200">{plan.audience}</p>
-                    <p className="mt-4 text-base font-semibold text-white">
-                      <PriceText value={plan.setup} />
-                    </p>
-                    <p className="mt-1 text-sm text-brand-100">
-                      <PriceText value={plan.support} />
-                    </p>
-                    <p className="mt-1 text-xs font-medium uppercase tracking-[0.08em] text-slate-300">
-                      {plan.timeline}
-                    </p>
-                    <ul className="mt-4 space-y-2 text-sm text-slate-200">
-                      {plan.points.map((point) => (
-                        <li key={point} className="flex gap-2">
-                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
-                          <span>{point}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
@@ -628,98 +548,6 @@ export default function HomePage() {
               Need a custom AI scope? We will map stack, integrations, and QA model before final pricing.
             </p>
             <PrimaryLink href="/pricing?category=ai-agent-automation">View Full AI Pricing</PrimaryLink>
-          </div>
-        </Container>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════
-          DESIGN PRICING: recolored to brand palette for consistency
-         ═══════════════════════════════════════════════════════════ */}
-      <section
-        id="design-pricing"
-        className="relative overflow-hidden bg-gradient-to-br from-amber-50 via-white to-brand-50/60 py-16 sm:py-20"
-      >
-        <div className="pointer-events-none absolute -left-20 top-10 h-72 w-72 rounded-full bg-brand-200/40 blur-3xl" />
-        <div className="pointer-events-none absolute -right-16 bottom-0 h-80 w-80 rounded-full bg-amber-200/40 blur-3xl" />
-        <Container className="relative">
-          <SectionHeading
-            eyebrow="Design + UX"
-            title="Graphic Design and UI/UX Design with complete pricing details"
-            description="Everything below includes package-wise pricing, delivery timeline, and included scope for design services."
-            align="center"
-          />
-          <div className="mb-6 flex justify-center">
-            <div className="text-center">
-              <CurrencyToggle />
-              <p className="mt-2 text-xs text-slate-500">Switch pricing view: USD or INR.</p>
-            </div>
-          </div>
-
-          <div className="space-y-8">
-            {designPricingSections.map((section) => (
-              <article
-                key={section.id}
-                className="group relative overflow-hidden rounded-3xl border border-brand-200/60 bg-white p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(212,130,10,0.18)] sm:p-8"
-              >
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brand-400 via-brand-500 to-brand-600" />
-                <h3 className="font-heading text-2xl font-semibold text-ink-900 sm:text-3xl">{section.label}</h3>
-                <p className="mt-2 text-sm text-slate-600 sm:text-base">{section.description}</p>
-
-                <div className="mt-6 grid gap-5 lg:grid-cols-3">
-                  {section.plans.map((plan) => (
-                    <article
-                      key={plan.name}
-                      className={cn(
-                        "rounded-3xl border p-5 shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(26,18,8,0.45)]",
-                        "border-slate-700/50 bg-gradient-to-br from-ink-900 via-[#2a1a08] to-ink-900",
-                        plan.featured && "border-brand-400/70 ring-2 ring-brand-400/40"
-                      )}
-                    >
-                      {plan.featured ? (
-                        <p className="inline-flex rounded-full border border-brand-300/50 bg-brand-500/20 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-brand-100">
-                          Most Popular
-                        </p>
-                      ) : null}
-                      <h4 className="mt-3 text-xl font-semibold text-white">{plan.name}</h4>
-                      <p className="mt-1 text-sm text-slate-300">{plan.audience}</p>
-                      <p className="mt-3 text-base font-semibold text-brand-300">
-                        <PriceText value={plan.price} />
-                      </p>
-                      {plan.timeline ? (
-                        <p className="mt-1 text-xs font-semibold uppercase tracking-[0.08em] text-slate-400">
-                          {plan.timeline}
-                        </p>
-                      ) : null}
-                      <ul className="mt-4 space-y-2 text-sm text-slate-200">
-                        {plan.points.map((point) => (
-                          <li key={point} className="flex gap-2">
-                            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
-                            <span>{point}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </article>
-                  ))}
-                </div>
-
-                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white/80 p-4">
-                  <p className="text-sm text-slate-600">
-                    {section.note ?? "Custom scope pricing available based on goals and complexity."}
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    <Link
-                      href={section.id === "graphic-design" ? "/graphic-design-services" : "/ui-ux-design-services"}
-                      className="inline-flex items-center justify-center rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-brand-300 hover:text-brand-700"
-                    >
-                      View Service Page
-                    </Link>
-                    <PrimaryLink href={`/pricing?category=${section.id}`} className="px-4 py-2">
-                      View Full Pricing
-                    </PrimaryLink>
-                  </div>
-                </div>
-              </article>
-            ))}
           </div>
         </Container>
       </section>
