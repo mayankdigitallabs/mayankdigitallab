@@ -94,8 +94,7 @@ export function Footer() {
                 );
               })}
             </div>
-            <div className="mt-4">
-              <p className="mb-2 text-xs text-slate-500">Payments secured by</p>
+            <div className="mt-4 flex items-center gap-3">
               <a href="/checkout" aria-label="Pay with Razorpay">
                 <img
                   src="https://cdn.razorpay.com/static/assets/pay-with-razorpay.png"
@@ -104,33 +103,25 @@ export function Footer() {
                   className="h-7 w-auto opacity-90 hover:opacity-100"
                 />
               </a>
+              <a
+                href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Mayank Digital Labs on ShowMeLocal"
+              >
+                <img
+                  src="https://www.showmelocal.com/showmelocal-member-39914659"
+                  style={{ width: "60px" }}
+                  alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
+                  className="opacity-90 hover:opacity-100"
+                />
+              </a>
             </div>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-slate-700 pt-6 text-sm text-slate-400">
+        <div className="mt-12 border-t border-slate-700 pt-6 text-center text-sm text-slate-400">
           <p>&copy; {new Date().getFullYear()} Mayank Digital Labs. All rights reserved.</p>
-          <div className="flex items-center gap-4">
-            <a
-              href="https://global.showmelocal.com/39914659-mayank-digital-labs-website-designer-gurugram"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <img
-                src="https://www.showmelocal.com/showmelocal-member-39914659"
-                style={{ width: "72px" }}
-                alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
-              />
-            </a>
-            <a href="/checkout" aria-label="Pay with Razorpay">
-              <img
-                src="https://cdn.razorpay.com/static/assets/pay-with-razorpay.png"
-                alt="Pay with Razorpay"
-                height="28"
-                className="h-7 w-auto opacity-80 hover:opacity-100"
-              />
-            </a>
-          </div>
         </div>
       </Container>
     </footer>
