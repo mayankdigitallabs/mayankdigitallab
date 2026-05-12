@@ -9,7 +9,8 @@ export function NewsletterForm() {
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
     const name = formData.get("name")?.toString().trim() ?? "";
     const email = formData.get("email")?.toString().trim() ?? "";
 
@@ -41,7 +42,7 @@ export function NewsletterForm() {
       }
 
       setSubmitted(true);
-      event.currentTarget.reset();
+      form.reset();
     } catch {
       setError("Network error. Please try again.");
     } finally {
