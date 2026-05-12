@@ -8,13 +8,6 @@ type LeadFormProps = {
   compact?: boolean;
 };
 
-const budgets = [
-  "Below $500 / month | INR below 41,500/month",
-  "$500 - $1,500 / month | INR 41,500 - 1,24,500/month",
-  "$1,500 - $4,000 / month | INR 1,24,500 - 3,32,000/month",
-  "$4,000 - $10,000 / month | INR 3,32,000 - 8,30,000/month",
-  "$10,000+ / month | INR 8,30,000+/month"
-];
 
 const serviceOptions = ["Web Dev", "SEO", "Social Media", "Ads", "Email Marketing", "Branding", "Other"];
 
@@ -148,18 +141,17 @@ export function LeadForm({ compact = false }: LeadFormProps) {
           </div>
           <div>
             <label htmlFor="budget" className="mb-2 block text-sm font-medium text-slate-700">
-              Monthly Marketing Budget
+              Monthly Marketing Budget (₹)
             </label>
-            <select id="budget" name="budget" className={formClass} defaultValue="">
-              <option value="" disabled>
-                Select budget range
-              </option>
-              {budgets.map((budget) => (
-                <option key={budget} value={budget}>
-                  {budget}
-                </option>
-              ))}
-            </select>
+            <input
+              id="budget"
+              name="budget"
+              type="number"
+              min="0"
+              className={formClass}
+              placeholder="e.g. 25000"
+              onKeyDown={(e) => ["e", "E", "+", "-", "."].includes(e.key) && e.preventDefault()}
+            />
             {errors.budget ? <p className="mt-1 text-xs text-rose-600">{errors.budget}</p> : null}
           </div>
         </div>
