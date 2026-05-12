@@ -194,6 +194,409 @@ Files to fix (shorten og:title to ≤60 chars):
 
 ---
 
+## Step 0d — Search Volume Estimation (Free, No Paid Tools)
+
+**Important caveat first:**
+No free tool gives you exact search volume. Every number — including from Ahrefs or Semrush — is a modeled estimate.
+What matters is not the exact number but answering: *"Is this keyword worth writing about?"*
+
+Use these 3 signals together. Never rely on just one.
+
+---
+
+### Signal 1 — GSC Impressions (Most Reliable for Your Site)
+
+If your site already appears for a keyword (even on page 3), GSC gives you the closest thing to real volume data.
+
+```
+HOW TO USE IT:
+1. GSC → Performance → Queries
+2. Search for your keyword
+3. Check Impressions column
+
+ESTIMATE MONTHLY SEARCHES using this formula:
+
+If you rank position 1–3:
+  Impressions ÷ 0.22 ≈ monthly searches
+  (Using ~22% CTR for position 1 — 2025 industry average.
+  Note: CTR varies by keyword type. Branded, navigational,
+  and informational keywords can range from 15% to 35%.
+  Use 22% as a middle estimate, not a precise target.)
+  Example: 440 impressions ÷ 0.22 = ~2,000 monthly searches
+
+If you rank position 4–10:
+  Impressions ÷ 0.05 ≈ monthly searches
+  Example: 100 impressions ÷ 0.05 = ~2,000 monthly searches
+
+If you rank position 11–20:
+  Impressions ÷ 0.01 ≈ monthly searches
+  Example: 20 impressions ÷ 0.01 = ~2,000 monthly searches
+
+This is an order-of-magnitude estimate.
+If the result is ~500 or ~5,000 it matters.
+If it is 4,800 vs 5,200 — that distinction does not matter.
+```
+
+**CTR by position — realistic 2025/2026 ranges:**
+
+| Position | Typical CTR Range | Use for Estimate |
+|---|---|---|
+| 1 | 15%–35% (avg ~22%) | 22% |
+| 2–3 | 8%–15% | 10% |
+| 4–7 | 3%–7% | 5% |
+| 8–10 | 1%–3% | 2% |
+| 11–20 | Under 1% | 1% |
+
+*Source: Multiple CTR studies 2024–2025 (Backlinko, Advanced Web Ranking). Ranges vary significantly by industry, query type, and whether Google shows featured snippets, AI Overviews, or ads above results. Treat these as directional, not definitive.*
+
+---
+
+### Signal 2 — Google Trends (Direction + Seasonality)
+
+Google Trends does NOT show absolute volume. It shows relative interest on a scale of 0–100.
+Use it to answer: *Is this keyword growing, stable, or dying?*
+
+```
+HOW TO USE IT:
+1. Go to trends.google.com
+2. Type your keyword
+3. Set: Last 12 months, Worldwide
+4. Look at the trend line
+
+WHAT TO LOOK FOR:
+
+📈 Rising trend → Write now. Get in early.
+➡️ Stable trend → Safe to write. Evergreen demand.
+📉 Declining trend → Proceed with caution.
+📊 Seasonal spikes → Publish 6–8 weeks before peak month.
+
+VOLUME BRACKET TRICK (no paid tool needed):
+1. Search your keyword in Trends
+2. Add a reference keyword you know the approximate volume of
+   Example: "email marketing" ≈ 100,000/month globally
+3. Compare the two lines
+4. Your keyword at 50% of reference ≈ 50,000/month
+5. Your keyword at 5% of reference ≈ 5,000/month
+→ This gives a rough bracket, not a precise count.
+```
+
+---
+
+### Signal 3 — Google Autocomplete + Result Count
+
+```
+AUTOCOMPLETE — what people actually search:
+1. Open Google in incognito
+2. Type your keyword (do NOT press Enter)
+3. Write down every suggestion
+→ More suggestions = more people searching variants
+→ Fewer suggestions = niche keyword, lower volume
+
+RESULT COUNT — quick competition signal:
+Search the keyword and check "About X results"
+Under 1 million → Very low competition ✅
+1–10 million → Low to medium ✅
+10–100 million → Medium ⚠️
+Over 100 million → High ❌
+
+IMPORTANT: This is a rough signal only.
+A 500-million-result keyword can still rank easily
+if the top 10 results are thin or outdated.
+The SERP quality check always wins.
+```
+
+---
+
+### Volume Decision Table
+
+| GSC Impressions | Trends | SERP Quality | Write? |
+|---|---|---|---|
+| Any | Rising | Beatable | ✅ Write immediately |
+| Over 100/month | Stable | Beatable | ✅ This week |
+| 50–100/month | Stable | Beatable | ✅ Lower priority |
+| Under 50/month | Stable | Beatable | ⚠️ Only if fills cluster gap |
+| Any | Declining | Strong competitors | ❌ Skip |
+| Zero (new keyword) | Rising | Beatable | ✅ Early mover advantage |
+
+**Zero GSC impressions ≠ zero searches.** It means your site has not ranked for it yet.
+Rising Trends + beatable SERP = write it.
+
+---
+
+### Free Tool Stack Summary
+
+| Tool | What It Tells You | Cost |
+|---|---|---|
+| Google Search Console | Real impressions for keywords near you | Free |
+| Google Trends | Direction + seasonality + relative size | Free |
+| Google Autocomplete | What people actually type | Free |
+| Google People Also Ask | Related questions + subtopics | Free |
+| Google Related Searches | Long-tail variants at bottom of SERP | Free |
+| SERP manual check | Competition quality — the final judge | Free |
+
+This free stack covers approximately 80% of what paid tools provide for keyword research decisions.
+
+---
+
+## Step 0e — Ranking Drop Recovery Playbook
+
+When a query drops 3+ positions in GSC, follow this diagnosis-first process. Do NOT make random changes.
+Every fix type below includes an estimated time to recover so you can triage urgency before acting.
+
+---
+
+### Step 1 — Confirm the Drop Is Real (5 Minutes)
+
+```
+CHECK 1: GSC data glitch?
+→ GSC had a 50-week impression logging error
+  (May 2025 – April 2026). Compare CLICKS not impressions.
+  Clicks stable = not a real ranking drop. Stop here.
+
+CHECK 2: Seasonal dip?
+→ Check Google Trends for the keyword.
+  Same dip every year this month? Wait 2–3 weeks.
+
+CHECK 3: Confirm in GSC:
+→ Performance → Compare → Previous period
+→ Filter by the specific page
+→ Both clicks AND impressions dropped? → Real drop. Continue.
+→ Only impressions dropped? → SERP layout change (AI Overview
+  or featured snippet added above you). Lower urgency.
+```
+
+---
+
+### Step 2 — Identify the Cause (15 Minutes)
+
+Answer these questions in order. Stop at the first YES.
+
+```
+Q1: Did a Google Core Update happen around the drop date?
+→ Check: status.search.google.com/products/rGHU1u4sPgI/history
+→ YES → Fix A (Content Quality)
+
+Q2: Did you make any site changes? (URL, noindex, theme, migration)
+→ YES → Fix B (Technical)
+
+Q3: Is a new competitor article outranking you on this keyword?
+→ Search the keyword. Check who ranks above you now.
+→ YES → Fix C (Competitor)
+
+Q4: Is the page still indexed?
+→ GSC → URL Inspection → "URL is not on Google"
+→ YES → Fix D (Indexing)
+
+Q5: None of the above and drop is gradual over months?
+→ Fix E (Authority Loss)
+```
+
+---
+
+### Fix A — Core Update Recovery
+**Time to recover: 4–6 weeks minimum after changes | Urgency: High — act within 1 week**
+
+```
+ACTIONS — in priority order:
+
+FIRST (do this before anything else):
+Read your page honestly. Ask: "If I searched this keyword,
+would this page be the most useful result on the internet?"
+If clearly NO → the page needs major rework, not minor edits.
+
+SECOND (biggest impact):
+→ Add one section competitors do not have
+→ Add original data, statistic, or first-person experience
+→ Update every outdated stat, price, or tool version
+
+THIRD (E-E-A-T signals):
+→ Confirm author bio is on the page with LinkedIn link
+→ Add 2–3 credible inline citations (link to sources)
+→ Add or improve the AEO answer block after the first H2
+
+FOURTH (after all content changes are live):
+→ Update dateModified in JSON-LD to today
+→ Push to GitHub
+→ GSC → URL Inspection → Request Indexing
+
+DO NOT request reindexing before changes are live.
+Google will just re-evaluate the same weak content.
+```
+
+---
+
+### Fix B — Technical Change Recovery
+**Time to recover: 1–7 days once fixed | Urgency: Critical — fix same day**
+
+```
+ACTIONS — in priority order:
+
+FIRST: Check indexing status
+→ GSC → URL Inspection → read the exact error message
+
+SECOND: Check for noindex
+→ View page source → search for "noindex"
+→ If found on a page that SHOULD be indexed → remove it
+
+THIRD: Check canonical tag
+→ View page source → find <link rel="canonical">
+→ Must point to the correct URL, not a different page
+
+FOURTH: Check robots.txt
+→ mayankdigitallabs.in/robots.txt
+→ Is your /blog/ path accidentally blocked?
+
+FIFTH: Check for missing page.tsx
+→ In Next.js, if app/blog/[slug]/page.tsx was not created
+  the page will not generate at all → create it
+
+Fix → Push → GSC Request Indexing → check in 24–48 hours.
+Technical fixes are the fastest recoveries of all five types.
+```
+
+---
+
+### Fix C — Competitor Improvement Recovery
+**Time to recover: 3–6 weeks after improvements | Urgency: Medium — act within 2 weeks**
+
+```
+ACTIONS — in priority order:
+
+FIRST: Understand what they did better
+→ Open their article. Read the full thing.
+→ Make a list: what sections do they have that you do not?
+→ Do NOT copy. Understand the gap.
+
+SECOND: Add what is missing PLUS something unique
+→ Missing comparison table → add a better one
+→ Missing step-by-step → add numbered steps
+→ Missing video → embed a relevant YouTube video
+→ Then add: your own opinion, a data point they missed,
+  or a section answering a question they did not cover
+
+THIRD: Boost internal authority to the page
+→ Find 2–3 of your other well-ranking blogs
+→ Add a contextual link from each one to the weak page
+→ Use descriptive anchor text with the keyword
+→ Internal links pass authority — often faster than waiting
+
+FOURTH: Update and reindex
+→ dateModified in JSON-LD → today
+→ Push → GSC Request Indexing
+```
+
+---
+
+### Fix D — Indexing Problem Recovery
+**Time to recover: 1–3 days once fixed | Urgency: Critical — fix same day**
+
+```
+ACTIONS — in priority order:
+
+FIRST: Read the exact GSC error
+→ GSC → URL Inspection → the error message is specific
+→ "Discovered — currently not indexed" = crawl backlog, wait
+→ "Crawled — currently not indexed" = Google visited but
+  decided the content was not worth indexing. This is a
+  content quality signal, not a technical error. Go to
+  Fix A and follow the content quality improvement steps.
+→ "Blocked by robots.txt" = fix robots.txt immediately
+→ "noindex tag" = remove the noindex tag
+
+SECOND: Fix the specific issue — do not guess.
+
+THIRD: Confirm fix is live
+→ Visit the page → View source → verify the issue is gone
+
+FOURTH: Request Indexing
+→ GSC → URL Inspection → Request Indexing
+→ Check again in 24 hours
+```
+
+---
+
+### Fix E — Gradual Authority Loss Recovery
+**Time to recover: 4–8 weeks | Urgency: Low-Medium — act within 1 month**
+
+```
+SITUATION: Rankings faded slowly over months.
+No obvious cause. No core update. No technical issue.
+
+MOST COMMON CAUSES:
+→ Content became outdated
+→ Page has no internal links pointing to it (orphan page)
+→ Two pages targeting the same keyword (cannibalization)
+→ Page is not connected to any topic cluster
+
+ACTIONS — in this exact priority order:
+
+STEP 1 — Check for cannibalization FIRST (15 minutes):
+This is the most common hidden cause and must be ruled
+out before doing anything else.
+Search: site:mayankdigitallabs.in "your keyword"
+If 2+ pages appear → you are competing with yourself.
+Fix: Merge the weaker page into the stronger one.
+Set a 301 redirect from the merged URL.
+Cannibalization makes both pages rank lower.
+
+STEP 2 — Fix internal linking (if no cannibalization):
+→ Find your 3 best-ranking pages on related topics
+→ Add one contextual link from each to the weak page
+→ Use keyword-rich anchor text
+
+STEP 3 — Update the content:
+→ Replace outdated stats, prices, tool versions
+→ Add a new paragraph with 2026 information
+→ Add or improve the AEO answer block
+→ Update dateModified in JSON-LD
+
+STEP 4 — Connect to topic cluster:
+→ Which pillar page does this belong to?
+→ Add a link from the pillar page to this page
+→ Add a link from this page back to the pillar
+
+STEP 5 — Push + Request Indexing (only after all changes are live)
+```
+
+---
+
+### Ranking Drop Triage Table
+
+**Urgency key: 🔴 Fix today · 🟡 Fix this week · 🟢 Fix this month · ⚪ No action**
+
+> ⚠️ **SAME-DAY EMERGENCIES — rows marked 🔴 cannot wait overnight**
+
+| Urgency | What You See in GSC | Most Likely Cause | First Action | Time to Fix |
+|---|---|---|---|---|
+| **🔴 TODAY** | **Page not indexed at all** | **noindex / canonical / robots.txt** | **GSC → URL Inspection → Fix D** | **1–3 days** |
+| **🔴 TODAY** | **Drop after site change** | **Technical change** | **Check noindex + canonical + robots.txt → Fix B** | **1–7 days** |
+| 🟡 This week | All pages dropped same day | Core update or site-wide technical | Check update calendar at status.search.google.com | Days (technical) or 4–6 weeks (content) |
+| 🟡 This week | One page dropped, others fine | Competitor or content quality | Search the keyword — who ranks above you now? | 3–6 weeks |
+| 🟡 This week | Drop aligns with March 2026 | Core update E-E-A-T reassessment | Full content quality audit — see Fix A | 4–6 weeks |
+| 🟢 This month | Gradual decline over months | Cannibalization, orphan page, outdated content | Check cannibalization first (site: search) | 4–8 weeks |
+| ⚪ No action | Impressions down, clicks same | SERP feature added (AI Overview, snippet) | Monitor for 4 weeks. Act only if clicks also drop. | N/A |
+
+**Time to Fix = time after you implement the correct fix.** Diagnosing wrong and fixing the wrong thing resets the clock.
+
+---
+
+### The One Rule That Prevents Most Drops
+
+**Publish less. Publish better.**
+
+The March 2026 Core Update penalised sites publishing high-volume thin AI content at scale. Sites publishing 3–4 genuinely useful blogs per week with real expertise, real examples, and original insights were rewarded.
+
+Quality signals that protect rankings long-term:
+- Author bio with real credentials on every page
+- Original data or cited statistics in every blog
+- Content refreshed every 3 months minimum
+- Strong internal linking across topic clusters
+- Pages that answer questions competitors do not answer
+
+*V4 Addendum FINAL — May 2026 | Sources: Google Search Console documentation · Google Search Status Dashboard · March 2026 Core Update Analysis · GSC Impression Bug Report (ALM Corp, April 2026) · CTR by Position Studies (Backlinko + Advanced Web Ranking 2024–2025)*
+
+---
+
 ## Blog HTML Rules (apply to ALL blogs in /data/)
 
 ### 1. Typography System
@@ -804,4 +1207,4 @@ All topics from this list have been published. Add new topics here as identified
 
 ---
 
-*Last updated: 2026-04-29 | Domain: www.mayankdigitallabs.in | Brand: Mayank Digital Labs*
+*Last updated: 2026-05-12 | Domain: www.mayankdigitallabs.in | Brand: Mayank Digital Labs*
