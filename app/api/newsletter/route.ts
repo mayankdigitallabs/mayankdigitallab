@@ -38,9 +38,8 @@ export async function POST(req: NextRequest) {
       `,
     });
   } catch (err) {
-    const message = err instanceof Error ? err.message : String(err);
-    console.error("[NEWSLETTER] Email send failed:", message);
-    return NextResponse.json({ error: `Email error: ${message}` }, { status: 500 });
+    console.error("[NEWSLETTER] Email send failed:", err);
+    return NextResponse.json({ error: "Failed to send. Please try again or contact us directly." }, { status: 500 });
   }
 
   return NextResponse.json({ success: true });
