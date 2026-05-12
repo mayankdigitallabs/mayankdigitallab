@@ -33,12 +33,12 @@ export async function POST(req: NextRequest) {
 
   try {
     const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
-    const order = await razorpay.orders.create({
+    const order = (await razorpay.orders.create({
       amount,
       currency,
       receipt,
-      payment_capture: 1,
-    });
+      payment_capture: true,
+    })) as unknown as { id: string; amount: number; currency: string };
 
     return NextResponse.json({
       order_id: order.id,
