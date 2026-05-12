@@ -97,10 +97,11 @@ export function Footer() {
             <div className="mt-4 flex items-center gap-3">
               <a href="/checkout" aria-label="Pay with Razorpay">
                 <img
-                  src="https://cdn.razorpay.com/static/assets/pay-with-razorpay.png"
+                  src="/razorpay-badge.svg"
                   alt="Pay with Razorpay"
-                  height="28"
-                  className="h-7 w-auto opacity-90 hover:opacity-100"
+                  width="130"
+                  height="32"
+                  className="h-8 w-auto opacity-90 hover:opacity-100"
                 />
               </a>
               <a
@@ -110,10 +111,11 @@ export function Footer() {
                 aria-label="Mayank Digital Labs on ShowMeLocal"
               >
                 <img
-                  src="https://www.showmelocal.com/showmelocal-member-39914659"
-                  style={{ width: "60px" }}
-                  alt="Mayank Digital Labs, Website Designer, Gurugram, Haryana"
-                  className="opacity-90 hover:opacity-100"
+                  src="/showmelocal-badge.png"
+                  width="60"
+                  height="28"
+                  alt="Mayank Digital Labs on ShowMeLocal"
+                  className="h-7 w-auto opacity-90 hover:opacity-100"
                 />
               </a>
             </div>
