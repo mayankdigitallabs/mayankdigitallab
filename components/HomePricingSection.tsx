@@ -1,42 +1,90 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { PricingCard } from "@/components/PricingCard";
 import { Container } from "@/components/ui/Container";
 import { pricingSections } from "@/data/pricing";
 
 export function HomePricingSection() {
+  const [activeId, setActiveId] = useState(pricingSections[0]?.id ?? "");
+  const active = pricingSections.find((s) => s.id === activeId) ?? pricingSections[0];
+
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-20">
-      <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl" />
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
+    <section>
+      {/* Dark header + tabs */}
+      <div className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-[#0d1633] to-[#0a122a] pb-0 pt-16">
+        <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl" />
+        <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
+        <Container className="relative text-center">
+          <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
+            Transparent Pricing
+          </p>
+          <h2 className="font-heading text-4xl font-bold leading-tight text-white sm:text-5xl">
+            Pricing Plans
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-400">
+            Clear scope, no hidden fees, no lock-ins. Pick the category that matches your growth stage.
+          </p>
 
-      <Container className="relative text-center">
-        <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
-          Transparent Pricing
-        </p>
-        <h2 className="font-heading text-4xl font-bold leading-tight text-white sm:text-5xl">
-          Pricing Plans
-        </h2>
-        <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-400">
-          Clear scope, no hidden fees, no lock-ins. Pick a category to see full plan details and inclusions.
-        </p>
+          <div className="mt-10 flex flex-wrap justify-center gap-2 pb-px">
+            {pricingSections.map((section) => (
+              <button
+                key={section.id}
+                type="button"
+                onClick={() => setActiveId(section.id)}
+                className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
+                  section.id === active.id
+                    ? "border-brand-400 bg-brand-600 text-white"
+                    : "border-slate-700 bg-slate-800/60 text-slate-300 hover:border-brand-500 hover:text-white"
+                }`}
+              >
+                {section.label}
+              </button>
+            ))}
+          </div>
+        </Container>
 
-        <div className="mt-10 flex flex-wrap justify-center gap-3">
-          {pricingSections.map((section) => (
+        <div className="mt-10 h-8 w-full bg-gradient-to-b from-[#0a122a] to-slate-50" />
+      </div>
+
+      {/* Cards — price hidden, "See Plan" links to pricing page */}
+      <div className="bg-slate-50 pb-20 pt-4">
+        <Container>
+          <div className="mb-8 text-center">
+            <h3 className="font-heading text-2xl font-bold text-slate-900">{active.label}</h3>
+            <p className="mt-2 text-sm text-slate-500">{active.description}</p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {active.plans.map((plan) => (
+              <PricingCard
+                key={plan.name}
+                plan={plan}
+                href={`/pricing?category=${active.id}`}
+                hidePricing
+              />
+            ))}
+          </div>
+
+          {active.note && (
+            <p className="mx-auto mt-8 max-w-2xl text-center text-xs leading-relaxed text-slate-400">
+              {active.note}
+            </p>
+          )}
+
+          <div className="mt-10 text-center">
             <Link
-              key={section.id}
-              href={`/pricing?category=${section.id}`}
-              className="group inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800/60 px-5 py-2.5 text-sm font-medium text-slate-300 transition hover:border-brand-400 hover:bg-brand-600 hover:text-white"
+              href={`/pricing?category=${active.id}`}
+              className="group inline-flex items-center gap-2 rounded-full border border-brand-300 bg-white px-7 py-3 text-sm font-semibold text-brand-700 shadow-sm transition hover:border-brand-600 hover:bg-brand-600 hover:text-white"
             >
-              {section.label}
-              <ArrowRight className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition group-hover:translate-x-0 group-hover:opacity-100" />
+              See full pricing &amp; inclusions
+              <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
             </Link>
-          ))}
-        </div>
-
-        <p className="mt-10 text-xs text-slate-500">
-          Free strategy consultation · No hidden charges · Multi-currency billing (INR &amp; USD)
-        </p>
-      </Container>
+          </div>
+        </Container>
+      </div>
     </section>
   );
 }

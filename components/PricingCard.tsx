@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 type PricingCardProps = {
   plan: PricingPlan;
   href?: string;
+  hidePricing?: boolean;
 };
 
 const planThemes = [
@@ -41,7 +42,7 @@ function getPlanTheme(planName: string) {
   return planThemes[seed % planThemes.length];
 }
 
-export function PricingCard({ plan, href = "/contact" }: PricingCardProps) {
+export function PricingCard({ plan, href = "/contact", hidePricing = false }: PricingCardProps) {
   const isFeatured = Boolean(plan.featured);
   const theme = getPlanTheme(plan.name);
   const priceText = plan.price.toLowerCase();
@@ -57,13 +58,15 @@ export function PricingCard({ plan, href = "/contact" }: PricingCardProps) {
     : isMonthly
       ? "Monthly growth retainer"
       : "One-time launch package";
-  const ctaLabel = isCustom
-    ? "Request Custom Proposal"
-    : isFeatured
-      ? "Book Priority Strategy Call"
-      : plan.cta === "View Full Pricing & Inclusions"
-        ? "Compare Plans & Inclusions"
-        : plan.cta;
+  const ctaLabel = hidePricing
+    ? "See Plan"
+    : isCustom
+      ? "Request Custom Proposal"
+      : isFeatured
+        ? "Book Priority Strategy Call"
+        : plan.cta === "View Full Pricing & Inclusions"
+          ? "Compare Plans & Inclusions"
+          : plan.cta;
   const ctaSupportText = isCustom
     ? "Custom plan recommendation within 48 hours"
     : "Free strategy call before finalizing scope";
@@ -124,33 +127,36 @@ export function PricingCard({ plan, href = "/contact" }: PricingCardProps) {
         </span>
       </div>
 
-      <p className="mt-5 text-2xl font-semibold text-ink-900">
-        <PriceText value={plan.price} />
-      </p>
-      {plan.timeline ? (
-        <p className="mt-1 text-sm text-slate-500">
-          <PriceText value={plan.timeline} />
-        </p>
-      ) : null}
-      {plan.inHouseEquivalent && (
-        <div className="mt-2 inline-flex items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-amber-500/60">vs</span>
-          <span className="text-xs font-semibold text-amber-700">{plan.inHouseEquivalent}</span>
-          <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-amber-600">
-            save 95%+
-          </span>
-        </div>
+      {!hidePricing && (
+        <>
+          <p className="mt-5 text-2xl font-semibold text-ink-900">
+            <PriceText value={plan.price} />
+          </p>
+          {plan.timeline ? (
+            <p className="mt-1 text-sm text-slate-500">
+              <PriceText value={plan.timeline} />
+            </p>
+          ) : null}
+          {plan.inHouseEquivalent && (
+            <div className="mt-2 inline-flex items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-amber-500/60">vs</span>
+              <span className="text-xs font-semibold text-amber-700">{plan.inHouseEquivalent}</span>
+              <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-amber-600">
+                save 95%+
+              </span>
+            </div>
+          )}
+          <div
+            className={cn(
+              "mt-3 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-medium",
+              isFeatured ? "border-brand-200 bg-brand-50/80 text-brand-700" : "border-amber-200 bg-amber-50/80 text-amber-700"
+            )}
+          >
+            <Clock3 className="h-3.5 w-3.5" />
+            {urgencyText}
+          </div>
+        </>
       )}
-
-      <div
-        className={cn(
-          "mt-3 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-medium",
-          isFeatured ? "border-brand-200 bg-brand-50/80 text-brand-700" : "border-amber-200 bg-amber-50/80 text-amber-700"
-        )}
-      >
-        <Clock3 className="h-3.5 w-3.5" />
-        {urgencyText}
-      </div>
 
       <ul className="mt-5 space-y-2.5 text-sm text-slate-700">
         {plan.points.map((point) => (
