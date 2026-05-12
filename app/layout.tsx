@@ -4,6 +4,7 @@ import { Sora, Manrope } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { AuditsStrip } from "@/components/AuditsStrip";
 import { BackToTop } from "@/components/BackToTop";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CurrencyModeProvider } from "@/components/currency/CurrencyModeProvider";
@@ -245,6 +246,7 @@ export default function RootLayout({
           <div className="relative min-h-screen">
             <Header />
             <main>{children}</main>
+            <AuditsStrip />
             <Footer />
             <BackToTop />
             <WhatsAppButton />

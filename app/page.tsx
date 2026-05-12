@@ -895,6 +895,59 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
+          FIXED-PRICE SERVICES CTA
+         ═══════════════════════════════════════════════════════════ */}
+      <section className="bg-slate-50 py-16 sm:py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="Fixed-Price Services"
+            title="Get a clear answer. Pay a fixed price."
+            description="No retainers, no vague quotes. Pick a service, pay online, get a concrete deliverable."
+          />
+          <div className="mt-10 grid gap-6 sm:grid-cols-3">
+            {[
+              {
+                name: "Strategy Call",
+                price: "₹499",
+                desc: "30-min 1:1 call with Mayank. Honest plan for your business. ₹499 adjusted against project cost if you hire.",
+                tag: "Most Popular",
+              },
+              {
+                name: "SEO Audit Report",
+                price: "₹1,999",
+                desc: "Full on-page + technical SEO analysis, keyword gaps, competitor comparison. PDF in 48 hours.",
+                tag: null,
+              },
+              {
+                name: "Ads Audit",
+                price: "₹2,499",
+                desc: "Wasted spend analysis, quality score review, targeting gaps. Google or Meta. PDF in 48 hours.",
+                tag: null,
+              },
+            ].map((item) => (
+              <Link
+                key={item.name}
+                href="/audits"
+                className="group relative flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition hover:border-brand-400 hover:shadow-md"
+              >
+                {item.tag && (
+                  <span className="mb-3 inline-block self-start rounded-full bg-brand-600 px-3 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-white">
+                    {item.tag}
+                  </span>
+                )}
+                <p className="mb-1 font-semibold text-slate-900">{item.name}</p>
+                <p className="mb-3 font-mono text-2xl font-bold text-brand-600">{item.price}</p>
+                <p className="flex-1 text-sm leading-relaxed text-slate-500">{item.desc}</p>
+                <span className="mt-5 text-sm font-semibold text-brand-600 transition group-hover:underline">
+                  Pay & get started →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* ═══════════════════════════════════════════════════════════
           FAQ
          ═══════════════════════════════════════════════════════════ */}
       <section className="bg-white py-16 sm:py-20">
