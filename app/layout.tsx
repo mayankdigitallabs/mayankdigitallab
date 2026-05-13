@@ -11,6 +11,8 @@ import { CurrencyModeProvider } from "@/components/currency/CurrencyModeProvider
 import { siteConfig } from "@/data/site";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { AmplitudeInit } from "@/components/AmplitudeInit";
+import { MixpanelInit } from "@/components/MixpanelInit";
 
 const heading = Sora({
   variable: "--font-sora",
@@ -252,6 +254,8 @@ export default function RootLayout({
             <WhatsAppButton />
             <Analytics />
             <SpeedInsights />
+            <AmplitudeInit />
+            <MixpanelInit />
           </div>
         </CurrencyModeProvider>
       </body>

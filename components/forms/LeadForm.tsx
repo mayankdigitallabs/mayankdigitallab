@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState, useRef } from "react";
+import mixpanel from "mixpanel-browser";
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
@@ -82,6 +83,11 @@ export function LeadForm({ compact = false }: LeadFormProps) {
     } catch {
       // Network error — submission still logged server-side
     }
+    mixpanel.track('lead_form_submitted', {
+      services_selected: selectedServices,
+      budget: Number(formData.get('budget')) || 0,
+      has_website: Boolean(formData.get('website')?.toString().trim()),
+    });
     setSubmitting(false);
     setSubmitted(true);
     form.reset();

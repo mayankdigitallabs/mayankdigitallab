@@ -57,7 +57,7 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    qualities: [60, 75, 90],
+    qualities: [60, 72, 75, 90],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
