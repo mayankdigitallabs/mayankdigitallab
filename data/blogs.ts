@@ -12,6 +12,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "vercel-free-hosting-why-developers-switch-2026",
+    title: "Vercel Free Hosting: No Expiry, Free SSL — Why Developers Are Switching from Hostinger & GoDaddy in 2026",
+    description: "Vercel offers free hosting with no expiry, free SSL, and global CDN — beating Hostinger and GoDaddy on speed and cost. Here's why developers are switching in 2026.",
+    date: "2026-05-13",
+    category: "Web Development",
+    readTime: "8 min read",
+    keywords: ["vercel free hosting", "vercel vs hostinger", "vercel vs godaddy", "free ssl certificate", "deploy nextjs free", "vercel hosting 2026"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "llm-txt-website-guide-2026",
+    title: "What is LLM.txt? How to Add It to Any Website in 2026 (WordPress, Shopify & Coded Sites)",
+    description: "Learn what LLM.txt is and why every website needs it in 2026. Step-by-step guide to add LLM.txt to WordPress, Shopify, Next.js, and custom-coded websites.",
+    date: "2026-05-13",
+    category: "AI & Web Development",
+    readTime: "8 min read",
+    keywords: ["llm.txt", "llm txt wordpress", "llm txt shopify", "llm txt nextjs", "add llm.txt website", "ai website file"],
+    featured: false,
+    published: true,
+  },
+  {
     slug: "what-is-mcp-model-context-protocol",
     title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
     description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.",

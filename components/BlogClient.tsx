@@ -222,6 +222,12 @@ const coverImages: Record<string, string> = {
   // Claude connecting to real tools and APIs diagram: what is MCP guide
   "what-is-mcp-model-context-protocol-guide-2026":
     "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer at laptop setting up AI discovery file: LLM.txt website guide
+  "llm-txt-website-guide-2026":
+    "https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer deploying website on Vercel — free hosting no expiry SSL
+  "vercel-free-hosting-why-developers-switch-2026":
+    "https://images.pexels.com/photos/1181316/pexels-photo-1181316.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
