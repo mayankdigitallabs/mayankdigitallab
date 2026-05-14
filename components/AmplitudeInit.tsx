@@ -1,15 +1,24 @@
 'use client';
 
 import { useEffect } from 'react';
-import * as amplitude from '@amplitude/unified';
 
 export function AmplitudeInit() {
   useEffect(() => {
-    amplitude.initAll('13bc99dd567c6cf22391496448bb1a3d', {
-      analytics: { autocapture: true },
-      sessionReplay: { sampleRate: 1 },
-    });
-    console.log('[Amplitude] initialized');
+    const init = () => {
+      import('@amplitude/unified').then(({ initAll }) => {
+        initAll('13bc99dd567c6cf22391496448bb1a3d', {
+          analytics: { autocapture: true },
+          sessionReplay: { sampleRate: 0.1 },
+        });
+      });
+    };
+
+    if ('requestIdleCallback' in window) {
+      const id = requestIdleCallback(init, { timeout: 6000 });
+      return () => cancelIdleCallback(id);
+    }
+    const id = setTimeout(init, 4000);
+    return () => clearTimeout(id);
   }, []);
   return null;
 }

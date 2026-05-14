@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import Script from "next/script";
 import { Sora, Manrope } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
@@ -231,13 +232,6 @@ export default function RootLayout({
         <meta name="msvalidate.01" content="6143500606CEAE10B0723A4684D27EC2" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
-        {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-9YYF3Z53X0"></script>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9YYF3Z53X0');"
-          }}
-        />
       </head>
       <body className={`${heading.variable} ${body.variable} font-body`}>
         <script
@@ -258,6 +252,16 @@ export default function RootLayout({
             <MixpanelInit />
           </div>
         </CurrencyModeProvider>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-9YYF3Z53X0"
+          strategy="afterInteractive"
+        />
+        <Script id="gtag-init" strategy="afterInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-9YYF3Z53X0');
+        `}</Script>
       </body>
     </html>
   );

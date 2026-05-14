@@ -1,17 +1,27 @@
 'use client';
 
 import { useEffect } from 'react';
-import mixpanel from 'mixpanel-browser';
 
 export function MixpanelInit() {
   useEffect(() => {
-    mixpanel.init('0c2fe2fbf9a452978a34ef30cb5197d6', {
-      api_host: 'https://api-eu.mixpanel.com',
-      track_pageview: 'url-with-path',
-      persistence: 'localStorage',
-      debug: process.env.NODE_ENV === 'development',
-    });
-    console.log('[Mixpanel] initialized');
+    const init = () => {
+      import('mixpanel-browser').then((module) => {
+        const mp = module.default;
+        mp.init('0c2fe2fbf9a452978a34ef30cb5197d6', {
+          api_host: 'https://api-eu.mixpanel.com',
+          track_pageview: 'url-with-path',
+          persistence: 'localStorage',
+          debug: process.env.NODE_ENV === 'development',
+        });
+      });
+    };
+
+    if ('requestIdleCallback' in window) {
+      const id = requestIdleCallback(init, { timeout: 6000 });
+      return () => cancelIdleCallback(id);
+    }
+    const id = setTimeout(init, 4500);
+    return () => clearTimeout(id);
   }, []);
   return null;
 }
