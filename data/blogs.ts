@@ -12,6 +12,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "top-digital-marketing-agencies-gurugram-2026",
+    title: "Top 10 Digital Marketing Agencies in Gurugram 2026",
+    description: "Compare the top 10 digital marketing agencies in Gurugram 2026. Services, pricing, and who each agency is best for — find the right fit for your business.",
+    date: "2026-05-15",
+    category: "Digital Marketing",
+    readTime: "9 min read",
+    keywords: ["digital marketing agency Gurugram", "top agencies Gurugram 2026", "best digital marketing Gurugram", "Techmagnate alternative", "ANTS Digital Gurugram", "SEO agency Gurugram", "PageTraffic alternative Delhi NCR"],
+    featured: false,
+    published: false,
+  },
+  {
     slug: "tourism-digital-marketing-india-2026",
     title: "Tourism Digital Marketing India 2026: Rank Higher for Hotels, Yoga Schools & Travel Businesses",
     description: "Complete guide to digital marketing for tourism businesses in India. SEO, Google Ads & social media for hotels, tour operators & travel agencies in 2026.",
