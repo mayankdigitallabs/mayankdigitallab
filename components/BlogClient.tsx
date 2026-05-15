@@ -228,6 +228,75 @@ const coverImages: Record<string, string> = {
   // Developer deploying website on Vercel — free hosting no expiry SSL
   "vercel-free-hosting-why-developers-switch-2026":
     "https://images.pexels.com/photos/1181316/pexels-photo-1181316.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── Jharkhand location pages ──
+  // Business team planning digital strategy: Ranchi digital marketing
+  "digital-marketing-agency-ranchi-2026":
+    "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Professional meeting in office: Jamshedpur digital marketing
+  "digital-marketing-agency-jamshedpur-2026":
+    "https://images.pexels.com/photos/3182773/pexels-photo-3182773.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Entrepreneur with laptop and plans: Bokaro digital marketing
+  "digital-marketing-agency-bokaro-2026":
+    "https://images.pexels.com/photos/3182730/pexels-photo-3182730.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Small business owner working online: Lohardaga digital marketing
+  "digital-marketing-agency-lohardaga-2026":
+    "https://images.pexels.com/photos/3182748/pexels-photo-3182748.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Local entrepreneur with phone and laptop: Gumla digital marketing
+  "digital-marketing-agency-gumla-2026":
+    "https://images.pexels.com/photos/3760093/pexels-photo-3760093.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── Bihar location pages ──
+  // Marketing team reviewing analytics: Patna digital marketing
+  "digital-marketing-agency-patna-2026":
+    "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business growth chart on screen: Gaya digital marketing
+  "digital-marketing-agency-gaya-2026":
+    "https://images.pexels.com/photos/1181517/pexels-photo-1181517.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Hotel reception and booking: Bodh Gaya tourism digital marketing
+  "digital-marketing-agency-bodh-gaya-2026":
+    "https://images.pexels.com/photos/3760072/pexels-photo-3760072.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── Uttar Pradesh location pages ──
+  // Digital strategy planning: Gorakhpur digital marketing
+  "digital-marketing-agency-gorakhpur-2026":
+    "https://images.pexels.com/photos/3182795/pexels-photo-3182795.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Tech office team meeting: Lucknow digital marketing
+  "digital-marketing-agency-lucknow-2026":
+    "https://images.pexels.com/photos/1181401/pexels-photo-1181401.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // SEO analytics dashboard: Prayagraj digital marketing
+  "digital-marketing-agency-prayagraj-2026":
+    "https://images.pexels.com/photos/3760083/pexels-photo-3760083.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Tourism and business marketing: Varanasi digital marketing
+  "digital-marketing-agency-varanasi-2026":
+    "https://images.pexels.com/photos/3760138/pexels-photo-3760138.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Religious tourism and local business: Mathura digital marketing
+  "digital-marketing-agency-mathura-2026":
+    "https://images.pexels.com/photos/3760200/pexels-photo-3760200.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── Uttarakhand location pages ──
+  // Mountain city business team: Dehradun digital marketing
+  "digital-marketing-agency-dehradun-2026":
+    "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Tourism business planning: Haridwar digital marketing
+  "digital-marketing-agency-haridwar-2026":
+    "https://images.pexels.com/photos/3760194/pexels-photo-3760194.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Yoga retreat and wellness marketing: Rishikesh digital marketing
+  "digital-marketing-agency-rishikesh-2026":
+    "https://images.pexels.com/photos/3182815/pexels-photo-3182815.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── Himachal Pradesh location pages ──
+  // Hill station hotel marketing: Shimla digital marketing
+  "digital-marketing-agency-shimla-2026":
+    "https://images.pexels.com/photos/3760050/pexels-photo-3760050.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Mountain tourism and adventure marketing: Manali digital marketing
+  "digital-marketing-agency-manali-2026":
+    "https://images.pexels.com/photos/3760058/pexels-photo-3760058.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── India tourism marketing (all destinations) ──
+  // Travel and tourism marketing across India
+  "tourism-digital-marketing-india-2026":
+    "https://images.pexels.com/photos/1134166/pexels-photo-1134166.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

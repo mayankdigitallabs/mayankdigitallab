@@ -6,7 +6,7 @@ export const siteConfig = {
   shortBrand: "Mayank Digital Labs",
   // TODO: Update to custom domain e.g. https://mayankdigitallabs.com
   domain: "https://www.mayankdigitallabs.in",
-  tagline: "Website Development, SEO & AI Automation Agency in India. Based in Gurugram (NCR), serving clients across India and worldwide.",
+  tagline: "Mayank Kumar Prajapati's digital marketing & AI agency in Delhi NCR, India. SEO, web development, Google Ads & AI automation for businesses across India.",
   address: "Sector 39 Kanhai More, Gurugram, Haryana,122022 India",
   businessLocality: "Gurugram",
   businessRegion: "Haryana",
