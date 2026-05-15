@@ -6,7 +6,7 @@ import { faqSchemas } from "@/lib/faq-schemas";
 
 export const metadata: Metadata = {
   title: "What is MCP (Model Context Protocol)? Complete Guide 2026 | Mayank Digital Lab",
-  description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams.",
+  description: "Learn what MCP (Model Context Protocol) is, how it works, and 20 real-world use cases. Step-by-step setup guide with code examples for developers in 2026.",
   keywords: ["MCP", "Model Context Protocol", "MCP tutorial", "MCP guide", "MCP setup", "Claude MCP", "AI tools integration", "MCP server", "MCP client", "anthropic MCP", "AI protocol", "LLM tools", "AI integration 2026"],
   authors: [{ name: "Mayank Digital Lab" }],
   robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",

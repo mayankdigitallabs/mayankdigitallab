@@ -5,16 +5,15 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "What is Claude Mythos? AI Security Guide 2026",
   description:
-    "Claude Mythos is Anthropic's most powerful AI model: but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+    "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
   },
   openGraph: {
-    title:
-      "What is Claude Mythos? The AI Model That Sent Shockwaves Through Cybersecurity (2026)",
+    title: "What is Claude Mythos? AI Security Alert 2026",
     description:
-      "Claude Mythos is Anthropic's most powerful AI model: but it sent shockwaves through cybersecurity. Here's what it does, why it was pulled, and what every business must do before using it.",
+      "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -30,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "What is Claude Mythos? The AI That Shook Cybersecurity (2026)",
+    title: "What is Claude Mythos? AI Security Alert 2026",
     description:
-      "Anthropic's Mythos AI was pulled after sending shockwaves through cybersecurity. Here's what happened and why your business needs to act now.",
+      "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     images: [
       "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

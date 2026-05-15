@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-crm-automation-guide-2026",
   },
   openGraph: {
-    title: "What is CRM Automation and How It Saves Time: Complete Guide 2026",
+    title: "What is CRM Automation? Time-Saving Guide 2026",
     description: "CRM automation explained — how it works, what tasks it automates & which tools save 10+ hours/week.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-crm-automation-guide-2026",
     siteName: "Mayank Digital Lab",

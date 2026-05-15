@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
   },
   openGraph: {
-    title: "Zoho CRM Automation for Small Business 2026: Step-by-Step Guide",
+    title: "Zoho CRM Automation for Small Business 2026",
     description: "How to set up Zoho CRM automation for your small business in 2026. Save 10+ hours/week with workflows, triggers, and AI tools — explained simply.",
     url: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
     siteName: "Mayank Digital Lab",

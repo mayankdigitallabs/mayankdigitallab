@@ -4,15 +4,15 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "n8n vs Zapier for Small Business: Which is Better? 2026",
-  description: "n8n vs Zapier for small business compared in 2026. See pricing, features & ease of use. Find which automation tool saves you more money and time.",
+  description: "n8n vs Zapier for small business compared in 2026. See pricing, features, ease of use, and workflow limits. Find which automation tool saves you the most money.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026",
   },
   openGraph: {
     title: "n8n vs Zapier for Small Business: Which is Better in 2026?",
-    description: "n8n vs Zapier compared for small business in 2026. Pricing, features & ease of use — which saves more money?",
+    description: "n8n vs Zapier for small business compared in 2026. See pricing, features, ease of use, and workflow limits. Find which automation tool saves you the most money.",
     url: "https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

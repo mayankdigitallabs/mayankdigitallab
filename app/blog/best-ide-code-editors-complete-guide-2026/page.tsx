@@ -4,14 +4,14 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
-  description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
+  description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast. Free & paid.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
   },
   openGraph: {
     title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
-    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
+    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast. Free & paid.",
     url: "https://www.mayankdigitallabs.in/blog/best-ide-code-editors-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
-    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast.",
+    description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast. Free & paid.",
     images: [
       "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

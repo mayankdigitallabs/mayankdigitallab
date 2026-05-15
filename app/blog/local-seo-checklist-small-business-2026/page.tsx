@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/local-seo-checklist-small-business-2026",
   },
   openGraph: {
-    title: "Local SEO Checklist for Small Business 2026: 25 Steps to Rank on Google Maps",
+    title: "Local SEO Checklist: 25 Steps to Rank on Google Maps 2026",
     description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors — free guide.",
     url: "https://www.mayankdigitallabs.in/blog/local-seo-checklist-small-business-2026",
     siteName: "Mayank Digital Labs",

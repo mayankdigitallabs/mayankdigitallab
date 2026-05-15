@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
-  description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
+  title: "Hostinger Affiliate Marketing 2026: Commission & Strategy",
+  description: "Hostinger affiliate marketing guide 2026: commission rates, setup steps, content strategies, and traffic tips for beginners to start earning passively.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
   },
   openGraph: {
-    title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
-    description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
+    title: "Hostinger Affiliate Marketing 2026: Start Earning",
+    description: "Hostinger affiliate marketing guide 2026: commission rates, setup steps, content strategies, and traffic tips for beginners to start earning passively.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hostinger Affiliate Marketing 2026: Commission, Steps & Strategy",
-    description: "Hostinger affiliate marketing guide 2026: commission structure, setup steps, content strategy, and traffic tips to start earning as a beginner.",
+    title: "Hostinger Affiliate Marketing 2026: Start Earning",
+    description: "Hostinger affiliate marketing guide 2026: commission rates, setup steps, content strategies, and traffic tips for beginners to start earning passively.",
     images: ["https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

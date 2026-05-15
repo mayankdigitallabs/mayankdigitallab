@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/zoho-automation-business-guide-2026",
   },
   openGraph: {
-    title: "How to Use Zoho Automation for Your Business: Step-by-Step Guide 2026",
+    title: "Zoho Automation for Business: Save 15+ Hours/Week 2026",
     description: "Step-by-step guide to Zoho automation for business in 2026. Save 15+ hours/week.",
     url: "https://www.mayankdigitallabs.in/blog/zoho-automation-business-guide-2026",
     siteName: "Mayank Digital Lab",

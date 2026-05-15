@@ -4,7 +4,7 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Website Cost in Delhi NCR 2026 — Complete Price Breakdown",
-  description: "What does a website cost in Delhi NCR in 2026? Complete price breakdown — basic sites, e-commerce, custom apps. Know what to pay before hiring.",
+  description: "What does a website cost in Delhi NCR in 2026? Full price breakdown — basic sites, e-commerce, custom apps. Know exactly what to budget before hiring.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
   },

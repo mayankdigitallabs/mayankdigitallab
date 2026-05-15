@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-get-google-reviews-fast-2026",
   },
   openGraph: {
-    title: "How to Get Google Reviews Fast for Your Business 2026: 8 Proven Methods",
+    title: "How to Get Google Reviews Fast: 8 Proven Methods 2026",
     description: "Get more Google reviews fast in 2026. 8 proven strategies to collect 5-star reviews, boost local SEO, and build trust — without paying or begging customers.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-get-google-reviews-fast-2026",
     siteName: "Mayank Digital Labs",

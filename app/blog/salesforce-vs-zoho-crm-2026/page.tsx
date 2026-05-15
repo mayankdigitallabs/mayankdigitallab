@@ -4,12 +4,12 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Salesforce vs Zoho CRM 2026: Which One is Better for Your Business?",
-  description: "Salesforce vs Zoho CRM 2026: honest comparison of features, pricing, automation & support. Find the right CRM for your business size and budget.",
+  description: "Salesforce vs Zoho CRM 2026: honest comparison of features, pricing, automation & support. Find which CRM fits your business size and budget — decide now.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-2026",
   },
   openGraph: {
-    title: "Salesforce vs Zoho CRM 2026: Which One is Better for Your Business?",
+    title: "Salesforce vs Zoho CRM 2026: Which Is Better?",
     description: "Salesforce vs Zoho CRM 2026 — honest comparison of price, features, automation & support. Find which CRM wins for your business size and budget.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-2026",
     siteName: "Mayank Digital Lab",

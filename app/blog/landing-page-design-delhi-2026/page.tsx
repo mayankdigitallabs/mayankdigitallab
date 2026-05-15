@@ -4,15 +4,15 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Landing Page Design in Delhi 2026 — High-Converting Guide",
-  description: "Need landing page design in Delhi? Learn what makes a high-converting landing page, how much it costs, and how to get one built fast in 2026.",
+  description: "Need landing page design in Delhi? Learn what makes a high-converting landing page, how much it costs, and how to get one built fast in 2026. Free tips inside.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/landing-page-design-delhi-2026",
   },
   openGraph: {
     title: "Landing Page Design in Delhi 2026 — High-Converting Guide",
-    description: "What makes a high-converting landing page? Costs, elements, and how to get landing page design done right in Delhi in 2026.",
+    description: "Need landing page design in Delhi? Learn what makes a high-converting landing page, how much it costs, and how to get one built fast in 2026. Free tips inside.",
     url: "https://www.mayankdigitallabs.in/blog/landing-page-design-delhi-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

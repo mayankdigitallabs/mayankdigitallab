@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   keywords: ["SEO guide 2026", "how to rank #1 on Google", "technical SEO", "on-page SEO", "off-page SEO"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026" },
   openGraph: {
-    title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step)",
+    title: "Complete SEO Guide 2026: Rank #1 on Google",
     description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies.",
     url: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026",
     siteName: "Mayank Digital Lab",

@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Website vs Instagram for Business 2026 | Mayank Digital Labs",
-  description: "Website vs Instagram page: which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
+  description: "Website vs Instagram page for business in 2026: compare ownership, SEO, sales, and reach. See which platform grows your business faster — choose wisely.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",
   },
   openGraph: {
-    title: "Website vs Instagram Page: Which is Better for Your Business in 2026?",
-    description: "Website vs Instagram page: which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
+    title: "Website vs Instagram: Which Is Better? (2026)",
+    description: "Website vs Instagram page for business in 2026: compare ownership, SEO, sales, and reach. See which platform grows your business faster — choose wisely.",
     url: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website vs Instagram Page: Which is Better for Your Business in 2026?",
-    description: "Website vs Instagram page: which is better for your business in 2026? Compare ownership, SEO, sales, and reach to make the right choice.",
+    title: "Website vs Instagram: Which Is Better? (2026)",
+    description: "Website vs Instagram page for business in 2026: compare ownership, SEO, sales, and reach. See which platform grows your business faster — choose wisely.",
     images: ["https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

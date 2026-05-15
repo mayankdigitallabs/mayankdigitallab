@@ -4,16 +4,14 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Facebook Ads vs Google Ads: Complete Comparison Guide 2026",
-  description:
-    "Facebook Ads vs Google Ads: which is better for your business in 2026? Complete comparison of costs, targeting, and results to help you choose the right platform.",
+  description: "Facebook Ads vs Google Ads: which delivers better ROI in 2026? Full cost, targeting, and results comparison to help you choose the right platform fast.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/facebook-ads-vs-google-ads-comparison-2026",
   },
   openGraph: {
     title: "Facebook Ads vs Google Ads: Complete Comparison Guide 2026",
-    description:
-      "Facebook Ads vs Google Ads: which is better for your business in 2026? Complete comparison of costs, targeting, and results to help you choose the right platform.",
+    description: "Facebook Ads vs Google Ads: which delivers better ROI in 2026? Full cost, targeting, and results comparison to help you choose the right platform fast.",
     url: "https://www.mayankdigitallabs.in/blog/facebook-ads-vs-google-ads-comparison-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

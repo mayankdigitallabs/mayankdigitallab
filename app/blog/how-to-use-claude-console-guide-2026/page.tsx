@@ -4,15 +4,15 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "How to Use Claude Console: Step-by-Step Guide 2026",
-  description: "Learn how to use Claude Console step by step — so easy even a child can understand. Discover what tasks you can do and how it compares to Claude Chat for token usage.",
+  description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare it to Claude Chat, and see which uses fewer tokens.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-console-guide-2026",
   },
   openGraph: {
     title: "How to Use Claude Console: Step-by-Step Guide 2026",
-    description: "Learn how to use Claude Console step by step — so easy even a child can understand. Discover what tasks you can do and how it compares to Claude Chat for token usage.",
+    description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare it to Claude Chat, and see which uses fewer tokens.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-console-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

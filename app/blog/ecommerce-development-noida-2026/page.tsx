@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "E-Commerce Development Noida 2026 | Mayank Digital Lab",
-  description: "Everything you need to know about e-commerce development in Noida — platforms, costs, features, and how to launch a successful online store in 2026.",
+  description: "E-commerce development in Noida: compare platforms, real costs, and must-have features to get a clear plan and launch your successful online store in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ecommerce-development-noida-2026",
   },
   openGraph: {
-    title: "E-Commerce Development in Noida 2026 — Launch Your Online Store",
-    description: "Everything about e-commerce development in Noida — platforms, costs, features, and how to launch fast in 2026.",
+    title: "E-Commerce Dev Noida 2026: Launch Online Store",
+    description: "E-commerce development in Noida: compare platforms, costs, must-have features, and get a clear plan to launch your online store fast in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ecommerce-development-noida-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "E-Commerce Development Noida 2026",
-    description: "Everything about e-commerce development in Noida — platforms, costs, and how to launch fast in 2026.",
+    description: "E-commerce development in Noida: compare platforms, costs, must-have features, and get a clear plan to launch your online store fast in 2026.",
     images: ["https://images.pexels.com/photos/5632381/pexels-photo-5632381.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

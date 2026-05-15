@@ -4,12 +4,12 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Best Web Developer in South Delhi 2026 — Complete Hiring Guide",
-  description: "Looking for a skilled web developer in South Delhi? This 2026 guide covers what to look for, pricing, tech stacks, and how to hire the best developer for your project.",
+  description: "Web developer in South Delhi: this 2026 guide covers pricing, tech stacks, red flags, and how to hire the right developer for your project fast and smart.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
   },
   openGraph: {
-    title: "Best Web Developer in South Delhi 2026 — Complete Hiring Guide",
+    title: "Web Developer South Delhi 2026 — Hiring Guide",
     description: "Complete guide to hiring a web developer in South Delhi — skills, pricing, red flags, and top recommendations for 2026.",
     url: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
     siteName: "Mayank Digital Lab",

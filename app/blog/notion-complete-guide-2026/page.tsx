@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Notion Guide 2026: Setup, AI Features, Pricing & Alternatives",
-  description: "Notion guide 2026 for beginners: setup steps, AI features, free vs paid pricing, and top alternatives to build a better productivity workflow.",
+  title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+  description: "Notion complete guide 2026: set up Notion, understand free vs paid plans, use AI features, and discover top alternatives. All explained in plain English.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
   },
   openGraph: {
-    title: "Notion Guide 2026: Setup, AI Features, Pricing & Alternatives",
-    description: "Notion guide 2026 for beginners: setup steps, AI features, free vs paid pricing, and top alternatives to build a better productivity workflow.",
+    title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+    description: "Notion complete guide 2026: set up Notion, understand free vs paid plans, use AI features, and discover top alternatives. All explained in plain English.",
     url: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Notion Guide 2026: Setup, AI Features, Pricing & Alternatives",
-    description: "Notion guide 2026 for beginners: setup steps, AI features, free vs paid pricing, and top alternatives to build a better productivity workflow.",
+    title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+    description: "Notion complete guide 2026: set up Notion, understand free vs paid plans, use AI features, and discover top alternatives. All explained in plain English.",
     images: [
       "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

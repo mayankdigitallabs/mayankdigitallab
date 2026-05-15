@@ -11,9 +11,8 @@ export const metadata: Metadata = {
       "https://www.mayankdigitallabs.in/blog/how-ai-chatbot-works-customer-service-2026",
   },
   openGraph: {
-    title: "How Does an AI Chatbot Work for Customer Service? (2026 Guide)",
-    description:
-      "Learn how AI chatbots work for customer service in 2026. Simple explanation of how chatbots answer questions, handle complaints, and save businesses money 24/7.",
+    title: "How AI Chatbots Work for Customer Service (2026)",
+    description: "Learn how AI chatbots work for customer service in 2026. Simple explanation of how chatbots answer questions, handle complaints, and save businesses money 24/7.",
     url: "https://www.mayankdigitallabs.in/blog/how-ai-chatbot-works-customer-service-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

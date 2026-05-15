@@ -3,13 +3,13 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Why Website Not Showing on Google 2026: 9 Fixes — Mayank Digital Labs",
+  title: "Why Website Not Showing on Google 2026: 9 Fixes",
   description: "Website not showing on Google? Discover 9 proven reasons why Google ignores your site in 2026 — and exact fixes you can apply today to start ranking fast.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026",
   },
   openGraph: {
-    title: "Why Your Website is Not Showing on Google 2026: 9 Real Reasons + Fixes",
+    title: "Website Not Showing on Google? 9 Fixes 2026",
     description: "Website not showing on Google? Discover 9 proven reasons why Google ignores your site in 2026 — and exact fixes you can apply today to start ranking fast.",
     url: "https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026",
     siteName: "Mayank Digital Labs",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Why Your Website is Not Showing on Google 2026: 9 Real Reasons + Fixes",
+    title: "Website Not Showing on Google? 9 Fixes 2026",
     description: "Website not showing on Google? 9 proven reasons + exact fixes. Apply today.",
     images: ["https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
