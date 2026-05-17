@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/9823892/pexels-photo-9823892.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Patna — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Patna Bihar — Patliputra Karuna Stupa Buddha Smriti Park",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Patna 2026",
     description: "Top digital marketing agency in Patna for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Patna businesses rank on Google in 2026.",
-    images: ["https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/9823892/pexels-photo-9823892.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

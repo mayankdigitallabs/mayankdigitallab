@@ -1048,6 +1048,18 @@ Every blog MUST have its own unique, topic-relevant cover image. Two blogs can N
 | cloud-misconfiguration-security-guide-2026 | 3184292 | Team reviewing security |
 | best-ide-code-editors-complete-guide-2026 | 546819 | Developer writing code on screen |
 | ga4-alternatives-mixpanel-best-analytics-tools-2026 | 669619 | Analytics/business dashboard |
+| tourism-digital-marketing-india-2026 | 1260801 | Taj Mahal iconic India landmark |
+| digital-marketing-agency-rishikesh-2026 | 15896015 | Laxmanjhula suspension bridge Rishikesh |
+| digital-marketing-agency-haridwar-2026 | 8171698 | Pilgrims at Har Ki Pauri Ganga ghats |
+| digital-marketing-agency-dehradun-2026 | 33641502 | Trekkers in snowy Uttarakhand mountains |
+| digital-marketing-agency-shimla-2026 | 5238342 | Christ Church facade Mall Road Shimla |
+| digital-marketing-agency-manali-2026 | 31776512 | Manali village with Himalayan mountains |
+| digital-marketing-agency-patna-2026 | 9823892 | Patliputra Karuna Stupa Buddha Smriti Park |
+| digital-marketing-agency-bodh-gaya-2026 | 6480363 | Mahabodhi Temple UNESCO World Heritage Site |
+| digital-marketing-agency-lucknow-2026 | 20795049 | Bada Imambara heritage architecture Lucknow |
+| digital-marketing-agency-prayagraj-2026 | 30218192 | Kumbh Mela at Triveni Sangam Allahabad |
+| digital-marketing-agency-varanasi-2026 | 16747080 | Boats on Ganges River Hindu temple ghats |
+| digital-marketing-agency-mathura-2026 | 31626024 | Shri Krishna Janmasthan Temple Mathura |
 
 **Update this table every time you add a new blog.**
 

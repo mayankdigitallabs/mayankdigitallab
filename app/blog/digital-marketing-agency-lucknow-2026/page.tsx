@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/20795049/pexels-photo-20795049.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Lucknow — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Lucknow — Bada Imambara heritage architecture Lucknow UP",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Lucknow 2026",
     description: "Top digital marketing agency in Lucknow for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Lucknow businesses dominate Google 2026.",
-    images: ["https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/20795049/pexels-photo-20795049.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

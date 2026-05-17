@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760072/pexels-photo-3760072.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/6480363/pexels-photo-6480363.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Bodh Gaya — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Bodh Gaya — Mahabodhi Temple UNESCO World Heritage Site",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bodh Gaya 2026",
     description: "Digital marketing for hotels, guesthouses & tour operators in Bodh Gaya. SEO & Google Ads to attract Buddhist pilgrims and tourists from India and abroad.",
-    images: ["https://images.pexels.com/photos/3760072/pexels-photo-3760072.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/6480363/pexels-photo-6480363.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

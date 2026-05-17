@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760058/pexels-photo-3760058.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/31776512/pexels-photo-31776512.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing for hotels and tour operators in Manali Himachal Pradesh",
+        alt: "Digital Marketing Agency Manali — Manali village with snowy Himalayan mountains",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing for hotels, adventure tour operators & local businesses in Manali. SEO & Google Ads to attract tourists from across India and abroad in 2026.",
     images: [
-      "https://images.pexels.com/photos/3760058/pexels-photo-3760058.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31776512/pexels-photo-31776512.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

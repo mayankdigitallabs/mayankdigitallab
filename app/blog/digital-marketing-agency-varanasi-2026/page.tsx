@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760138/pexels-photo-3760138.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/16747080/pexels-photo-16747080.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Varanasi Kashi Banaras — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Varanasi — boats on Ganges River and Hindu temple ghats",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Varanasi 2026",
     description: "Digital marketing agency in Varanasi (Kashi/Banaras). SEO for hotels, silk shops, tour operators & local businesses. Rank on Google in Varanasi in 2026.",
-    images: ["https://images.pexels.com/photos/3760138/pexels-photo-3760138.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/16747080/pexels-photo-16747080.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

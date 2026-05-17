@@ -8,6 +8,7 @@ export interface BlogPost {
   keywords?: string[];
   featured?: boolean;
   published: boolean;
+  showInListing?: boolean;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -1298,6 +1299,73 @@ export const blogPosts: BlogPost[] = [
       "Plausible Analytics",
       "Matomo",
     ],
+    featured: false,
+    published: true,
+  },
+  // ── Service landing blogs (not in sitemap previously) ──
+  {
+    slug: "seo-services-india-pricing-guide-2026",
+    title: "SEO Services in India 2026: Pricing, Deliverables, and Timelines",
+    description: "SEO services in India pricing guide for 2026: monthly retainers, deliverables, timelines, and how to choose the right SEO agency for real ROI.",
+    date: "2026-05-03",
+    category: "SEO",
+    readTime: "8 min read",
+    keywords: ["SEO services India", "SEO pricing India 2026", "SEO agency cost India", "monthly SEO retainer", "SEO deliverables"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "google-ads-agency-india-how-to-choose-2026",
+    title: "How to Choose a Google Ads Agency in India (2026 Buyer Guide)",
+    description: "Google Ads agency selection guide for India in 2026: red flags, pricing models, reporting standards, and questions to ask before signing.",
+    date: "2026-05-03",
+    category: "Digital Marketing",
+    readTime: "7 min read",
+    keywords: ["Google Ads agency India", "choose Google Ads agency", "PPC agency India 2026", "Google Ads pricing India", "Google Ads management India"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "website-development-company-india-cost-timeline-2026",
+    title: "Website Development Company in India: Cost and Timeline Guide 2026",
+    description: "Website development company pricing in India for 2026: cost by website type, delivery timelines, and checklist to choose the right partner.",
+    date: "2026-05-03",
+    category: "Web Development",
+    readTime: "7 min read",
+    keywords: ["website development company India", "website cost India 2026", "web development timeline India", "website development pricing India"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "ai-automation-services-for-small-business-2026",
+    title: "AI Automation Services for Small Business: What to Automate First in 2026",
+    description: "AI automation services for small businesses in 2026: top workflows to automate first, expected ROI, setup costs, and implementation roadmap.",
+    date: "2026-05-03",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: ["AI automation services", "small business automation 2026", "automate small business workflows", "AI automation ROI", "business automation tools"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "social-media-marketing-services-india-2026",
+    title: "Social Media Marketing Services in India 2026: Packages and ROI Guide",
+    description: "Social media marketing services in India explained for 2026: package types, platform strategy, ad budgets, and ROI benchmarks for growing brands.",
+    date: "2026-05-03",
+    category: "Digital Marketing",
+    readTime: "7 min read",
+    keywords: ["social media marketing India", "social media services India 2026", "SMM packages India", "social media ROI India", "Instagram marketing India"],
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "email-marketing-automation-services-india-2026",
+    title: "Email Marketing Automation Services in India: Complete Guide 2026",
+    description: "Email marketing automation services in India for 2026: lifecycle flows, tools, pricing, and best practices to improve lead nurturing and sales.",
+    date: "2026-05-03",
+    category: "Digital Marketing",
+    readTime: "8 min read",
+    keywords: ["email marketing automation India", "email marketing services India 2026", "email automation tools India", "lead nurturing India", "email marketing ROI"],
     featured: false,
     published: true,
   },

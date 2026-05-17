@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/33641502/pexels-photo-33641502.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Dehradun — team strategy session",
+        alt: "Digital Marketing Agency Dehradun — trekkers in snowy Uttarakhand mountains",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Top digital marketing agency in Dehradun for SEO, Google Ads, website design & AI automation. Grow your Dehradun business online in 2026. Free consultation.",
     images: [
-      "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33641502/pexels-photo-33641502.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

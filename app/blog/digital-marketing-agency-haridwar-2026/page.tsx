@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760194/pexels-photo-3760194.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8171698/pexels-photo-8171698.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing for Haridwar tourism — pilgrimage city on the Ganges",
+        alt: "Digital Marketing Agency Haridwar — pilgrims at Har Ki Pauri Ganga ghats",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Haridwar for hotels, ashrams, tour operators & local businesses. SEO & Google Ads to attract pilgrims and tourists in 2026.",
     images: [
-      "https://images.pexels.com/photos/3760194/pexels-photo-3760194.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8171698/pexels-photo-8171698.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

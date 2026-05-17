@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3182815/pexels-photo-3182815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/15896015/pexels-photo-15896015.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing for yoga schools and retreat centers in Rishikesh",
+        alt: "Digital Marketing Agency Rishikesh — Laxmanjhula Bridge Rishikesh Uttarakhand",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing for yoga schools, retreat centers & hotels in Rishikesh. SEO & Google Ads to attract international tourists and spiritual seekers in 2026.",
     images: [
-      "https://images.pexels.com/photos/3182815/pexels-photo-3182815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/15896015/pexels-photo-15896015.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

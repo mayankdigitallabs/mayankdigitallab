@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760083/pexels-photo-3760083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/30218192/pexels-photo-30218192.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Prayagraj Allahabad — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Prayagraj — Kumbh Mela at Triveni Sangam Allahabad",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Prayagraj 2026",
     description: "Digital marketing agency in Prayagraj (Allahabad). SEO, Google Ads, website design for local businesses. Rank higher in Prayagraj searches in 2026.",
-    images: ["https://images.pexels.com/photos/3760083/pexels-photo-3760083.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/30218192/pexels-photo-30218192.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

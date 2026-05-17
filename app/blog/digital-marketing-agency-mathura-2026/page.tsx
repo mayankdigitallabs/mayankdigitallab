@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760200/pexels-photo-3760200.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/31626024/pexels-photo-31626024.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Mathura Vrindavan — Mayank Digital Labs",
+        alt: "Digital Marketing Agency Mathura — Shri Krishna Janmasthan Temple Mathura UP",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Mathura 2026",
     description: "Digital marketing agency in Mathura-Vrindavan for hotels, tour operators & local businesses. SEO & Google Ads to attract pilgrims and tourists in 2026.",
-    images: ["https://images.pexels.com/photos/3760200/pexels-photo-3760200.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/31626024/pexels-photo-31626024.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

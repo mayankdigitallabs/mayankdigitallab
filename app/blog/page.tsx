@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const blogPosts = getAllBlogPosts();
+  const blogPosts = getAllBlogPosts().filter(p => p.showInListing !== false);
 
   return <BlogClient initialBlogPosts={blogPosts} />;
 }
