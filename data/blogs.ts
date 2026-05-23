@@ -1579,6 +1579,27 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     published: true,
   },
+  {
+    slug: "claude-skills-feature-guide-2026",
+    title: "Claude Skills Feature 2026: How to Build & Use Them (Beginner Guide)",
+    description:
+      "Claude Skills feature 2026 — what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "8 min read",
+    keywords: [
+      "claude skills",
+      "claude skills feature 2026",
+      "what is claude skills",
+      "how to build claude skill",
+      "claude skills vs projects",
+      "claude skills tutorial",
+      "anthropic skills",
+      "claude skills examples",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

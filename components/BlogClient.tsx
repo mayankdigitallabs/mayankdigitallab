@@ -329,6 +329,9 @@ const coverImages: Record<string, string> = {
   // Laptop and calculator on desk — AI cost small business
   "ai-cost-small-business-2026":
     "https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop screen showing Claude AI with custom skill instructions
+  "claude-skills-feature-guide-2026":
+    "https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

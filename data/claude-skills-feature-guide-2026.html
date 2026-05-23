@@ -1,0 +1,333 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<meta charset="utf-8" />
+<meta name="description" content="Claude Skills feature 2026 — what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide." />
+<meta name="keywords" content="claude skills, claude skills feature 2026, what is claude skills, how to build claude skill, claude skills vs projects, claude skills tutorial, anthropic skills, claude skills examples" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026" />
+<meta property="og:title" content="Claude Skills Feature 2026: Build & Use Guide" />
+<meta property="og:description" content="Claude Skills feature 2026 — what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide." />
+<meta property="og:image" content="https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Skills Feature 2026: Build & Use Guide" />
+<meta name="twitter:description" content="What Claude Skills are, how to build them, and how Skills differ from Projects and Agents." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --border: #e8ddd0; }
+  body { background: var(--cream); color: var(--body-text); }
+  #mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--orange); width: 0; z-index: 9999; transition: width .1s; }
+  .mdl-breadcrumb { max-width: 820px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  article.mdl-blog { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+  .mdl-hero { margin: 32px 0 0; border-radius: 12px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.4px; margin-bottom: 48px; }
+  .mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); background: rgba(212,130,10,0.1); border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px; }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px; }
+  h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+  h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+  p { margin-bottom: 20px; } strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+  .mdl-intro-highlight { background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange); padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px; font-size: 17px; line-height: 1.75; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+  .mdl-toc { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 28px 32px; margin: 40px 0 48px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); margin-bottom: 16px; }
+  .mdl-toc ol { padding-left: 20px; } .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-callout { background: rgba(212,130,10,0.06); border: 1px solid var(--border); border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-size: 15px; }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { background: var(--brown-dark); color: var(--cream); font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; padding: 14px 18px; text-align: left; }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  ul, ol { padding-left: 24px; margin-bottom: 20px; } li { margin-bottom: 8px; }
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 6px; }
+  .mdl-steps { counter-reset: step-counter; margin: 24px 0; }
+  .mdl-step { counter-increment: step-counter; position: relative; padding: 24px 24px 24px 72px; margin-bottom: 20px; background: #fff; border-radius: 10px; border: 1px solid var(--border); }
+  .mdl-step::before { content: counter(step-counter); position: absolute; left: 20px; top: 22px; width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; font-family: 'Fraunces', serif; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+  .mdl-step h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.1rem; }
+  .mdl-step p { margin-bottom: 0; font-size: 15px; }
+  code { font-family: 'DM Mono', monospace; font-size: 14px; background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px; color: #8B3A00; }
+  pre { background: #1a1208; color: #faf6ee; padding: 18px 22px; border-radius: 8px; overflow-x: auto; font-family: 'DM Mono', monospace; font-size: 13px; line-height: 1.6; margin: 20px 0; }
+  pre code { background: transparent; color: #faf6ee; padding: 0; }
+  .mdl-faq { margin: 60px 0 40px; } .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .mdl-faq-item h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark); margin-top: 0; }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
+  .mdl-references { margin: 48px 0; } .mdl-references h2 { margin-top: 0; } .mdl-references ul { font-size: 15px; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  @media (max-width: 600px) { article.mdl-blog { padding: 0 16px 60px; } .mdl-toc { padding: 20px; } .mdl-step { padding-left: 60px; } }
+</style>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Article","@id":"https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026#article","headline":"Claude Skills Feature 2026: How to Build & Use Them (Beginner Guide)","description":"Claude Skills feature 2026 — what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide.","image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},"author":{"@type":"Organization","name":"Mayank Digital Labs","url":"https://www.mayankdigitallabs.in"},"publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},"datePublished":"2026-05-24T10:00:00+00:00","dateModified":"2026-05-24T10:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026"},"inLanguage":"en","wordCount":1500,"timeRequired":"PT8M","articleSection":"AI & Claude","keywords":["claude skills","claude skills feature 2026","what is claude skills","how to build claude skill","claude skills vs projects","claude skills tutorial","anthropic skills","claude skills examples"]},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+      {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+      {"@type":"ListItem","position":3,"name":"Claude Skills Feature 2026","item":"https://www.mayankdigitallabs.in/blog/claude-skills-feature-guide-2026"}
+    ]},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"What is Claude Skills?","acceptedAnswer":{"@type":"Answer","text":"Claude Skills is an Anthropic feature that lets you package reusable instructions, examples, and reference files for Claude to use across many conversations. Think of a Skill as a saved 'how to do X' guide — you tell Claude once how to write your brand emails, and every future chat uses that knowledge automatically."}},
+      {"@type":"Question","name":"How do Claude Skills work?","acceptedAnswer":{"@type":"Answer","text":"You create a Skill by writing a SKILL.md file with instructions, plus optional reference documents and example outputs. When Claude detects your task matches the Skill, it loads only what is needed (progressive disclosure) — keeping the context window efficient even if you have 50+ Skills."}},
+      {"@type":"Question","name":"Skills vs Projects in Claude — what is the difference?","acceptedAnswer":{"@type":"Answer","text":"Projects are persistent workspaces for one specific use case (one client, one product, one codebase). Skills are reusable capability packages that work across all your Projects and chats. Use Projects for context per workspace; use Skills for repeatable how-to knowledge."}},
+      {"@type":"Question","name":"How do I create a Claude Skill?","acceptedAnswer":{"@type":"Answer","text":"Create a folder with a SKILL.md file at the root. The file needs frontmatter (name, description) plus instructions in the body. Add reference docs in subfolders if needed. Upload via Claude Desktop, the API, or Claude Code. Claude auto-detects when to invoke the Skill based on its description."}},
+      {"@type":"Question","name":"Are Claude Skills free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Skills are included free with Claude Pro ($20/month), Team plans, and the Claude API. You only pay normal token costs when Skills load. There are no per-Skill charges — you can create unlimited Skills."}}
+    ]}
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Claude Skills Feature 2026</span>
+</nav>
+
+<article class="mdl-blog" lang="en">
+
+  <div style="margin-top: 40px;">
+    <div class="mdl-hero-meta">
+      <span class="mdl-tag">AI &amp; Claude</span>
+      <span class="mdl-date">May 2026 · 8 min read</span>
+    </div>
+    <h1>Claude Skills Feature 2026: How to Build &amp; Use Them (Beginner Guide)</h1>
+  </div>
+
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="claude skills feature — laptop screen showing Claude AI with custom skill instructions"
+      width="1200" height="630" loading="eager" />
+  </div>
+  <p class="mdl-hero-caption">Claude Skills let you teach Claude "how to do X" once — then use that knowledge in every future chat.</p>
+
+  <div class="mdl-intro-highlight">
+    <strong>Claude Skills</strong> are reusable instruction packages that you save once and Claude uses across all your future conversations. Think of them as plug-in expertise — write your brand's email tone in a Skill once, and every Claude chat thereafter writes emails in your voice. This guide explains what Skills are, how they work, how to build your first one in 10 minutes, and how Skills compare to Projects and Agents. Beginner-friendly, with examples for students and developers.
+  </div>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
+    <ol>
+      <li><a href="#what">What are Claude Skills?</a></li>
+      <li><a href="#how">How Claude Skills Actually Work</a></li>
+      <li><a href="#vs">Skills vs Projects vs Agents</a></li>
+      <li><a href="#build">Build Your First Skill in 4 Steps</a></li>
+      <li><a href="#examples">5 Real-World Skill Examples</a></li>
+      <li><a href="#mistakes">3 Mistakes to Avoid</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what">What are Claude Skills?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Claude Skills</strong> are folders of instructions and reference files that Claude can load automatically when a task matches. You write the Skill once — like a recipe for "how to write our brand emails" — and Claude uses it in every future chat without you having to re-explain anything.</p>
+  </div>
+
+  <p>Before Skills, you had to paste your style guide, product docs, or examples into every new chat. With Skills, you save them once. Claude detects when a task needs them and pulls in only the relevant pieces. Your conversations stay focused, your context window stays clean, and your output stays consistent.</p>
+
+  <h2 id="how">How Claude Skills Actually Work</h2>
+
+  <p>A Skill is a folder with this structure:</p>
+
+  <pre><code>your-skill/
+├── SKILL.md           ← required: instructions + frontmatter
+├── examples/          ← optional: example inputs/outputs
+│   └── example1.md
+└── reference/         ← optional: reference docs
+    └── style-guide.md</code></pre>
+
+  <p>The SKILL.md file looks like this:</p>
+
+  <pre><code>---
+name: brand-email-writer
+description: Write emails in our brand voice. Use when the user asks to draft, edit, or improve any customer-facing email.
+---
+
+# Brand Email Writer
+
+Always follow our 3 rules:
+1. Direct and clear — never more than 100 words
+2. Friendly but professional tone
+3. End every email with a single clear CTA
+
+See reference/style-guide.md for full brand guidelines.
+See examples/ for sample outputs.</code></pre>
+
+  <p>The critical part is the <code>description</code> field. Claude uses it to decide whether to load the Skill. If a user asks "draft a customer reply," Claude scans Skill descriptions, finds this one matches, and loads SKILL.md. If reference files become relevant, it loads those too. This is called <strong>progressive disclosure</strong> — Claude only loads what is needed for the task.</p>
+
+  <h2 id="vs">Skills vs Projects vs Agents — The Difference</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead><tr><th>Feature</th><th>What It Is</th><th>Best For</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Skills</strong></td><td>Reusable capability packages</td><td>"How to do X" knowledge you reuse everywhere</td></tr>
+        <tr><td><strong>Projects</strong></td><td>Persistent workspace for one use case</td><td>One client, one codebase, one ongoing task</td></tr>
+        <tr><td><strong>Agents</strong></td><td>Autonomous AI workers using Skills + tools</td><td>Multi-step tasks Claude executes without supervision</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Simple analogy: Skills are textbooks. Projects are workspaces. Agents are workers who read the textbooks in those workspaces. You can use all 3 together — and that is exactly what the most advanced Claude users do in 2026.</p>
+
+  <h2 id="build">Build Your First Skill in 4 Steps</h2>
+
+  <ol class="mdl-steps">
+    <li class="mdl-step">
+      <h3>Pick One Repetitive Task</h3>
+      <p>Look at your last 5 Claude chats. What did you re-explain? Brand voice, code conventions, output format. Pick the one you re-explain most.</p>
+    </li>
+    <li class="mdl-step">
+      <h3>Create the SKILL.md File</h3>
+      <p>New folder + new SKILL.md file. Add frontmatter: name + description. Write the instructions in plain language. Aim for under 500 words.</p>
+    </li>
+    <li class="mdl-step">
+      <h3>Add 1-2 Example Files</h3>
+      <p>In an examples/ subfolder, save 1 or 2 actual outputs you have liked. This grounds Claude in real-world expectations.</p>
+    </li>
+    <li class="mdl-step">
+      <h3>Upload &amp; Test</h3>
+      <p>Upload the Skill folder to Claude (Desktop, Claude Code, or API). Test with a real task. Iterate the description until Claude reliably triggers it.</p>
+    </li>
+  </ol>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">💡</span>
+    <p>The description field is the most important part. Be specific about when the Skill should fire. "Write emails" is vague. "Write customer-facing emails in our brand voice" is clear and triggers reliably.</p>
+  </div>
+
+  <h2 id="examples">5 Real-World Claude Skill Examples</h2>
+
+  <ol>
+    <li><strong>Brand Voice Writer</strong> — writes any content in your brand's exact tone</li>
+    <li><strong>Code Reviewer</strong> — reviews PRs against your team's specific conventions</li>
+    <li><strong>SEO Blog Formatter</strong> — outputs blogs in your exact SEO-optimised HTML structure</li>
+    <li><strong>Customer Support Replier</strong> — drafts replies that match your help-desk style</li>
+    <li><strong>Meeting Notes Summariser</strong> — converts raw notes into your team's standard format</li>
+  </ol>
+
+  <p>Every Skill replaces 5 to 20 minutes of re-explaining context per chat. If you use Claude 10 times a week, that is 1 to 3 hours saved every week per Skill. The math compounds fast.</p>
+
+  <div class="mdl-section-img">
+    <img src="https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="claude skills feature — developer building custom AI skill on laptop"
+      width="1200" height="630" loading="lazy" />
+  </div>
+  <p class="mdl-img-caption">A simple SKILL.md file teaches Claude a skill once — and unlocks consistency across hundreds of future chats.</p>
+
+  <h2 id="mistakes">3 Common Mistakes to Avoid</h2>
+
+  <ol>
+    <li><strong>Vague descriptions.</strong> If your description is too broad, Claude triggers the Skill at the wrong times. Be specific about when to use it.</li>
+    <li><strong>Bloated SKILL.md files.</strong> Long Skills eat your context window. Aim for 200 to 500 words in SKILL.md. Move bulk content into reference files that load only if needed.</li>
+    <li><strong>No examples.</strong> Skills without example files perform worse. Even 1 good example output radically improves Claude's results.</li>
+  </ol>
+
+  <p>For deeper Claude topics, read our guides on <a href="/blog/claude-projects-feature-kaise-use-karein-2026">Claude Projects Feature Explained</a> and <a href="/blog/what-is-mcp-model-context-protocol-guide-2026">What is MCP (Model Context Protocol)</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Custom Claude Skills Built for Your Business?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we build production-grade Claude Skills tailored to your brand voice, codebase conventions, support style, and SEO templates. We package your domain knowledge into reusable Skills so your whole team gets consistent AI output without re-explaining context every chat.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Custom Skill Design</span>
+        <span>✅ Brand Voice Packaging</span>
+        <span>✅ Code Convention Skills</span>
+        <span>✅ Team Skill Library Setup</span>
+        <span>✅ Skill Testing &amp; QA</span>
+        <span>✅ Ongoing Skill Updates</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Skills Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. A 30-minute call to map your top Skill opportunities.</p>
+    </div>
+  </section>
+
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills" target="_blank" rel="noopener">Anthropic — Official Claude Skills Documentation</a></li>
+      <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic News — Claude Feature Updates</a></li>
+      <li><a href="https://docs.anthropic.com/" target="_blank" rel="noopener">Claude Developer Documentation</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Anthropic" target="_blank" rel="noopener">Wikipedia — Anthropic</a></li>
+    </ul>
+  </section>
+
+  <p>Looking for the best information about <strong>Claude Skills feature 2026</strong>? Quick takeaway: Skills are the most useful Claude feature most users have not tried yet. Build one for your most-repeated task this week — you will save hours every month. Then build the next one. Compounding.</p>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is Claude Skills?</h3>
+      <p>Claude Skills is an Anthropic feature that lets you package reusable instructions, examples, and reference files for Claude to use across many conversations. Think of a Skill as a saved "how to do X" guide — you tell Claude once how to write your brand emails, and every future chat uses that knowledge automatically.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How do Claude Skills work?</h3>
+      <p>You create a Skill by writing a SKILL.md file with instructions, plus optional reference documents and example outputs. When Claude detects your task matches the Skill, it loads only what is needed (progressive disclosure) — keeping the context window efficient even if you have 50+ Skills.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Skills vs Projects in Claude — what is the difference?</h3>
+      <p>Projects are persistent workspaces for one specific use case (one client, one product, one codebase). Skills are reusable capability packages that work across all your Projects and chats. Use Projects for context per workspace; use Skills for repeatable how-to knowledge.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How do I create a Claude Skill?</h3>
+      <p>Create a folder with a SKILL.md file at the root. The file needs frontmatter (name, description) plus instructions in the body. Add reference docs in subfolders if needed. Upload via Claude Desktop, the API, or Claude Code. Claude auto-detects when to invoke the Skill based on its description.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Are Claude Skills free?</h3>
+      <p>Yes. Skills are included free with Claude Pro ($20/month), Team plans, and the Claude API. You only pay normal token costs when Skills load. There are no per-Skill charges — you can create unlimited Skills.</p>
+    </div>
+
+  </section>
+
+</article>
