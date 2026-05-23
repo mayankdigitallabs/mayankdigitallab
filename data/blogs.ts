@@ -1537,6 +1537,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "ai-sales-automation-tools-2026",
+    title: "AI Sales Automation Tools 2026: Top 6 Compared — Close Deals 3x Faster",
+    description:
+      "AI sales automation tools 2026 — top 6 platforms compared with USD pricing. Close deals 3x faster with smart lead scoring, follow-ups, and pipeline forecasts.",
+    date: "2026-05-24",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: [
+      "ai sales automation tools",
+      "best ai sales tools 2026",
+      "ai sales software",
+      "sales automation platforms",
+      "ai crm tools",
+      "gong ai",
+      "salesloft ai",
+      "outreach ai",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

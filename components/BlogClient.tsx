@@ -323,6 +323,9 @@ const coverImages: Record<string, string> = {
   // Support agent at laptop with AI assistant dashboard — customer service tools
   "ai-customer-service-tools-2026":
     "https://images.pexels.com/photos/3865792/pexels-photo-3865792.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sales team reviewing AI-powered pipeline forecasts — sales automation
+  "ai-sales-automation-tools-2026":
+    "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
