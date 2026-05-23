@@ -1411,6 +1411,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "ai-voice-agents-customer-support-2026",
+    title: "AI Voice Agents for Customer Support 2026: How They Work + Top 6 Platforms",
+    description:
+      "AI voice agents for customer support 2026 — how they work, top 6 platforms with USD pricing, setup steps, and real cost savings vs human call centers.",
+    date: "2026-05-23",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "ai voice agents",
+      "ai voice agent customer support",
+      "voice ai for business",
+      "ai phone agents",
+      "ai call center 2026",
+      "conversational ai voice",
+      "ai voice assistant business",
+      "automated voice support",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

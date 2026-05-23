@@ -305,6 +305,9 @@ const coverImages: Record<string, string> = {
   // Sales team reviewing AI-generated lead pipeline on screen
   "ai-lead-generation-tools-2026":
     "https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Headset with AI voice waveform on screen — AI voice agents
+  "ai-voice-agents-customer-support-2026":
+    "https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
