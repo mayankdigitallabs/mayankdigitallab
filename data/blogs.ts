@@ -1621,6 +1621,27 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     published: true,
   },
+  {
+    slug: "claude-memory-feature-guide-2026",
+    title: "Claude Memory Feature 2026: Persistent Context Explained",
+    description:
+      "Claude Memory feature 2026 — how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "8 min read",
+    keywords: [
+      "claude memory feature",
+      "claude persistent memory",
+      "claude memory vs chatgpt",
+      "anthropic memory",
+      "how claude memory works",
+      "claude memory privacy",
+      "claude memory 2026",
+      "claude long term memory",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {
