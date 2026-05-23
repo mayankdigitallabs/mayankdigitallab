@@ -1390,6 +1390,27 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     published: true,
   },
+  {
+    slug: "ai-lead-generation-tools-2026",
+    title: "AI Lead Generation Tools 2026: Top 7 Compared with USD Pricing",
+    description:
+      "AI lead generation tools 2026 — top 7 platforms compared with USD pricing, what each tool does best, and how to pick the right one for your small business.",
+    date: "2026-05-23",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "ai lead generation tools",
+      "best ai lead gen tools 2026",
+      "ai lead generation small business",
+      "ai sales prospecting tools",
+      "b2b lead generation ai",
+      "ai lead scoring tools",
+      "automated lead generation",
+      "ai outreach tools",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

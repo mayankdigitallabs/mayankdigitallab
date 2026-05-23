@@ -302,6 +302,9 @@ const coverImages: Record<string, string> = {
   // Team reviewing automated marketing workflow on laptop
   "ai-marketing-automation-small-business-2026":
     "https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sales team reviewing AI-generated lead pipeline on screen
+  "ai-lead-generation-tools-2026":
+    "https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
