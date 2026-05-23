@@ -311,6 +311,9 @@ const coverImages: Record<string, string> = {
   // Laptop writing blog content with AI — content services vs DIY
   "ai-content-writing-services-vs-diy-tools-2026":
     "https://images.pexels.com/photos/4974915/pexels-photo-4974915.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // SEO ranking dashboard with keyword data — AI SEO tools
+  "best-ai-seo-tools-2026":
+    "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
