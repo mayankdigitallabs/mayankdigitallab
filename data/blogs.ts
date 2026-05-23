@@ -1642,6 +1642,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "claude-code-hooks-guide-2026",
+    title: "Claude Code Hooks Guide 2026: Automate Your Dev Workflow",
+    description:
+      "Claude Code Hooks guide 2026 — what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "8 min read",
+    keywords: [
+      "claude code hooks",
+      "claude code hooks guide 2026",
+      "anthropic hooks",
+      "claude code automation",
+      "claude code tutorial",
+      "dev workflow ai",
+      "claude code examples",
+      "claude code settings",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

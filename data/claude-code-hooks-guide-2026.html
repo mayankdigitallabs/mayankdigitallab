@@ -1,0 +1,335 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<meta charset="utf-8" />
+<meta name="description" content="Claude Code Hooks guide 2026 — what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes." />
+<meta name="keywords" content="claude code hooks, claude code hooks guide 2026, anthropic hooks, claude code automation, claude code tutorial, dev workflow ai, claude code examples, claude code settings" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026" />
+<meta property="og:title" content="Claude Code Hooks Guide 2026: Automate Your Workflow" />
+<meta property="og:description" content="Claude Code Hooks guide 2026 — what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes." />
+<meta property="og:image" content="https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Code Hooks Guide 2026: Automate Your Workflow" />
+<meta name="twitter:description" content="What Claude Code hooks are, how to set them up, and 8 ways to automate your dev workflow." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --border: #e8ddd0; }
+  body { background: var(--cream); color: var(--body-text); }
+  #mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--orange); width: 0; z-index: 9999; transition: width .1s; }
+  .mdl-breadcrumb { max-width: 820px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  article.mdl-blog { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+  .mdl-hero { margin: 32px 0 0; border-radius: 12px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.4px; margin-bottom: 48px; }
+  .mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); background: rgba(212,130,10,0.1); border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px; }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px; }
+  h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+  h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+  p { margin-bottom: 20px; } strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+  .mdl-intro-highlight { background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange); padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px; font-size: 17px; line-height: 1.75; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+  .mdl-toc { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 28px 32px; margin: 40px 0 48px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); margin-bottom: 16px; }
+  .mdl-toc ol { padding-left: 20px; } .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-callout { background: rgba(212,130,10,0.06); border: 1px solid var(--border); border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-size: 15px; }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { background: var(--brown-dark); color: var(--cream); font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; padding: 14px 18px; text-align: left; }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  ul, ol { padding-left: 24px; margin-bottom: 20px; } li { margin-bottom: 8px; }
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 6px; }
+  code { font-family: 'DM Mono', monospace; font-size: 14px; background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px; color: #8B3A00; }
+  pre { background: #1a1208; color: #faf6ee; padding: 18px 22px; border-radius: 8px; overflow-x: auto; font-family: 'DM Mono', monospace; font-size: 13px; line-height: 1.6; margin: 20px 0; }
+  pre code { background: transparent; color: #faf6ee; padding: 0; }
+  .mdl-faq { margin: 60px 0 40px; } .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .mdl-faq-item h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark); margin-top: 0; }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
+  .mdl-references { margin: 48px 0; } .mdl-references h2 { margin-top: 0; } .mdl-references ul { font-size: 15px; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  @media (max-width: 600px) { article.mdl-blog { padding: 0 16px 60px; } .mdl-toc { padding: 20px; } }
+</style>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"Article","@id":"https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026#article","headline":"Claude Code Hooks Guide 2026: Automate Your Dev Workflow","description":"Claude Code Hooks guide 2026 — what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes.","image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},"author":{"@type":"Organization","name":"Mayank Digital Labs","url":"https://www.mayankdigitallabs.in"},"publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},"datePublished":"2026-05-24T11:30:00+00:00","dateModified":"2026-05-24T11:30:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026"},"inLanguage":"en","wordCount":1450,"timeRequired":"PT8M","articleSection":"AI & Claude","keywords":["claude code hooks","claude code hooks guide 2026","anthropic hooks","claude code automation","claude code tutorial","dev workflow ai","claude code examples","claude code settings"]},
+  {"@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+    {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+    {"@type":"ListItem","position":3,"name":"Claude Code Hooks Guide 2026","item":"https://www.mayankdigitallabs.in/blog/claude-code-hooks-guide-2026"}
+  ]},
+  {"@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What are Claude Code hooks?","acceptedAnswer":{"@type":"Answer","text":"Claude Code hooks are shell commands that run automatically when specific events happen in Claude Code — before a tool is used, after a session ends, when Claude stops, and more. They let you automate everything from auto-formatting code to sending notifications to logging activity."}},
+    {"@type":"Question","name":"What hook events does Claude Code support?","acceptedAnswer":{"@type":"Answer","text":"Common hook events include: PreToolUse (before any tool), PostToolUse (after), Stop (when Claude finishes), UserPromptSubmit (when you send a message), Notification (when Claude needs your attention), and SubagentStop (when a sub-agent ends). Each can run any shell command."}},
+    {"@type":"Question","name":"How do I add a Claude Code hook?","acceptedAnswer":{"@type":"Answer","text":"Edit ~/.claude/settings.json (or .claude/settings.json in your project). Add a hooks block specifying the event and the command. For example: hooks: {Stop: [{type: 'command', command: 'say done'}]} will make your computer speak 'done' every time Claude finishes a task."}},
+    {"@type":"Question","name":"Can hooks block Claude actions?","acceptedAnswer":{"@type":"Answer","text":"Yes. PreToolUse hooks can prevent dangerous tool calls. For example, you can block any Bash command that contains 'rm -rf' or block Edits to sensitive files. The hook returns a non-zero exit code to deny the action and a clear error message to Claude."}},
+    {"@type":"Question","name":"Are hooks safe to use?","acceptedAnswer":{"@type":"Answer","text":"Hooks run with your user permissions on your machine — same as any shell command. Be careful with PreToolUse hooks that delete or modify files automatically. Test new hooks on a side project first. Never use hooks to bypass safety checks like Claude Code's permission prompts."}}
+  ]}
+]}
+</script>
+
+<div id="mdl-progress"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Claude Code Hooks Guide 2026</span>
+</nav>
+
+<article class="mdl-blog" lang="en">
+
+  <div style="margin-top: 40px;">
+    <div class="mdl-hero-meta">
+      <span class="mdl-tag">AI &amp; Claude</span>
+      <span class="mdl-date">May 2026 · 8 min read</span>
+    </div>
+    <h1>Claude Code Hooks Guide 2026: Automate Your Dev Workflow</h1>
+  </div>
+
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="claude code hooks — terminal window showing automated commands triggered by Claude Code events"
+      width="1200" height="630" loading="eager" />
+  </div>
+  <p class="mdl-hero-caption">Hooks turn Claude Code into a fully automated dev assistant — running your formatters, tests, and notifications without you asking.</p>
+
+  <div class="mdl-intro-highlight">
+    <strong>Claude Code hooks</strong> are shell commands that run automatically on specific Claude Code events — before a tool is used, after a session ends, when Claude needs attention, and more. They let you wire any external action into Claude's workflow: auto-format code, run tests, send Slack pings, log usage, or even block dangerous commands. This guide explains what hooks are, how to set them up, and gives 8 powerful real-world examples. Beginner-friendly, useful for any developer using Claude Code.
+  </div>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
+    <ol>
+      <li><a href="#what">What are Claude Code Hooks?</a></li>
+      <li><a href="#events">All Hook Events Available</a></li>
+      <li><a href="#setup">How to Set Up Your First Hook</a></li>
+      <li><a href="#examples">8 Powerful Real-World Examples</a></li>
+      <li><a href="#safety">Safety &amp; Best Practices</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what">What are Claude Code Hooks?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Claude Code hooks</strong> are shell commands that fire automatically when Claude Code does certain things — before a tool runs, after a session ends, when you submit a prompt, when Claude stops. They are configured in your settings.json file and let you wire any action into Claude's workflow.</p>
+  </div>
+
+  <p>The mental model: hooks are like cron jobs, but instead of running on a time schedule, they run on Claude Code events. Anything you can do from the command line, a hook can do — formatters, linters, tests, notifications, logging, file backups.</p>
+
+  <h2 id="events">All Hook Events Available</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead><tr><th>Event</th><th>When It Fires</th><th>Common Use</th></tr></thead>
+      <tbody>
+        <tr><td><code>PreToolUse</code></td><td>Before any tool is called</td><td>Block dangerous commands, validate inputs</td></tr>
+        <tr><td><code>PostToolUse</code></td><td>After a tool completes</td><td>Auto-format edited files, run linters</td></tr>
+        <tr><td><code>UserPromptSubmit</code></td><td>When you send a message</td><td>Log prompts, inject context</td></tr>
+        <tr><td><code>Notification</code></td><td>Claude wants your attention</td><td>Desktop notifications, sound alerts</td></tr>
+        <tr><td><code>Stop</code></td><td>Claude finishes a task</td><td>Run tests, commit, ping Slack</td></tr>
+        <tr><td><code>SubagentStop</code></td><td>A sub-agent completes</td><td>Aggregate results, status updates</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="setup">How to Set Up Your First Hook</h2>
+
+  <p>Hooks live in <code>~/.claude/settings.json</code> (user-level) or <code>.claude/settings.json</code> (per-project). Here is a minimal example that plays a sound every time Claude finishes:</p>
+
+  <pre><code>{
+  "hooks": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "say 'Claude is done'"
+      }
+    ]
+  }
+}</code></pre>
+
+  <p>On macOS this will literally speak "Claude is done" out loud. On Windows you might use <code>powershell -c "[console]::beep(800,300)"</code>. On Linux: <code>paplay /usr/share/sounds/freedesktop/stereo/complete.oga</code>.</p>
+
+  <p>Save the file. The next time Claude finishes a task, the hook fires. No restart needed.</p>
+
+  <h2 id="examples">8 Powerful Real-World Examples</h2>
+
+  <h3>1. Auto-format every file Claude edits</h3>
+  <pre><code>"PostToolUse": [
+  {
+    "matcher": "Edit|Write",
+    "type": "command",
+    "command": "prettier --write $CLAUDE_FILE_PATH"
+  }
+]</code></pre>
+
+  <h3>2. Run tests after every change</h3>
+  <pre><code>"Stop": [
+  {"type":"command","command":"npm test"}
+]</code></pre>
+
+  <h3>3. Block dangerous bash commands</h3>
+  <pre><code>"PreToolUse": [
+  {
+    "matcher": "Bash",
+    "type": "command",
+    "command": "echo \"$CLAUDE_BASH_COMMAND\" | grep -q 'rm -rf' && exit 1 || exit 0"
+  }
+]</code></pre>
+
+  <h3>4. Slack notification when Claude needs you</h3>
+  <pre><code>"Notification": [
+  {
+    "type":"command",
+    "command":"curl -X POST -d 'Claude needs attention' $SLACK_WEBHOOK"
+  }
+]</code></pre>
+
+  <h3>5. Log every prompt for auditing</h3>
+  <pre><code>"UserPromptSubmit": [
+  {"type":"command","command":"echo \"$(date): $CLAUDE_USER_PROMPT\" >> ~/claude-log.txt"}
+]</code></pre>
+
+  <h3>6. Auto-commit completed work</h3>
+  <pre><code>"Stop": [
+  {"type":"command","command":"git add -A && git commit -m 'WIP: Claude session' --no-verify"}
+]</code></pre>
+
+  <h3>7. Backup files before any edit</h3>
+  <pre><code>"PreToolUse": [
+  {"matcher":"Edit","type":"command","command":"cp $CLAUDE_FILE_PATH $CLAUDE_FILE_PATH.bak"}
+]</code></pre>
+
+  <h3>8. Desktop notification on completion</h3>
+  <pre><code>"Stop": [
+  {"type":"command","command":"osascript -e 'display notification \"Done\" with title \"Claude\"'"}
+]</code></pre>
+
+  <div class="mdl-section-img">
+    <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="claude code hooks — developer writing settings.json file with hook configuration"
+      width="1200" height="630" loading="lazy" />
+  </div>
+  <p class="mdl-img-caption">A small settings.json change can turn Claude Code into a fully automated dev assistant.</p>
+
+  <h2 id="safety">Safety &amp; Best Practices</h2>
+
+  <ol>
+    <li><strong>Test on a sandbox project first.</strong> A bad PreToolUse hook can lock you out of using Claude. Test on a throwaway repo before adding to your main project.</li>
+    <li><strong>Keep hook commands simple.</strong> One-line shell commands are easy to debug. Big bash scripts hidden inside JSON are not.</li>
+    <li><strong>Use matchers to limit scope.</strong> <code>matcher: "Edit|Write"</code> means the hook only fires for those tools — not every single tool.</li>
+    <li><strong>Log hook outputs while developing.</strong> Add <code>&gt; /tmp/hook.log 2&gt;&amp;1</code> at the end of new hooks until you trust them.</li>
+    <li><strong>Never bypass safety.</strong> Hooks should add automation, not skip Claude's permission prompts. Wrapping <code>--no-verify</code> into a hook is asking for trouble.</li>
+  </ol>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">⚠️</span>
+    <p>Hooks run with your user permissions. Anything you can do from the terminal, a hook can do — including deleting files. Read every hook you copy from the internet before pasting it into your settings.</p>
+  </div>
+
+  <p>For more Claude developer context, see our guides on <a href="/blog/claude-skills-feature-guide-2026">Claude Skills Feature</a> and <a href="/blog/claude-agent-sdk-guide-2026">Claude Agent SDK Guide</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Custom Claude Code Hooks for Your Team?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we configure production-grade Claude Code setups — hooks, Skills, Agents, and CI integrations — for engineering teams. We build the automation layer once so your developers spend more time shipping and less time on plumbing.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Custom Hook Library</span>
+        <span>✅ Team settings.json Setup</span>
+        <span>✅ CI/CD Integration</span>
+        <span>✅ Code Quality Hooks</span>
+        <span>✅ Slack &amp; Notification Hooks</span>
+        <span>✅ Developer Training</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Hooks Setup Call →</a>
+      <p class="mdl-cta-sub">No commitment. A 30-minute call to map your team's automation needs.</p>
+    </div>
+  </section>
+
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://docs.claude.com/en/docs/claude-code/hooks" target="_blank" rel="noopener">Anthropic — Official Claude Code Hooks Documentation</a></li>
+      <li><a href="https://docs.claude.com/en/docs/claude-code" target="_blank" rel="noopener">Claude Code — Official Documentation</a></li>
+      <li><a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener">Claude Code — GitHub Repository</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Hooking" target="_blank" rel="noopener">Wikipedia — Software Hooking</a></li>
+    </ul>
+  </section>
+
+  <p>Looking for the best information about <strong>Claude Code hooks</strong>? Quick takeaway: add 2 hooks today. Start with PostToolUse for auto-formatting and Stop for desktop notifications. From there, you will discover more automations naturally. Hooks are the most underused power feature in Claude Code.</p>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What are Claude Code hooks?</h3>
+      <p>Claude Code hooks are shell commands that run automatically when specific events happen in Claude Code — before a tool is used, after a session ends, when Claude stops, and more. They let you automate everything from auto-formatting code to sending notifications to logging activity.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What hook events does Claude Code support?</h3>
+      <p>Common hook events include: PreToolUse (before any tool), PostToolUse (after), Stop (when Claude finishes), UserPromptSubmit (when you send a message), Notification (when Claude needs your attention), and SubagentStop (when a sub-agent ends). Each can run any shell command.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How do I add a Claude Code hook?</h3>
+      <p>Edit ~/.claude/settings.json (or .claude/settings.json in your project). Add a hooks block specifying the event and the command. For example: hooks: {Stop: [{type: 'command', command: 'say done'}]} will make your computer speak 'done' every time Claude finishes a task.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can hooks block Claude actions?</h3>
+      <p>Yes. PreToolUse hooks can prevent dangerous tool calls. For example, you can block any Bash command that contains 'rm -rf' or block Edits to sensitive files. The hook returns a non-zero exit code to deny the action and a clear error message to Claude.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Are hooks safe to use?</h3>
+      <p>Hooks run with your user permissions on your machine — same as any shell command. Be careful with PreToolUse hooks that delete or modify files automatically. Test new hooks on a side project first. Never use hooks to bypass safety checks like Claude Code's permission prompts.</p>
+    </div>
+
+  </section>
+
+</article>

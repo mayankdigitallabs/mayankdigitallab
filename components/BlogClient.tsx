@@ -338,6 +338,9 @@ const coverImages: Record<string, string> = {
   // Laptop screen showing Claude AI with memory list visible
   "claude-memory-feature-guide-2026":
     "https://images.pexels.com/photos/8438932/pexels-photo-8438932.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Terminal showing automated commands triggered by Claude Code events
+  "claude-code-hooks-guide-2026":
+    "https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
