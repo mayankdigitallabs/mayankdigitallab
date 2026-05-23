@@ -317,6 +317,9 @@ const coverImages: Record<string, string> = {
   // Laptop screen with AI email composer — AI email writing tools
   "ai-email-writing-tools-2026":
     "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone showing WhatsApp chatbot conversation — AI WhatsApp chatbot
+  "ai-whatsapp-chatbot-setup-2026":
+    "https://images.pexels.com/photos/4498152/pexels-photo-4498152.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

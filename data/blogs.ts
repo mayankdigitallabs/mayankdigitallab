@@ -1495,6 +1495,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "ai-whatsapp-chatbot-setup-2026",
+    title: "AI WhatsApp Chatbot Setup Guide 2026: Build in 4 Steps + Top 5 Platforms",
+    description:
+      "AI WhatsApp chatbot setup guide 2026 — how to build a smart WhatsApp bot in 4 steps, top 5 platforms with USD pricing, and real-world business use cases.",
+    date: "2026-05-24",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "ai whatsapp chatbot",
+      "whatsapp chatbot setup",
+      "whatsapp business chatbot",
+      "ai whatsapp bot guide",
+      "whatsapp api chatbot",
+      "whatsapp ai agent 2026",
+      "build whatsapp bot",
+      "whatsapp business automation",
+    ],
+    featured: true,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {
