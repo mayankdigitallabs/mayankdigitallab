@@ -308,6 +308,9 @@ const coverImages: Record<string, string> = {
   // Headset with AI voice waveform on screen — AI voice agents
   "ai-voice-agents-customer-support-2026":
     "https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop writing blog content with AI — content services vs DIY
+  "ai-content-writing-services-vs-diy-tools-2026":
+    "https://images.pexels.com/photos/4974915/pexels-photo-4974915.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
