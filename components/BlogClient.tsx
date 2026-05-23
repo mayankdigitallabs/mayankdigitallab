@@ -326,6 +326,9 @@ const coverImages: Record<string, string> = {
   // Sales team reviewing AI-powered pipeline forecasts — sales automation
   "ai-sales-automation-tools-2026":
     "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop and calculator on desk — AI cost small business
+  "ai-cost-small-business-2026":
+    "https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

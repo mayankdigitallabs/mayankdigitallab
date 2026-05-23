@@ -1558,6 +1558,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "ai-cost-small-business-2026",
+    title: "AI Cost for Small Business 2026: Realistic Budget Breakdown",
+    description:
+      "AI cost for small business 2026 — real budget breakdown for content, sales, support, automation. USD pricing tiers, free options, and hidden costs revealed.",
+    date: "2026-05-24",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "ai cost small business",
+      "how much does ai cost",
+      "ai pricing 2026",
+      "ai budget small business",
+      "ai monthly cost",
+      "ai tools cost breakdown",
+      "ai investment small business",
+      "ai subscription cost",
+    ],
+    featured: true,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {
