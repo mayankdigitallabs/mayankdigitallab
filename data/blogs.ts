@@ -1474,6 +1474,27 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     published: true,
   },
+  {
+    slug: "ai-email-writing-tools-2026",
+    title: "AI Email Writing Tools 2026: Top 5 Compared with USD Pricing",
+    description:
+      "AI email writing tools 2026 — top 5 platforms compared for marketing, cold outreach, and customer support emails. USD pricing, free plans, and best use cases.",
+    date: "2026-05-23",
+    category: "AI & Automation",
+    readTime: "8 min read",
+    keywords: [
+      "ai email writing tools",
+      "best ai email writer",
+      "ai email generator",
+      "ai email marketing tools",
+      "lavender ai",
+      "smartwriter ai",
+      "ai cold email tools",
+      "ai email writer free",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

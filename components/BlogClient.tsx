@@ -314,6 +314,9 @@ const coverImages: Record<string, string> = {
   // SEO ranking dashboard with keyword data — AI SEO tools
   "best-ai-seo-tools-2026":
     "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop screen with AI email composer — AI email writing tools
+  "ai-email-writing-tools-2026":
+    "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
