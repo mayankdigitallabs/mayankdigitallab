@@ -297,6 +297,11 @@ const coverImages: Record<string, string> = {
   // Travel and tourism marketing across India
   "tourism-digital-marketing-india-2026":
     "https://images.pexels.com/photos/1134166/pexels-photo-1134166.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── AI series 2026 (global focus) ──
+  // Team reviewing automated marketing workflow on laptop
+  "ai-marketing-automation-small-business-2026":
+    "https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

@@ -1369,6 +1369,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "ai-marketing-automation-small-business-2026",
+    title: "AI Marketing Automation for Small Business: Complete Guide 2026",
+    description:
+      "AI marketing automation for small business 2026 — which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
+    date: "2026-05-23",
+    category: "AI & Automation",
+    readTime: "9 min read",
+    keywords: [
+      "ai marketing automation",
+      "ai marketing automation small business",
+      "marketing automation tools 2026",
+      "ai marketing tools small business",
+      "best marketing automation 2026",
+      "automate marketing tasks",
+      "ai email automation",
+      "ai social media automation",
+    ],
+    featured: true,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {
