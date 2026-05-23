@@ -320,6 +320,9 @@ const coverImages: Record<string, string> = {
   // Smartphone showing WhatsApp chatbot conversation — AI WhatsApp chatbot
   "ai-whatsapp-chatbot-setup-2026":
     "https://images.pexels.com/photos/4498152/pexels-photo-4498152.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Support agent at laptop with AI assistant dashboard — customer service tools
+  "ai-customer-service-tools-2026":
+    "https://images.pexels.com/photos/3865792/pexels-photo-3865792.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
