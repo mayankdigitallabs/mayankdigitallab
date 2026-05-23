@@ -332,6 +332,9 @@ const coverImages: Record<string, string> = {
   // Laptop screen showing Claude AI with custom skill instructions
   "claude-skills-feature-guide-2026":
     "https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer building custom AI agent at multiple screens — Claude Agent SDK
+  "claude-agent-sdk-guide-2026":
+    "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

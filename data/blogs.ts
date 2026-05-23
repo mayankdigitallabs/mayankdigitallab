@@ -1600,6 +1600,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "claude-agent-sdk-guide-2026",
+    title: "Claude Agent SDK Guide 2026: Build Custom AI Agents Step by Step",
+    description:
+      "Claude Agent SDK guide 2026 — build custom AI agents with Anthropic's official SDK. Setup, tools, examples, and real-world agent use cases for businesses.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "9 min read",
+    keywords: [
+      "claude agent sdk",
+      "anthropic agent sdk",
+      "build claude agent",
+      "claude sdk tutorial",
+      "ai agent builder",
+      "custom ai agent claude",
+      "claude agent examples 2026",
+      "anthropic sdk guide",
+    ],
+    featured: true,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {
