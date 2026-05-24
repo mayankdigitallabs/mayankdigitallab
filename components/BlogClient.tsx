@@ -356,6 +356,9 @@ const coverImages: Record<string, string> = {
   // Developer coding on multiple screens — open source AI models Llama Mistral DeepSeek
   "open-source-ai-models-llama-mistral-deepseek-2026":
     "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI system with glowing nodes processing multiple data types — multimodal AI
+  "multimodal-ai-guide-2026":
+    "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
