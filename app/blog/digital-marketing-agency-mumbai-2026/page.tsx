@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in Mumbai 2026 — Mayank Digital Labs",
   description:
-    "Digital marketing agency in Mumbai — SEO, Google Ads, web design & AI automation. Mumbai businesses trust Mayank Digital Labs to grow leads and sales in 2026.",
+    "SEO & Google Ads for Mumbai's fintech, D2C brands & retail — rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency in Mumbai 2026",
     description:
-      "Digital marketing agency in Mumbai — SEO, Google Ads, web design & AI automation. Mumbai businesses trust Mayank Digital Labs to grow leads and sales in 2026.",
+      "SEO & Google Ads for Mumbai's fintech, D2C brands & retail — rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

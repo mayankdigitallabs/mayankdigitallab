@@ -1814,7 +1814,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-mumbai-2026",
     title: "Digital Marketing Agency in Mumbai 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Mumbai — SEO, Google Ads, web design & AI automation. Mumbai businesses trust Mayank Digital Labs to grow leads and sales in 2026.",
+      "SEO & Google Ads for Mumbai's fintech, D2C brands & retail — rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1826,7 +1826,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-bangalore-2026",
     title: "Digital Marketing Agency in Bangalore 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Bangalore — SEO, Google Ads, web design & AI automation. Mayank Digital Labs helps Bangalore businesses grow online in 2026.",
+      "SEO & Google Ads for Bangalore's startups, SaaS companies, and IT firms. Rank #1 in India's Silicon Valley, drive real leads, and scale faster online in 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1838,7 +1838,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-pune-2026",
     title: "Digital Marketing Agency in Pune 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Pune — SEO, Google Ads, web design & AI automation. Pune businesses trust Mayank Digital Labs to grow leads and sales in 2026.",
+      "SEO & Google Ads for Pune's auto, manufacturing, IT firms and education sector. Rank higher on Google, generate real leads, and grow online faster in 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1850,7 +1850,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-hyderabad-2026",
     title: "Digital Marketing Agency in Hyderabad 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Hyderabad — SEO, Google Ads, web design & AI automation. Mayank Digital Labs helps Hyderabad businesses grow online in 2026.",
+      "SEO & Google Ads for Hyderabad's HITEC City startups, pharma firms & real estate. Rank higher, attract quality leads, and scale your business online in 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1862,7 +1862,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-chennai-2026",
     title: "Digital Marketing Agency in Chennai 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Chennai — SEO, Google Ads, web design & AI automation. Chennai businesses trust Mayank Digital Labs to grow leads and sales 2026.",
+      "SEO & Google Ads for Chennai's auto, IT firms, and port-based exporters. Rank #1 in Tamil Nadu's commercial capital and grow your brand faster online 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1874,7 +1874,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-kolkata-2026",
     title: "Digital Marketing Agency in Kolkata 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Kolkata — SEO, Google Ads, web design & AI automation. Kolkata businesses trust Mayank Digital Labs to grow leads online 2026.",
+      "SEO & Google Ads for Kolkata's retail, FMCG, and trading businesses. Rank #1 in East India, attract real leads, and grow your Kolkata business online 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1886,7 +1886,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-jaipur-2026",
     title: "Digital Marketing Agency in Jaipur 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Jaipur — SEO, Google Ads, web design & AI automation. Jaipur businesses trust Mayank Digital Labs to grow leads and sales in 2026.",
+      "SEO & Google Ads for Jaipur's hotels, jewelry brands, and textile exporters. Rank #1 in the Pink City, attract tourists and buyers, and grow online fast 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1898,7 +1898,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-chandigarh-2026",
     title: "Digital Marketing Agency in Chandigarh 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Chandigarh — SEO, Google Ads, web design & AI automation. Mayank Digital Labs helps Chandigarh businesses grow online in 2026.",
+      "SEO & Google Ads for Chandigarh's real estate, IT, and healthcare firms across the Tricity. Rank higher, generate leads, and grow your business online 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1910,7 +1910,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-ahmedabad-2026",
     title: "Digital Marketing Agency in Ahmedabad 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Ahmedabad — SEO, Google Ads, web design & AI automation. Mayank Digital Labs helps Ahmedabad businesses grow online in 2026.",
+      "SEO & Google Ads for Ahmedabad's textile, diamond, pharma, and D2C brands. Rank #1 in Gujarat's business capital, attract real leads, and grow online in 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
@@ -1922,7 +1922,7 @@ export const blogPosts: BlogPost[] = [
     slug: "digital-marketing-agency-amritsar-2026",
     title: "Digital Marketing Agency in Amritsar 2026 — Grow Your Business Online",
     description:
-      "Digital marketing agency in Amritsar — SEO, Google Ads, web design & AI automation. Amritsar businesses trust Mayank Digital Labs to grow leads online 2026.",
+      "SEO & Google Ads for Amritsar's tourism, hospitality, and food brands. Rank #1 in Punjab, attract Golden Temple visitors, and grow your business online 2026.",
     date: "2026-05-24",
     category: "Digital Marketing",
     readTime: "5 min read",
