@@ -344,6 +344,9 @@ const coverImages: Record<string, string> = {
   // Developer at laptop reviewing token cost savings — prompt caching Claude API
   "prompt-caching-claude-api-2026":
     "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Server racks processing large volumes of async AI requests — Claude Batch API
+  "claude-batch-api-guide-2026":
+    "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

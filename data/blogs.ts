@@ -1664,6 +1664,27 @@ export const blogPosts: BlogPost[] = [
     published: true,
   },
   {
+    slug: "claude-batch-api-guide-2026",
+    title: "Claude Batch API Guide 2026: Process Thousands of Prompts at 50% Lower Cost",
+    description:
+      "Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "8 min read",
+    keywords: [
+      "Claude Batch API",
+      "Anthropic Batch API",
+      "Claude API cost reduction",
+      "batch processing AI",
+      "Claude async requests",
+      "message batches Claude",
+      "reduce Claude API cost",
+      "AI bulk processing",
+    ],
+    featured: false,
+    published: true,
+  },
+  {
     slug: "prompt-caching-claude-api-2026",
     title: "Prompt Caching in Claude API 2026: Save Up to 90% on Tokens",
     description:

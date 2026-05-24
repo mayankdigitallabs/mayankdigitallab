@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<meta name="description" content="Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API." />
+<meta name="keywords" content="Claude Batch API, Anthropic Batch API, Claude API cost reduction, batch processing AI, Claude async requests, message batches Claude, reduce Claude API cost, AI bulk processing" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026" />
+<meta property="og:title" content="Claude Batch API Guide 2026: Cut Costs by 50%" />
+<meta property="og:description" content="Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API." />
+<meta property="og:image" content="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Batch API Guide 2026: Cut Costs by 50%" />
+<meta name="twitter:description" content="Process thousands of prompts at 50% lower cost using Claude Batch API. Async results, real examples, when to use it." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+</head>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026#article",
+      "headline": "Claude Batch API Guide 2026: Process Thousands of Prompts at 50% Lower Cost",
+      "description": "Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API.",
+      "image": {"@type":"ImageObject","url":"https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},
+      "author": {"@type":"Organization","name":"Mayank Digital Labs","url":"https://www.mayankdigitallabs.in"},
+      "publisher": {"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished": "2026-05-24T08:00:00+00:00",
+      "dateModified": "2026-05-24T08:00:00+00:00",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026"},
+      "inLanguage": "en",
+      "wordCount": 1550,
+      "timeRequired": "PT8M",
+      "articleSection": "AI & Claude",
+      "keywords": ["Claude Batch API","Anthropic Batch API","batch processing AI","Claude async requests","reduce Claude API cost"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"Claude Batch API Guide 2026","item":"https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"What is the Claude Batch API?","acceptedAnswer":{"@type":"Answer","text":"The Claude Batch API lets you send large numbers of AI requests at once and retrieve results later. It costs 50% less than the standard API and is designed for non-real-time workloads like data processing and bulk content generation."}},
+        {"@type":"Question","name":"How much cheaper is the Claude Batch API?","acceptedAnswer":{"@type":"Answer","text":"The Batch API costs 50% less per token compared to the standard Claude API. For example, Claude Sonnet 3.5 standard costs $3 per million input tokens; batch costs $1.50 per million input tokens."}},
+        {"@type":"Question","name":"How long do batch results take?","acceptedAnswer":{"@type":"Answer","text":"Batch results are typically available within 24 hours. Most batches complete much faster — often within a few minutes for smaller jobs. You poll the API to check when results are ready."}},
+        {"@type":"Question","name":"When should I NOT use the Batch API?","acceptedAnswer":{"@type":"Answer","text":"Don't use the Batch API for real-time applications like chatbots, live search, or anything where users are waiting for an immediate response. Use it only for background, offline processing tasks."}},
+        {"@type":"Question","name":"What is the maximum batch size?","acceptedAnswer":{"@type":"Answer","text":"Each batch can contain up to 10,000 requests, and the total batch size is limited to 256 MB. You can run multiple batches in parallel to process larger datasets."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  /* ── Reset & base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+
+  /* ── Progress bar ── */
+  #mdl-progress {
+    position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+    background: #d4820a; z-index: 9999; transition: width 0.1s linear;
+  }
+
+  /* ── Breadcrumb ── */
+  .mdl-breadcrumb {
+    max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    color: #72665a; letter-spacing: 0.5px;
+  }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+
+  /* ── Article wrapper ── */
+  article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+
+  /* ── Hero image ── */
+  .mdl-hero { width: 100%; border-radius: 12px; margin-bottom: 32px; display: block; }
+  figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; margin-top: 8px; text-align: center; }
+
+  /* ── Typography ── */
+  h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); color: #1a1208; line-height: 1.2; margin-bottom: 16px; }
+  h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  h3 { font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2vw, 1.35rem); color: #1a1208; margin: 32px 0 12px; }
+  p { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 18px; }
+  ul, ol { padding-left: 22px; margin-bottom: 18px; }
+  li { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 6px; }
+  a { color: #d4820a; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: #1a1208; }
+
+  /* ── Meta / tag ── */
+  .mdl-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; background: rgba(212,130,10,0.12); color: #d4820a; border: 1px solid rgba(212,130,10,0.3); padding: 4px 10px; border-radius: 4px; }
+  .mdl-read { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+
+  /* ── AEO answer block ── */
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+
+  /* ── TOC ── */
+  .mdl-toc { background: #fff8ee; border: 1px solid rgba(212,130,10,0.2); border-radius: 8px; padding: 24px 28px; margin: 32px 0; }
+  .mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; color: #72665a; font-family: 'DM Mono', monospace; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-toc ol { padding-left: 18px; }
+  .mdl-toc li { font-size: 14px; margin-bottom: 6px; }
+  .mdl-toc a { color: #d4820a; }
+
+  /* ── Table ── */
+  .mdl-table-wrap { overflow-x: auto; margin: 24px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { background: #1a1208; color: #faf6ee; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; padding: 10px 14px; text-align: left; }
+  td { padding: 10px 14px; border-bottom: 1px solid rgba(26,18,8,0.08); vertical-align: top; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+
+  /* ── Code block ── */
+  pre { background: #1a1208; color: #faf6ee; font-family: 'DM Mono', monospace; font-size: 13px; padding: 20px 24px; border-radius: 8px; overflow-x: auto; margin: 24px 0; line-height: 1.6; }
+  code { font-family: 'DM Mono', monospace; font-size: 13px; background: rgba(212,130,10,0.1); padding: 2px 6px; border-radius: 3px; color: #b86e08; }
+  pre code { background: none; padding: 0; color: inherit; }
+
+  /* ── Callout ── */
+  .mdl-tip { background: #fff8ee; border-left: 4px solid #d4820a; padding: 14px 18px; border-radius: 0 6px 6px 0; margin: 24px 0; font-size: 15px; }
+  .mdl-tip strong { color: #d4820a; }
+  .mdl-warn { background: #fff3cd; border-left: 4px solid #e6a817; padding: 14px 18px; border-radius: 0 6px 6px 0; margin: 24px 0; font-size: 15px; }
+  .mdl-warn strong { color: #b8860b; }
+
+  /* ── Company CTA ── */
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+
+  /* ── FAQ ── */
+  .mdl-faq { margin: 60px 0; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-faq-item p { font-size: 15px; color: #2a221a; margin: 0; }
+
+  /* ── References ── */
+  .mdl-references { margin: 40px 0; }
+  .mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 14px; }
+  .mdl-references ul { padding-left: 20px; }
+  .mdl-references li { font-size: 14px; margin-bottom: 8px; }
+
+  @media (max-width: 600px) {
+    article { padding: 24px 16px 60px; }
+    pre { font-size: 12px; padding: 14px 16px; }
+  }
+</style>
+
+<div id="mdl-progress"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Claude Batch API Guide 2026</span>
+</nav>
+
+<article lang="en">
+
+  <div class="mdl-meta">
+    <span class="mdl-tag">AI &amp; Claude</span>
+    <span class="mdl-read">8 min read · May 24, 2026</span>
+  </div>
+
+  <h1>Claude Batch API Guide 2026: Process Thousands of Prompts at 50% Lower Cost</h1>
+
+  <figure>
+    <img
+      class="mdl-hero"
+      src="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="claude batch api — server racks processing large volumes of AI requests in a data center"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Claude Batch API lets you process thousands of requests asynchronously at half the standard API cost.</figcaption>
+  </figure>
+
+  <p>
+    Running the Claude API at scale gets expensive fast. If you're processing hundreds or thousands of prompts for
+    data analysis, content generation, or document classification, the standard API bill adds up quickly.
+    The <strong>Claude Batch API</strong> is Anthropic's answer: send large volumes of requests asynchronously
+    and get results at <strong>50% lower cost per token</strong>.
+  </p>
+  <p>
+    This guide explains how the Batch API works, when to use it, and includes copy-paste Python and TypeScript
+    examples so you can start saving immediately.
+  </p>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#what-is-batch-api">What is the Claude Batch API?</a></li>
+      <li><a href="#how-it-works">How It Works — Step by Step</a></li>
+      <li><a href="#pricing">Batch API Pricing Comparison</a></li>
+      <li><a href="#use-cases">Best Use Cases</a></li>
+      <li><a href="#python-example">Python Example</a></li>
+      <li><a href="#typescript-example">TypeScript Example</a></li>
+      <li><a href="#limits">Limits and Constraints</a></li>
+      <li><a href="#batch-vs-standard">Batch API vs Standard API</a></li>
+      <li><a href="#tips">Tips for Best Results</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is-batch-api">What is the Claude Batch API?</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>The Claude Batch API</strong> is an asynchronous endpoint that lets you submit large groups of AI requests at once and retrieve results when they're ready — at 50% lower cost than the standard API. It is designed for workloads where users are not waiting for an instant response.</p>
+  </div>
+
+  <p>
+    The standard Claude API is synchronous — you send a request, and you wait for a response before sending the next one.
+    This is perfect for chatbots and interactive tools. But if you're running AI across 10,000 product descriptions,
+    you don't need instant results. You just need results.
+  </p>
+  <p>
+    The Batch API changes the model: you queue up all your requests in one call, Anthropic processes them in the background,
+    and you retrieve the results when they're done. The trade-off is latency (up to 24 hours) — and the reward is
+    a <strong>50% discount on every token</strong>.
+  </p>
+
+  <h2 id="how-it-works">How It Works — Step by Step</h2>
+
+  <ol>
+    <li><strong>Create a batch:</strong> POST a list of up to 10,000 requests to the Batch API endpoint.</li>
+    <li><strong>Receive a batch ID:</strong> Anthropic queues your job and returns a unique batch ID immediately.</li>
+    <li><strong>Poll for status:</strong> Check the batch status periodically using the batch ID.</li>
+    <li><strong>Retrieve results:</strong> When the batch is complete, download results using the retrieval endpoint.</li>
+    <li><strong>Process output:</strong> Each result maps back to your custom <code>custom_id</code> so you know which response matches which request.</li>
+  </ol>
+
+  <div class="mdl-tip">
+    <strong>Tip:</strong> Assign a meaningful <code>custom_id</code> to each request (like a product ID or row number).
+    This makes it easy to map results back to your dataset.
+  </div>
+
+  <h2 id="pricing">Batch API Pricing Comparison</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Standard Input</th><th>Batch Input</th><th>Standard Output</th><th>Batch Output</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Claude Opus 4</td><td>$15 / MTok</td><td>$7.50 / MTok</td><td>$75 / MTok</td><td>$37.50 / MTok</td></tr>
+        <tr><td>Claude Sonnet 4</td><td>$3 / MTok</td><td>$1.50 / MTok</td><td>$15 / MTok</td><td>$7.50 / MTok</td></tr>
+        <tr><td>Claude Haiku 4.5</td><td>$0.80 / MTok</td><td>$0.40 / MTok</td><td>$4 / MTok</td><td>$2 / MTok</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>MTok = 1 million tokens. Batch pricing is always exactly 50% of standard pricing for both input and output tokens.</p>
+
+  <h3>Real Cost Example</h3>
+  <p>
+    Suppose you need to classify 50,000 customer support tickets using Claude Sonnet 4.
+    Each ticket is ~200 tokens in, ~50 tokens out.
+  </p>
+  <ul>
+    <li><strong>Standard API:</strong> (50,000 × 200 × $3 + 50,000 × 50 × $15) / 1,000,000 = <strong>$67.50</strong></li>
+    <li><strong>Batch API:</strong> (50,000 × 200 × $1.50 + 50,000 × 50 × $7.50) / 1,000,000 = <strong>$33.75</strong></li>
+    <li><strong>Savings: $33.75 per run</strong></li>
+  </ul>
+
+  <h2 id="use-cases">Best Use Cases for the Batch API</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr><th>Use Case</th><th>Why Batch Works</th><th>Example</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Content generation at scale</td><td>No user waiting for output</td><td>Generate 5,000 product descriptions overnight</td></tr>
+        <tr><td>Document classification</td><td>Offline, background processing</td><td>Classify 100,000 support emails by category</td></tr>
+        <tr><td>Data enrichment</td><td>Large dataset, no real-time need</td><td>Add AI-generated summaries to a CRM database</td></tr>
+        <tr><td>Sentiment analysis</td><td>Batch analytics jobs</td><td>Analyze 20,000 customer reviews per week</td></tr>
+        <tr><td>Translation pipelines</td><td>Scheduled overnight runs</td><td>Translate product catalog to 8 languages</td></tr>
+        <tr><td>Training data generation</td><td>Generate synthetic examples for ML models</td><td>Create 10,000 Q&amp;A pairs from documents</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="python-example">Python Example</h2>
+
+  <p>Install the Anthropic SDK: <code>pip install anthropic</code></p>
+
+  <h3>Step 1 — Create a Batch</h3>
+<pre><code>import anthropic
+
+client = anthropic.Anthropic(api_key="your-api-key")
+
+# Build a list of requests
+requests = []
+products = [
+    {"id": "prod_001", "name": "Wireless Headphones", "specs": "40mm drivers, ANC, 30h battery"},
+    {"id": "prod_002", "name": "Laptop Stand", "specs": "Aluminium, adjustable height, 10kg capacity"},
+    {"id": "prod_003", "name": "USB-C Hub", "specs": "7-in-1, 4K HDMI, 100W PD, USB 3.0"},
+]
+
+for product in products:
+    requests.append({
+        "custom_id": product["id"],
+        "params": {
+            "model": "claude-sonnet-4-5",
+            "max_tokens": 150,
+            "messages": [{
+                "role": "user",
+                "content": f"Write a compelling 2-sentence product description for: {product['name']}. Specs: {product['specs']}"
+            }]
+        }
+    })
+
+# Submit the batch
+batch = client.messages.batches.create(requests=requests)
+print(f"Batch created: {batch.id}")
+print(f"Status: {batch.processing_status}")</code></pre>
+
+  <h3>Step 2 — Poll for Completion</h3>
+<pre><code>import time
+
+batch_id = batch.id
+
+while True:
+    batch_status = client.messages.batches.retrieve(batch_id)
+    status = batch_status.processing_status
+
+    if status == "ended":
+        print("Batch complete!")
+        break
+    elif status in ("errored", "canceled", "expired"):
+        print(f"Batch failed with status: {status}")
+        break
+
+    print(f"Status: {status} — waiting 30 seconds...")
+    time.sleep(30)</code></pre>
+
+  <h3>Step 3 — Retrieve Results</h3>
+<pre><code>results = {}
+
+for result in client.messages.batches.results(batch_id):
+    custom_id = result.custom_id
+    if result.result.type == "succeeded":
+        text = result.result.message.content[0].text
+        results[custom_id] = text
+        print(f"{custom_id}: {text[:80]}...")
+    else:
+        print(f"{custom_id}: Error — {result.result.error.type}")</code></pre>
+
+  <h2 id="typescript-example">TypeScript Example</h2>
+
+  <p>Install: <code>npm install @anthropic-ai/sdk</code></p>
+
+<pre><code>import Anthropic from "@anthropic-ai/sdk";
+
+const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+
+async function runBatch() {
+  // Create batch
+  const batch = await client.messages.batches.create({
+    requests: [
+      {
+        custom_id: "email_001",
+        params: {
+          model: "claude-sonnet-4-5",
+          max_tokens: 200,
+          messages: [{ role: "user", content: "Summarize this support email in one sentence: 'My order arrived broken and I need a replacement ASAP'" }],
+        },
+      },
+      {
+        custom_id: "email_002",
+        params: {
+          model: "claude-sonnet-4-5",
+          max_tokens: 200,
+          messages: [{ role: "user", content: "Summarize this support email in one sentence: 'I was charged twice for the same subscription'" }],
+        },
+      },
+    ],
+  });
+
+  console.log("Batch ID:", batch.id);
+
+  // Poll until complete
+  let status = batch.processing_status;
+  while (status !== "ended") {
+    await new Promise((r) => setTimeout(r, 10000));
+    const updated = await client.messages.batches.retrieve(batch.id);
+    status = updated.processing_status;
+    console.log("Status:", status);
+  }
+
+  // Retrieve results
+  for await (const result of await client.messages.batches.results(batch.id)) {
+    if (result.result.type === "succeeded") {
+      const text = result.result.message.content[0];
+      if (text.type === "text") {
+        console.log(`${result.custom_id}:`, text.text);
+      }
+    }
+  }
+}
+
+runBatch();</code></pre>
+
+  <h2 id="limits">Limits and Constraints</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr><th>Limit</th><th>Value</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Max requests per batch</td><td>10,000</td></tr>
+        <tr><td>Max batch size</td><td>256 MB</td></tr>
+        <tr><td>Max processing time</td><td>24 hours</td></tr>
+        <tr><td>Result expiry</td><td>29 days after creation</td></tr>
+        <tr><td>Concurrent batches</td><td>No hard limit (subject to rate limits)</td></tr>
+        <tr><td>Supported models</td><td>All Claude 3.x and Claude 4.x models</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mdl-warn">
+    <strong>Note:</strong> Results expire 29 days after batch creation. Download and store your results before then.
+  </div>
+
+  <h2 id="batch-vs-standard">Batch API vs Standard API</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr><th>Factor</th><th>Standard API</th><th>Batch API</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Response time</td><td>Real-time (seconds)</td><td>Async (minutes to 24 hours)</td></tr>
+        <tr><td>Cost</td><td>Full price</td><td>50% discount</td></tr>
+        <tr><td>Max requests per call</td><td>1</td><td>10,000</td></tr>
+        <tr><td>Best for</td><td>Chatbots, live search, interactive tools</td><td>Data pipelines, bulk processing, scheduled jobs</td></tr>
+        <tr><td>Streaming support</td><td>Yes</td><td>No</td></tr>
+        <tr><td>Result retrieval</td><td>Immediate</td><td>Poll or webhook</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="tips">Tips for Best Results</h2>
+
+  <ul>
+    <li><strong>Always set a unique custom_id.</strong> Use your database primary key or a UUID so you can match results back easily.</li>
+    <li><strong>Start small.</strong> Test with 10–50 requests before scaling to 10,000. Confirm your prompts produce the right output format first.</li>
+    <li><strong>Handle errors per request.</strong> Individual requests in a batch can fail without failing the whole batch. Check each result's type.</li>
+    <li><strong>Use Claude Haiku for high-volume, simple tasks.</strong> At $0.40 / MTok input (batch), it's the most cost-effective option for classification and short-form generation.</li>
+    <li><strong>Download results before day 29.</strong> Set a reminder — results expire and are deleted after 29 days.</li>
+    <li><strong>Combine with prompt caching.</strong> If many requests share a long system prompt, add prompt caching to reduce costs further. See our <a href="/blog/prompt-caching-claude-api-2026">prompt caching guide</a>.</li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Need Help Building AI Pipelines for Your Business?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we build custom AI automation systems — from Claude API integrations
+        and batch processing pipelines to n8n workflows and CRM automation.
+        Whether you're a startup or an established brand, we build systems that get real results.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Claude &amp; OpenAI API Integration</span>
+        <span>✅ AI Batch Processing Pipelines</span>
+        <span>✅ n8n Automation Workflows</span>
+        <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+        <span>✅ SEO &amp; Content Marketing</span>
+        <span>✅ Website Design &amp; Development</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is the Claude Batch API?</h3>
+      <p>
+        The Claude Batch API is an asynchronous endpoint that lets you submit up to 10,000 AI requests at once and retrieve results later
+        — at 50% lower cost than the real-time standard API. It's designed for non-interactive, background processing workloads.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much cheaper is the Claude Batch API?</h3>
+      <p>
+        The Batch API costs exactly 50% less per token for both input and output. For example, Claude Sonnet 4 standard costs
+        $3 per million input tokens; batch costs $1.50 per million input tokens.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long do batch results take?</h3>
+      <p>
+        Results are available within 24 hours, but most batches complete much faster — sometimes within minutes for smaller jobs.
+        You check the status by polling the API with your batch ID.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>When should I NOT use the Batch API?</h3>
+      <p>
+        Don't use the Batch API for real-time applications like chatbots, live search, or any feature where a user is actively
+        waiting for a response. Use the standard API for those cases.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is the maximum batch size?</h3>
+      <p>
+        Each batch can contain up to 10,000 requests with a total size limit of 256 MB. You can run multiple batches in parallel
+        to handle larger datasets.
+      </p>
+    </div>
+  </section>
+
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/message-batches" target="_blank" rel="noopener">Anthropic Docs — Message Batches</a></li>
+      <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic Pricing — Official API Pricing Page</a></li>
+      <li><a href="/blog/prompt-caching-claude-api-2026">Prompt Caching in Claude API 2026 — Save 90% on Tokens</a></li>
+      <li><a href="/blog/claude-agent-sdk-guide-2026">Claude Agent SDK Guide 2026 — Build Custom AI Agents</a></li>
+    </ul>
+  </section>
+
+</article>
+
+<script>
+  const bar = document.getElementById('mdl-progress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    if (bar) bar.style.width = pct + '%';
+  });
+</script>
