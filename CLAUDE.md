@@ -146,6 +146,29 @@ Terms, privacy policy, and all content pages should be indexable.
 
 If you see `robots: { index: false }` in any page.tsx, it is almost certainly wrong. Remove it.
 
+### Mistake 9 — Adding meta description, OG, and Twitter tags inside HTML data files
+
+NEVER add `<meta name="description">`, `<meta name="keywords">`, `<meta property="og:*">`, `<meta name="twitter:*">`, or `<meta charset>` inside `/data/[slug].html`.
+
+**Why:** These files are injected into the page body via `dangerouslySetInnerHTML`. Any `<meta>` tag in the file renders in the **body**, not the `<head>`. This causes:
+- "Meta description outside head" error in Screaming Frog
+- "Multiple meta descriptions" error (page.tsx sets one in head, HTML file sets another in body)
+- OG and Twitter tags in body may not be read by social scrapers
+
+All of these are already set correctly in `app/blog/[slug]/page.tsx` via the `metadata` export — Next.js puts them in the real `<head>`.
+
+```html
+❌ <meta name="description" content="..." />   ← in body = ignored / duplicate
+❌ <meta name="keywords" content="..." />
+❌ <meta property="og:title" content="..." />
+❌ <meta name="twitter:card" content="..." />
+❌ <meta charset="utf-8" />
+
+✅ (only in page.tsx metadata export)
+```
+
+The only meta-related tags allowed in HTML data files are: `<meta name="..." content="...">` that are part of the actual article content (rare), and the Google Fonts `<link rel="preconnect">` and `<link rel="stylesheet">` tags for Fraunces/Instrument Sans/DM Mono fonts.
+
 ### Mistake 8 — Blocking /_next/ in robots.txt
 
 NEVER add `/_next/` to the `disallow` list in `app/robots.ts`. This path serves ALL Next.js JavaScript, CSS, and optimized images. Blocking it prevents Google from rendering your pages.
