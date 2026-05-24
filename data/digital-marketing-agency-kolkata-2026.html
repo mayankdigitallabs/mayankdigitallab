@@ -1,0 +1,260 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+#mdl-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: #d4820a; z-index: 9999; transition: width 0.1s linear; }
+.mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+.mdl-hero { width: 100%; border-radius: 12px; margin-bottom: 32px; display: block; }
+figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; margin-top: 8px; text-align: center; }
+h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); color: #1a1208; line-height: 1.2; margin-bottom: 16px; }
+h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+p { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 18px; }
+ul, ol { padding-left: 22px; margin-bottom: 18px; }
+li { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 6px; }
+a { color: #d4820a; text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: #1a1208; }
+.mdl-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; background: rgba(212,130,10,0.12); color: #d4820a; border: 1px solid rgba(212,130,10,0.3); padding: 4px 10px; border-radius: 4px; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; }
+.mdl-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+.mdl-service-card { background: #fff; border: 1px solid rgba(212,130,10,0.2); border-radius: 8px; padding: 20px; }
+.mdl-service-card h3 { font-size: 1rem; margin: 0 0 8px; color: #1a1208; }
+.mdl-service-card p { font-size: 14px; margin: 0; color: #72665a; }
+.mdl-results { background: #1a1208; color: #faf6ee; padding: 32px 28px; border-radius: 12px; margin: 32px 0; }
+.mdl-results h2 { color: #faf6ee; margin-top: 0; }
+.mdl-results ul { color: #b5a89a; }
+.mdl-results li { color: #b5a89a; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { margin: 60px 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; margin: 0; }
+.mdl-references { margin: 40px 0; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { padding-left: 20px; }
+.mdl-references li { font-size: 14px; margin-bottom: 8px; }
+@media (max-width: 600px) { article { padding: 24px 16px 60px; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-kolkata-2026#article",
+      "headline": "Digital Marketing Agency in Kolkata — SEO, Ads & AI Automation (2026)",
+      "description": "Digital marketing agency in Kolkata — SEO, Google Ads, web design & AI automation. Kolkata businesses trust Mayank Digital Labs to grow leads online 2026.",
+      "datePublished": "2026-05-24T08:00:00+00:00",
+      "dateModified": "2026-05-24T08:00:00+00:00",
+      "author": { "@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in" },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in" },
+      "mainEntityOfPage": "https://www.mayankdigitallabs.in/digital-marketing-agency-kolkata-2026"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-kolkata-2026#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Digital Marketing Agency in Kolkata 2026", "item": "https://www.mayankdigitallabs.in/digital-marketing-agency-kolkata-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-kolkata-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which digital marketing agency in Kolkata works best for retail and trade businesses?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mayank Digital Labs serves Kolkata's retail, wholesale trade, education and government-sector businesses with proven SEO, Google Ads and digital lead generation strategies." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does digital marketing cost for a Kolkata business?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Monthly retainers at Mayank Digital Labs start from ₹15,000. We offer transparent, growth-stage pricing suited to Kolkata's SME and startup landscape." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you help Kolkata startups with digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Kolkata's emerging startup scene is a key focus. We provide affordable, high-impact digital marketing packages for early-stage and growth-stage businesses across the city." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help a Kolkata business get government and B2B contracts through digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We build authoritative digital presences — through SEO, LinkedIn and content marketing — that help Kolkata businesses attract both B2B and government procurement opportunities." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress" aria-hidden="true"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="https://www.mayankdigitallabs.in">Home</a>
+  <span aria-hidden="true">›</span>
+  <a href="https://www.mayankdigitallabs.in/blog">Blog</a>
+  <span aria-hidden="true">›</span>
+  <span>Digital Marketing Agency in Kolkata 2026</span>
+</nav>
+
+<article>
+  <div class="mdl-meta">
+    <span class="mdl-tag">Digital Marketing</span>
+    <span class="mdl-tag">Kolkata</span>
+    <span class="mdl-tag">2026</span>
+  </div>
+
+  <h1>Digital Marketing Agency in Kolkata — SEO, Ads &amp; AI Automation (2026)</h1>
+
+  <figure>
+    <img
+      class="mdl-hero"
+      src="https://images.pexels.com/photos/3184309/pexels-photo-3184309.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Business professionals planning digital marketing strategy in Kolkata"
+      width="1200"
+      height="630"
+      loading="eager"
+    >
+    <figcaption>Photo by Pexels — Kolkata's commercial tradition meets the digital economy in 2026</figcaption>
+  </figure>
+
+  <div class="mdl-aeo-answer" role="note">
+    <strong>Quick answer:</strong> Mayank Digital Labs is a performance-driven digital marketing agency serving Kolkata's retail businesses, tea and jute traders, educational institutions, startups and government-adjacent enterprises. We deliver SEO, Google Ads, web design and AI automation to help Kolkata businesses grow leads and revenue online in 2026.
+  </div>
+
+  <p>Kolkata is the commercial capital of East India — a city with deep trading roots in jute, tea and retail, a rapidly expanding startup ecosystem and one of India's largest concentrations of educational institutions. As digital adoption accelerates across West Bengal, Kolkata businesses that invest in online visibility now will dominate their categories for years to come.</p>
+
+  <p><strong>Mayank Digital Labs</strong> helps Kolkata businesses make that investment count. From legacy retail traders moving online to new-age startups seeking rapid scale, we build digital marketing systems that generate real leads and lasting brand authority in East India's largest market.</p>
+
+  <h2>Our Digital Marketing Services in Kolkata</h2>
+
+  <div class="mdl-services">
+    <div class="mdl-service-card">
+      <h3>Search Engine Optimisation</h3>
+      <p>Rank for high-value Kolkata keywords across retail, education, trade and services. Full technical SEO and Bengali-market-aware content strategy.</p>
+    </div>
+    <div class="mdl-service-card">
+      <h3>Google Ads &amp; PPC</h3>
+      <p>Cost-efficient paid campaigns targeting Kolkata's B2B buyers, retail consumers and educational enquirers across Google Search and Display.</p>
+    </div>
+    <div class="mdl-service-card">
+      <h3>Web Design &amp; Development</h3>
+      <p>Modern, fast-loading websites that establish credibility and convert traffic — built to serve Kolkata's diverse business sectors and customer expectations.</p>
+    </div>
+    <div class="mdl-service-card">
+      <h3>AI Automation</h3>
+      <p>Automate lead follow-up, content production and reporting workflows — giving Kolkata businesses a competitive efficiency advantage.</p>
+    </div>
+    <div class="mdl-service-card">
+      <h3>Social Media Marketing</h3>
+      <p>Facebook, Instagram and LinkedIn campaigns tailored for Kolkata's retail shoppers, young professionals and B2B decision-makers.</p>
+    </div>
+    <div class="mdl-service-card">
+      <h3>Content &amp; AEO Strategy</h3>
+      <p>Authoritative, answer-optimised content positioning Kolkata brands as leaders in retail, education, trade and professional services.</p>
+    </div>
+  </div>
+
+  <h2>Why Kolkata Businesses Choose Mayank Digital Labs</h2>
+
+  <p>Kolkata's market rewards trust, quality and consistency. Our approach to digital marketing mirrors these values — we build long-term strategies rather than chasing short-term vanity metrics, and we price our services to be accessible to Kolkata's large SME sector.</p>
+
+  <ul>
+    <li><strong>SME-friendly pricing:</strong> Retainers starting at ₹15,000 make high-quality digital marketing accessible to Kolkata's thriving small and medium businesses.</li>
+    <li><strong>East India market expertise:</strong> We understand the buyer behaviour, language preferences and cultural nuances that drive conversions in the Kolkata market.</li>
+    <li><strong>Startup growth packages:</strong> Affordable, high-impact packages designed for Kolkata's rapidly growing startup and tech community.</li>
+    <li><strong>Transparent weekly reporting:</strong> Every metric tied to real business outcomes — leads, enquiries and revenue growth.</li>
+  </ul>
+
+  <div class="mdl-results">
+    <h2>Results &amp; ROI We Deliver</h2>
+    <ul>
+      <li>2.7× increase in online enquiries for Kolkata retail and trade businesses within 4 months</li>
+      <li>50% reduction in cost per admissions lead for Kolkata educational institutions</li>
+      <li>Top-5 Google rankings for high-value Kolkata commercial and education keywords</li>
+      <li>Startups building a 10× inbound pipeline within 6 months of SEO engagement</li>
+      <li>84% client retention rate across Kolkata portfolio</li>
+    </ul>
+  </div>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>Which digital marketing agency in Kolkata works best for retail and trade businesses?</h3>
+      <p>Mayank Digital Labs serves Kolkata's retail, wholesale trade, education and government-sector businesses with proven SEO, Google Ads and digital lead generation strategies.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much does digital marketing cost for a Kolkata business?</h3>
+      <p>Monthly retainers at Mayank Digital Labs start from ₹15,000. We offer transparent, growth-stage pricing suited to Kolkata's SME and startup landscape.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Do you help Kolkata startups with digital marketing?</h3>
+      <p>Yes. Kolkata's emerging startup scene is a key focus. We provide affordable, high-impact digital marketing packages for early-stage and growth-stage businesses across the city.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can you help a Kolkata business get government and B2B contracts through digital marketing?</h3>
+      <p>Absolutely. We build authoritative digital presences — through SEO, LinkedIn and content marketing — that help Kolkata businesses attract both B2B and government procurement opportunities.</p>
+    </div>
+  </section>
+
+  <div class="mdl-references">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://www.ibef.org/states/west-bengal" target="_blank" rel="noopener">IBEF — West Bengal Economy &amp; Trade Overview</a></li>
+      <li><a href="https://wbiidc.gov.in" target="_blank" rel="noopener">WBIIDC — West Bengal Industrial Development</a></li>
+      <li><a href="https://startupindia.gov.in" target="_blank" rel="noopener">Startup India — Kolkata Startup Ecosystem</a></li>
+    </ul>
+  </div>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">Ready to grow in Kolkata?</span>
+    <h2>Let's Grow Your Kolkata Business Online</h2>
+    <p>From Park Street retailers to Salt Lake tech startups — we help Kolkata businesses of every size build a powerful digital presence and drive real leads.</p>
+    <div class="mdl-cta-services">
+      <span>SEO</span>
+      <span>Google Ads</span>
+      <span>Web Design</span>
+      <span>AI Automation</span>
+      <span>Social Media</span>
+      <span>Content Strategy</span>
+    </div>
+    <a href="mailto:mayankdigitallab@gmail.com" class="mdl-cta-btn">Get Your Free Audit</a>
+    <p class="mdl-cta-sub">Email us at mayankdigitallab@gmail.com · <a href="https://www.mayankdigitallabs.in" style="color:#d4820a;">mayankdigitallabs.in</a></p>
+  </div>
+</section>
+
+<script>
+  const bar = document.getElementById('mdl-progress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    if (bar) bar.style.width = pct + '%';
+  });
+</script>

@@ -362,6 +362,27 @@ const coverImages: Record<string, string> = {
   // Developer on multiple screens using Google AI products — Google AI 2026 guide
   "google-ai-complete-guide-2026":
     "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // ── India metro city pages ──
+  "digital-marketing-agency-mumbai-2026":
+    "https://images.pexels.com/photos/3184294/pexels-photo-3184294.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bangalore-2026":
+    "https://images.pexels.com/photos/3184297/pexels-photo-3184297.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-pune-2026":
+    "https://images.pexels.com/photos/3184300/pexels-photo-3184300.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-hyderabad-2026":
+    "https://images.pexels.com/photos/3184303/pexels-photo-3184303.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-chennai-2026":
+    "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-kolkata-2026":
+    "https://images.pexels.com/photos/3184309/pexels-photo-3184309.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-jaipur-2026":
+    "https://images.pexels.com/photos/3184312/pexels-photo-3184312.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-chandigarh-2026":
+    "https://images.pexels.com/photos/3184315/pexels-photo-3184315.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-ahmedabad-2026":
+    "https://images.pexels.com/photos/3184318/pexels-photo-3184318.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-amritsar-2026":
+    "https://images.pexels.com/photos/3184321/pexels-photo-3184321.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
