@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Top 5 Reasons Your Gurugram Business Needs SEO in 2026",
+  title: "Gurugram Business SEO Guide 2026",
   description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats top competitors, and grows your revenue fast.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",

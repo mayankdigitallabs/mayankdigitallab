@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best IDE for Coding 2026: VS Code vs JetBrains vs Cursor",
+  title: "Best IDE 2026: VS Code vs JetBrains",
   description: "Best IDE for coding in 2026: compare VS Code, JetBrains, Cursor, and Vim by speed, AI features, and pricing to choose the right editor fast. Free & paid.",
   alternates: {
     canonical:

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Custom Website Development Greater Noida 2026 — Full Guide",
+  title: "Custom Website Dev Greater Noida 2026",
   description: "Custom website development in Greater Noida explained — what it means, why it beats templates, real costs, and how to hire the right developer in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/custom-website-development-greater-noida-2026",

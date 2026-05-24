@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Facebook Ads for Local Business 2026: Full Beginner Guide",
+  title: "Facebook Ads for Local Business 2026",
   description: "Run Facebook Ads for your local business in 2026. Step-by-step guide to targeting, budgets, and ad types that actually bring real customers — not just likes.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/facebook-ads-local-business-guide-2026",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents for Customer Support: Guide 2026",
+  title: "AI Voice Agents for Support 2026",
   description:
     "AI voice agents for customer support 2026 — how they work, top 6 platforms with USD pricing, setup steps, and real cost savings vs human call centers.",
   alternates: {

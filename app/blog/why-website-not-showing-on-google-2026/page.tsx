@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Why Website Not Showing on Google 2026: 9 Fixes",
+  title: "Why Website Not Showing on Google 2026",
   description: "Website not showing on Google? Discover 9 proven reasons why Google ignores your site in 2026 — and exact fixes you can apply today to start ranking fast.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/why-website-not-showing-on-google-2026",

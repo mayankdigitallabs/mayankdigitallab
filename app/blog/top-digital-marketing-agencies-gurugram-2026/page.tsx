@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Top 10 Digital Marketing Agencies in Gurugram 2026",
+  title: "Top Digital Marketing Agencies 2026",
   description: "Compare the top 10 digital marketing agencies in Gurugram 2026. Services, pricing, and who each agency is best for — find the right fit for your business.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/top-digital-marketing-agencies-gurugram-2026",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Claude Skills Feature 2026: Build & Use Guide",
+  title: "Claude Skills Feature Guide 2026",
   description:
     "Claude Skills feature 2026 — what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide.",
   alternates: {

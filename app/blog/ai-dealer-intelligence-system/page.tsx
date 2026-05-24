@@ -5,7 +5,7 @@ import path from "node:path";
 import { faqSchemas } from "@/lib/faq-schemas";
 
 export const metadata: Metadata = {
-  title: "AI-Powered Dealer Intelligence System Guide 2026 | Mayank Digital Lab",
+  title: "AI Dealer Intelligence System 2026",
   description: "Build an AI dealer intelligence system from scratch: scoring, WhatsApp automation, and Google Sheets pipeline guide for global B2B manufacturers in 2026.",
   keywords: ["AI dealer intelligence", "B2B sales automation", "WhatsApp automation", "Google Apps Script", "lead scoring"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-dealer-intelligence-system" },

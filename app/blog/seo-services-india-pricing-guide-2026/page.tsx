@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "SEO Services in India 2026: Pricing, Deliverables, and Timelines",
+  title: "SEO Services India 2026: Pricing Guide",
   description: "SEO services in India pricing guide for 2026: monthly retainers, deliverables, timelines, and how to choose the right SEO agency for real ROI.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/seo-services-india-pricing-guide-2026" },
   openGraph: {

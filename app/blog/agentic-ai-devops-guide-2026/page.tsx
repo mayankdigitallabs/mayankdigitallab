@@ -8,7 +8,7 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("agentic-ai-devops-guide-2026")!;
   return {
-    title: `${post.title} | Mayank Digital Lab`,
+    title: "Agentic AI in DevOps Guide 2026",
     description: post.description,
     keywords: post.keywords ?? [],
     authors: [{ name: "Mayank Digital Lab" }],

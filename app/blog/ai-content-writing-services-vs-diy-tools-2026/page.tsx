@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Content Writing Services vs DIY Tools 2026",
+  title: "AI Content Writing vs DIY Tools 2026",
   description:
     "AI content writing services vs DIY AI tools 2026 — cost, quality, speed, and time compared. Find which option saves you the most for your business in 2026.",
   alternates: {

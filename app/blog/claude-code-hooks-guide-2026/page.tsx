@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Claude Code Hooks Guide 2026: Automate Your Workflow",
+  title: "Claude Code Hooks Guide 2026",
   description:
     "Claude Code Hooks guide 2026 — what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes.",
   alternates: {

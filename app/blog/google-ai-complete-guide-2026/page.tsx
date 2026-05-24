@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Google AI 2026: Complete Guide to Every Product Launched",
+  title: "Google AI Complete Guide 2026",
   description:
     "Google AI 2026 — Gemini 2.5 Pro, Veo 3, Project Astra, Imagen 4, and NotebookLM. Pricing, use cases, step-by-step setup for developers and businesses.",
   alternates: {

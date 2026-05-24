@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is Claude Mythos? AI Security Guide 2026",
+  title: "Claude Mythos AI Security Guide 2026",
   description:
     "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
   alternates: {

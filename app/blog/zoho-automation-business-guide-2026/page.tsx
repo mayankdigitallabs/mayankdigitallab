@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Zoho Automation for Your Business: Step-by-Step 2026",
+  title: "Zoho Automation Business Guide 2026",
   description: "Connect Zoho automation to your business in 2026. Step-by-step guide to automate emails, invoices, leads & more. Save 15+ hours/week starting today.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/zoho-automation-business-guide-2026",

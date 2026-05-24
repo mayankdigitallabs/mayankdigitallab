@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Claude Batch API Guide 2026: Cut Costs by 50%",
+  title: "Claude Batch API Guide 2026",
   description:
     "Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API.",
   alternates: {

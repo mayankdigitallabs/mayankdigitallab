@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Marketing Automation for Small Business: Guide 2026",
+  title: "AI Marketing Automation SMBs 2026",
   description:
     "AI marketing automation for small business 2026 — which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
   alternates: {

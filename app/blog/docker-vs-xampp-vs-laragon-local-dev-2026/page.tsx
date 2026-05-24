@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Docker vs XAMPP vs Laragon 2026: Which Local Setup Is Best?",
+  title: "Docker vs XAMPP vs Laragon 2026",
   description: "Docker vs XAMPP vs Laragon in 2026: compare setup time, performance, and developer workflow to choose the best local environment for your projects.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/docker-vs-xampp-vs-laragon-local-dev-2026",

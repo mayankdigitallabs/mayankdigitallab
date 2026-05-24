@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Customer Service Tools 2026: Top 6 Compared",
+  title: "AI Customer Service Tools 2026",
   description:
     "AI customer service tools 2026 — top 6 platforms compared for SMBs and startups. USD pricing, key features, free plans, and how to pick the right tool fast.",
   alternates: {

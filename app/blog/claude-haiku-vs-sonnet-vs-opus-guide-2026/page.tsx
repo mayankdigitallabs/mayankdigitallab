@@ -8,7 +8,7 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("claude-haiku-vs-sonnet-vs-opus-guide-2026")!;
   return {
-    title: `${post.title} | Mayank Digital Lab`,
+    title: "Claude Haiku vs Sonnet vs Opus 2026",
     description: post.description,
     keywords: post.keywords ?? [],
     authors: [{ name: "Mayank Digital Lab" }],

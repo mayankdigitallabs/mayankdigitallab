@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "n8n vs Zapier for Small Business: Which is Better? 2026",
+  title: "n8n vs Zapier Small Business 2026",
   description: "n8n vs Zapier for small business compared in 2026. See pricing, features, ease of use, and workflow limits. Find which automation tool saves you the most money.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/n8n-vs-zapier-small-business-2026",

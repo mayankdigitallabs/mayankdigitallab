@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is CRM Automation and How It Saves Time 2026",
+  title: "What is CRM Automation 2026",
   description: "What is CRM automation? Learn how it works, what tasks it automates & which CRM tools save businesses 10+ hours/week in 2026. Beginner-friendly guide.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-crm-automation-guide-2026",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Sales Automation Tools 2026: Top 6 Compared",
+  title: "AI Sales Automation Tools 2026",
   description:
     "AI sales automation tools 2026 — top 6 platforms compared with USD pricing. Close deals 3x faster with smart lead scoring, follow-ups, and pipeline forecasts.",
   alternates: {

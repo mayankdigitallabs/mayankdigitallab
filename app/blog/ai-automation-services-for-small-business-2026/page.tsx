@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Automation Services for Small Business: What to Automate First in 2026",
+  title: "AI Automation Services for SMBs 2026",
   description: "AI automation services for small businesses in 2026: top workflows to automate first, expected ROI, setup costs, and implementation roadmap.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-automation-services-for-small-business-2026" },
   openGraph: {

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best GA4 Alternatives 2026: Mixpanel & More",
+  title: "Best GA4 Alternatives 2026",
   description:
     "Tired of GA4? Discover Mixpanel, Amplitude, PostHog, Plausible & Matomo — the best GA4 alternatives in 2026. Free & paid options with pricing compared.",
   alternates: {

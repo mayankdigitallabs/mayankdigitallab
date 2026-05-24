@@ -16,7 +16,7 @@ export function generateMetadata(): Metadata {
     robots: { index: true, follow: true },
     openGraph: {
       type: "article",
-      title: "WordPress & Shopify Future in AI Era: 2026 Guide",
+      title: "WordPress & Shopify Future in AI 2026",
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
       siteName: "Mayank Digital Lab",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Dehradun 2026 — Mayank Digital Labs",
+  title: "Digital Marketing Agency Dehradun 2026",
   description:
     "Top digital marketing agency in Dehradun for SEO, Google Ads, website design & AI automation. Grow your Dehradun business online in 2026. Free consultation.",
   alternates: {

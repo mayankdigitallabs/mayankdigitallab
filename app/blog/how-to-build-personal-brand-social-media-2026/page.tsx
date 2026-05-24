@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Build a Personal Brand on Social Media 2026",
+  title: "Build Personal Brand Social Media 2026",
   description: "Learn how to build a personal brand on social media in 2026. Step-by-step guide to grow your audience, attract clients, and become an authority in your niche.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-build-personal-brand-social-media-2026",

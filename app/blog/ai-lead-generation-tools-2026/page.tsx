@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Lead Generation Tools 2026: Top 7 Compared",
+  title: "AI Lead Generation Tools 2026",
   description:
     "AI lead generation tools 2026 — top 7 platforms compared with USD pricing, what each tool does best, and how to pick the right one for your small business.",
   alternates: {

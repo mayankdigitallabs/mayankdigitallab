@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Cost for Small Business 2026: Budget Breakdown",
+  title: "AI Cost for Small Business 2026",
   description:
     "AI cost for small business 2026 — real budget breakdown for content, sales, support, automation. USD pricing tiers, free options, and hidden costs revealed.",
   alternates: {

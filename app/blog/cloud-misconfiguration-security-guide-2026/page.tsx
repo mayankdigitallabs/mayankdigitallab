@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Cloud Misconfiguration Security 2026: Fix Risks Before Breach",
+  title: "Cloud Misconfiguration Security 2026",
   description: "Cloud misconfiguration security guide 2026: find top risks, real breach patterns, and practical fixes to secure AWS, Azure, and GCP environments fast.",
   alternates: {
     canonical:

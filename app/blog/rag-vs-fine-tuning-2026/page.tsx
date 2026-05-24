@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "RAG vs Fine-Tuning 2026: Which AI Approach Wins?",
+  title: "RAG vs Fine-Tuning 2026",
   description:
     "RAG vs fine-tuning 2026 — when to use retrieval augmented generation vs model training, cost and accuracy compared, Python examples, and when each wins.",
   alternates: {

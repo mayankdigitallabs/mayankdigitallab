@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What Is RAG? Retrieval-Augmented Generation Guide 2026",
+  title: "What Is RAG? Guide 2026",
   description: "What is RAG in AI? Learn retrieval-augmented generation with simple examples, architecture basics, and real use cases for chatbots and enterprise apps.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-rag-retrieval-augmented-generation-2026",

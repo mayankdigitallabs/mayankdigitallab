@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Salesforce Automation for Small Business 2026",
+  title: "Salesforce Automation for SMBs 2026",
   description: "Salesforce automation for small business explained in 2026. Learn what it does, real costs, top features & if it beats cheaper CRM alternatives today.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/salesforce-automation-small-business-2026",

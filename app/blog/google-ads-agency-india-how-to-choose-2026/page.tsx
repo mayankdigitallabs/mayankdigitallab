@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Choose a Google Ads Agency in India (2026 Buyer Guide)",
+  title: "Choose Google Ads Agency India 2026",
   description: "Google Ads agency selection guide for India in 2026: red flags, pricing models, reporting standards, and questions to ask before signing.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/google-ads-agency-india-how-to-choose-2026" },
   openGraph: {

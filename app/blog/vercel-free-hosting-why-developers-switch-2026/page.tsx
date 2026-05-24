@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Vercel Free Hosting: Why Developers Are Switching 2026",
+  title: "Vercel Free Hosting 2026",
   description:
     "Vercel offers free hosting with no expiry, free SSL, and global CDN — beating Hostinger and GoDaddy on speed and cost. Here's why developers are switching in 2026.",
   alternates: {

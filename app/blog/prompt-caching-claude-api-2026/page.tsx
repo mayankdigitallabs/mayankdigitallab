@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Prompt Caching in Claude API 2026: Save 90% Tokens",
+  title: "Prompt Caching Claude API 2026",
   description:
     "Prompt caching in Claude API 2026 — how it works, save up to 90% on tokens, real cost comparisons, code examples, and best practices. Beginner-friendly guide.",
   alternates: {

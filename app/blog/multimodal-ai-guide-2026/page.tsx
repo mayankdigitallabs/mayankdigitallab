@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Multimodal AI Guide 2026: Vision, Audio & Text AI Explained",
+  title: "Multimodal AI Guide 2026",
   description:
     "Multimodal AI 2026 — what it is, how vision-language models work, top models compared with real use cases, and how to start building with multimodal AI.",
   alternates: {

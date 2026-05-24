@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Salesforce vs Zoho CRM: Which is Better? 2026",
+  title: "Salesforce vs Zoho CRM 2026",
   description: "Salesforce vs Zoho CRM compared for small business in 2026. Pricing, features & automation — find which CRM saves you money and helps close more deals fast.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-small-business-2026",

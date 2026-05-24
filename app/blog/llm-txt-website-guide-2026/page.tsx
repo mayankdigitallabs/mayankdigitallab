@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What is LLM.txt? Add It to Your Website 2026",
+  title: "What is LLM.txt? Website Guide 2026",
   description:
     "Learn what LLM.txt is and why every website needs it in 2026. Step-by-step guide to add LLM.txt to WordPress, Shopify, Next.js, and custom-coded websites.",
   alternates: {

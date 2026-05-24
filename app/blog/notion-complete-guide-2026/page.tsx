@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+  title: "Notion Complete Guide 2026",
   description: "Notion complete guide 2026: set up Notion, understand free vs paid plans, use AI features, and discover top alternatives. All explained in plain English.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",

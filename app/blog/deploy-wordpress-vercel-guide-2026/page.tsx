@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Deploy WordPress on Vercel 2026: Step-by-Step Setup Guide",
+  title: "Deploy WordPress on Vercel 2026",
   description: "Deploy WordPress on Vercel in 2026 with this step-by-step guide. Learn hosting setup, performance tips, and common issues to avoid in production.",
   alternates: {
     canonical:

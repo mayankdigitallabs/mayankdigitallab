@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Claude Agent SDK Guide 2026: Build Custom AI Agents",
+  title: "Claude Agent SDK Guide 2026",
   description:
     "Claude Agent SDK guide 2026 — build custom AI agents with Anthropic's official SDK. Setup, tools, examples, and real-world agent use cases for businesses.",
   alternates: {

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI WhatsApp Chatbot Setup Guide 2026: 4 Steps",
+  title: "AI WhatsApp Chatbot Setup 2026",
   description:
     "AI WhatsApp chatbot setup guide 2026 — how to build a smart WhatsApp bot in 4 steps, top 5 platforms with USD pricing, and real-world business use cases.",
   alternates: {

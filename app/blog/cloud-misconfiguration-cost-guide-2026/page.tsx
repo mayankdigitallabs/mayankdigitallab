@@ -10,7 +10,7 @@ export function generateMetadata(): Metadata {
   const desc = "Cloud misconfiguration costs businesses billions yearly. Learn the real costs, common mistakes, and proven steps to prevent cloud security breaches in 2026.";
   const ogTitle = "Cloud Misconfiguration: Real Cost & Prevention 2026";
   return {
-    title: `${post.title} | Mayank Digital Lab`,
+    title: "Cloud Misconfiguration Cost 2026",
     description: desc,
     keywords: post.keywords ?? [],
     authors: [{ name: "Mayank Digital Lab" }],

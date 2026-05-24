@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Website Cost in Gurugram 2025: Real Price Breakdown",
+  title: "Website Cost Gurugram 2025",
   description:
     "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites: no fluff, just honest numbers.",
   alternates: {

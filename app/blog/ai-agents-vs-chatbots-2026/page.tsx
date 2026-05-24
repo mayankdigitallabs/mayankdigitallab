@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Agents vs Chatbots 2026: What's the Difference?",
+  title: "AI Agents vs Chatbots 2026",
   description:
     "AI agents vs chatbots 2026 — key differences explained, real use cases, which one your business needs, and top platforms compared. Beginner-friendly guide.",
   alternates: {

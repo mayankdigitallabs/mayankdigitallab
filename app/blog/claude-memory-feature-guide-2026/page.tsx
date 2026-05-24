@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Claude Memory 2026: Persistent Context Guide",
+  title: "Claude Memory Feature 2026",
   description:
     "Claude Memory feature 2026 — how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
   alternates: {

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best AI Tools for Developers in 2026 | Mayank Digital Lab",
+  title: "Best AI Tools for Developers 2026",
   description:
     "Best AI tools for developers in 2026: compare GitHub Copilot, Cursor, Tabnine, and more. Practical guide to choose the right coding assistant for your workflow.",
   alternates: {

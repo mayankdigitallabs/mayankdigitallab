@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Email Writing Tools 2026: Top 5 Compared",
+  title: "AI Email Writing Tools 2026",
   description:
     "AI email writing tools 2026 — top 5 platforms compared for marketing, cold outreach, and customer support emails. USD pricing, free plans, and best use cases.",
   alternates: {

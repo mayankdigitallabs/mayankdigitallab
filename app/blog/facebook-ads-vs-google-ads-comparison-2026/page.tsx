@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Facebook Ads vs Google Ads: Complete Comparison Guide 2026",
+  title: "Facebook Ads vs Google Ads 2026",
   description: "Facebook Ads vs Google Ads: which delivers better ROI in 2026? Full cost, targeting, and results comparison to help you choose the right platform fast.",
   alternates: {
     canonical:

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Web Design Agency in Ghaziabad 2026 | Mayank Digital Labs",
+  title: "Web Design Agency Ghaziabad 2026",
   description: "Looking for a web design agency in Ghaziabad? Discover what top agencies offer, how much they cost, and how to pick the right one for your business in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/web-design-agency-ghaziabad-2026",

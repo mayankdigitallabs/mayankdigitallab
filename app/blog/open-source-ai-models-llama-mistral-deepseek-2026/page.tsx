@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Open Source AI Models 2026: Llama vs Mistral vs DeepSeek",
+  title: "Open Source AI: Llama vs Mistral 2026",
   description:
     "Open source AI models 2026 — Llama 3, Mistral, and DeepSeek compared on speed, accuracy, cost, and best use cases. Which free LLM to self-host in 2026.",
   alternates: {

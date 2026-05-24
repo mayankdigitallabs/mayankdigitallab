@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "How to Get Google Reviews Fast 2026: 8 Proven Methods — Mayank Digital Labs",
+  title: "How to Get Google Reviews Fast 2026",
   description: "Get more Google reviews fast in 2026. 8 proven strategies to collect 5-star reviews, boost local SEO, and build trust — without paying or begging customers.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-get-google-reviews-fast-2026",

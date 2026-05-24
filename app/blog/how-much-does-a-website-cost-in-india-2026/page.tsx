@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Website Cost in India 2026: Full Price Breakdown Guide",
+  title: "Website Cost in India 2026",
   description: "Website cost in India 2026: full price breakdown by type and scope — from landing pages to custom eCommerce builds with realistic budget ranges for SMEs.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-much-does-a-website-cost-in-india-2026",

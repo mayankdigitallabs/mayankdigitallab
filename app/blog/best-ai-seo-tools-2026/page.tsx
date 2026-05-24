@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Best AI SEO Tools 2026: Top 10 Free & Paid Compared",
+  title: "Best AI SEO Tools 2026",
   description:
     "Best AI SEO tools 2026 — top 10 platforms compared for rank tracking, content writing, and audits. USD pricing, free plans, and how to pick the right tool.",
   alternates: {

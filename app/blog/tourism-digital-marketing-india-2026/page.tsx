@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Tourism Digital Marketing India 2026 — Mayank Digital Labs",
+  title: "Tourism Digital Marketing India 2026",
   description:
     "Complete guide to digital marketing for tourism businesses in India. SEO, Google Ads & social media for hotels, tour operators & travel agencies in 2026.",
   alternates: {

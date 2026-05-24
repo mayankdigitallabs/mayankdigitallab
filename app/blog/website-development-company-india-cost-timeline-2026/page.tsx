@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Website Development Company in India: Cost and Timeline Guide 2026",
+  title: "Website Development Cost India 2026",
   description: "Website development company pricing in India for 2026: cost by website type, delivery timelines, and checklist to choose the right partner.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/website-development-company-india-cost-timeline-2026" },
   openGraph: {

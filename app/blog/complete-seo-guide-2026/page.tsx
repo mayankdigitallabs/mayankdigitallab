@@ -5,7 +5,7 @@ import path from "node:path";
 import { faqSchemas } from "@/lib/faq-schemas";
 
 export const metadata: Metadata = {
-  title: "Complete SEO Guide 2026: How to Rank #1 on Google (Step-by-Step) | Mayank Digital Lab",
+  title: "Complete SEO Guide 2026",
   description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies that actually rank.",
   keywords: ["SEO guide 2026", "how to rank #1 on Google", "technical SEO", "on-page SEO", "off-page SEO"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026" },

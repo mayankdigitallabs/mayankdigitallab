@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "What Is AI Automation for Small Business? Complete Guide 2026",
+  title: "What Is AI Automation for SMBs 2026",
   description: "AI automation for small business explained: learn which tasks to automate, the best free tools, and how to start saving 10+ hours every single week in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-ai-automation-small-business-2026",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency Bodh Gaya 2026 — Mayank Digital Labs",
+  title: "Digital Marketing Bodh Gaya 2026",
   description: "Digital marketing for hotels, guesthouses & tour operators in Bodh Gaya. SEO & Google Ads to attract Buddhist pilgrims and tourists from India and abroad.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bodh-gaya-2026",

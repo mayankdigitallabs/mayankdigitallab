@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Hostinger Affiliate Marketing 2026: Commission & Strategy",
+  title: "Hostinger Affiliate Marketing 2026",
   description: "Hostinger affiliate marketing guide 2026: commission rates, setup steps, content strategies, and traffic tips for beginners to start earning passively.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",

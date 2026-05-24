@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "WordPress Developer in Noida 2026 — Hire Guide & Costs",
+  title: "WordPress Developer Noida 2026",
   description: "Looking for a WordPress developer in Noida? Learn what they do, how much they charge, and how to hire the right one for your business website in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/wordpress-developer-noida-2026",

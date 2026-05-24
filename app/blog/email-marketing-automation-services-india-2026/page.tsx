@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Email Marketing Automation Services in India: Complete Guide 2026",
+  title: "Email Marketing Automation India 2026",
   description: "Email marketing automation services in India for 2026: lifecycle flows, tools, pricing, and best practices to improve lead nurturing and sales.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/email-marketing-automation-services-india-2026" },
   openGraph: {

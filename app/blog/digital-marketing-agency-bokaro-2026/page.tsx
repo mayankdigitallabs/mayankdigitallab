@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Bokaro 2026 — Mayank Digital Labs",
+  title: "Digital Marketing Agency Bokaro 2026",
   description: "Digital marketing agency in Bokaro Steel City. SEO, website development, Google Ads & AI automation for local businesses in Bokaro, Jharkhand. Call now.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bokaro-2026",

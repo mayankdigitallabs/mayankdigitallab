@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Landing Page Design in Delhi 2026 — High-Converting Guide",
+  title: "Landing Page Design Delhi 2026",
   description: "Need landing page design in Delhi? Learn what makes a high-converting landing page, how much it costs, and how to get one built fast in 2026. Free tips inside.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/landing-page-design-delhi-2026",
