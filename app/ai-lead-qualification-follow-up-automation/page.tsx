@@ -207,11 +207,11 @@ export default function AILeadQualificationFollowUpAutomationPage() {
             AI Lead Qualification + Follow-Up Automation
           </p>
           <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Qualify leads faster and automate follow-up sequences that improve meeting rates
+            Score leads with AI and send follow-ups that book more sales calls
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            We build AI-driven lead qualification and follow-up systems that improve response speed, reduce manual
-            effort, and help sales teams focus on high-intent opportunities.
+            We build AI systems that score your leads and send follow-up messages on time, every time.
+            Your sales team works only on the best leads. Less manual work. More booked calls.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <PrimaryLink href="/contact#lead-form">Get Lead Automation Plan</PrimaryLink>

@@ -204,11 +204,11 @@ export default function UIUXDesignServicesPage() {
             UI/UX Design Services
           </p>
           <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            UI/UX design that reduces friction and improves conversion outcomes
+            UI/UX design that makes your site easy to use and drives more sales
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            We design user journeys, wireframes, and interfaces for websites and products so users move faster,
-            understand your value quickly, and complete high-intent actions.
+            We design user flows, wireframes, and screens for websites and apps. Users find what they need fast,
+            trust your brand, and take action. More clicks. More leads. Better results.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <PrimaryLink href="/contact#lead-form">Book UI/UX Consultation</PrimaryLink>

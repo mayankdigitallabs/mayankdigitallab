@@ -113,42 +113,42 @@ const serviceResults: Record<string, Array<{ metric: string; label: string }>> =
   "social-media-agency": [{ metric: "3–5×",  label: "Engagement" },      { metric: "+120%",  label: "Followers" }, { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
 };
 
-// ─── Body content (same rich content from the generator, for Next.js) ─────────
+// ─── Body content ─────────────────────────────────────────────────────────────
 function getBodyParagraphs(slug: string, cityName: string, localRef1: string, localRef2: string, localRef3: string, businessProfile: string, marketContext: string, competitionNote: string): React.ReactNode {
   const paragraphs: Record<string, React.ReactNode> = {
     "seo-agency": (
       <>
-        <p>{cityName} is {marketContext}. {competitionNote}. If your website does not appear on page one of Google when someone searches for your service, you are handing that sale to a competitor who invested in SEO. Our team builds <strong>search engine optimisation strategies for {cityName} businesses</strong> that move rankings, grow organic traffic, and deliver compounding lead flow — month after month.</p>
-        <p>Local SEO is especially powerful for businesses in {localRef1} and {localRef2}. We optimise your Google Business Profile, build consistent local citations, and target hyper-local keywords so that when someone searches for your service "in {cityName}" or "near me", your business appears at the top — above every competitor. We know how {businessProfile} in {cityName} compete online, and we know how to make you stand out.</p>
-        <p>Mayank Digital Labs pairs every SEO campaign with transparent monthly reporting. You see exactly which keywords moved, how much traffic grew, and how many leads came in. No black-box tactics, no vanity metrics — just measurable SEO performance built for {cityName}'s competitive landscape.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}. If your site is not on page one of Google, you lose sales to rivals every day. We do <strong>SEO for {cityName} businesses</strong> that want real results — more traffic, more leads, month after month.</p>
+        <p>Local SEO works well for businesses in {localRef1} and {localRef2}. We set up your Google Business Profile, add your site to local lists, and target the exact search terms your buyers use. When someone types your service plus {cityName} or "near me", we put you at the top. We know your market and how to beat your rivals.</p>
+        <p>Every month you get a clear report. It shows which search terms went up, how much traffic grew, and how many leads came in. No jargon. No hidden work. Just real SEO results for your {cityName} business.</p>
       </>
     ),
     "web-developer": (
       <>
-        <p>In {cityName}'s {marketContext}, your website is your most powerful sales tool — working 24 hours a day, 7 days a week. Businesses near {localRef1} and {localRef2} are winning customers online before competitors even get a chance to pitch. If your website is slow, outdated, or not converting visitors into enquiries, you are losing revenue every single day. We build <strong>high-performance websites for {cityName} businesses</strong> that look professional, load in under 2 seconds, and turn visitors into paying customers.</p>
-        <p>We follow a structured process: discovery call to understand your goals, wireframes and mockups for approval, development and multi-device testing, and a launch with full SEO setup and analytics. Most business websites are live within 3–4 weeks. Every website we build is mobile-first, SEO-ready from day one, and delivered with a 30-day post-launch support period.</p>
-        <p>{competitionNote}. Whether you are based near {localRef3} or anywhere across {cityName}, a well-built website is the foundation every other digital channel depends on. Let's build yours right.</p>
+        <p>Your website works 24 hours a day. It is your best sales tool. In {cityName}'s {marketContext}, businesses near {localRef1} and {localRef2} win online before rivals get a chance. If your site is slow or old, you lose sales every day. We build <strong>fast, clean websites for {cityName} businesses</strong> that turn visits into leads.</p>
+        <p>Our process is clear. We start with a call to learn your goals. Then we show you designs for your sign-off. Then we build, test on all devices, and launch. Most sites go live in 3 to 4 weeks. Every site is mobile-first, fast, and set up for Google from day one. You also get 30 days of support after launch.</p>
+        <p>{competitionNote}. A good website is the base for all your digital work. Whether you are near {localRef3} or across {cityName}, let us build yours right.</p>
       </>
     ),
     "digital-marketing": (
       <>
-        <p>{cityName} is {marketContext}. {competitionNote}. In this environment, sporadic digital activity does not move the needle. What works is a coordinated, data-driven strategy that builds your brand across every channel your customers use — consistently driving leads and sales. We are a full-service <strong>digital marketing agency in {cityName}</strong> that builds these systems for {businessProfile}.</p>
-        <p>We do not apply a generic template to your business. Before recommending any channel, we audit your existing digital presence, analyse your top competitors in {cityName}, and identify the highest-ROI opportunities for your specific business. A retail business near {localRef1} needs a very different strategy from a B2B company in {localRef2}. Our campaigns are built around your customers, your market, and your goals.</p>
-        <p>Every engagement comes with weekly execution updates, monthly performance reports, and direct access to your account manager. We measure our success by your business outcomes — not impressions or followers. Businesses across {localRef3} and beyond have trusted us to build digital marketing engines that run profitably for years.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}. Random posts and one-off ads do not grow a business. You need a clear plan that puts your brand in front of the right people every week. We are a full-service <strong>digital marketing agency in {cityName}</strong> that builds these plans for {businessProfile}.</p>
+        <p>We do not use a set template. We look at your current results, study your rivals in {cityName}, and find where your best growth is. A shop near {localRef1} needs a very different plan from a B2B firm in {localRef2}. We build around your goals, your market, and your budget.</p>
+        <p>You get weekly updates, monthly reports, and direct access to your account manager. We track real business results — not just likes and views. Businesses across {localRef3} and beyond have grown with us for years.</p>
       </>
     ),
     "google-ads": (
       <>
-        <p>SEO takes months. Google Ads delivers leads this week. If your {cityName} business needs qualified customers <em>now</em> — not six months from now — Google Ads is the fastest, most controllable lead generation channel available. Businesses across {localRef1} and {localRef2} are already using pay-per-click campaigns to appear at the top of Google the moment someone searches for their service. We manage <strong>Google Ads campaigns for {cityName} businesses</strong> that deliver a measurable return on every rupee spent.</p>
-        <p>{cityName} is {marketContext}, which means search volumes for local services are high and growing. {competitionNote}. Our campaigns use {cityName}-specific location targeting, ad scheduling aligned to peak search hours, and device bid adjustments that maximise mobile conversions — because most local searches in {localRef1} and {localRef2} happen on smartphones.</p>
-        <p>You receive a monthly report showing impressions, clicks, cost, conversions, and cost-per-lead — total transparency. Unlike agencies that set up your campaign and rarely touch it again, we actively optimise your account every week. We can have a campaign live within 48 hours of onboarding.</p>
+        <p>SEO takes months. Google Ads gets you leads this week. If your {cityName} business needs buyers <em>now</em>, Google Ads is the fastest path. Businesses in {localRef1} and {localRef2} use it to show up at the top of Google the moment someone searches for their service. We run <strong>Google Ads for {cityName} businesses</strong> that want a clear return on every rupee spent.</p>
+        <p>{cityName} is {marketContext}, so search volumes for local services are high. {competitionNote}. We use {cityName} location targeting, ad scheduling for peak hours, and mobile bid settings to get more calls and leads. Most local searches in {localRef1} and {localRef2} come from phones.</p>
+        <p>You get a monthly report with clicks, cost, and leads. No jargon. We work on your account every week. We can have your ads live in 48 hours.</p>
       </>
     ),
     "social-media-agency": (
       <>
-        <p>{cityName}'s {businessProfile} are discovering that a strong social media presence does more than build followers — it builds trust, authority, and a direct channel to customers who are ready to buy. From {localRef1} to {localRef2}, businesses that show up consistently on Instagram, Facebook, and LinkedIn are capturing customers before competitors enter the conversation. We are a <strong>social media agency in {cityName}</strong> that creates content, runs paid campaigns, and builds communities that convert into real revenue.</p>
-        <p>We do not post generic content. Our team researches what {businessProfile} in {cityName} respond to — the content formats, local references, and cultural nuances that make your brand feel genuinely local to your audience. {competitionNote}, and showing up consistently on social media is one of the most cost-effective ways to win brand recall before your competitors do.</p>
-        <p>Every client gets a dedicated account manager, a monthly content calendar for approval before anything is posted, and a performance report tied to business metrics. Whether you are a new business near {localRef3} building an audience from scratch, or an established brand with a stale presence, we build the social media strategy that matches your goals and budget.</p>
+        <p>A strong social media presence builds more than followers. It builds trust. {businessProfile} in {cityName} who post on Instagram, Facebook, and LinkedIn every week get more leads. From {localRef1} to {localRef2}, brands that show up daily win buyers before rivals do. We are a <strong>social media agency in {cityName}</strong> that makes content, runs paid ads, and builds real revenue from social media.</p>
+        <p>We do not post generic content. We study what works for {businessProfile} in {cityName}. We use local topics and content styles that connect with your buyers. {competitionNote}. Posting on social every week is one of the best ways to win trust before your rivals do.</p>
+        <p>Every client gets one account manager, a monthly content plan for sign-off before posting, and a report tied to real results. New brand near {localRef3} building from scratch, or old brand with a stale feed — we build the social plan that fits your goals and budget.</p>
       </>
     ),
   };
@@ -180,7 +180,7 @@ export default async function LocationServicePage(
   const pageFaqs = [
     {
       q: `How quickly can I start getting leads from ${svc.name} in ${loc.city}?`,
-      a: `Most ${svc.shortName} campaigns show early movement in 2 to 4 weeks, and stronger lead flow after consistent optimization over 60 to 90 days.`,
+      a: `Most ${svc.shortName} campaigns show early results in 2 to 4 weeks. Leads grow stronger after 60 to 90 days of steady work.`,
     },
     {
       q: `Do you provide services only in ${loc.city} or across India?`,
@@ -188,7 +188,7 @@ export default async function LocationServicePage(
     },
     {
       q: `How do I know your ${svc.shortName} strategy is working?`,
-      a: `You get transparent reporting on rankings, traffic, leads, and conversion quality, with clear monthly action plans tied to business outcomes.`,
+      a: `You get clear reports on rankings, traffic, leads, and lead quality. Each month you get an action plan tied to your goals.`,
     },
   ];
 
@@ -282,7 +282,7 @@ export default async function LocationServicePage(
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mb-8">
             Trusted by {loc.businessProfile} across {loc.localRef1} and {loc.localRef2}.
-            Results-driven {svc.what} built for {loc.city}&apos;s competitive market.
+            We build {svc.what} for {loc.city} businesses that want real growth.
           </p>
 
           <div className="flex flex-wrap gap-3">
