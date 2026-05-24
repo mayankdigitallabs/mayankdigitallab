@@ -1664,6 +1664,27 @@ export const blogPosts: BlogPost[] = [
     published: true,
   },
   {
+    slug: "google-ai-complete-guide-2026",
+    title: "Google AI 2026: Complete Guide to Every Product — Gemini, Veo 3, Astra, NotebookLM, Imagen 4 and More",
+    description:
+      "Google AI 2026 — Gemini 2.5 Pro, Veo 3, Project Astra, Imagen 4, and NotebookLM. Pricing, use cases, step-by-step setup for developers and businesses.",
+    date: "2026-05-24",
+    category: "AI & Google",
+    readTime: "12 min read",
+    keywords: [
+      "Google AI 2026",
+      "Gemini 2.5 Pro",
+      "Google AI products",
+      "Project Astra",
+      "Veo 3",
+      "NotebookLM",
+      "Google AI Mode",
+      "Imagen 4",
+    ],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "multimodal-ai-guide-2026",
     title: "Multimodal AI Guide 2026: Vision, Audio and Text AI Explained — With Top Models Compared",
     description:

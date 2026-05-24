@@ -359,6 +359,9 @@ const coverImages: Record<string, string> = {
   // AI system with glowing nodes processing multiple data types — multimodal AI
   "multimodal-ai-guide-2026":
     "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer on multiple screens using Google AI products — Google AI 2026 guide
+  "google-ai-complete-guide-2026":
+    "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
