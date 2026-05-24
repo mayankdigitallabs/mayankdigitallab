@@ -159,8 +159,6 @@ export const metadata: Metadata = {
     "digital marketing Rishikesh Haridwar"
   ],
   robots: {
-    index: true,
-    follow: true,
     googleBot: {
       index: true,
       follow: true,
@@ -168,6 +166,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
       "max-video-preview": -1
     }
+  },
+  other: {
+    robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   },
   icons: {
     icon: [
