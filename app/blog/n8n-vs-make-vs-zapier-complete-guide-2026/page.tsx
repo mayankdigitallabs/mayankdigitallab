@@ -6,12 +6,12 @@ import { faqSchemas } from "@/lib/faq-schemas";
 
 export const metadata: Metadata = {
   title: "n8n vs Zapier vs Make Comparison 2026",
-  description: "n8n vs Zapier vs Make — 3 automation tools compared in 2026 on pricing, free tiers, and 7 real workflow examples. Find out which one saves you the most money.",
+  description: "n8n vs Zapier vs Make — 3 automation tools compared on pricing, free tiers, and 7 real workflow examples in 2026. Find out which one saves you the most.",
   keywords: ["n8n vs Zapier", "n8n vs Make", "n8n vs Make vs Zapier 2026", "best automation tool 2026", "Zapier alternatives", "Make.com pricing 2026", "workflow automation", "no-code automation"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/n8n-vs-make-vs-zapier-complete-guide-2026" },
   openGraph: {
     title: "n8n vs Zapier vs Make: 3 Tools Compared Honestly (2026)",
-    description: "n8n vs Zapier vs Make — 3 automation tools compared in 2026 on pricing, free tiers, and 7 real workflow examples. Find out which one saves you the most money.",
+    description: "n8n vs Zapier vs Make — 3 automation tools compared on pricing, free tiers, and 7 real workflow examples in 2026. Find out which one saves you the most.",
     url: "https://www.mayankdigitallabs.in/blog/n8n-vs-make-vs-zapier-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
