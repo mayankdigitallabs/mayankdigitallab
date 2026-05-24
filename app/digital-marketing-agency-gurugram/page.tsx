@@ -9,9 +9,9 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
+  title: "Digital Marketing Agency Gurugram",
   description:
-    "Top digital marketing agency in Gurugram. Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, and AI automation for Gurugram businesses. Free strategy call.",
+    "Top digital marketing agency in Gurugram for SEO, Google Ads, Meta Ads, website development & AI automation. Mayank Digital Labs. Free strategy call today.",
   keywords: [
     "digital marketing agency gurugram",
     "digital marketing company gurgaon",

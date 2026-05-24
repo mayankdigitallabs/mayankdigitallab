@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { AuditsClient } from "./AuditsClient";
 
 export const metadata: Metadata = {
-  title: "Fixed-Price Services — SEO Audit, Ads Audit & Strategy Call",
+  title: "Fixed-Price SEO & Ads Audits",
   description:
-    "Get an SEO audit, Google/Meta Ads audit, or 30-min strategy call at a fixed price. No retainers. Clear deliverables. Pay securely via Razorpay.",
+    "Get an SEO audit, Google/Meta Ads audit, or 30-min strategy call at a fixed price. No retainers, clear deliverables, and secure payment via Razorpay.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/audits",
   },

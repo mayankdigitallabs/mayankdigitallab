@@ -9,9 +9,9 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency in Gurugram | PPC Management | Mayank Digital Labs",
+  title: "Google Ads Agency Gurugram: PPC 2026",
   description:
-    "Expert Google Ads agency in Gurugram. Mayank Digital Labs manages Search, Display, and Performance Max campaigns for Gurugram businesses. Lowest cost-per-lead guaranteed. Free audit.",
+    "Expert Google Ads agency in Gurugram managing Search, Display & Performance Max campaigns. Get lower cost-per-lead and more qualified enquiries. Free audit.",
   keywords: [
     "google ads agency gurugram",
     "google ads management gurgaon",

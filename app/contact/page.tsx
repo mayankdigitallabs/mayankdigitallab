@@ -8,9 +8,9 @@ import { contactFaqs } from "@/data/faqs";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Digital Marketing Agency in Gurugram | Free Strategy Call",
+  title: "Contact Mayank Digital Labs",
   description:
-    "Contact our digital marketing agency in Gurugram for SEO, Google Ads, website development, and AI automation. Book a free strategy call today.",
+    "Contact Mayank Digital Labs in Gurugram for SEO, Google Ads, web development & AI automation. Book a free 30-min strategy call with our experts today.",
   keywords: [
     "contact digital marketing agency gurugram",
     "hire seo agency gurugram",

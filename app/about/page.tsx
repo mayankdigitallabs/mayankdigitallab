@@ -8,9 +8,9 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 
 export const metadata: Metadata = {
-  title: "About Mayank Digital Labs | Digital Marketing Agency",
+  title: "About Mayank Digital Labs",
   description:
-    "Mayank Digital Labs is a Gurugram-based digital marketing agency founded by Mayank Kumar Prajapati with 7+ years of experience. We help 40+ clients across 12+ countries with SEO, website development, Google Ads, Meta Ads, AI automation, and social media marketing.",
+    "Mayank Digital Labs is a Gurugram-based digital marketing agency by Mayank Kumar Prajapati with 7+ years, 40+ clients across 12+ countries. SEO, web & AI.",
   keywords: [...seoKeywords.about],
   alternates: { canonical: "/about" },
   openGraph: {

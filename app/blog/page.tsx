@@ -4,9 +4,9 @@ import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Blog 2026 | SEO, AI & Automation",
+  title: "Digital Marketing Blog 2026",
   description:
-    "Expert guides on SEO, AI automation, n8n, MCP integrations, Google Ads, and digital marketing for businesses worldwide. Free, practical advice published daily.",
+    "Expert guides on SEO, AI automation, n8n, MCP integrations, Google Ads, and digital marketing for businesses worldwide. Practical advice published daily.",
   keywords: [
     "digital marketing blog 2026",
     "SEO tips blog",

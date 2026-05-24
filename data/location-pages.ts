@@ -165,7 +165,7 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
     const slug = `${svc.slug}-${loc.citySlug}`;
     return {
       slug,
-      metaTitle:   `${svc.titleKeyword} in ${loc.city} | Mayank Digital Labs`,
+      metaTitle:   `${svc.titleKeyword} in ${loc.city}`,
       metaDesc:    buildMetaDesc(loc, svc),
       h1:          `${svc.titleKeyword} in ${loc.city}`,
       heroSubtext: `Trusted by ${loc.businessProfile} across ${loc.localRef1} and ${loc.localRef2}. Results-driven ${svc.what} built for ${loc.city}'s competitive market.`,
@@ -178,11 +178,11 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
 
 function buildMetaDesc(loc: LocationData, svc: ServiceData): string {
   const map: Record<string, string> = {
-    'seo-agency':          `Looking for a trusted SEO agency in ${loc.city}? Mayank Digital Labs helps ${loc.businessProfile} in ${loc.localRef1} rank on Google page 1. Free consultation.`,
-    'web-developer':       `Need a web developer in ${loc.city}? Mayank Digital Labs builds fast, mobile-first websites for ${loc.businessProfile} near ${loc.localRef1}. Free consultation.`,
-    'digital-marketing':   `Top digital marketing agency in ${loc.city}. We grow ${loc.businessProfile} near ${loc.localRef1} with SEO, Google Ads, and social media. Free strategy call.`,
-    'google-ads':          `Expert Google Ads management in ${loc.city}. PPC campaigns for ${loc.businessProfile} in ${loc.localRef1}. Start getting leads this week. Free consultation.`,
-    'social-media-agency': `Leading social media agency in ${loc.city}. We manage Instagram, Facebook & LinkedIn for ${loc.businessProfile} near ${loc.localRef1}. Free strategy call.`,
+    'seo-agency':          `Top SEO agency in ${loc.city} — rank on Google with local SEO, technical SEO & content strategy. Mayank Digital Labs gets you real leads. Free audit.`,
+    'web-developer':       `Web developer in ${loc.city} — fast, mobile-first websites for local businesses. WooCommerce, Shopify & custom builds. Mayank Digital Labs. Free quote.`,
+    'digital-marketing':   `Digital marketing agency in ${loc.city} for SEO, Google Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
+    'google-ads':          `Google Ads agency in ${loc.city} — PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
+    'social-media-agency': `Social media agency in ${loc.city} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
   };
   return map[svc.slug] ?? `Professional ${svc.name} in ${loc.city}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;
 }
