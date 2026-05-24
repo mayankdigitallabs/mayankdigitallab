@@ -190,6 +190,18 @@ export default async function LocationServicePage(
       q: `How do I know your ${svc.shortName} strategy is working?`,
       a: `You get clear reports on rankings, traffic, leads, and lead quality. Each month you get an action plan tied to your goals.`,
     },
+    {
+      q: `What is your minimum contract period for ${svc.name} in ${loc.city}?`,
+      a: `We work month to month. No long lock-in contracts. Most clients stay 6 to 12 months because results keep improving each month.`,
+    },
+    {
+      q: `How much does ${svc.name} cost in ${loc.city}?`,
+      a: `Plans start from ₹15,000 per month depending on your goals and scope of work. Book a free call and we will give you a clear quote with no obligation.`,
+    },
+    {
+      q: `Can I see examples of your ${svc.shortName} work in ${loc.city}?`,
+      a: `Yes. We share case studies from relevant industries on our first call. We have worked with businesses in real estate, healthcare, retail, and professional services across ${loc.city} and Delhi NCR.`,
+    },
   ];
 
   // JSON-LD
@@ -343,6 +355,43 @@ export default async function LocationServicePage(
             </div>
           ))}
         </div>
+
+        {/* How We Work */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-8">
+            How We Work with {loc.city} Businesses
+          </h2>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {[
+              {
+                step: "01",
+                title: "Free Strategy Call",
+                desc: `We start with a 30-minute call to understand your goals, your rivals in ${loc.city}, and what growth looks like for your business. No sales pitch — just a clear picture of what is achievable.`,
+              },
+              {
+                step: "02",
+                title: "Custom Plan Built for Your Market",
+                desc: `We build a plan around your business — not a template. Your market in ${loc.city} is different from Mumbai or Bangalore. We use local data to find the fastest path to results.`,
+              },
+              {
+                step: "03",
+                title: "Execution with Weekly Updates",
+                desc: `We get to work and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box — you always know where things stand.`,
+              },
+              {
+                step: "04",
+                title: "Monthly Review and Scale",
+                desc: `Every month we review results, share a clear report, and adjust the plan. When something works well, we do more of it. Your account manager is one message away at all times.`,
+              },
+            ].map(({ step, title, desc }) => (
+              <div key={step} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div className="mb-3 font-mono text-xs font-bold tracking-widest text-brand-600">{step}</div>
+                <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* WhatsApp CTA */}
         <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-8 text-center mb-14 shadow-xl shadow-brand-600/25">
