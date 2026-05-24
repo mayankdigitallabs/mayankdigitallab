@@ -350,6 +350,9 @@ const coverImages: Record<string, string> = {
   // Futuristic robot representing autonomous AI agent — AI agents vs chatbots
   "ai-agents-vs-chatbots-2026":
     "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Researcher with documents and AI data — RAG vs fine-tuning
+  "rag-vs-fine-tuning-2026":
+    "https://images.pexels.com/photos/6153354/pexels-photo-6153354.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
