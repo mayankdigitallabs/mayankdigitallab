@@ -95,7 +95,7 @@ export const galleryItems: GalleryItem[] = [
     title: "Packaging + Brand Collateral",
     category: "Branding",
     image:
-      "https://images.unsplash.com/photo-1512191262295-0f6f1cfd9f74?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80",
     description: "Unified creative direction across packaging and social assets."
   }
 ];

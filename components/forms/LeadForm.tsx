@@ -104,7 +104,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
 
   return (
     <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
-      <h3 className="text-2xl font-semibold text-ink-900">Tell us about your growth goals</h3>
+      <p className="text-2xl font-semibold text-ink-900">Tell us about your growth goals</p>
       <p className="mt-2 text-sm leading-relaxed text-slate-600">
         Share your details and we will send a custom growth roadmap within 24 hours.
       </p>

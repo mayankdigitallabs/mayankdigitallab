@@ -28,7 +28,7 @@ export function HeroSlider() {
               current === index ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-2 opacity-0"
             )}
           >
-            <h3 className="text-2xl font-semibold text-white sm:text-3xl">{slide.title}</h3>
+            <p className="text-2xl font-semibold text-white sm:text-3xl">{slide.title}</p>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-slate-300 sm:text-base">{slide.subtitle}</p>
             <Link
               href={slide.href}

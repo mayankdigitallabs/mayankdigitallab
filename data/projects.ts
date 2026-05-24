@@ -229,7 +229,7 @@ export const projects: Project[] = [
     ],
     gallery: [
       "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1523240794102-9baf2d7c9f5b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1400&q=80",
       "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80"
     ]
   },

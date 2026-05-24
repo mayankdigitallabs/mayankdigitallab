@@ -230,7 +230,7 @@ export default function ServicesPage() {
                 <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-50 to-brand-100 text-brand-600 transition group-hover:scale-110 group-hover:from-brand-500 group-hover:to-brand-600 group-hover:text-white">
                   <Icon className="h-6 w-6" />
                 </div>
-                <h3 className="mt-4 font-heading text-lg font-semibold text-ink-900">{title}</h3>
+                <p className="mt-4 font-heading text-lg font-semibold text-ink-900">{title}</p>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{description}</p>
               </div>
             ))}
