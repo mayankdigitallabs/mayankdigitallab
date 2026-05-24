@@ -1,4 +1,4 @@
-# Blog Standards V5 — Mayank Digital Labs
+# Blog Standards V6 — Mayank Digital Labs
 **Site:** https://www.mayankdigitallabs.in
 **Brand:** Mayank Digital Labs
 **Email:** mayankdigitallab@gmail.com
@@ -7,7 +7,17 @@
 
 ---
 
-## WHAT CHANGED FROM V4
+## WHAT CHANGED FROM V5 → V6 (2026-05-24 Screaming Frog Audit)
+
+| Issue Found | Old Behaviour | V6 Fix |
+|---|---|---|
+| HTML data files had `<!DOCTYPE>`/`<html>`/`<head>` wrappers | 6 files structured as full standalone pages | WRONG — files are fragments injected via dangerouslySetInnerHTML. Removed all wrappers. See Mistake 5. |
+| `<link rel="canonical">` inside HTML data files | 121 files had canonical in body | WRONG — canonical must only be in page.tsx `alternates.canonical` (Next.js puts it in `<head>`). Stripped from all HTML files. See Mistake 6. |
+| `/_next/` blocked in robots.ts | `disallow: ["/api/", "/_next/"]` | WRONG — blocks all JS, CSS, and images from Googlebot. Now only `/api/` is blocked. See Mistake 8. |
+| Terms/Privacy pages had noindex | `robots: { index: false, follow: false }` in both page.tsx files | WRONG — public pages should be indexable. Removed noindex. See Mistake 7. |
+| name=robots meta tag lacked extended directives | Only `name=googlebot` had max-snippet/max-image-preview | Added via `other.robots` so all crawlers see full directives, not just Googlebot. |
+
+## WHAT CHANGED FROM V4 → V5
 
 | Issue Found in V4 | V4 Version | V5 Fix |
 |---|---|---|
@@ -69,6 +79,81 @@ Every city page must have a UNIQUE description referencing that city's specific 
 - Bangalore → startups, SaaS, IT
 - Jaipur → Pink City, jewelry, tourism
 NOT just the same template with the city name swapped.
+
+### Mistake 5 — HTML data files structured as full pages (causes "multiple head tags")
+
+HTML data files in `/data/` are **fragments**, not full pages. They are injected via `dangerouslySetInnerHTML` into the page body. NEVER include these tags in any HTML data file:
+
+```html
+❌ <!DOCTYPE html>      ← browser already has this from Next.js
+❌ <html lang="en">    ← Next.js root layout provides this
+❌ <head>              ← creates a SECOND <head> inside body = validation error
+❌ </head>             ← same
+❌ <body>              ← never include
+❌ </body>             ← never include
+❌ </html>             ← never include
+```
+
+**Correct file structure for `/data/[slug].html`:**
+```html
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces..." rel="stylesheet">
+
+<meta charset="utf-8" />
+<meta name="description" content="..." />
+<meta name="keywords" content="..." />
+<meta property="og:title" content="..." />
+... (other meta tags)
+
+<style>...</style>
+
+<script type="application/ld+json">...</script>
+
+<nav class="mdl-breadcrumb">...</nav>
+
+<article lang="en" class="mdl-article">
+  ... article content ...
+</article>
+```
+
+Start directly with `<!-- Google Fonts -->` or `<meta charset>`. Nothing above that.
+
+### Mistake 6 — Canonical and hreflang tags inside HTML data files (causes "canonical outside head")
+
+NEVER add `<link rel="canonical">` or `<link rel="alternate" hreflang>` inside `/data/[slug].html`.
+
+These tags are already set in `app/blog/[slug]/page.tsx` via `alternates.canonical` — Next.js puts them in the real `<head>`. If you also add them in the HTML data file, they appear in the page **body**, which Screaming Frog and Google flag as "canonical outside head."
+
+```html
+❌ <link rel="canonical" href="https://www.mayankdigitallabs.in/blog/[slug]" />
+❌ <link rel="alternate" hreflang="x-default" href="..." />
+```
+
+These two lines must NEVER appear in any HTML data file. The page.tsx handles them.
+
+### Mistake 7 — Adding noindex to pages that should be indexed
+
+NEVER add `robots: { index: false, follow: false }` to any public-facing page unless it genuinely must be hidden from Google (e.g. admin dashboards, duplicate checkout steps).
+
+Terms, privacy policy, and all content pages should be indexable.
+
+```tsx
+❌ robots: { index: false, follow: false }   // hides page from Google
+✅ (no robots field)                          // inherits root layout = indexable
+```
+
+If you see `robots: { index: false }` in any page.tsx, it is almost certainly wrong. Remove it.
+
+### Mistake 8 — Blocking /_next/ in robots.txt
+
+NEVER add `/_next/` to the `disallow` list in `app/robots.ts`. This path serves ALL Next.js JavaScript, CSS, and optimized images. Blocking it prevents Google from rendering your pages.
+
+```ts
+❌ disallow: ["/api/", "/_next/"]   // blocks JS, CSS, images from Googlebot
+✅ disallow: ["/api/"]              // only block API endpoints
+```
 
 ---
 
@@ -1110,15 +1195,18 @@ Must use correct domain in:
 ### 9b. Pre-Push 3-File Verification Checklist (MANDATORY)
 
 **File 1 — `data/[slug].html`**
-- [ ] Domain is `www.mayankdigitallabs.in` everywhere
+- [ ] File does NOT start with `<!DOCTYPE html>`, `<html>`, `<head>`, or `<body>` tags (fragment only!)
+- [ ] No `<link rel="canonical">` tag anywhere in the file (set in page.tsx, not here)
+- [ ] No `<link rel="alternate" hreflang>` tag anywhere in the file (set in page.tsx, not here)
+- [ ] Domain is `www.mayankdigitallabs.in` everywhere (OG tags, JSON-LD, breadcrumb)
 - [ ] No mention of `mayankdigitallab.vercel.app` or `mcpdigital.in`
 - [ ] Author/Publisher: `Mayank Digital Labs`
 - [ ] `datePublished` and `dateModified` = today in ISO 8601
 - [ ] Slug in all URLs matches actual file name
 - [ ] `wordCount` in JSON-LD = actual word count (not placeholder)
 - [ ] Meta description = 150–158 characters
-- [ ] Meta title (HTML `<meta name="title">`) = under 60 characters
 - [ ] AEO answer block present after first H2
+- [ ] Word count: technical blogs ≥1200 words, city pages ≥600 words
 
 **File 2 — `app/blog/[slug]/page.tsx`**
 - [ ] `metadata` export exists
@@ -1128,6 +1216,7 @@ Must use correct domain in:
 - [ ] `metadata.title` does NOT contain "— Mayank Digital Labs" or "| Mayank Digital Labs" (double-branding!)
 - [ ] `openGraph.title` ≤ 60 characters (og:title has no template, used as-is for social sharing)
 - [ ] Description 150–158 characters
+- [ ] No `robots: { index: false }` — public pages must be indexable
 
 **File 3 — `data/blogs.ts`**
 - [ ] New entry added to `blogPosts` array
