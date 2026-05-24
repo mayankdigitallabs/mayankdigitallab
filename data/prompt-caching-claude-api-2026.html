@@ -1,0 +1,334 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<meta charset="utf-8" />
+<meta name="description" content="Prompt caching in Claude API 2026 — how it works, save up to 90% on tokens, real cost comparisons, code examples, and best practices. Beginner-friendly guide." />
+<meta name="keywords" content="prompt caching claude api, claude prompt caching 2026, anthropic prompt caching, claude api save tokens, claude cache pricing, ephemeral cache claude, claude api cost optimization, claude caching tutorial" />
+<link rel="canonical" href="https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026" />
+<link rel="alternate" hreflang="x-default" href="https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026" />
+<meta property="og:title" content="Prompt Caching in Claude API 2026: Save 90% Tokens" />
+<meta property="og:description" content="Prompt caching in Claude API 2026 — how it works, save up to 90% on tokens, real cost comparisons, code examples, and best practices. Beginner-friendly guide." />
+<meta property="og:image" content="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+<meta property="og:url" content="https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Mayank Digital Labs" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Prompt Caching in Claude API 2026: Save 90% Tokens" />
+<meta name="twitter:description" content="How prompt caching cuts your Claude API costs by up to 90% — with code examples and pricing math." />
+<meta name="twitter:image" content="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --border: #e8ddd0; }
+  body { background: var(--cream); color: var(--body-text); }
+  #mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--orange); width: 0; z-index: 9999; transition: width .1s; }
+  .mdl-breadcrumb { max-width: 820px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  article.mdl-blog { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+  .mdl-hero { margin: 32px 0 0; border-radius: 12px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.4px; margin-bottom: 48px; }
+  .mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); background: rgba(212,130,10,0.1); border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px; }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px; }
+  h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+  h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+  p { margin-bottom: 20px; } strong { color: var(--brown-dark); font-weight: 700; }
+  a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #b86e08; }
+  .mdl-intro-highlight { background: rgba(212,130,10,0.08); border-left: 4px solid var(--orange); padding: 20px 24px; border-radius: 0 8px 8px 0; margin-bottom: 32px; font-size: 17px; line-height: 1.75; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+  .mdl-toc { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 28px 32px; margin: 40px 0 48px; }
+  .mdl-toc-title { font-family: 'DM Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); margin-bottom: 16px; }
+  .mdl-toc ol { padding-left: 20px; } .mdl-toc li { margin-bottom: 8px; }
+  .mdl-toc a { color: var(--orange); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .mdl-callout { background: rgba(212,130,10,0.06); border: 1px solid var(--border); border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-size: 15px; }
+  .mdl-callout-icon { font-size: 18px; margin-right: 8px; }
+  .mdl-table-wrap { overflow-x: auto; margin: 28px 0; border-radius: 10px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { background: var(--brown-dark); color: var(--cream); font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; padding: 14px 18px; text-align: left; }
+  td { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: rgba(212,130,10,0.04); }
+  ul, ol { padding-left: 24px; margin-bottom: 20px; } li { margin-bottom: 8px; }
+  .mdl-section-img { margin: 32px 0 8px; border-radius: 8px; overflow: hidden; }
+  .mdl-section-img img { width: 100%; height: auto; display: block; }
+  .mdl-img-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 6px; }
+  code { font-family: 'DM Mono', monospace; font-size: 14px; background: rgba(26,18,8,0.07); padding: 2px 7px; border-radius: 4px; color: #8B3A00; }
+  pre { background: #1a1208; color: #faf6ee; padding: 18px 22px; border-radius: 8px; overflow-x: auto; font-family: 'DM Mono', monospace; font-size: 13px; line-height: 1.6; margin: 20px 0; }
+  pre code { background: transparent; color: #faf6ee; padding: 0; }
+  .mdl-faq { margin: 60px 0 40px; } .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .mdl-faq-item h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--brown-dark); margin-top: 0; }
+  .mdl-faq-item p { margin-bottom: 0; font-size: 15px; color: #3a2e25; }
+  .mdl-references { margin: 48px 0; } .mdl-references h2 { margin-top: 0; } .mdl-references ul { font-size: 15px; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; margin-top: 0; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-inner p strong { color: #faf6ee; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  @media (max-width: 600px) { article.mdl-blog { padding: 0 16px 60px; } .mdl-toc { padding: 20px; } }
+</style>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const el=document.getElementById('mdl-progress');
+  if(!el)return;
+  const h=document.body.scrollHeight-window.innerHeight;
+  el.style.width=h>0?(window.scrollY/h*100)+'%':'0%';
+});
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","@id":"https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026#article","headline":"Prompt Caching in Claude API 2026: Save Up to 90% on Tokens","description":"Prompt caching in Claude API 2026 — how it works, save up to 90% on tokens, real cost comparisons, code examples, and best practices. Beginner-friendly guide.","image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},"author":{"@type":"Organization","name":"Mayank Digital Labs","url":"https://www.mayankdigitallabs.in"},"publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},"datePublished":"2026-05-24T12:00:00+00:00","dateModified":"2026-05-24T12:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026"},"inLanguage":"en","wordCount":1450,"timeRequired":"PT8M","articleSection":"AI & Claude","keywords":["prompt caching claude api","claude prompt caching 2026","anthropic prompt caching","claude api save tokens","claude cache pricing","ephemeral cache claude","claude api cost optimization","claude caching tutorial"]},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+{"@type":"ListItem","position":3,"name":"Prompt Caching in Claude API 2026","item":"https://www.mayankdigitallabs.in/blog/prompt-caching-claude-api-2026"}
+]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is prompt caching in the Claude API?","acceptedAnswer":{"@type":"Answer","text":"Prompt caching is a Claude API feature that lets you cache long, repeated parts of your prompt — system instructions, documents, examples — so subsequent calls reuse the cached tokens at 90% off normal price. It is ideal for chatbots, RAG apps, and agents that keep sending the same context."}},
+{"@type":"Question","name":"How much does prompt caching save?","acceptedAnswer":{"@type":"Answer","text":"Cache reads cost 10% of the normal input price — a 90% discount. Cache writes cost 25% more than normal input (only on the first call). After one or two calls, savings start. Real-world chatbots and RAG systems typically see 60% to 85% lower monthly bills."}},
+{"@type":"Question","name":"How long does the cache last?","acceptedAnswer":{"@type":"Answer","text":"Claude offers a 5-minute ephemeral cache (default) and a 1-hour cache (opt-in, slightly higher write cost). After the TTL expires, the next call writes a fresh cache. Both options have the same 90% read discount."}},
+{"@type":"Question","name":"How do I enable prompt caching?","acceptedAnswer":{"@type":"Answer","text":"Add a cache_control block to the message you want cached. Example: {\"type\":\"text\",\"text\":\"long system prompt...\",\"cache_control\":{\"type\":\"ephemeral\"}}. The first call pays a small write cost, all later calls within the TTL get the 90% read discount automatically."}},
+{"@type":"Question","name":"When should I NOT use prompt caching?","acceptedAnswer":{"@type":"Answer","text":"Skip caching when: your prompt is short (under 1024 tokens), your context changes every call, you only call the API once or twice. Caching adds a small write cost — it pays off only when the same large context is reused multiple times within the 5-minute or 1-hour window."}}
+]}
+]}
+</script>
+
+<div id="mdl-progress"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Prompt Caching in Claude API 2026</span>
+</nav>
+
+<article class="mdl-blog" lang="en">
+
+  <div style="margin-top: 40px;">
+    <div class="mdl-hero-meta">
+      <span class="mdl-tag">AI &amp; Claude</span>
+      <span class="mdl-date">May 2026 · 8 min read</span>
+    </div>
+    <h1>Prompt Caching in Claude API 2026: Save Up to 90% on Tokens</h1>
+  </div>
+
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="prompt caching claude api — developer optimising API costs at laptop"
+      width="1200" height="630" loading="eager" />
+  </div>
+  <p class="mdl-hero-caption">Prompt caching turns expensive repeated prompts into a near-free reuse — 90% off after the first call.</p>
+
+  <div class="mdl-intro-highlight">
+    <strong>Prompt caching in the Claude API</strong> lets you cache long, repeated parts of your prompts and reuse them at 90% off the normal token price. For chatbots, RAG applications, and AI agents — where the same system prompt or document gets sent over and over — caching can slash your monthly bill by 60% to 85%. This guide explains how it works, shows real cost math, code examples, and the few cases where caching is not worth it. Beginner-friendly, with examples for Python and TypeScript developers.
+  </div>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <p class="mdl-toc-title">📋 What You'll Learn</p>
+    <ol>
+      <li><a href="#what">What is Prompt Caching?</a></li>
+      <li><a href="#how">How It Actually Works</a></li>
+      <li><a href="#pricing">Real Pricing Comparison</a></li>
+      <li><a href="#code">Code Example: Python &amp; TypeScript</a></li>
+      <li><a href="#use-cases">When to Use Caching (and When Not)</a></li>
+      <li><a href="#tips">5 Best Practices</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what">What is Prompt Caching?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Prompt caching</strong> is a Claude API feature that lets you cache long, repeated parts of your prompts — system instructions, documents, examples — so future calls reuse the cached tokens at 90% off the normal input price. It is built for any workflow that reuses the same context across multiple calls.</p>
+  </div>
+
+  <p>The simplest way to think about it: imagine you have a 50-page legal document you want Claude to answer questions about. Without caching, every question sends those 50 pages again — paying full price each time. With caching, you send the 50 pages once and reuse them at 10% of the original cost for every later question.</p>
+
+  <h2 id="how">How It Actually Works</h2>
+
+  <p>Three steps happen behind the scenes:</p>
+
+  <ol>
+    <li><strong>First call:</strong> Claude reads your prompt. You mark a section with <code>cache_control</code>. Claude stores those tokens and charges a small write fee (25% more than normal input).</li>
+    <li><strong>Subsequent calls within TTL:</strong> If your prompt's cached prefix matches exactly, Claude reads from cache at 10% of normal price.</li>
+    <li><strong>After TTL expires:</strong> The next call re-writes the cache (small write fee again) and the cycle continues.</li>
+  </ol>
+
+  <p>Two TTLs available: <strong>5 minutes</strong> (default ephemeral) and <strong>1 hour</strong> (opt-in, slightly higher write cost but lasts 12x longer).</p>
+
+  <h2 id="pricing">Real Pricing Comparison</h2>
+
+  <p>Example: A chatbot that sends a 10,000-token system prompt with every user message. The user sends 100 messages an hour. Using Claude Sonnet 4.6 (input $3 per million tokens):</p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead><tr><th>Setup</th><th>Cost per Hour</th><th>Cost per Month (24/7)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>No caching</strong></td><td>$3.00</td><td>$2,160</td></tr>
+        <tr><td><strong>5-minute cache</strong></td><td>$0.39</td><td>$281</td></tr>
+        <tr><td><strong>1-hour cache</strong></td><td>$0.33</td><td>$238</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Savings: <strong>87% to 89%</strong>. The math compounds fast for any production AI app.</p>
+
+  <h2 id="code">Code Example: Python &amp; TypeScript</h2>
+
+  <p>Python (with the official Anthropic SDK):</p>
+
+  <pre><code>from anthropic import Anthropic
+client = Anthropic()
+
+response = client.messages.create(
+    model="claude-sonnet-4-6",
+    max_tokens=1024,
+    system=[
+        {
+            "type": "text",
+            "text": "You are an expert legal analyst. Document:\n\n" + long_document,
+            "cache_control": {"type": "ephemeral"}
+        }
+    ],
+    messages=[{"role": "user", "content": "Summarise the contract"}]
+)</code></pre>
+
+  <p>TypeScript:</p>
+
+  <pre><code>import Anthropic from "@anthropic-ai/sdk";
+const client = new Anthropic();
+
+const response = await client.messages.create({
+  model: "claude-sonnet-4-6",
+  max_tokens: 1024,
+  system: [
+    {
+      type: "text",
+      text: "You are an expert legal analyst. Document:\n\n" + longDocument,
+      cache_control: { type: "ephemeral" }
+    }
+  ],
+  messages: [{ role: "user", content: "Summarise the contract" }]
+});</code></pre>
+
+  <p>That single <code>cache_control</code> field unlocks the 90% discount on every subsequent call within the 5-minute window.</p>
+
+  <h2 id="use-cases">When to Use Caching (and When Not)</h2>
+
+  <p><strong>Use caching when:</strong></p>
+  <ul>
+    <li>You have a long system prompt repeated across calls (chatbots, agents)</li>
+    <li>You are doing Q&amp;A over the same document multiple times (RAG)</li>
+    <li>You have few-shot examples used in every call</li>
+    <li>You are running batch jobs that share context</li>
+  </ul>
+
+  <p><strong>Skip caching when:</strong></p>
+  <ul>
+    <li>Your prompt is short (under 1024 tokens — minimum cacheable size)</li>
+    <li>The context changes every single call</li>
+    <li>You only make one or two API calls total</li>
+  </ul>
+
+  <div class="mdl-section-img">
+    <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="prompt caching claude api — terminal showing API cost dashboard with savings highlighted"
+      width="1200" height="630" loading="lazy" />
+  </div>
+  <p class="mdl-img-caption">A well-cached production app sees 60% to 85% lower Claude API bills every month.</p>
+
+  <h2 id="tips">5 Best Practices</h2>
+
+  <ol>
+    <li><strong>Cache the right block.</strong> Put cache_control on the longest stable part of your prompt — system instructions, large documents, few-shot examples.</li>
+    <li><strong>Watch for prompt variations.</strong> Even a single character change breaks the cache match. Keep your cached prefix byte-for-byte stable.</li>
+    <li><strong>Use 1-hour cache for batch jobs.</strong> If you run nightly batches, 1-hour cache saves more than 5-minute. The slightly higher write cost is worth it.</li>
+    <li><strong>Monitor cache hit rate.</strong> The API response includes <code>cache_read_input_tokens</code> — if it stays high, your caching is working.</li>
+    <li><strong>Combine with Batch API.</strong> Stack prompt caching with the Batch API discount for 95%+ total savings on async workloads.</li>
+  </ol>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-icon">💡</span>
+    <p>For any production AI app sending 1,000+ calls a day, prompt caching pays for itself in the first hour. Add it before optimising anything else.</p>
+  </div>
+
+  <p>For more on optimising Claude API costs, see our guides on <a href="/blog/how-to-use-claude-with-less-tokens-2026">How to Use Claude with Less Tokens</a> and <a href="/blog/claude-haiku-vs-sonnet-vs-opus-guide-2026">Claude Haiku vs Sonnet vs Opus</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Optimising Your Claude API Costs?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we audit and optimise production AI applications for cost — applying prompt caching, batch API, model selection, and context engineering best practices to cut Claude bills by 50% to 90% without losing quality.
+      </p>
+      <div class="mdl-cta-services">
+        <span>✅ Claude API Cost Audit</span>
+        <span>✅ Prompt Caching Implementation</span>
+        <span>✅ Batch API Migration</span>
+        <span>✅ Model Selection Strategy</span>
+        <span>✅ Context Engineering</span>
+        <span>✅ Production Monitoring</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Cost Audit →</a>
+      <p class="mdl-cta-sub">No commitment. A 30-minute call to map your top API cost opportunities.</p>
+    </div>
+  </section>
+
+  <section class="mdl-references">
+    <h2>References &amp; Further Reading</h2>
+    <ul>
+      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching" target="_blank" rel="noopener">Anthropic — Official Prompt Caching Documentation</a></li>
+      <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic — API Pricing Page</a></li>
+      <li><a href="https://docs.anthropic.com/" target="_blank" rel="noopener">Anthropic — Claude API Documentation</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Cache_(computing)" target="_blank" rel="noopener">Wikipedia — Caching in Computing</a></li>
+    </ul>
+  </section>
+
+  <p>Looking for the best information about <strong>prompt caching in Claude API</strong>? Quick takeaway: if you run any production Claude app, turn on prompt caching today. One <code>cache_control</code> field cuts your bill by 60% to 85% within the hour. There is no reason to skip this one.</p>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is prompt caching in the Claude API?</h3>
+      <p>Prompt caching is a Claude API feature that lets you cache long, repeated parts of your prompt — system instructions, documents, examples — so subsequent calls reuse the cached tokens at 90% off normal price. It is ideal for chatbots, RAG apps, and agents that keep sending the same context.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much does prompt caching save?</h3>
+      <p>Cache reads cost 10% of the normal input price — a 90% discount. Cache writes cost 25% more than normal input (only on the first call). After one or two calls, savings start. Real-world chatbots and RAG systems typically see 60% to 85% lower monthly bills.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does the cache last?</h3>
+      <p>Claude offers a 5-minute ephemeral cache (default) and a 1-hour cache (opt-in, slightly higher write cost). After the TTL expires, the next call writes a fresh cache. Both options have the same 90% read discount.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How do I enable prompt caching?</h3>
+      <p>Add a cache_control block to the message you want cached. Example: {"type":"text","text":"long system prompt...","cache_control":{"type":"ephemeral"}}. The first call pays a small write cost, all later calls within the TTL get the 90% read discount automatically.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>When should I NOT use prompt caching?</h3>
+      <p>Skip caching when: your prompt is short (under 1024 tokens), your context changes every call, you only call the API once or twice. Caching adds a small write cost — it pays off only when the same large context is reused multiple times within the 5-minute or 1-hour window.</p>
+    </div>
+
+  </section>
+
+</article>

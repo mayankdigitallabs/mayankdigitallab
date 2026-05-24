@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3865792/pexels-photo-3865792.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/5439155/pexels-photo-5439155.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "ai customer service tools — support agent at laptop with AI assistant dashboard on screen",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Top 6 AI customer service platforms compared with USD pricing, features, and best use cases for SMBs.",
     images: [
-      "https://images.pexels.com/photos/3865792/pexels-photo-3865792.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/5439155/pexels-photo-5439155.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

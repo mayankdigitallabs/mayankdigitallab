@@ -1663,6 +1663,27 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  {
+    slug: "prompt-caching-claude-api-2026",
+    title: "Prompt Caching in Claude API 2026: Save Up to 90% on Tokens",
+    description:
+      "Prompt caching in Claude API 2026 — how it works, save up to 90% on tokens, real cost comparisons, code examples, and best practices. Beginner-friendly guide.",
+    date: "2026-05-24",
+    category: "AI & Claude",
+    readTime: "8 min read",
+    keywords: [
+      "prompt caching Claude API",
+      "Claude API token savings",
+      "Claude prompt cache",
+      "reduce Claude API cost",
+      "Anthropic prompt caching",
+      "Claude API optimization",
+      "AI API cost reduction",
+      "Claude cache breakpoints",
+    ],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

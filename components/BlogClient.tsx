@@ -320,9 +320,9 @@ const coverImages: Record<string, string> = {
   // Smartphone showing WhatsApp chatbot conversation — AI WhatsApp chatbot
   "ai-whatsapp-chatbot-setup-2026":
     "https://images.pexels.com/photos/4498152/pexels-photo-4498152.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Support agent at laptop with AI assistant dashboard — customer service tools
+  // Customer service agent with headset at laptop — AI customer service tools
   "ai-customer-service-tools-2026":
-    "https://images.pexels.com/photos/3865792/pexels-photo-3865792.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5439155/pexels-photo-5439155.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Sales team reviewing AI-powered pipeline forecasts — sales automation
   "ai-sales-automation-tools-2026":
     "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -341,6 +341,9 @@ const coverImages: Record<string, string> = {
   // Terminal showing automated commands triggered by Claude Code events
   "claude-code-hooks-guide-2026":
     "https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer at laptop reviewing token cost savings — prompt caching Claude API
+  "prompt-caching-claude-api-2026":
+    "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
