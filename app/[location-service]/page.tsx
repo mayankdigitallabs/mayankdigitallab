@@ -347,7 +347,7 @@ export default async function LocationServicePage(
         {/* WhatsApp CTA */}
         <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-8 text-center mb-14 shadow-xl shadow-brand-600/25">
           <h2 className="font-heading text-2xl font-bold text-white mb-3">
-            Get a Free Consultation for {loc.city}
+            Free {svc.name} Consultation in {loc.city}
           </h2>
           <p className="text-brand-100 mb-6">
             Talk to our {svc.shortName} expert today. No sales pitch — just a clear strategy for your business.
@@ -365,7 +365,7 @@ export default async function LocationServicePage(
 
         {/* Related pages */}
         <section>
-          <h2 className="font-heading text-xl font-semibold text-ink-900 mb-5">Also Serving Nearby Areas</h2>
+          <h2 className="font-heading text-xl font-semibold text-ink-900 mb-5">{svc.name} in Other Areas Near {loc.city}</h2>
           <div className="grid gap-3 sm:grid-cols-3">
             {relatedPages.map(rel => (
               <Link key={rel.slug} href={`/${rel.slug}`}

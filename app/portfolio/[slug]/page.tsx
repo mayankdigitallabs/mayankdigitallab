@@ -84,11 +84,11 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
 
           <div className="grid gap-8 lg:grid-cols-2">
             <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h2 className="font-heading text-2xl font-semibold text-ink-900">Client Background</h2>
+              <h2 className="font-heading text-2xl font-semibold text-ink-900">About {project.name}</h2>
               <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">{project.background}</p>
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h2 className="font-heading text-2xl font-semibold text-ink-900">Challenges</h2>
+              <h2 className="font-heading text-2xl font-semibold text-ink-900">{project.name}: Key Challenges</h2>
               <ul className="mt-4 space-y-2 text-sm text-slate-600 sm:text-base">
                 {project.challenges.map((item) => (
                   <li key={item} className="flex gap-2">
@@ -101,7 +101,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           </div>
 
           <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <h2 className="font-heading text-2xl font-semibold text-ink-900">Strategy</h2>
+            <h2 className="font-heading text-2xl font-semibold text-ink-900">Strategy for {project.name}</h2>
             <ul className="mt-4 grid gap-3 text-sm text-slate-600 sm:text-base">
               {project.strategy.map((item) => (
                 <li key={item} className="flex gap-2 rounded-xl border border-slate-100 bg-slate-50 p-3">
@@ -113,7 +113,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           </article>
 
           <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <h2 className="font-heading text-2xl font-semibold text-ink-900">Results</h2>
+            <h2 className="font-heading text-2xl font-semibold text-ink-900">{project.name}: Results</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-3">
               {project.metrics.map((metric) => (
                 <li key={metric} className="rounded-xl border border-brand-100 bg-brand-50 p-4 text-sm font-medium text-brand-800">
@@ -124,7 +124,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           </article>
 
           <article>
-            <h2 className="font-heading text-2xl font-semibold text-ink-900">Project Gallery</h2>
+            <h2 className="font-heading text-2xl font-semibold text-ink-900">{project.name}: Project Gallery</h2>
             <div className="mt-4 grid gap-4 sm:grid-cols-3">
               {project.gallery.map((image) => (
                 <div key={image} className="relative h-52 overflow-hidden rounded-2xl border border-slate-200">
