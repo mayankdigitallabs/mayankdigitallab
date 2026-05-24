@@ -7,7 +7,7 @@ import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "FAQs | Digital Marketing & SEO",
-  description: "Answers to common questions about SEO, Google Ads, website development, AI automation, pricing, timelines, and delivery. Mayank Digital Labs — ask us anything.",
+  description: "Common questions answered: SEO, Google Ads, web development, AI automation, pricing, timelines, and delivery. Mayank Digital Labs — ask us anything.",
   alternates: {
     canonical: "/faqs"
   },

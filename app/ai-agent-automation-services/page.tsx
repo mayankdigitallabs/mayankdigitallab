@@ -20,7 +20,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "AI Agent Automation Services Worldwide",
   description:
-    "AI agent automation services for global businesses: lead capture, CRM updates, support workflows, and follow-up systems with transparent setup and support pricing.",
+    "AI agent automation for global businesses. Lead capture, CRM updates, support flows, and follow-up automation. Transparent pricing included.",
   keywords: [
     "ai agent automation services",
     "ai automation agency pricing",

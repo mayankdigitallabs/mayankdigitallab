@@ -43,7 +43,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in India | SEO, Google Ads, Web & AI",
   description:
-    "Digital marketing agency in India for SEO, Google Ads, website development & AI automation. Gurugram-based team serving businesses across India and worldwide.",
+    "Digital marketing agency in India — SEO, Google Ads, web development & AI automation. Gurugram team serving businesses across India and worldwide.",
   alternates: { canonical: "/" },
   keywords: [...seoKeywords.home],
   openGraph: {

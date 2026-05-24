@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Website Development Company in Delhi NCR",
   description:
-    "Mayank Digital Labs is a website development company in Delhi NCR building high-conversion websites, landing pages, and growth-ready web funnels for businesses.",
+    "Website development company in Delhi NCR. We build high-conversion sites, landing pages & web funnels. Mayank Digital Labs — fast delivery, SEO-ready.",
   keywords: [
     "website development company delhi ncr",
     "website design company delhi",

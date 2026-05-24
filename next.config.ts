@@ -17,6 +17,20 @@ const nextConfig: NextConfig = {
           {
             key: "Permissions-Policy",
             value: "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            key: "Content-Security-Policy",
+            value: [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googletagmanager.com *.google-analytics.com *.amplitude.com *.vercel-insights.com *.vercel-scripts.com",
+              "style-src 'self' 'unsafe-inline' fonts.googleapis.com",
+              "font-src 'self' fonts.gstatic.com",
+              "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.gstatic.com *.mayankdigitallabs.in",
+              "connect-src 'self' *.google-analytics.com *.amplitude.com *.mixpanel.com *.vercel-insights.com wa.me",
+              "media-src 'self'",
+              "frame-src 'none'",
+              "object-src 'none'"
+            ].join("; ")
           }
         ]
       },

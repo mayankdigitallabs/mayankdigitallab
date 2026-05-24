@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Google Ads Agency Gurugram: PPC 2026",
   description:
-    "Expert Google Ads agency in Gurugram managing Search, Display & Performance Max campaigns. Get lower cost-per-lead and more qualified enquiries. Free audit.",
+    "Google Ads agency in Gurugram for Search, Display & Performance Max. We reduce cost-per-lead and drive more qualified enquiries. Free PPC audit.",
   keywords: [
     "google ads agency gurugram",
     "google ads management gurgaon",
