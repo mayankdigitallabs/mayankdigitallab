@@ -3,14 +3,10 @@ import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Mayank Digital Labs",
+  title: "Terms & Conditions",
   description: "Review the terms and conditions governing Mayank Digital Labs digital marketing services, website development, and AI automation engagements.",
   alternates: {
     canonical: "/terms"
-  },
-  robots: {
-    index: false,
-    follow: false
   },
   openGraph: {
     title: "Terms & Conditions | Mayank Digital Labs",

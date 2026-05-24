@@ -3,14 +3,10 @@ import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Mayank Digital Labs",
+  title: "Privacy Policy",
   description: "Read the Mayank Digital Labs privacy policy covering data collection, usage, cookies, and your rights as a user of our digital marketing services.",
   alternates: {
     canonical: "/privacy-policy"
-  },
-  robots: {
-    index: false,
-    follow: false
   },
   openGraph: {
     title: "Privacy Policy | Mayank Digital Labs",
