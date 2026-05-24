@@ -347,6 +347,9 @@ const coverImages: Record<string, string> = {
   // Server racks processing large volumes of async AI requests — Claude Batch API
   "claude-batch-api-guide-2026":
     "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Futuristic robot representing autonomous AI agent — AI agents vs chatbots
+  "ai-agents-vs-chatbots-2026":
+    "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
