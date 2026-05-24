@@ -353,6 +353,9 @@ const coverImages: Record<string, string> = {
   // Researcher with documents and AI data — RAG vs fine-tuning
   "rag-vs-fine-tuning-2026":
     "https://images.pexels.com/photos/6153354/pexels-photo-6153354.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer coding on multiple screens — open source AI models Llama Mistral DeepSeek
+  "open-source-ai-models-llama-mistral-deepseek-2026":
+    "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

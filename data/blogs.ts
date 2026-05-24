@@ -1664,6 +1664,27 @@ export const blogPosts: BlogPost[] = [
     published: true,
   },
   {
+    slug: "open-source-ai-models-llama-mistral-deepseek-2026",
+    title: "Open Source AI Models 2026: Llama 3 vs Mistral vs DeepSeek — Which Free LLM to Use",
+    description:
+      "Open source AI models 2026 — Llama 3, Mistral, and DeepSeek compared on speed, accuracy, cost, and best use cases. Which free LLM to self-host in 2026.",
+    date: "2026-05-24",
+    category: "AI & Machine Learning",
+    readTime: "8 min read",
+    keywords: [
+      "open source AI models 2026",
+      "Llama 3 vs Mistral vs DeepSeek",
+      "best open source LLM",
+      "self-host AI model",
+      "free AI model 2026",
+      "Llama 3.3",
+      "Mistral 7B",
+      "DeepSeek V3",
+    ],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "rag-vs-fine-tuning-2026",
     title: "RAG vs Fine-Tuning 2026: When to Retrieve, When to Retrain, and Which Wins",
     description:
