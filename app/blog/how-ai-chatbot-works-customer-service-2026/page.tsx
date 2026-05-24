@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "How AI Chatbots Work for Business 2026",
   description:
-    "Learn how AI chatbots work for customer service in 2026. Simple explanation of how chatbots answer questions, handle complaints, and save businesses money 24/7.",
+    "Learn how AI chatbots work for customer service in 2026. Simple explanation of chatbots: how they answer questions, handle complaints, and save money 24/7.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/how-ai-chatbot-works-customer-service-2026",

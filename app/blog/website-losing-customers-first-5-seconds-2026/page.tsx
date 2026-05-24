@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Why Your Website Loses Customers Fast",
-  description: "Your website is losing customers in the first 5 seconds. Learn the 7 biggest reasons visitors leave instantly and how to fix each one for more leads and sales.",
+  description: "Your website is losing customers in the first 5 seconds. Discover 7 key reasons visitors leave instantly and how to fix each one for more leads and sales.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-losing-customers-first-5-seconds-2026",
   },
   openGraph: {
     title: "Why Your Website Is Losing Customers in the First 5 Seconds",
-    description: "Your website is losing customers in the first 5 seconds. Learn the 7 biggest reasons visitors leave instantly and how to fix each one for more leads and sales.",
+    description: "Your website is losing customers in the first 5 seconds. Discover 7 key reasons visitors leave instantly and how to fix each one for more leads and sales.",
     url: "https://www.mayankdigitallabs.in/blog/website-losing-customers-first-5-seconds-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

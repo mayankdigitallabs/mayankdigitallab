@@ -1166,7 +1166,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "claude-projects-feature-kaise-use-karein-2026",
     title: "Claude Projects: Kaise Use Karein? Guide 2026",
-    description: "Claude Projects feature guide 2026: organize files, custom instructions, and chats in one persistent workspace. Step-by-step setup with best practices included.",
+    description: "Claude Projects feature guide 2026: organize files, custom instructions, and chats in one persistent workspace. Step-by-step setup with best practices.",
     date: "2026-05-03",
     category: "AI & Automation",
     readTime: "8 min read",
@@ -1186,7 +1186,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "claude-se-code-kaise-likhwao-guide-2026",
     title: "Claude se Code Kaise Likhwao — Complete Beginner Guide 2026",
-    description: "Claude se code likhwao complete guide 2026: better prompts, debugging tips, and review workflow. Build Python, JavaScript, and web projects bina experience ke.",
+    description: "Claude se code likhwao complete guide 2026: better prompts, debugging tips, and review workflow. Build Python, JavaScript & web projects bina experience ke.",
     date: "2026-05-03",
     category: "AI & Automation",
     readTime: "7 min read",
@@ -1264,7 +1264,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-mcp-model-context-protocol-guide-2026",
     title: "Claude MCP Explained: What is Model Context Protocol? Beginners Guide 2026",
-    description: "MCP (Model Context Protocol) lets Claude connect to real tools — databases, files, apps, and APIs. Full beginner's guide with setup steps and examples in 2026.",
+    description: "MCP (Model Context Protocol) lets Claude connect to real tools — databases, files, apps, and APIs. Full beginner guide with setup steps and examples in 2026.",
     date: "2026-05-03",
     category: "AI & Automation",
     readTime: "8 min read",
