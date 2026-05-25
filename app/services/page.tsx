@@ -21,13 +21,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconResolver } from "@/components/IconResolver";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services in India | SEO, Ads, Websites & AI",
+  title: "Digital Marketing Services India 2026",
   description:
     "Digital marketing services in India: SEO, Google Ads, Meta Ads, website development, social media, email automation, design, and AI automation services.",
   keywords: [...seoKeywords.services],
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Digital Marketing Services in India | SEO, Ads, Websites & AI",
+    title: "Digital Marketing Services India 2026",
     description:
       "SEO, Google Ads, Meta Ads, website development, and AI automation services for global business growth with India delivery expertise.",
     url: `${siteConfig.domain}/services`,

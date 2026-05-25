@@ -10,7 +10,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "AI Chatbot CRM Automation Services Worldwide",
+  title: "AI Chatbot & CRM Automation Service",
   description:
     "AI chatbot & CRM automation for businesses worldwide. Automate lead capture, CRM updates, appointment booking, and follow-up. Transparent pricing.",
   keywords: [

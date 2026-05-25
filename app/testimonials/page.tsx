@@ -50,6 +50,32 @@ export default function TestimonialsPage() {
         </Container>
       </section>
 
+      <section className="bg-mist-100 py-14">
+        <Container className="max-w-4xl">
+          <h2 className="font-heading text-2xl font-semibold text-ink-900 sm:text-3xl">
+            Clients we have worked with
+          </h2>
+          <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Our clients span real estate agencies, e-commerce brands, local service businesses,
+            SaaS startups, education institutes, and hospitality businesses across India. Most come
+            to us after struggling with agencies that delivered activity reports but no measurable
+            traffic or lead growth.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            We work with founders who manage their own marketing and need a reliable partner, and
+            with in-house teams that need SEO, paid ads, or content support for specific campaigns.
+            Engagements typically start with SEO or Google Ads and expand to include social media and
+            website work as results compound.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Our average client relationship lasts over 14 months. We attribute this to setting
+            realistic timelines upfront, sharing clear monthly reports with actual ranking and traffic
+            data, and communicating proactively when campaigns need adjustment. Read the testimonials
+            above to see specific outcomes across different industries.
+          </p>
+        </Container>
+      </section>
+
       <section className="bg-white py-16 sm:py-20">
         <Container className="rounded-3xl border border-slate-200 bg-mist-100 p-8 text-center sm:p-10">
           <h2 className="font-heading text-3xl font-semibold text-ink-900 sm:text-4xl">

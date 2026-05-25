@@ -25,9 +25,9 @@ export function PricingClient({ sections }: { sections: PricingSection[] }) {
           <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
             Transparent Pricing
           </p>
-          <h1 className="font-heading text-4xl font-bold leading-tight sm:text-5xl">
+          <h2 className="font-heading text-4xl font-bold leading-tight sm:text-5xl">
             Pricing Plans
-          </h1>
+          </h2>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-400">
             Clear scope, no hidden fees, no lock-ins. Pick the category that matches your growth stage.
           </p>

@@ -47,6 +47,31 @@ export default function GalleryPage() {
           <GalleryGrid />
         </Container>
       </section>
+
+      <section className="bg-mist-100 py-14">
+        <Container className="max-w-4xl">
+          <h2 className="font-heading text-2xl font-semibold text-ink-900 sm:text-3xl">
+            What we design and build
+          </h2>
+          <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Our creative work spans website design, social media visuals, Google and Meta ad creatives,
+            branding systems, and UI/UX mockups for client campaigns. Every piece is built with a
+            performance goal in mind — not just aesthetics.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Website projects include landing pages, multi-page business sites, and full e-commerce
+            builds using Next.js, WordPress, and Shopify. Social media creatives are optimised for
+            each platform — square for Instagram, horizontal for Facebook, and vertical for Reels and
+            Stories. Ad visuals follow platform-specific guidelines for Google Display and Meta feed.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Branding work includes logo design, brand color palette creation, typography selection,
+            and brand guidelines documentation. All deliverables are handed over in editable formats
+            so clients can update assets independently. If you would like to discuss a creative
+            project, visit the contact page or book a free strategy call.
+          </p>
+        </Container>
+      </section>
     </div>
   );
 }

@@ -10,7 +10,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "AI Lead Qualification and Follow-Up Automation",
+  title: "AI Lead Qualification & Follow-Up",
   description:
     "Automate lead scoring, qualification, and follow-up workflows with AI. Improve response speed, meeting bookings, and conversion quality for global teams.",
   keywords: [
