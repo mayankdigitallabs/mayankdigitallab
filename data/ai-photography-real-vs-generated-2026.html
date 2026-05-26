@@ -66,8 +66,8 @@
       "dateModified": "2026-05-27T08:00:00+00:00",
       "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/ai-photography-real-vs-generated-2026"},
       "inLanguage": "en",
-      "wordCount": 1350,
-      "timeRequired": "PT7M",
+      "wordCount": 1800,
+      "timeRequired": "PT9M",
       "articleSection": "AI & Society",
       "keywords": ["AI generated photos detection", "real vs AI images", "deepfake photos", "AI image detection tools", "fake photos online", "DALL-E Midjourney photos"]
     },
@@ -125,6 +125,9 @@
       <li><a href="#metadata-check">The Metadata Check</a></li>
       <li><a href="#why-it-matters">Why It Matters: Real Harms</a></li>
       <li><a href="#watermarking">AI Watermarking: The Industry Response</a></li>
+      <li><a href="#how-generators-work">How AI Image Generators Work</a></li>
+      <li><a href="#arms-race">The Detection Arms Race</a></li>
+      <li><a href="#legal-standards">Legal Standards in 2026</a></li>
       <li><a href="#protect-yourself">How to Protect Yourself</a></li>
     </ol>
   </div>
@@ -206,6 +209,44 @@
   <p>Google's SynthID embeds an imperceptible watermark into AI-generated images from Gemini — detectable by Google's tools but invisible to humans. OpenAI has committed to watermarking DALL-E generated images.</p>
 
   <p>The limitation: watermarks can be removed by screenshotting, resizing, or converting images. C2PA metadata can be stripped. Watermarking helps with provenance in controlled environments but doesn't solve viral spread of manipulated images.</p>
+
+  <h2 id="how-generators-work">How AI Image Generators Actually Work</h2>
+
+  <p>Understanding the technology helps explain why certain artifacts are reliable detection signals and why others are disappearing fast.</p>
+
+  <h3>Diffusion Models</h3>
+  <p>Most modern AI image generators — DALL-E 3, Stable Diffusion, Midjourney — use <strong>diffusion models</strong>. Training works by taking millions of real images, progressively adding random noise until the image is pure noise, then teaching a neural network to reverse this process. At generation time, the model starts with pure noise and denoises it step by step, guided by the text prompt.</p>
+
+  <p>This process explains the artifacts. The model learns statistical patterns — what faces, hands, and text look like on average — but synthesises these patterns rather than copying specific images. When generating a hand, it doesn't reference a memory of a real hand; it generates what "a hand" statistically looks like across its training data. This produces plausible-looking hands most of the time — but fails at the edge cases, particularly unusual angles and finger configurations.</p>
+
+  <h3>Why Text Remains Hard</h3>
+  <p>Text in AI images is particularly difficult because diffusion models learn visual appearance, not linguistic meaning. The model knows "signs have text-shaped marks on them" but has no understanding of what the text should say or how letters combine into words. It generates shapes that look like letters but assembles them without semantic understanding. Even with fine-tuning improvements in 2025–2026, complex text in backgrounds remains one of the most reliable AI tells.</p>
+
+  <h2 id="arms-race">The Detection Arms Race</h2>
+
+  <p>AI image generation and AI image detection are locked in an escalating competition — each side improving in direct response to the other.</p>
+
+  <h3>The Generator Has the Structural Advantage</h3>
+  <p>Generation consistently improves faster than detection. Midjourney v4 had obvious artifacts that v6 doesn't. Detection tools trained on v4 outputs perform poorly on v6 outputs. For every realism improvement, detection tools must be retrained on new examples — which requires access to the new outputs, which takes time. The generator moves first; the detector is always one step behind.</p>
+
+  <h3>Adversarial Training</h3>
+  <p>More sophisticated generators are being trained specifically to fool detectors — a technique called adversarial training. If the generator learns what patterns detectors look for, it learns to avoid those patterns. Research labs have demonstrated this for face generation: a generator trained against a specific detector produces outputs that detector cannot reliably classify as AI-generated, even at high accuracy thresholds. As detection improves, generators will increasingly incorporate anti-detection training as a standard step.</p>
+
+  <h3>The Video Problem</h3>
+  <p>Still image detection is hard. Video deepfake detection is significantly harder. AI video generators (Sora, Kling, Runway Gen-3) must maintain consistency across thousands of frames — same face, lighting, and movement — which creates more artifacts to detect. But these models are improving rapidly. Detection of AI video is an active unsolved problem in 2026, with no tool achieving reliable accuracy across the range of available generators.</p>
+
+  <h2 id="legal-standards">Legal and Ethical Standards in 2026</h2>
+
+  <p>The legal landscape for AI-generated images is evolving across jurisdictions, with urgency driven by election integrity and non-consensual intimate image concerns.</p>
+
+  <h3>EU AI Act</h3>
+  <p>The EU AI Act (effective 2025) requires disclosure when AI generates or substantially manipulates content depicting real people, events, or places — particularly in political advertising and news contexts. AI-generated images used in high-risk contexts must be labelled. Violations carry substantial fines under the Act's tiered enforcement structure.</p>
+
+  <h3>India</h3>
+  <p>India's IT Rules 2021 (as amended) require platforms to label AI-generated content. The Ministry of Electronics and Information Technology issued advisories in 2024 requiring major AI platforms serving Indian users to implement disclosure mechanisms. The DPDP Act also provides grounds for action when AI-generated images use a person's likeness without consent. Enforcement has been inconsistent, but the regulatory direction is clearly toward mandatory labelling and consent requirements.</p>
+
+  <h3>United States</h3>
+  <p>Federal law remains fragmented. Several states have specific laws targeting AI-generated content in election advertising. The DEFIANCE Act (2024) creates federal civil liability for non-consensual intimate AI images. 48 states have criminal laws covering AI-generated NCII as of 2026. A comprehensive federal framework for AI-generated content remains pending, though bipartisan support exists for at minimum an election-focused bill.</p>
 
   <h2 id="protect-yourself">How to Protect Yourself</h2>
 
