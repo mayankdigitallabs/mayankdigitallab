@@ -1,0 +1,490 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-scam-calls-voice-cloning-2026#article",
+      "headline": "AI Scam Calls 2026: Criminals Are Cloning Your Family's Voices",
+      "description": "AI voice cloning scams are targeting elderly people globally. Learn how criminals clone family voices in seconds, real cases from India and the US, and how to protect your family.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/6930815/pexels-photo-6930815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-scam-calls-voice-cloning-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1580,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Safety",
+      "keywords": ["ai scam calls 2026", "voice cloning scam", "ai voice fraud india", "grandparent scam ai", "elevenlabs voice clone", "ai phone scam", "cyber fraud india 2026", "voice cloning protection"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Scam Calls Voice Cloning 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-scam-calls-voice-cloning-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do AI voice cloning scams work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scammers find a short audio sample of your family member's voice — from social media, YouTube, or WhatsApp — then feed it into an AI voice cloning tool. Within seconds, they can generate a convincing synthetic voice. They call elderly relatives claiming to be in an emergency and demand immediate money transfer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are AI voice cloning scams happening in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. India's cyber crime cells have reported thousands of voice cloning fraud cases since 2024. The Indian Cyber Crime Coordination Centre (I4C) under MHA has issued advisories specifically about AI voice fraud targeting families through phone calls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I protect my elderly parents from AI voice scam calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set up a secret family code word that only family members know. If someone calls claiming to be your child or sibling in distress, they must say the code word. Also teach elderly relatives to always hang up and call back on the known number before sending any money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is voice cloning illegal in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using AI voice cloning to commit fraud is prosecutable under Section 66D of the IT Act (cheating by personation using computer resources), which carries up to 3 years imprisonment and a fine. The DPDPA 2023 also covers biometric data misuse including voice patterns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if I receive an AI voice scam call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hang up immediately. Call your family member directly on their known number. Do not transfer money under pressure from any phone call. Report the incident to India's National Cyber Crime Reporting Portal at cybercrime.gov.in or call 1930."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Scam Calls Voice Cloning 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Scam Calls 2026: Criminals Are Cloning Your Family's Voices</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/6930815/pexels-photo-6930815.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI scam call 2026 — elderly person receiving fraudulent AI voice clone call"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI voice cloning scams are targeting elderly people across India and globally — using a 3-second voice sample to fake emergency calls from family members.</figcaption>
+  </figure>
+
+  <p>Your phone rings. It sounds exactly like your son. He says he's been in an accident, he's at a police station, and he needs ₹50,000 transferred immediately — please don't call back, the officer has his phone. The voice is his. The panic is real. And every word is generated by AI.</p>
+
+  <p><strong>AI voice cloning scams</strong> are now one of the fastest-growing categories of cyber fraud worldwide. Criminals need just 3 seconds of your family member's voice — harvested from a social media video, a YouTube comment, or a WhatsApp voice note — to build a convincing fake. The technology that was once exclusive to Hollywood studios now runs on free and low-cost APIs accessible to anyone with an internet connection.</p>
+
+  <p>This article covers exactly how these scams work, documented cases from India and the US, how to spot them, and what you can do today to protect your family.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#how-it-works">How Criminals Clone a Voice in Seconds</a></li>
+      <li><a href="#real-cases">Real Documented Cases — India and Global</a></li>
+      <li><a href="#how-convincing">How Convincing Are These Clones?</a></li>
+      <li><a href="#tools-used">Tools Criminals Use</a></li>
+      <li><a href="#india-data">India-Specific Data and Cyber Cell Reports</a></li>
+      <li><a href="#detection-table">Detect vs Evade — The Full Breakdown</a></li>
+      <li><a href="#how-to-protect">How to Protect Your Family</a></li>
+      <li><a href="#legal-situation">Legal Situation in India</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="how-it-works">How Criminals Clone a Voice in Seconds</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI voice cloning scams</strong> work by feeding a short audio sample of someone's real voice into an AI model, which then generates new speech in that person's voice on demand. The entire process — from finding the sample to making the call — can take under 10 minutes.</p>
+  </div>
+
+  <p>The attack follows a predictable three-step pattern:</p>
+
+  <h3>Step 1 — Finding the Voice Sample</h3>
+
+  <p>Scammers search for public audio or video of the target's family member. Sources include Instagram Reels, Facebook videos, YouTube shorts, WhatsApp status videos, and LinkedIn voice posts. A 3-to-10 second clip is enough. Most people have dozens of such clips publicly accessible without realising it.</p>
+
+  <p>In some cases, scammers call the target's child directly with a fake survey or wrong-number call — recording their voice during the conversation, then hanging up. The child never knows the call was a harvesting attempt.</p>
+
+  <h3>Step 2 — Cloning the Voice</h3>
+
+  <p>The audio clip is uploaded to a voice cloning service. The AI extracts the voice's unique characteristics — pitch, cadence, accent, breath patterns — and builds a model. The scammer types whatever script they want. The AI speaks it in the cloned voice.</p>
+
+  <p>On professional-grade tools, the output is nearly indistinguishable from real speech. On lower-quality tools, there may be slight flatness or unnatural pauses — but under emotional pressure, most people don't notice.</p>
+
+  <h3>Step 3 — The Call</h3>
+
+  <p>The scammer calls the elderly relative — usually a grandparent or parent — using a spoofed number that may show a local area code. The AI-generated voice plays the emergency script. The scammer then takes over the call directly to handle questions and collect payment details. The whole exchange can last under 3 minutes.</p>
+
+  <h2 id="real-cases">Real Documented Cases — India and Global</h2>
+
+  <h3>The US FTC Grandparent Scam Wave</h3>
+
+  <p>The US Federal Trade Commission documented a sharp rise in what it calls the "grandparent scam" — where callers impersonate grandchildren claiming to be in legal or medical trouble. In 2023, Americans lost over $2.6 billion to imposter scams, a category that increasingly involves AI voice synthesis. The FTC issued a specific consumer alert about AI voice fraud in 2023, noting that the technology had made the scam far more convincing.</p>
+
+  <p>In one widely reported case, a grandmother in Arizona transferred $10,000 after receiving a call that sounded exactly like her grandson saying he'd been arrested. The grandson was at home the entire time.</p>
+
+  <h3>India Cyber Crime Cases</h3>
+
+  <p>Indian cyber cells began recording AI voice fraud cases from 2023. A documented case from Kerala involved a man receiving a call from what sounded exactly like his brother — asking for an urgent money transfer due to a hospital emergency. The victim transferred ₹40,000 before calling his brother and realising the fraud.</p>
+
+  <p>Rajasthan Cyber Police reported a cluster of cases in late 2024 where a criminal network was systematically harvesting voices from local WhatsApp groups and using them to call relatives. The group had targeted over 60 families before being identified.</p>
+
+  <h2 id="how-convincing">How Convincing Are These Clones?</h2>
+
+  <p>Researchers at University College London conducted a 2023 study where participants listened to real and AI-cloned voices and attempted to identify which was which. The detection rate was only slightly above chance — meaning people were essentially guessing. With emotional context added (a distressed family member in danger), the detection rate drops further because cognitive stress impairs critical listening.</p>
+
+  <div class="mdl-callout">
+    <strong>The emotional manipulation layer:</strong> Scammers deliberately create urgency — "don't hang up," "don't call anyone else," "they'll take my phone" — because a distressed listener is far less likely to pause and critically evaluate what they're hearing.
+  </div>
+
+  <p>Even people who know about AI voice cloning have been fooled. The scam works not because the voice is perfect, but because it's good enough combined with an emotionally compelling scenario. Family members are predisposed to believe a distressed-sounding loved one — that bias is what criminals exploit.</p>
+
+  <h2 id="tools-used">Tools Criminals Use</h2>
+
+  <p>Several legitimate AI voice tools have been misused by criminals:</p>
+
+  <ul>
+    <li><strong>ElevenLabs</strong> — a legitimate voice synthesis company whose API has been used to clone voices without the subject's consent. ElevenLabs has introduced voice consent policies and age verification, but enforcement is difficult at scale.</li>
+    <li><strong>Black-market voice cloning services</strong> — available on dark web forums and Telegram channels, these services charge a small fee per clone. Some offer batch processing, allowing a single criminal to generate dozens of clones from harvested samples.</li>
+    <li><strong>Open-source models</strong> — tools like Tortoise TTS and XTTS are free and publicly available. Anyone with a GPU and basic technical knowledge can run them locally, leaving no cloud service log trail.</li>
+  </ul>
+
+  <p>The barrier to entry is now effectively zero. A scammer with a smartphone and a Telegram subscription can run a voice cloning operation. To understand how AI memory and context is being used by legitimate platforms, see our article on <a href="/blog/ai-memory-chatgpt-claude-2026">AI memory in ChatGPT and Claude in 2026</a>.</p>
+
+  <h2 id="india-data">India-Specific Data and Cyber Cell Reports</h2>
+
+  <p>India's National Payment Corporation of India (NPCI) cyber fraud data for 2024–2025 showed UPI-linked fraud increasing by 68% year-on-year, with phone-based impersonation emerging as the dominant vector. While NPCI does not separately categorise AI voice fraud, cyber cell officers have noted a qualitative shift in the sophistication of phone scams since 2023.</p>
+
+  <p>The Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs issued an advisory in 2025 specifically warning citizens about AI-generated voice fraud and advising families to establish verification protocols before responding to emergency-framed money requests.</p>
+
+  <p>State-level cyber cells in Maharashtra, Karnataka, and Rajasthan have all published local case reports. Maharashtra Cyber's 2025 annual report listed "AI-assisted impersonation fraud" as a new and growing category distinct from traditional voice phishing.</p>
+
+  <h2 id="detection-table">AI Voice Scam — Detect vs Evade</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Detection Method</th>
+        <th>How Criminals Evade It</th>
+        <th>Reliability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Asking a personal question only the real person would know</td>
+        <td>Scammer interrupts or creates noise, claims they can't hear</td>
+        <td>Medium — works if question is truly private</td>
+      </tr>
+      <tr>
+        <td>Calling back on known number</td>
+        <td>"Don't call back, my phone was taken" — social engineering to prevent hang-up</td>
+        <td>High — most reliable check if you actually do it</td>
+      </tr>
+      <tr>
+        <td>Listening for unnatural pauses or robotic tone</td>
+        <td>Modern AI voices now have natural breath and filler sounds</td>
+        <td>Low — 2026 models pass this easily</td>
+      </tr>
+      <tr>
+        <td>Secret family code word</td>
+        <td>No effective evasion — scammer cannot know a private family word</td>
+        <td>Very high — best protection available</td>
+      </tr>
+      <tr>
+        <td>Voice authentication apps (banking)</td>
+        <td>AI clones can defeat voiceprint-based authentication systems</td>
+        <td>Low — banks are aware but solutions lag</td>
+      </tr>
+      <tr>
+        <td>AI detection software</td>
+        <td>Varies by model quality; not accessible in real time during a call</td>
+        <td>Low in practice — not a real-time solution</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="how-to-protect">How to Protect Your Family</h2>
+
+  <h3>The Code Word System</h3>
+
+  <p>The single most effective protection is a secret family code word. Choose a random, memorable word — not something obvious like a pet's name or a birthday. Every family member must know: if someone calls in an emergency claiming to be family and cannot say the code word, the call is a scam. This takes 5 minutes to set up and provides near-complete protection.</p>
+
+  <h3>Teach Elderly Relatives These Three Rules</h3>
+
+  <ol>
+    <li><strong>Never transfer money based on a phone call alone</strong> — no matter how real the voice sounds.</li>
+    <li><strong>Always hang up and call back</strong> — using the phone number you already have saved for that family member.</li>
+    <li><strong>Pressure means scam</strong> — anyone creating urgency ("do it now," "don't tell anyone") is running a manipulation tactic.</li>
+  </ol>
+
+  <h3>Reduce Your Family's Voice Footprint</h3>
+
+  <p>Set social media accounts — especially Instagram and Facebook — to private. Avoid posting long video or voice content for your children or grandchildren if they are not public figures. This limits the pool of voice samples available to harvest.</p>
+
+  <h3>What to Do If You Receive a Suspicious Call</h3>
+
+  <ul>
+    <li>Hang up without sending money.</li>
+    <li>Call the family member directly on their known number.</li>
+    <li>Report the call to India's National Cyber Crime Reporting Portal: <strong>cybercrime.gov.in</strong> or helpline <strong>1930</strong>.</li>
+    <li>Share the experience in your local community — awareness is the best preventative tool at scale.</li>
+  </ul>
+
+  <h2 id="legal-situation">Legal Situation in India</h2>
+
+  <p>India does not yet have a specific AI voice fraud law, but existing legislation covers these crimes clearly:</p>
+
+  <ul>
+    <li><strong>Section 66D, IT Act 2000</strong> — cheating by personation using computer resources. Penalty: up to 3 years imprisonment and fine up to ₹1 lakh.</li>
+    <li><strong>Section 420, IPC</strong> — cheating and dishonestly inducing delivery of property. Penalty: up to 7 years.</li>
+    <li><strong>Digital Personal Data Protection Act (DPDPA) 2023</strong> — voice is classified as biometric data. Collecting and processing someone's voice without consent is a data violation subject to penalties.</li>
+  </ul>
+
+  <p>The I4C has recommended that Parliament consider specific provisions for AI-generated fraud as part of updates to cyber crime legislation. As of mid-2026, those proposals remain under review.</p>
+
+  <p>For a broader look at how AI is being used to manipulate people online, read our coverage of <a href="/blog/ai-election-manipulation-deepfakes-2026">AI election manipulation and deepfakes in 2026</a>. And if your business uses AI for customer communication, our <a href="/ai-agent-automation-services">AI agent automation services</a> can help you implement ethical, transparent AI workflows.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>How do AI voice cloning scams work?</h3>
+    <p>Scammers find a short audio sample of your family member's voice — from social media, YouTube, or WhatsApp — then feed it into an AI voice cloning tool. Within seconds, they generate a convincing synthetic voice. They call elderly relatives claiming to be in an emergency and demand immediate money transfer before the victim has time to verify.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Are AI voice cloning scams happening in India?</h3>
+    <p>Yes. India's cyber crime cells have reported thousands of voice cloning fraud cases since 2024. The Indian Cyber Crime Coordination Centre (I4C) issued specific advisories about AI voice fraud targeting families. Maharashtra, Karnataka, and Rajasthan cyber cells all reported rising cases in 2024–2025, with UPI transfer fraud the most common payment method used.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How can I protect my elderly parents from AI voice scam calls?</h3>
+    <p>Set up a secret family code word that only family members know. If someone calls claiming to be your child or sibling in distress, they must say the code word before you act. Also teach elderly relatives to always hang up and call back on the saved number before transferring any money — no matter how urgent the caller sounds.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is voice cloning illegal in India?</h3>
+    <p>Using AI voice cloning to commit fraud is prosecutable under Section 66D of the IT Act (cheating by personation using computer resources), which carries up to 3 years imprisonment and a fine. Section 420 IPC also applies for cheating. The DPDPA 2023 covers biometric data misuse including voice patterns collected without consent.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What should I do if I receive an AI voice scam call?</h3>
+    <p>Hang up immediately without sending any money. Then call your family member directly on their known saved number to verify. Report the incident to India's National Cyber Crime Reporting Portal at cybercrime.gov.in or by calling the helpline 1930. Also warn other family members and local community so they are not targeted next.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://www.ftc.gov/news-events/topics/identity-theft/imposter-scams" target="_blank" rel="noopener">US Federal Trade Commission — Imposter Scams Report including AI voice fraud data</a></li>
+    <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">India National Cyber Crime Reporting Portal — Report fraud and read I4C advisories</a></li>
+    <li><a href="https://elevenlabs.io/safety" target="_blank" rel="noopener">ElevenLabs Safety Policy — Voice consent requirements and misuse prevention measures</a></li>
+    <li><a href="https://www.npci.org.in/what-we-do/upi/product-overview" target="_blank" rel="noopener">NPCI — UPI fraud statistics and consumer protection guidelines</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

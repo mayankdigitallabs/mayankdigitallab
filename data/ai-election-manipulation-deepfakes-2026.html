@@ -1,0 +1,381 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress { position:fixed;top:0;left:0;height:3px;background:#d4820a;z-index:9999;width:0%;transition:width 0.1s linear; }
+.mdl-article { max-width:820px;margin:0 auto;padding:0 24px 60px;font-family:'Instrument Sans',sans-serif;color:#2a221a;font-size:17px;line-height:1.75;background:#faf6ee; }
+.mdl-article h1 { font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);color:#1a1208;line-height:1.2;margin:40px 0 20px; }
+.mdl-article h2 { font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:#1a1208;margin:48px 0 16px;line-height:1.3; }
+.mdl-article h3 { font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.4rem);color:#1a1208;margin:32px 0 12px; }
+.mdl-article p { margin:0 0 18px; }
+.mdl-article ul,.mdl-article ol { margin:0 0 20px 24px;padding:0; }
+.mdl-article li { margin-bottom:8px; }
+.mdl-article a { color:#d4820a;text-decoration:underline;text-underline-offset:3px; }
+.mdl-article a:hover { color:#b86e08; }
+.mdl-article strong { color:#1a1208; }
+.mdl-article table { width:100%;border-collapse:collapse;margin:24px 0;font-size:15px; }
+.mdl-article th { background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;letter-spacing:0.5px; }
+.mdl-article td { padding:10px 16px;border-bottom:1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background:rgba(212,130,10,0.05); }
+.mdl-hero-img { width:100%;height:auto;border-radius:8px;margin:24px 0 8px;display:block; }
+.mdl-article figcaption { font-family:'DM Mono',monospace;font-size:12px;color:#72665a;text-align:center;margin-bottom:32px; }
+.mdl-toc { background:#fff8ee;border:1px solid rgba(212,130,10,0.25);border-radius:8px;padding:24px 28px;margin:32px 0; }
+.mdl-toc h2 { font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d4820a;margin:0 0 14px !important; }
+.mdl-toc ol { margin:0;padding-left:20px; }
+.mdl-toc li { margin-bottom:6px;font-size:15px; }
+.mdl-toc a { color:#2a221a;text-decoration:none; }
+.mdl-toc a:hover { color:#d4820a; }
+.mdl-aeo-answer { background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a; }
+.mdl-callout { background:rgba(212,130,10,0.08);border-left:3px solid #d4820a;padding:14px 18px;margin:20px 0;border-radius:0 6px 6px 0;font-size:15px; }
+.mdl-breadcrumb { max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:0.5px; }
+.mdl-breadcrumb a { color:#d4820a;text-decoration:none; }
+.mdl-breadcrumb a:hover { text-decoration:underline; }
+.mdl-breadcrumb span[aria-hidden] { margin:0 6px;opacity:0.5; }
+.mdl-company-cta { background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0; }
+.mdl-cta-inner { max-width:720px;margin:0 auto;text-align:center; }
+.mdl-cta-tag { font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px; }
+.mdl-cta-inner h2 { font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px; }
+.mdl-cta-inner p { color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px; }
+.mdl-cta-services { display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px; }
+.mdl-cta-services span { background:rgba(212,130,10,0.15);border:1px solid rgba(212,130,10,0.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace; }
+.mdl-cta-btn { display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px; }
+.mdl-cta-btn:hover { background:#b86e08; }
+.mdl-cta-sub { font-size:13px;color:#72665a;margin:0; }
+.mdl-faq { max-width:820px;margin:60px auto 0;padding:0 24px; }
+.mdl-faq h2 { font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:#1a1208;margin-bottom:32px; }
+.mdl-faq-item { border-bottom:1px solid rgba(26,18,8,0.1);padding:24px 0; }
+.mdl-faq-item h3 { font-family:'Fraunces',serif;font-size:1.1rem;color:#1a1208;margin:0 0 12px; }
+.mdl-faq-item p { color:#2a221a;margin:0;line-height:1.7; }
+</style>
+
+<div id="mdl-progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-election-manipulation-deepfakes-2026#article",
+      "headline": "AI Election Manipulation & Deepfakes 2026: How to Spot Fake Political Content",
+      "description": "AI deepfakes and voice cloning are now reshaping elections worldwide. Learn how fake political content is made, real 2026 examples, and how to detect AI-generated propaganda.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-election-manipulation-deepfakes-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1550,
+      "timeRequired": "PT8M",
+      "articleSection": "AI & Society",
+      "keywords": ["AI election manipulation", "deepfakes elections 2026", "AI political deepfakes", "voice cloning elections", "how to spot AI content", "AI disinformation", "election deepfake examples", "AI propaganda detection"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Election Manipulation & Deepfakes 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-election-manipulation-deepfakes-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AI election manipulation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI election manipulation uses deepfake videos, voice cloning, and AI-generated text to spread false information about candidates or voting. It misleads voters by making fake content look authentic." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can you tell if a political video is a deepfake?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Look for unnatural blinking, blurry edges around the face, inconsistent lighting on skin versus background, and audio that doesn't quite match lip movement. Tools like Google's About This Image and Sensity AI can help verify content." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are AI deepfakes in elections illegal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Laws vary by country. The EU's AI Act (2024) requires labelling of AI-generated political content. The US has state-level laws but no federal ban yet. India's Election Commission issued guidelines in 2024 requiring disclosure of AI-generated political ads." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are governments doing to stop AI election manipulation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The EU mandates watermarking AI content under the AI Act. Several US states have passed deepfake election laws. India's Election Commission requires AI ad disclosures. Major platforms like Meta and YouTube enforce AI-content labelling policies." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Election Manipulation & Deepfakes 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <h1>AI Election Manipulation & Deepfakes 2026: How to Spot Fake Political Content</h1>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI election manipulation deepfakes 2026 — voting booth with digital overlay"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>AI-generated political content is now a real threat to democratic elections worldwide.</figcaption>
+  </figure>
+
+  <p><strong>AI election manipulation</strong> refers to the use of deepfake videos, voice cloning, and synthetic text to mislead voters about candidates, policies, or electoral processes. It is no longer a distant threat — it happened in multiple national elections in 2024 and 2025, and the problem is bigger in 2026. This article explains how AI-powered disinformation works, shows you real examples, and tells you exactly how to spot it.</p>
+
+  <div class="mdl-toc">
+    <h2>TABLE OF CONTENTS</h2>
+    <ol>
+      <li><a href="#what-is-ai-election-manipulation">What Is AI Election Manipulation?</a></li>
+      <li><a href="#real-examples-2024-2026">Real Examples from 2024–2026</a></li>
+      <li><a href="#how-deepfakes-are-made">How AI Deepfakes and Voice Clones Are Made</a></li>
+      <li><a href="#how-to-spot-ai-content">How to Spot AI-Generated Political Content</a></li>
+      <li><a href="#what-governments-are-doing">What Governments and Platforms Are Doing</a></li>
+      <li><a href="#protect-yourself">How to Protect Yourself Before Voting</a></li>
+      <li><a href="#references">References</a></li>
+    </ol>
+  </div>
+
+  <h2 id="what-is-ai-election-manipulation">What Is AI Election Manipulation?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI election manipulation</strong> is the use of artificial intelligence tools — deepfakes, voice cloning, and AI-written content — to create false narratives about political candidates or voting processes. It targets voters through social media, messaging apps, and fake news sites to shift opinions before elections.</p>
+  </div>
+
+  <p>Three main AI techniques are used in election manipulation:</p>
+
+  <ul>
+    <li><strong>Deepfake videos</strong> — AI-generated videos that show a politician saying or doing something they never did</li>
+    <li><strong>Voice cloning</strong> — Audio that perfectly mimics a candidate's voice to make fake robocalls or audio clips</li>
+    <li><strong>AI-written disinformation</strong> — Fake news articles, social media posts, and WhatsApp messages generated at scale by language models</li>
+  </ul>
+
+  <p>What makes this dangerous is the speed and cost. In 2020, creating a believable deepfake required expensive software and technical skill. In 2026, anyone with a smartphone and $10 can generate a convincing fake video in minutes using tools readily available online.</p>
+
+  <h2 id="real-examples-2024-2026">Real Examples from 2024–2026</h2>
+
+  <h3>Slovakia (2023) — Fake Audio Before a National Election</h3>
+  <p>Two days before Slovakia's 2023 elections, a fake audio recording circulated on social media. It appeared to be of a liberal candidate discussing how to buy votes. The audio was AI-generated. It spread on Facebook before fact-checkers could respond. The candidate lost the election. Slovakia is now considered the first documented case of AI audio swinging a national election result.</p>
+
+  <h3>Bangladesh (2024) — Deepfake of Opposition Leader</h3>
+  <p>Ahead of the January 2024 elections in Bangladesh, deepfake videos showing an opposition leader making inflammatory statements circulated widely on YouTube and Telegram. The videos were removed after flagging, but not before reaching millions of viewers in a country with limited media literacy infrastructure.</p>
+
+  <h3>US New Hampshire Primary (2024) — Fake Biden Robocall</h3>
+  <p>Voters in New Hampshire received AI-generated robocalls that mimicked President Biden's voice, telling Democrats not to vote in the primary. The call used voice cloning technology. The FCC later traced it to a political consultant. This led to US legislation that now requires disclosure of AI-generated audio in political ads.</p>
+
+  <h3>India (2024) — AI Voices in Campaign Ads</h3>
+  <p>During India's 2024 general elections, multiple parties used AI-generated voice clones of popular Bollywood celebrities to endorse candidates — without those celebrities' permission. The Election Commission of India received over 200 complaints related to AI-generated political content during the campaign period.</p>
+
+  <h3>Pakistan (2025) — Jailed Leader's AI Speech</h3>
+  <p>Pakistan Tehreek-e-Insaf used an AI-generated speech from imprisoned former Prime Minister Imran Khan to address supporters in a virtual rally — raising urgent questions about when AI voices become acceptable tools and when they cross into manipulation.</p>
+
+  <h2 id="how-deepfakes-are-made">How AI Deepfakes and Voice Clones Are Made</h2>
+
+  <p>You do not need to be a computer scientist to understand this. Here is how it works in plain terms.</p>
+
+  <h3>Deepfake Videos</h3>
+  <p>A deepfake model is trained on hundreds of images and video clips of a real person. It learns to map facial expressions onto a different video. The result: a video where a politician appears to say words they never spoke. Tools like DeepFaceLab and newer mobile apps can produce this in under an hour with publicly available footage.</p>
+
+  <h3>Voice Cloning</h3>
+  <p>Modern voice cloning tools — such as ElevenLabs and open-source alternatives — need as little as 30 seconds of real audio to clone a voice convincingly. The AI learns pitch, accent, rhythm, and speech patterns. It can then generate any sentence in that voice.</p>
+
+  <h3>AI-Written Text Campaigns</h3>
+  <p>Large language models can generate thousands of unique social media comments, fake news articles, and WhatsApp messages in seconds. These are deployed through automated accounts to create the illusion of widespread public opinion — a tactic called "astroturfing."</p>
+
+  <div class="mdl-callout">
+    <strong>Key fact:</strong> A 2025 Stanford Internet Observatory study found that AI-generated political disinformation campaigns cost 100x less than human-operated ones, making them accessible to small political actors and foreign interference operations alike.
+  </div>
+
+  <h2 id="how-to-spot-ai-content">How to Spot AI-Generated Political Content</h2>
+
+  <p>There are reliable signals to look for. None of them work 100% of the time, but together they build a strong picture.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Signal</th>
+        <th>What to Look For</th>
+        <th>Reliability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Blinking patterns</td>
+        <td>Deepfake subjects often blink too little or at wrong intervals</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <td>Facial edge blur</td>
+        <td>Hair and ear edges may look unnaturally smooth or blurry</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Audio sync issues</td>
+        <td>Lip movement slightly out of sync with spoken words</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Background inconsistency</td>
+        <td>Background may flicker or distort slightly when the subject moves</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <td>Unnatural skin texture</td>
+        <td>Skin looks too smooth — no pores, stubble missing, or inconsistent with hands</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Metadata</td>
+        <td>Check when the account was created, posting history, follower count</td>
+        <td>Very High</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Tools You Can Use Right Now</h3>
+  <ul>
+    <li><strong>Google's "About This Image"</strong> — right-click any image in Chrome to see its publication history and original source</li>
+    <li><strong>InVID / WeVerify</strong> — free browser extension that reverse-searches video frames and checks metadata</li>
+    <li><strong>Sensity AI</strong> — deepfake detection platform used by journalists and fact-checkers</li>
+    <li><strong>Hive Moderation</strong> — AI content detection API that identifies AI-generated text, images, and video</li>
+    <li><strong>Reality Defender</strong> — enterprise-grade deepfake detection used by broadcasters</li>
+  </ul>
+
+  <p>For voice clones specifically: listen for absence of natural breath sounds, unusually perfect pronunciation, and no hesitation fillers ("um", "uh"). Real political speeches, even scripted ones, have imperfections. AI-cloned voices often sound slightly too polished.</p>
+
+  <h2 id="what-governments-are-doing">What Governments and Platforms Are Doing</h2>
+
+  <h3>European Union — AI Act (2024)</h3>
+  <p>The EU's AI Act, fully enforced from 2025, requires that all AI-generated content be watermarked and labelled. Political deepfakes must carry a visible disclosure. Non-compliance carries fines of up to €30 million or 6% of global annual revenue — whichever is higher.</p>
+
+  <h3>United States — Patchwork Laws</h3>
+  <p>There is no single federal law covering AI deepfakes in elections. However, 23 US states passed deepfake-related election laws between 2023 and 2025. The FEC requires disclosure of AI-generated content in federal political advertising from 2025 onwards.</p>
+
+  <h3>India — Election Commission Guidelines</h3>
+  <p>India's Election Commission introduced AI political advertising guidelines in 2024 requiring all AI-generated content in campaign material to be disclosed. The guidelines also banned certain categories of deepfakes targeting real individuals without consent. Enforcement remains a challenge given the scale of Indian social media use.</p>
+
+  <h3>Platform Policies</h3>
+  <ul>
+    <li><strong>Meta</strong> — requires labelling of AI-generated content in political ads across Facebook and Instagram from 2024</li>
+    <li><strong>YouTube</strong> — mandatory disclosure for AI-generated content in videos posted since March 2024</li>
+    <li><strong>X (Twitter)</strong> — community notes system flags suspected AI content, but no mandatory labelling</li>
+    <li><strong>WhatsApp</strong> — no AI detection; relies entirely on user reporting and message forwarding limits</li>
+  </ul>
+
+  <h2 id="protect-yourself">How to Protect Yourself Before Voting</h2>
+
+  <p>You do not need technical skills to avoid being manipulated. These habits work:</p>
+
+  <ol>
+    <li><strong>Check the source first.</strong> Before sharing any political video or audio, ask: where did this come from originally? One-click share without source checking is how disinformation spreads.</li>
+    <li><strong>Verify with multiple news sources.</strong> If a major political event happened, established news organisations will cover it. If only one unknown site has the story, be suspicious.</li>
+    <li><strong>Use reverse image search.</strong> Drag any suspicious political image into images.google.com to see if it has been manipulated or recontextualised.</li>
+    <li><strong>Follow fact-check organisations.</strong> In India: <a href="https://www.altnews.in" target="_blank" rel="noopener">AltNews</a>, Boom Live, The Quint's WebQoof. Globally: Snopes, PolitiFact, AFP Fact Check.</li>
+    <li><strong>Be extra cautious 48–72 hours before election day.</strong> This is when disinformation campaigns peak — designed to spread before fact-checkers can respond.</li>
+  </ol>
+
+  <div class="mdl-callout">
+    <strong>Related reading:</strong> Learn how AI is changing other sectors too — see our guide on <a href="/blog/ai-bias-discrimination-guide-2026">AI bias and discrimination in 2026</a> and how <a href="/blog/ai-hallucinations-why-ai-lies-2026">AI hallucinations cause AI systems to spread false information</a>.
+  </div>
+
+  <h2 id="references">References & Further Reading</h2>
+  <ul>
+    <li><a href="https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence" target="_blank" rel="noopener">European Parliament — EU AI Act Overview</a></li>
+    <li><a href="https://www.eci.gov.in" target="_blank" rel="noopener">Election Commission of India — AI Political Advertising Guidelines</a></li>
+    <li><a href="https://cyber.fsi.stanford.edu/io/news/ai-and-elections" target="_blank" rel="noopener">Stanford Internet Observatory — AI and Elections Research</a></li>
+    <li><a href="https://sensity.ai" target="_blank" rel="noopener">Sensity AI — Deepfake Detection Platform</a></li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Digital Strategy That Cuts Through the Noise?</h2>
+      <p>
+        At <strong>Mayank Digital Labs</strong>, we help businesses build trusted digital presences with expert SEO, AI automation, and content marketing. In an era of AI misinformation, authentic brand visibility matters more than ever.
+      </p>
+      <div class="mdl-cta-services">
+        <span>SEO & Content Marketing</span>
+        <span>AI Automation & n8n Workflows</span>
+        <span>Zoho CRM & Salesforce Setup</span>
+        <span>Website Design & Development</span>
+        <span>Performance Marketing</span>
+        <span>WhatsApp & CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is AI election manipulation?</h3>
+      <p>AI election manipulation uses deepfake videos, voice cloning, and AI-written content to spread false information about candidates or electoral processes. The goal is to mislead voters before they cast their ballots. It became a documented election threat from 2023 onwards and has grown significantly by 2026.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How can you tell if a political video is a deepfake?</h3>
+      <p>Look for unnatural blinking patterns, blurry edges around the face and hair, audio slightly out of sync with lip movement, and skin that looks unnaturally smooth. Free tools like InVID and Google's "About This Image" can also help you check a video's origin and history before trusting it.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Are AI deepfakes in elections illegal?</h3>
+      <p>It depends on the country. The EU's AI Act requires labelling and can fine violators up to €30 million. In the US, 23 states have deepfake election laws but there is no single federal ban. India's Election Commission requires disclosure of AI-generated political content but enforcement is inconsistent.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What are governments doing to stop AI election manipulation?</h3>
+      <p>The EU mandates watermarking and disclosure for all AI political content. The US FEC requires AI disclosure in federal political ads. India's Election Commission issued AI ad guidelines in 2024. Major platforms including Meta and YouTube enforce labelling policies, though WhatsApp remains largely unregulated.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Which elections have been affected by AI deepfakes?</h3>
+      <p>Documented cases include Slovakia's 2023 elections (AI audio), Bangladesh's 2024 elections (deepfake video), the 2024 US New Hampshire primary (AI Biden robocall), and India's 2024 general elections (AI voice clones in campaign ads). Researchers expect the number of affected elections to grow through 2026 and beyond.</p>
+    </div>
+  </section>
+</article>
+
+<script>
+(function() {
+  var bar = document.getElementById('mdl-progress');
+  if (!bar) return;
+  window.addEventListener('scroll', function() {
+    var doc = document.documentElement;
+    var scrolled = doc.scrollTop || document.body.scrollTop;
+    var total = doc.scrollHeight - doc.clientHeight;
+    bar.style.width = total > 0 ? (scrolled / total * 100) + '%' : '0%';
+  });
+})();
+</script>

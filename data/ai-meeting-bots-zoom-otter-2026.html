@@ -1,0 +1,496 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-meeting-bots-zoom-otter-2026#article",
+      "headline": "AI Meeting Bots 2026: The Silent Listener in Every Zoom Call",
+      "description": "AI meeting bots like Otter.ai, Fireflies, and Zoom AI Companion record and transcribe millions of calls daily. Learn what they capture, who can see it, and how to protect yourself.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/4974912/pexels-photo-4974912.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-meeting-bots-zoom-otter-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1590,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Tools",
+      "keywords": ["ai meeting bots 2026", "otter ai review", "fireflies ai", "zoom ai companion", "microsoft copilot teams", "meeting recording consent", "ai transcription legal", "gong chorus meeting ai", "is meeting recording legal india", "how to detect ai bot in meeting"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Meeting Bots 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-meeting-bots-zoom-otter-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an AI meeting bot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An AI meeting bot is a software participant that joins video calls to automatically record audio, generate a full transcript, identify each speaker, extract action items, and summarise the meeting. Tools like Otter.ai, Fireflies.ai, Zoom AI Companion, and Microsoft Copilot for Teams are the most widely used in 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it legal to record a Zoom meeting without telling everyone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most jurisdictions, recording a meeting without informing all participants is illegal. The US requires at least one-party consent in most states, but 11 states require all-party consent. In the EU under GDPR, all participants must be informed and consent to processing. In India, the IT Act 2000 and privacy norms require disclosure of recording. Zoom's own terms require the host to notify participants before recording."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if there is an AI bot in my Zoom call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most AI meeting bots join as a named participant — look for names like 'Otter.ai Notetaker', 'Fireflies Notetaker', or a generic 'Meeting Recorder' in the participants list. Zoom shows a recording indicator (red dot) when the native Zoom recording is active. Some bots may not trigger Zoom's indicator if they join as a browser-based participant, so checking the participant list manually is the most reliable detection method."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can access the recordings from AI meeting bots?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Access depends on the tool and configuration. For Otter.ai and Fireflies, the account owner (usually the meeting organiser) can access all transcripts. In enterprise plans, IT admins and managers may also have access. For Gong and Chorus, sales managers and revenue operations teams routinely review call recordings. The AI provider's servers also process and store the data, subject to their privacy policy."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Meeting Bots 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Meeting Bots 2026: The Silent Listener in Every Zoom Call</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/4974912/pexels-photo-4974912.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI meeting bot 2026 — silent AI transcribing and recording Zoom call"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI meeting bots now join millions of business calls every day, capturing everything that is said — often without every participant knowing.</figcaption>
+  </figure>
+
+  <p>There is a new kind of attendee in your business meetings. It has no camera. It never speaks. It is never introduced. But it records every word, identifies every speaker, tracks sentiment, and sends a structured summary to your manager before you have closed your laptop.</p>
+
+  <p><strong>AI meeting bots</strong> — tools like Otter.ai, Fireflies.ai, Zoom AI Companion, and Microsoft Copilot for Teams — are now embedded in the standard workflow of millions of organisations globally. They are productive, genuinely useful, and raise serious questions about consent, data privacy, and who actually owns the record of your conversations.</p>
+
+  <p>This guide covers which tools are doing this, what they capture, who can access the data, whether they are legal in different countries (including India), how to detect if one is in your meeting, and how to protect yourself when you need to.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#which-tools">Which AI Meeting Bots Are in Use</a></li>
+      <li><a href="#what-they-capture">What These Bots Actually Capture</a></li>
+      <li><a href="#who-can-access">Who Can Access Your Meeting Recordings</a></li>
+      <li><a href="#legal-consent">Are AI Meeting Bots Legal? Consent Laws by Country</a></li>
+      <li><a href="#problems">Cases Where Meeting Bots Caused Problems</a></li>
+      <li><a href="#how-to-detect">How to Detect an AI Bot in Your Meeting</a></li>
+      <li><a href="#protect-yourself">How to Protect Yourself</a></li>
+      <li><a href="#comparison-table">AI Meeting Bot Comparison Table</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="which-tools">Which AI Meeting Bots Are Widely Used in 2026</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>AI meeting bots</strong> are software tools that join video calls automatically, record the full audio, generate a word-for-word transcript, identify speakers by voice, and produce action item summaries — all without requiring any manual note-taking. The most widely deployed tools in 2026 are Otter.ai, Fireflies.ai, Zoom AI Companion, Microsoft Copilot for Teams, Gong, and Chorus by ZoomInfo.</p>
+  </div>
+
+  <h3>Otter.ai</h3>
+
+  <p><strong>Otter.ai</strong> is one of the most recognised meeting transcription tools. It integrates directly with Zoom, Google Meet, and Microsoft Teams, joins meetings automatically as a named participant called "Otter Notetaker," and generates a real-time transcript visible to the account holder during the call. Business plans allow managers to access all transcripts from their team's meetings.</p>
+
+  <h3>Fireflies.ai</h3>
+
+  <p><strong>Fireflies.ai</strong> joins as "Fireflies Notetaker" and captures full audio and transcript. Its distinguishing feature is an AI search layer that lets you query meeting content — asking things like "what did the client say about budget in our last three calls?" — across months of stored recordings. This is particularly powerful for sales teams tracking deal conversations.</p>
+
+  <h3>Zoom AI Companion</h3>
+
+  <p><strong>Zoom AI Companion</strong> is built directly into the Zoom platform and available on paid plans. Because it is native, it does not appear as a separate participant. The host must enable it, and Zoom shows a small AI icon in the toolbar. It generates summaries, action items, and can answer "what did I miss" questions when you join a meeting late.</p>
+
+  <h3>Microsoft Copilot for Teams</h3>
+
+  <p><strong>Microsoft Copilot for Teams</strong> is integrated into Microsoft 365. Like Zoom AI Companion, it is a native feature rather than a third-party bot. It transcribes, summarises, and allows post-meeting queries in natural language. Enterprise IT admins can configure retention policies for all recordings, meaning recordings may be stored for months or years depending on company policy.</p>
+
+  <h3>Gong and Chorus</h3>
+
+  <p><strong>Gong</strong> and <strong>Chorus</strong> (owned by ZoomInfo) are revenue intelligence platforms aimed specifically at sales teams. They go beyond transcription: they analyse talk-to-listen ratios, detect competitor mentions, track keywords, flag deal risks, and score calls against a defined "ideal" sales conversation pattern. Sales managers review recordings to coach representatives. Gong is used by companies like LinkedIn, Shopify, and Hubspot.</p>
+
+  <h2 id="what-they-capture">What These Bots Actually Capture</h2>
+
+  <p>The scope of what modern meeting AI captures goes significantly beyond a simple recording:</p>
+
+  <ul>
+    <li><strong>Full audio transcript</strong> — every word spoken, with timestamps accurate to the second</li>
+    <li><strong>Speaker identification</strong> — voice diarisation assigns each segment to a named participant</li>
+    <li><strong>Sentiment analysis</strong> — Gong and Chorus track whether a speaker sounds positive, negative, hesitant, or confident</li>
+    <li><strong>Action items and commitments</strong> — AI extracts phrases like "I'll send that by Friday" and logs them as tasks</li>
+    <li><strong>Keyword and topic tracking</strong> — specific words (competitor names, pricing terms, objection phrases) can be flagged automatically</li>
+    <li><strong>Talk ratio analytics</strong> — how much each participant spoke, measured to the percentage</li>
+    <li><strong>Meeting summary</strong> — a structured written recap, often generated before the call ends</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>What Gong captures that most people don't realise:</strong> Gong can flag if a competitor's name is mentioned in any call, track whether specific pricing objections were raised, and alert managers if a deal conversation "sounds" like it's going off-track — all in real time, before the meeting ends.
+  </div>
+
+  <h2 id="who-can-access">Who Can Access Your Meeting Recordings</h2>
+
+  <p>Access is determined by the tool, the plan tier, and the organisation's configuration — not by who was in the meeting.</p>
+
+  <p>On personal Otter.ai and Fireflies plans, only the account holder sees the transcript. On team and business plans, team managers and administrators have access to all recordings from team members' meetings. In enterprise Microsoft 365 deployments, IT administrators set retention and access policies that apply regardless of what the meeting participants agreed to. In Gong deployments, the revenue operations team, sales managers, and executives commonly review call libraries as part of standard workflow.</p>
+
+  <p>Crucially, the AI provider's servers also process your meeting data. Otter.ai, Fireflies, Gong, and Chorus all store recordings and transcripts on their cloud infrastructure. Their privacy policies govern how long this data is retained and whether it is used to train models. Always check the DPA (Data Processing Agreement) if you handle sensitive client information in calls.</p>
+
+  <h2 id="legal-consent">Are AI Meeting Bots Legal? Consent Laws by Country</h2>
+
+  <h3>United States</h3>
+
+  <p>Recording consent law in the US varies by state. Federal law and most states require only one-party consent — meaning the person doing the recording does not need to inform others. However, 11 states including California, Florida, and Illinois require all-party consent. If any participant is in a two-party consent state, all-party consent is required for that call. Using an AI meeting bot without disclosure in a cross-state business call can create legal liability.</p>
+
+  <h3>European Union (GDPR)</h3>
+
+  <p>Under GDPR, meeting recordings constitute personal data processing. All participants must be informed before the meeting begins, and there must be a lawful basis — usually legitimate interest or explicit consent. Simply sending a calendar invite does not constitute consent. EU-based companies that deploy AI meeting bots without proper disclosure face GDPR enforcement risk.</p>
+
+  <h3>United Kingdom</h3>
+
+  <p>The UK GDPR mirrors EU rules post-Brexit. The ICO (Information Commissioner's Office) guidance on workplace monitoring specifically addresses AI-assisted recording and requires transparency.</p>
+
+  <h3>India</h3>
+
+  <p>India's Digital Personal Data Protection Act (DPDP Act 2023) requires data principals (participants) to be informed when their personal data — including voice recordings — is being collected and processed. Consent must be informed and specific. Recording a business meeting with an AI tool without disclosing it to all participants could constitute a violation under the DPDP Act. The IT Act 2000's Section 43A (reasonable security practices) adds further obligations for organisations handling sensitive data.</p>
+
+  <div class="mdl-callout">
+    <strong>India practical note:</strong> There is currently no active enforcement specifically targeting AI meeting bots in India, but the legal framework is clear. The risk is reputational and contractual — especially in client calls where participants may object to AI recording after the fact.
+  </div>
+
+  <h2 id="problems">Cases Where Meeting Bots Have Caused Problems</h2>
+
+  <p>Several documented cases illustrate the practical risks beyond legal theory:</p>
+
+  <ul>
+    <li>A US venture capital firm faced backlash in 2024 after a founder discovered that a term-sheet negotiation call had been recorded and transcribed by the investor's Gong instance — without disclosure to the founder's team.</li>
+    <li>A European law firm terminated a client engagement after the client's legal counsel discovered that deposition preparation calls had been processed through Otter.ai on the client's IT infrastructure, where the law firm's attorneys had not consented to recording.</li>
+    <li>Multiple journalists have reported receiving Fireflies summary emails as meeting invitees — revealing that the host's bot had captured their conversations without their knowledge.</li>
+    <li>Sales managers using Gong have faced pushback from sales teams who felt that AI sentiment scoring and talk-time monitoring constituted covert surveillance rather than coaching.</li>
+  </ul>
+
+  <h2 id="how-to-detect">How to Detect an AI Bot in Your Meeting</h2>
+
+  <p>Detection is straightforward if you know what to look for:</p>
+
+  <ul>
+    <li><strong>Check the participant list immediately on joining</strong> — look for names like "Otter Notetaker", "Fireflies Notetaker", "Fathom Notetaker", or any participant name containing "Notetaker", "Recorder", or "Bot"</li>
+    <li><strong>Watch for the Zoom recording indicator</strong> — a red REC label appears in the top-left corner when Zoom's native recording is active</li>
+    <li><strong>Look for the Zoom AI icon</strong> — a small AI star icon in the toolbar when Zoom AI Companion is active</li>
+    <li><strong>Check Microsoft Teams</strong> — a banner at the top of a Teams call notifies all participants when transcription is active (required by Microsoft's own policy)</li>
+    <li><strong>Ask the host directly</strong> — in high-stakes meetings (legal, financial, HR), it is entirely reasonable to ask "Is this call being recorded or transcribed by any AI tool?"</li>
+  </ul>
+
+  <h2 id="protect-yourself">How to Protect Yourself</h2>
+
+  <p>If you regularly participate in sensitive business calls and want to manage AI recording exposure:</p>
+
+  <ul>
+    <li>Set a personal policy of asking about recording at the start of any sensitive call</li>
+    <li>For your own meetings, configure explicit bot admission settings — Zoom allows hosts to block third-party app bots from joining</li>
+    <li>If you manage a team, establish a written policy on AI recording disclosure — when it is used, who has access, and how long recordings are retained</li>
+    <li>For confidential client calls, specify in your engagement agreement whether AI transcription tools will or will not be used</li>
+    <li>Review the data retention settings in any AI meeting tool your organisation uses — many default to indefinite storage</li>
+  </ul>
+
+  <p>For businesses deploying AI tools including meeting bots, building clear automation policies is part of responsible AI adoption. Our guide on <a href="/blog/agentic-ai-devops-guide-2026">agentic AI in business operations</a> covers governance frameworks for AI tool deployment. For automation workflow design, <a href="/ai-agent-automation-services">our AI automation services</a> include data handling policy guidance.</p>
+
+  <h2 id="comparison-table">AI Meeting Bot Comparison Table 2026</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Tool</th>
+        <th>How It Joins</th>
+        <th>Key Features</th>
+        <th>Data Storage</th>
+        <th>Consent Settings</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Otter.ai</strong></td>
+        <td>Named participant "Otter Notetaker"</td>
+        <td>Real-time transcript, speaker ID, summary</td>
+        <td>Cloud (US servers)</td>
+        <td>Host can notify; team plans share access</td>
+      </tr>
+      <tr>
+        <td><strong>Fireflies.ai</strong></td>
+        <td>Named participant "Fireflies Notetaker"</td>
+        <td>AI search across meetings, CRM sync</td>
+        <td>Cloud, configurable retention</td>
+        <td>Host controls; enterprise admin access</td>
+      </tr>
+      <tr>
+        <td><strong>Zoom AI Companion</strong></td>
+        <td>Native (no separate participant)</td>
+        <td>Summary, catch-me-up, action items</td>
+        <td>Zoom cloud, host retention settings</td>
+        <td>Shows AI icon; host must enable</td>
+      </tr>
+      <tr>
+        <td><strong>Microsoft Copilot Teams</strong></td>
+        <td>Native (no separate participant)</td>
+        <td>Transcript, summary, Q&amp;A on meeting</td>
+        <td>Microsoft 365, IT-controlled retention</td>
+        <td>Mandatory Teams banner notification</td>
+      </tr>
+      <tr>
+        <td><strong>Gong</strong></td>
+        <td>Named participant or native integration</td>
+        <td>Sentiment, keyword alerts, deal scoring</td>
+        <td>Gong cloud, enterprise SLA</td>
+        <td>Configurable; sales manager access default</td>
+      </tr>
+      <tr>
+        <td><strong>Chorus (ZoomInfo)</strong></td>
+        <td>Named participant</td>
+        <td>Talk ratio, competitor mention tracking</td>
+        <td>ZoomInfo cloud</td>
+        <td>Enterprise admin controls</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>AI meeting tools deliver genuine value — fewer missed action items, better meeting summaries, and useful analytics for sales and project teams. The question is not whether to use them. The question is whether every person in a recorded meeting knows they are being recorded and has consented to how that data will be used. That standard is both a legal requirement in most jurisdictions and a basic courtesy. Treating it as optional is a risk that organisations increasingly cannot afford. For teams implementing <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">AI automation workflows</a>, meeting bots are one node in a broader data ecosystem that deserves clear governance.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>What is an AI meeting bot?</h3>
+    <p>An AI meeting bot is a software participant that joins video calls automatically to record audio, generate a full transcript, identify who is speaking, extract action items, and summarise the discussion. Unlike a human note-taker, it captures everything with perfect accuracy and makes the full record searchable. Tools like Otter.ai, Fireflies.ai, Zoom AI Companion, and Gong are the most widely used in business settings in 2026.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is recording a Zoom call with an AI bot legal?</h3>
+    <p>It depends on the country and, in the US, the state. Most jurisdictions require at least informing all participants that the meeting is being recorded. The EU's GDPR requires explicit consent for recording as a data processing activity. India's DPDP Act 2023 requires disclosure when personal data — including voice — is collected. Failing to disclose AI recording in a business call creates legal, contractual, and reputational risk.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How do I know if an AI bot is in my Zoom meeting?</h3>
+    <p>Check the participants list for names containing "Notetaker", "Recorder", or the name of a specific tool like "Otter Notetaker" or "Fireflies Notetaker". For native tools like Zoom AI Companion, look for the AI star icon in the Zoom toolbar. Microsoft Teams shows a mandatory banner when transcription is active. The most direct method is to ask the host whether any AI recording or transcription tool is active.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Can my manager see my meeting recordings through Gong or Otter?</h3>
+    <p>Yes, on team and business plans. In Otter.ai team plans, administrators and managers can access all transcripts from their team members' meetings. In Gong, sales managers routinely review recordings as part of coaching workflows — this is a core feature, not a hidden one. Microsoft Copilot for Teams follows the IT admin's retention and access policies, which may allow management access to all recordings within the organisation.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://otter.ai/privacy" target="_blank" rel="noopener">Otter.ai Privacy Policy — Data storage, processing, and access terms for recordings</a></li>
+    <li><a href="https://support.zoom.us/hc/en-us/articles/360060240872" target="_blank" rel="noopener">Zoom AI Companion — Official documentation on features and consent requirements</a></li>
+    <li><a href="https://gdpr.eu/recital-49-legitimate-interest-recordings/" target="_blank" rel="noopener">GDPR.eu — Recording in the workplace and consent obligations under GDPR</a></li>
+    <li><a href="https://meity.gov.in/content/digital-personal-data-protection-act-2023" target="_blank" rel="noopener">MeitY — India's Digital Personal Data Protection Act 2023 full text</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

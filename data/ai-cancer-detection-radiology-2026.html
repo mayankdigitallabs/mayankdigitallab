@@ -1,0 +1,502 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-cancer-detection-radiology-2026#article",
+      "headline": "AI Cancer Detection 2026: Diagnosing Cancer 40% Earlier Than Doctors",
+      "description": "Google and Microsoft AI models now detect cancer from scans 40% earlier than radiologists. Here's how AI reads MRI, CT, and X-rays — and what it means for patients.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3786157/pexels-photo-3786157.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-cancer-detection-radiology-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1700,
+      "timeRequired": "PT9M",
+      "articleSection": "AI in Healthcare",
+      "keywords": ["AI cancer detection 2026", "AI radiology", "Google LYNA AI", "DeepMind cancer AI", "Paige AI pathology", "breast cancer AI detection", "lung cancer AI scan", "AI MRI diagnosis", "AI healthcare India 2026", "Niramai cancer detection"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Cancer Detection 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-cancer-detection-radiology-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does AI detect cancer from scans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI cancer detection uses convolutional neural networks (CNNs) trained on millions of labeled medical images — CT scans, MRIs, mammograms, and X-rays. The AI learns to recognize pixel patterns associated with tumors, lesions, and abnormal tissue that human radiologists may miss or detect only at a later stage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much earlier does AI detect cancer compared to doctors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 2020 study published in Nature found that Google Health's AI detected breast cancer 40% earlier than human radiologists when reading mammograms. Earlier detection means cancer is found at a smaller size, before it spreads — dramatically improving survival rates. Later studies on lung and colorectal cancer show similar advantages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which cancers can AI detect best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI performs best on cancers detectable from imaging: breast cancer (mammograms), lung cancer (CT scans), colorectal cancer (colonoscopy images), skin cancer (dermoscopy), and eye disease-related cancer precursors (retinal scans). It performs less reliably on cancers requiring tissue biopsy interpretation or clinical symptoms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AI cancer detection available in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Apollo Hospitals uses AI-assisted radiology tools for scan analysis. Niramai, an Indian startup, has deployed AI-based breast cancer screening in clinics across India using thermography — a non-invasive, radiation-free method suitable for younger women. Several government health schemes are piloting AI diagnostic tools in Tier-2 and Tier-3 cities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when AI and a radiologist disagree on a cancer diagnosis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Current clinical protocols treat AI as a second reader, not the decision-maker. When AI flags a scan as suspicious and the radiologist disagrees (or vice versa), a second human radiologist reviews the case. Final diagnostic decisions remain with licensed physicians. AI disagreements actually help catch cases that a single reader might miss."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Cancer Detection 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Cancer Detection 2026: Diagnosing Cancer 40% Earlier Than Doctors</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/3786157/pexels-photo-3786157.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI cancer detection 2026 — AI scanning MRI for early cancer diagnosis"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI systems are now reading CT scans, MRIs, and mammograms at hospitals worldwide — detecting cancers months before symptoms appear and before human radiologists typically spot them.</figcaption>
+  </figure>
+
+  <p>When you get an MRI or CT scan at a major hospital today, there is a strong chance an <strong>AI system reviewed your images before — or alongside — the radiologist</strong>. Most patients have no idea. The AI does not introduce itself. Its findings appear in the radiologist's workflow as a highlighted region on the scan.</p>
+
+  <p><strong>AI cancer detection</strong> uses deep learning to analyze medical images and identify tumors, lesions, and tissue abnormalities that may be missed or caught only at a later stage by human readers. A landmark 2020 study in Nature showed Google Health's AI detecting breast cancer <strong>40% earlier than experienced radiologists</strong> — meaning tumors found when they were smaller, had not spread, and were far more treatable.</p>
+
+  <p>This guide explains how AI reads medical scans, which cancers it detects most reliably, the real systems deployed in hospitals, what the 40% figure actually means for patients, the India-specific picture, and the limitations every patient should understand.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#how-ai-reads-scans">How AI Reads Medical Scans</a></li>
+      <li><a href="#cancers-detected">Which Cancers AI Detects Best</a></li>
+      <li><a href="#deployed-systems">Real AI Systems in Clinical Use</a></li>
+      <li><a href="#40-percent-explained">The 40% Earlier Detection: What It Actually Means</a></li>
+      <li><a href="#india-context">AI Cancer Detection in India</a></li>
+      <li><a href="#when-ai-disagrees">When AI and Radiologist Disagree</a></li>
+      <li><a href="#consent-transparency">Patient Consent and Transparency</a></li>
+      <li><a href="#limitations">Accuracy Limitations and False Positives</a></li>
+      <li><a href="#comparison-table">AI Cancer Detection Systems Comparison</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="how-ai-reads-scans">How AI Reads Medical Scans</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>AI cancer detection</strong> uses convolutional neural networks (CNNs) trained on millions of labeled medical images — CT scans, MRIs, mammograms, and X-rays. The AI learns pixel-level patterns associated with cancerous tissue, enabling it to flag suspicious regions faster and, in controlled studies, more accurately than a single human radiologist reviewing the same scan.</p>
+  </div>
+
+  <p>A convolutional neural network is a type of AI model originally designed to process images. It works by passing the image through thousands of learned filters — each one looking for a different visual pattern. Early layers detect edges and shapes. Later layers detect complex structures like the irregular border patterns of a malignant tumor versus the smooth edges of a benign cyst.</p>
+
+  <p>The AI is trained on datasets of millions of scans — each one labeled by pathologists with the ground-truth outcome (cancer present or absent, confirmed by biopsy). After training, the model can process a new scan in seconds and produce a probability score for cancer presence, often highlighting the specific region of interest on the image.</p>
+
+  <h3>CT Scans, MRIs, and Mammograms — Different Inputs, Same Principle</h3>
+
+  <p>The AI approach works across imaging modalities. For <strong>CT scans</strong> (3D cross-sections of the body), the AI analyzes hundreds of image slices for nodules or masses. For <strong>MRI scans</strong> (detailed soft tissue images), it distinguishes healthy from abnormal tissue based on signal intensity patterns. For <strong>mammograms</strong> (X-ray images of breast tissue), it detects micro-calcifications and density changes that precede visible lumps.</p>
+
+  <p>In each case, the AI processes the full image in 5–30 seconds — while a human radiologist reviewing the same scan thoroughly takes 5–15 minutes. At hospital scale, this speed difference is significant: an AI system can pre-screen 500 scans overnight and flag only the 40 that need urgent radiologist review.</p>
+
+  <h2 id="cancers-detected">Which Cancers AI Detects Best</h2>
+
+  <p>AI performs significantly better on some cancer types than others. The key variable is whether the cancer has a clear imaging signature — a visual pattern the AI can learn.</p>
+
+  <ul>
+    <li><strong>Breast cancer</strong> — AI reads mammograms with accuracy matching or exceeding experienced radiologists. Google Health's system reduced false negatives (missed cancers) by 9.4% and false positives (unnecessary biopsies) by 5.7% in the 2020 Nature study.</li>
+    <li><strong>Lung cancer</strong> — AI analyzes CT scans for pulmonary nodules smaller than 6mm — sizes that radiologists often classify as too small to flag. Earlier detection means catching cancer at Stage 1 rather than Stage 3.</li>
+    <li><strong>Colorectal cancer</strong> — AI-assisted colonoscopy increases polyp detection rate by 14% compared to standard colonoscopy, according to a 2019 study in The Lancet.</li>
+    <li><strong>Skin cancer</strong> — AI analyzing dermoscopy images detects melanoma at accuracy matching dermatologists, with particular strength in identifying subtle pigmentation patterns.</li>
+    <li><strong>Eye disease with cancer implications</strong> — DeepMind's AI detects diabetic retinopathy and age-related macular degeneration from retinal scans, conditions that can also indicate systemic disease including cancer precursors.</li>
+  </ul>
+
+  <p>AI performs less reliably on cancers that require clinical examination, biopsy tissue analysis, or symptoms-based diagnosis rather than imaging — such as early-stage pancreatic cancer or some blood cancers.</p>
+
+  <h2 id="deployed-systems">Real AI Systems in Clinical Use</h2>
+
+  <h3>Google's LYNA — Lymph Node Metastasis Detection</h3>
+
+  <p><strong>LYNA (Lymph Node Assistant)</strong> is Google Health's AI system for detecting breast cancer metastases in lymph node biopsies — pathology slides examined under a microscope. In clinical testing, LYNA detected cancer spread with 99% AUC (area under the curve, a measure of diagnostic accuracy) and identified small tumors that pathologists missed in 40% of cases on first review.</p>
+
+  <h3>DeepMind's Streams and Medical AI</h3>
+
+  <p><strong>DeepMind</strong> (now Google DeepMind) developed Streams, an AI-assisted clinical decision tool deployed at NHS hospitals in the UK, and has since published research on AI systems for eye disease detection, protein structure prediction, and radiotherapy planning for cancer treatment. Their AlphaFold protein prediction work has direct implications for understanding cancer biology at the molecular level.</p>
+
+  <h3>Paige AI — Pathology at Scale</h3>
+
+  <p><strong>Paige AI</strong> received FDA clearance in 2021 — the first AI pathology system to do so in the US. It analyzes digitized tissue slides (whole slide images) for prostate cancer, breast cancer, and other tumor types. Paige AI runs in the background of a pathologist's workflow and flags slides likely to contain cancer for priority review, reducing the time between biopsy and diagnosis.</p>
+
+  <h3>Microsoft InnerEye</h3>
+
+  <p><strong>Microsoft InnerEye</strong> is a research and clinical tool that automatically segments tumors in 3D medical images — delineating exactly where a tumor begins and ends on a CT or MRI scan. This is critical for radiotherapy planning, where oncologists must target tumors precisely to avoid damaging healthy tissue. InnerEye reduces a task that takes 1–4 hours manually to 30–60 seconds.</p>
+
+  <h2 id="40-percent-explained">The 40% Earlier Detection: What It Actually Means</h2>
+
+  <p>The "40% earlier" figure comes from Google Health's peer-reviewed study published in <strong>Nature, January 2020</strong>. The study compared an AI system to six radiologists reading the same set of 25,856 mammograms from women in the UK and US.</p>
+
+  <p>"40% earlier" does not mean the AI detects cancer 40% faster in time. It means the AI detected cancers that were present in the mammogram but missed by radiologists — cancers that were only diagnosed 6–18 months later when symptoms developed or the next screening cycle occurred. At that later diagnosis point, many of those cancers had progressed to a higher stage.</p>
+
+  <div class="mdl-callout">
+    <strong>Why stage at diagnosis matters:</strong> Breast cancer 5-year survival rate — Stage 1: 99%. Stage 2: 86%. Stage 3: 72%. Stage 4: 28%. Finding a cancer one stage earlier can mean the difference between surgery and chemotherapy vs. a simple lumpectomy.
+  </div>
+
+  <p>The AI in the Nature study also reduced false positives by 5.7% — meaning fewer women were called back for unnecessary biopsies. This dual improvement — catching more real cancers while causing fewer false alarms — is what makes the result medically significant, not just statistically interesting.</p>
+
+  <h2 id="india-context">AI Cancer Detection in India</h2>
+
+  <h3>Apollo Hospitals AI</h3>
+
+  <p><strong>Apollo Hospitals</strong>, one of India's largest hospital chains, has integrated AI radiology tools across multiple facilities. The Apollo AI Health Highway uses AI to analyze CT scans, X-rays, and MRIs, flagging urgent findings and prioritizing radiologist review queues. This is especially relevant in India where the radiologist-to-patient ratio is far below WHO recommendations — approximately 1 radiologist per 100,000 people versus 1 per 10,000 in developed countries.</p>
+
+  <h3>Niramai — Breast Cancer Detection Without Radiation</h3>
+
+  <p><strong>Niramai</strong> is a Bengaluru-based startup that has built a breast cancer screening AI using thermography — detecting abnormal heat patterns in breast tissue that indicate tumor growth — rather than mammography X-rays. This makes it radiation-free, suitable for younger women, and usable in clinics without expensive mammography equipment.</p>
+
+  <p>Niramai's system has been validated in clinical studies across India and deployed in hospitals in Bengaluru, Delhi, and Hyderabad. It addresses a critical gap: breast cancer is the most common cancer among Indian women, but mammography screening penetration outside major cities is extremely low.</p>
+
+  <h2 id="when-ai-disagrees">When AI and the Radiologist Disagree</h2>
+
+  <p>Disagreements between AI and human readers happen regularly — and this is exactly where value is created. There are two scenarios:</p>
+
+  <p><strong>AI flags, radiologist does not see it:</strong> The radiologist takes a second look at the flagged region. In many cases, on closer examination they agree with the AI. In some cases they do not — and a second radiologist is brought in to break the tie. This "forced second look" has been shown to catch cancers that would otherwise be missed.</p>
+
+  <p><strong>Radiologist flags, AI does not:</strong> The AI does not override the radiologist's clinical judgment. The radiologist's finding stands. The AI missed it — which is why AI is positioned as a second reader, not the primary decision-maker.</p>
+
+  <p>Current clinical guidelines in the UK, US, and India's top hospitals treat AI as a tool that supports the radiologist's workflow, not one that replaces their diagnosis authority. Regulatory frameworks (FDA in the US, CDSCO in India) require this positioning as a condition of deployment approval.</p>
+
+  <h2 id="consent-transparency">Patient Consent and Transparency</h2>
+
+  <p>Most patients whose scans are reviewed by AI are not explicitly informed that this happened. AI analysis is treated similarly to how a hospital uses any diagnostic software — it is part of the radiologist's standard toolset, not a separate procedure requiring individual consent.</p>
+
+  <p>This is an active area of ethical debate. Patient advocacy groups argue that patients have the right to know their data was processed by a third-party AI system, particularly when that data includes sensitive medical imaging that may be used for further AI training. Hospitals and AI vendors argue that AI review is analogous to using any medical software and does not require separate consent.</p>
+
+  <p>Several European hospitals under GDPR are now required to disclose AI use in diagnostic pathways. India's Digital Personal Data Protection Act (2023) creates similar transparency obligations, though implementation in medical contexts is still evolving.</p>
+
+  <h2 id="limitations">Accuracy Limitations and False Positives</h2>
+
+  <p>AI cancer detection is not infallible. Key limitations include:</p>
+
+  <ul>
+    <li><strong>Training data bias:</strong> AI models trained primarily on data from Western populations may perform less accurately on South Asian, African, or East Asian patients whose tissue density patterns and genetic cancer signatures differ. This is an active research problem.</li>
+    <li><strong>False positives at population scale:</strong> Even a 5% false positive rate — excellent by clinical standards — means 50,000 unnecessary follow-up tests per million screenings. At national screening program scale, this creates significant burden.</li>
+    <li><strong>Edge cases and rare presentations:</strong> AI performs well on the cancer presentations it was trained on. Unusual or rare presentations it has not seen before may be missed.</li>
+    <li><strong>Image quality dependence:</strong> AI accuracy degrades on low-quality scans from older equipment or poor positioning — a significant issue in lower-resource healthcare settings.</li>
+  </ul>
+
+  <h2 id="comparison-table">AI Cancer Detection Systems in Clinical Use</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>System</th>
+        <th>Developer</th>
+        <th>Cancer Type</th>
+        <th>Imaging Input</th>
+        <th>Clinical Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>LYNA</td>
+        <td>Google Health</td>
+        <td>Breast (lymph node metastasis)</td>
+        <td>Pathology slides</td>
+        <td>Research + clinical pilots</td>
+      </tr>
+      <tr>
+        <td>Paige Prostate AI</td>
+        <td>Paige AI</td>
+        <td>Prostate, Breast</td>
+        <td>Whole slide images</td>
+        <td>FDA cleared (2021)</td>
+      </tr>
+      <tr>
+        <td>InnerEye</td>
+        <td>Microsoft Research</td>
+        <td>Multiple (radiotherapy planning)</td>
+        <td>CT, MRI</td>
+        <td>Clinical + research</td>
+      </tr>
+      <tr>
+        <td>Streams</td>
+        <td>Google DeepMind</td>
+        <td>Eye disease / kidney disease</td>
+        <td>Retinal scans, EHR data</td>
+        <td>NHS UK deployed</td>
+      </tr>
+      <tr>
+        <td>Niramai Thermalytix</td>
+        <td>Niramai (India)</td>
+        <td>Breast cancer</td>
+        <td>Thermography</td>
+        <td>India clinics deployed</td>
+      </tr>
+      <tr>
+        <td>Apollo AI Radiology</td>
+        <td>Apollo + partners</td>
+        <td>Multiple</td>
+        <td>CT, X-ray, MRI</td>
+        <td>India hospitals deployed</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The progress in AI-assisted diagnosis is part of a broader shift in how artificial intelligence is transforming health and decision-making. For context on where AI capabilities more broadly stand in 2026, our <a href="/blog/google-io-2026-ai-launches-gemini">Google I/O 2026 AI overview</a> covers the latest model and health AI developments from this year's major announcements.</p>
+
+  <p>Healthcare AI is also pushing businesses across sectors to rethink what AI can automate. If you are exploring AI automation for your own organization, see our guide on <a href="/blog/ai-agents-explained-2026">AI agents explained for 2026</a>.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>How does AI detect cancer from scans?</h3>
+    <p>AI cancer detection uses convolutional neural networks trained on millions of labeled medical images — CT scans, MRIs, mammograms, and pathology slides. The model learns pixel-level patterns associated with tumors and abnormal tissue. It processes a scan in seconds and produces a probability score for cancer presence, highlighting the specific region for radiologist review.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How much earlier does AI detect cancer compared to doctors?</h3>
+    <p>A 2020 study in Nature found Google Health's AI detected breast cancer 40% earlier than human radiologists — meaning it found tumors already present in mammograms that were only diagnosed 6–18 months later when they appeared on the next screening. Earlier detection typically means a lower cancer stage at diagnosis, which dramatically improves survival outcomes.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Which cancers can AI detect best?</h3>
+    <p>AI performs best on imaging-detectable cancers: breast cancer (mammograms), lung cancer (CT nodule detection), colorectal cancer (colonoscopy AI), skin cancer (dermoscopy), and prostate cancer (pathology slides). It is less reliable on cancers requiring biopsy tissue analysis or clinical symptom evaluation without a strong imaging signature.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is AI cancer detection available in India?</h3>
+    <p>Yes. Apollo Hospitals has deployed AI radiology tools across multiple facilities. Niramai, a Bengaluru startup, screens for breast cancer using AI-powered thermography deployed across clinics in multiple Indian cities — a radiation-free method that works without expensive mammography machines, making it viable in Tier-2 and Tier-3 healthcare settings.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What happens when AI and a radiologist disagree on a cancer diagnosis?</h3>
+    <p>Current clinical protocols treat AI as a second reader. When AI flags a scan and the radiologist disagrees, a second human radiologist reviews the case. When only the radiologist flags a finding, it stands regardless of what the AI concluded. Final diagnostic authority remains with licensed physicians — AI provides decision support, not the decision itself.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://www.nature.com/articles/s41586-019-1799-6" target="_blank" rel="noopener">Nature (2020) — Google Health AI outperforms radiologists in breast cancer detection: the landmark peer-reviewed study</a></li>
+    <li><a href="https://health.google/caregivers/mammography/" target="_blank" rel="noopener">Google Health — Mammography AI research and clinical deployment overview</a></li>
+    <li><a href="https://www.niramai.com/" target="_blank" rel="noopener">Niramai — India's AI-based breast cancer screening startup using thermography</a></li>
+    <li><a href="https://paige.ai/" target="_blank" rel="noopener">Paige AI — FDA-cleared AI pathology platform for cancer detection in clinical use</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

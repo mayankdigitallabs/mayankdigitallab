@@ -1,0 +1,505 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-memory-chatgpt-claude-2026#article",
+      "headline": "AI Memory 2026: Why ChatGPT & Claude Now Remember Everything About You",
+      "description": "ChatGPT Memory, Claude Projects & Gemini now build persistent profiles about you. Learn what gets stored, the privacy risks, and how to delete AI memory.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-memory-chatgpt-claude-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1610,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Technology",
+      "keywords": ["AI memory ChatGPT 2026", "ChatGPT memory feature", "Claude Projects memory", "Gemini AI memory", "AI privacy risks", "how to delete ChatGPT memory", "AI user profile data", "AI memory explained 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Memory: ChatGPT & Claude 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-memory-chatgpt-claude-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does ChatGPT remember everything you say?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT Memory stores facts and preferences you share across conversations — like your job, dietary preferences, or writing style. It does not store full conversation transcripts by default. You can view exactly what is stored by going to Settings > Personalization > Memory in ChatGPT, and delete individual memories or clear everything at once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Claude remember things about you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude uses Projects to maintain memory across conversations. When you add files, instructions, or context to a Project, Claude references them in every conversation within that Project. Unlike ChatGPT Memory, Claude Projects are fully user-controlled — you explicitly define what Claude knows. There is no background passive profiling in standard Claude usage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AI memory a privacy risk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI memory creates privacy risks if the stored data is breached, shared with third parties, or used to build profiles that could be accessed by employers or governments. The biggest risk is sensitivity creep — you might casually mention a health condition or financial problem, which gets stored and persisted indefinitely. Always review and periodically delete your AI memory profiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delete my ChatGPT memory?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To delete ChatGPT memory: open ChatGPT → click your profile icon → Settings → Personalization → Memory → Manage. You can delete individual memory items or click 'Clear all memories' to wipe everything. You can also disable Memory entirely from the same screen, which stops ChatGPT from storing new information going forward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Gemini remember your conversations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gemini stores conversation history linked to your Google account. If you use Google products like Gmail, Docs, or Search, Gemini can also access context from those services to personalise responses. You can control this in your Google Account settings under My Activity. Conversation history can be turned off or deleted at myaccount.google.com."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Memory: ChatGPT &amp; Claude 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Memory 2026: Why ChatGPT &amp; Claude Now Remember Everything About You</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI memory 2026 — ChatGPT and Claude building user profiles over time"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI tools in 2026 build persistent profiles of your preferences, habits, and queries — across every conversation you have with them.</figcaption>
+  </figure>
+
+  <p>Six months ago, you told ChatGPT that you are a freelance graphic designer based in Bengaluru, that you prefer concise answers, and that you are vegetarian. You probably forgot you said any of that. ChatGPT did not.</p>
+
+  <p>AI memory — the ability of tools like <strong>ChatGPT</strong>, <strong>Claude</strong>, and <strong>Gemini</strong> to build and retain a profile of you across conversations — is one of the most significant shifts in how people interact with AI in 2026. And most users have no idea what is being stored, where it lives, or how to control it.</p>
+
+  <p>This is not paranoia. It is a practical question about data that genuinely matters — especially when people ask AI tools about health symptoms, legal problems, or financial struggles. What happens to that information?</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#how-it-works">How AI Memory Works Technically</a></li>
+      <li><a href="#which-tools">Which AI Tools Have Memory in 2026</a></li>
+      <li><a href="#what-gets-stored">What Actually Gets Stored</a></li>
+      <li><a href="#comparison-table">Memory Features Across AI Tools</a></li>
+      <li><a href="#privacy-risks">Privacy Risks You Should Know</a></li>
+      <li><a href="#how-to-check">How to Check Your AI Memory Profile</a></li>
+      <li><a href="#how-to-delete">How to Delete or Disable AI Memory</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="how-it-works">How AI Memory Works Technically</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI memory</strong> stores facts, preferences, and patterns from your past conversations in a persistent database. When you start a new chat, the AI retrieves relevant information from this database and uses it to personalise responses — without you repeating yourself. The data is stored separately from the conversation itself and persists across sessions indefinitely unless you delete it.</p>
+  </div>
+
+  <p>The underlying mechanism is not magic. Here is what actually happens, in plain terms:</p>
+
+  <p>After each conversation, the AI runs a process to extract "memorable" facts — things like your name, profession, location preferences, writing style preferences, dietary habits, or recurring topics you discuss. These facts are stored in a database using a technology called a <strong>vector database</strong> — the same kind of database that powers search engines.</p>
+
+  <p>When you start a new conversation, the AI does a similarity search against that database: "What do I know about this user that is relevant to what they just asked?" The relevant memories are pulled into the AI's context window — the working memory it uses to generate its response — without appearing visibly in the chat.</p>
+
+  <p>The result is an AI that seems to "just know" things about you. A personalised assistant that does not ask the same setup questions every time. Convenient — until you consider what the profile contains.</p>
+
+  <h2 id="which-tools">Which AI Tools Have Memory in 2026</h2>
+
+  <p>Not every AI tool works the same way. Here is the current landscape:</p>
+
+  <h3>ChatGPT Memory (OpenAI)</h3>
+
+  <p><strong>ChatGPT Memory</strong> was launched in early 2024 and has expanded significantly. It runs passively — ChatGPT decides what to remember without you explicitly flagging anything. You can tell it to remember or forget specific things, but the baseline behaviour is automatic profiling.</p>
+
+  <p>Memories include: your name, job, hobbies, communication preferences, and facts you share repeatedly. ChatGPT also lets you view the full memory list — which many users find surprisingly detailed after months of use.</p>
+
+  <h3>Claude Projects (Anthropic)</h3>
+
+  <p>Claude's approach is more deliberate. <strong>Claude Projects</strong> lets you create named workspaces with custom instructions, uploaded documents, and context. Claude remembers everything within a Project — but only what you explicitly put there.</p>
+
+  <p>This is a fundamentally different model: user-controlled context rather than passive profiling. You decide what Claude knows about you. Nothing is remembered between conversations outside of Projects unless you are using the memory feature that Anthropic rolled out to Pro users in late 2025.</p>
+
+  <h3>Gemini with Google Account</h3>
+
+  <p><strong>Gemini</strong> stores your conversation history linked to your Google account. Because Google also has data from your Gmail, Search history, Maps, and YouTube watch patterns, Gemini can potentially draw on a much richer picture of you than any standalone AI tool. This integration is opt-in for the deeper features, but basic conversation history is on by default.</p>
+
+  <h3>Perplexity</h3>
+
+  <p>Perplexity keeps conversation history and can remember preferences you set explicitly. It is less aggressive about passive profiling than ChatGPT but does build a usage history that informs future search queries.</p>
+
+  <h2 id="what-gets-stored">What Actually Gets Stored</h2>
+
+  <p>The categories of information that AI memory systems commonly store:</p>
+
+  <ul>
+    <li><strong>Identity facts:</strong> Name, location, profession, age range</li>
+    <li><strong>Preferences:</strong> Communication style (brief vs. detailed), language (formal vs. casual), topics of interest</li>
+    <li><strong>Recurring topics:</strong> If you frequently ask about crypto investing, medical symptoms, or parenting advice — the AI notes these patterns</li>
+    <li><strong>Explicit instructions:</strong> "Always respond in bullet points." "Never give me preambles." "I am diabetic, avoid suggesting sugary foods."</li>
+    <li><strong>Project or task context:</strong> In Claude Projects, everything in the project context window</li>
+  </ul>
+
+  <p>What is NOT typically stored (by design, at most providers): full conversation transcripts in memory — they are stored separately as conversation history, which is a different system. The memory system stores facts extracted from conversations, not verbatim records.</p>
+
+  <h2 id="comparison-table">Memory Features Across AI Tools — 2026 Comparison</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>AI Tool</th>
+        <th>Memory Type</th>
+        <th>Passive Profiling?</th>
+        <th>User Control</th>
+        <th>Delete Option</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>ChatGPT</strong></td>
+        <td>Auto-extracted facts + preferences</td>
+        <td>Yes — runs automatically</td>
+        <td>View + delete individual items</td>
+        <td>Settings → Memory → Clear all</td>
+      </tr>
+      <tr>
+        <td><strong>Claude</strong></td>
+        <td>Projects (explicit context) + optional memory</td>
+        <td>Projects only — you control what's added</td>
+        <td>Full control — explicit input</td>
+        <td>Delete project or clear instructions</td>
+      </tr>
+      <tr>
+        <td><strong>Gemini</strong></td>
+        <td>Conversation history + Google account data</td>
+        <td>Conversation history: yes. Google data: opt-in</td>
+        <td>myaccount.google.com → My Activity</td>
+        <td>Delete activity by date or product</td>
+      </tr>
+      <tr>
+        <td><strong>Perplexity</strong></td>
+        <td>Search history + explicit preferences</td>
+        <td>History: yes. Deep profiling: limited</td>
+        <td>Settings → Privacy</td>
+        <td>Clear history in account settings</td>
+      </tr>
+      <tr>
+        <td><strong>Microsoft Copilot</strong></td>
+        <td>Microsoft account linked history</td>
+        <td>Yes — linked to Microsoft 365 activity</td>
+        <td>Microsoft Privacy Dashboard</td>
+        <td>Microsoft account → Privacy → Clear</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="privacy-risks">Privacy Risks You Should Know</h2>
+
+  <p>The convenience of AI memory is real. But the privacy risks are worth understanding clearly.</p>
+
+  <h3>Sensitivity Creep</h3>
+
+  <p>People share things with AI tools they would not share with anyone else — health anxieties, relationship problems, financial fears. They share these things casually, in passing, while asking for something else. A user asking ChatGPT to "write a letter to my doctor about my anxiety medication" has just told ChatGPT something medically significant — and that may be stored in memory indefinitely.</p>
+
+  <div class="mdl-callout">
+    <strong>The problem is not what you intend to share. It is what you share without thinking about it.</strong> Review your ChatGPT memory right now. Most users find at least one item that surprises them.
+  </div>
+
+  <h3>Data Breach Risk</h3>
+
+  <p>AI memory databases contain concentrated, structured personal information. A breach of a major AI provider's memory database would expose a profile-level record of millions of users' preferences, habits, and personal disclosures — not just login credentials, but a meaningful picture of who each person is.</p>
+
+  <h3>Employer and Legal Access</h3>
+
+  <p>In certain jurisdictions, employers can request account data under specific conditions. More practically, if you use a company-managed device or enterprise ChatGPT account, your memory profile may be accessible to IT administrators. Never assume personal AI conversations on a work account are private.</p>
+
+  <h3>Profile Lock-In and Errors</h3>
+
+  <p>AI memory can become outdated or wrong. If ChatGPT learned you were a student two years ago, it may still tailor advice to a student — even though you are now a senior manager. Incorrect memories produce incorrect advice, and users rarely think to check what the AI "believes" about them.</p>
+
+  <h2 id="how-to-check">How to Check Your AI Memory Profile</h2>
+
+  <h3>ChatGPT Memory</h3>
+  <ol>
+    <li>Open ChatGPT (web or app)</li>
+    <li>Click your profile icon (bottom-left on desktop)</li>
+    <li>Go to <strong>Settings → Personalization → Memory</strong></li>
+    <li>Click <strong>Manage memories</strong> — you will see a full list of what ChatGPT knows about you</li>
+  </ol>
+
+  <h3>Claude Projects</h3>
+  <ol>
+    <li>Open Claude.ai</li>
+    <li>Click <strong>Projects</strong> in the left sidebar</li>
+    <li>Open any Project — the Custom Instructions and uploaded files are what Claude "knows"</li>
+    <li>For the newer memory feature: go to <strong>Settings → Memory</strong> (Pro users)</li>
+  </ol>
+
+  <h3>Gemini / Google</h3>
+  <ol>
+    <li>Go to <strong>myaccount.google.com</strong></li>
+    <li>Click <strong>Data &amp; Privacy → My Activity</strong></li>
+    <li>Filter by product: select <strong>Gemini Apps</strong></li>
+    <li>You can view and delete any conversation history from here</li>
+  </ol>
+
+  <h2 id="how-to-delete">How to Delete or Disable AI Memory</h2>
+
+  <p><strong>ChatGPT — Delete all memories:</strong> Settings → Personalization → Memory → Manage → Clear all memories. To disable memory entirely, toggle off Memory in the same screen. New conversations will not be remembered going forward.</p>
+
+  <p><strong>ChatGPT — Delete individual memory:</strong> In the memory list, click the three dots next to any item and select Delete.</p>
+
+  <p><strong>Claude — Clear Projects:</strong> Delete the Project or edit the Custom Instructions to remove specific information. For the newer memory feature, go to Settings → Memory → Edit or Clear.</p>
+
+  <p><strong>Gemini — Delete history:</strong> myaccount.google.com → Data &amp; Privacy → My Activity → Delete by date range or product.</p>
+
+  <p>The practical takeaway: check your AI memory profile every few months. Delete anything sensitive. Use Claude Projects if you want full control over what the AI knows — rather than passive profiling you did not explicitly choose.</p>
+
+  <p>For a broader look at how AI tools compare in 2026, including memory capabilities, privacy policies, and use-case fit, read our <a href="/blog/chatgpt-vs-claude-vs-gemini-comparison-2026">ChatGPT vs Claude vs Gemini comparison</a>. And if you are building AI-powered tools for your business, our <a href="/ai-agent-automation-services">AI agent automation services</a> help you deploy personalised AI systems with proper data governance built in from day one.</p>
+
+  <p>AI memory is not inherently sinister. Used well, it makes AI genuinely more useful — a tool that knows your context and does not waste your time. But it deserves the same active management you give to your social media privacy settings. The profile exists. You have the right to see it — and change it.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>Does ChatGPT remember everything you say?</h3>
+    <p>ChatGPT Memory stores facts and preferences you share across conversations — your job, dietary habits, communication style, and recurring topics. It does not store full transcripts by default. You can view exactly what is stored under Settings → Personalization → Memory, and delete individual items or clear everything at once. Memory can also be disabled entirely from the same screen.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How does Claude remember things about you?</h3>
+    <p>Claude uses Projects to maintain memory across conversations. You explicitly define what Claude knows by adding files, instructions, and context to a Project. Unlike ChatGPT Memory, there is no passive background profiling — you are in control. Anthropic also rolled out an optional memory feature for Pro users in late 2025, which can be managed via Settings → Memory.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is AI memory a privacy risk?</h3>
+    <p>Yes, if left unmanaged. The main risks are sensitive data being stored indefinitely (health conditions, financial details), potential data breaches that expose structured personal profiles, and access by employers on enterprise accounts. The issue is not what you intend to share — it is what you share casually without thinking. Review your AI memory profiles every few months and delete anything sensitive.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How do I delete my ChatGPT memory?</h3>
+    <p>Open ChatGPT → click your profile icon → Settings → Personalization → Memory → Manage. You can delete individual memory items or click 'Clear all memories' to wipe everything. To stop ChatGPT from building new memories going forward, toggle off Memory from the same screen. The change takes effect immediately for all future conversations.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Does Gemini remember your conversations?</h3>
+    <p>Gemini stores conversation history linked to your Google account. You can view and delete this at myaccount.google.com → Data &amp; Privacy → My Activity → Gemini Apps. For the deeper Google account integration — where Gemini accesses Gmail and Search context — this is opt-in and controlled separately in your Google Account privacy settings. Conversation history can be turned off entirely if needed.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://help.openai.com/en/articles/8590148-memory-faq" target="_blank" rel="noopener">OpenAI — ChatGPT Memory FAQ: how it works, what is stored, and how to control it</a></li>
+    <li><a href="https://support.anthropic.com/en/articles/9519177-how-do-i-use-projects" target="_blank" rel="noopener">Anthropic — Claude Projects documentation: how to use context and memory</a></li>
+    <li><a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">Google Account — Data &amp; Privacy dashboard to manage Gemini history and activity</a></li>
+    <li><a href="https://www.eff.org/issues/ai" target="_blank" rel="noopener">Electronic Frontier Foundation — AI privacy rights and data governance resources</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

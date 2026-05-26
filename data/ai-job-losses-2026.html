@@ -1,0 +1,505 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-job-losses-2026#article",
+      "headline": "AI Pink Slips 2026: Jobs Being Quietly Eliminated by AI Right Now",
+      "description": "AI job losses are happening now — not in the future. Data entry, legal research, and content writing roles are disappearing. Here's which jobs are at risk and which are safe.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-job-losses-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1620,
+      "timeRequired": "PT9M",
+      "articleSection": "AI & Work",
+      "keywords": ["ai job losses 2026", "jobs replaced by ai", "ai pink slips", "ai automation jobs", "bpo jobs ai india", "which jobs are safe from ai", "wef future of jobs 2025", "mckinsey ai displacement", "ai replacing workers", "reskilling ai displaced workers"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Job Losses 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-job-losses-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which jobs are being replaced by AI right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jobs being actively reduced by AI in 2026 include data entry clerks, customer support agents, junior content writers, basic legal researchers, financial analysts doing routine reports, and entry-level coders handling simple bug fixes. The pattern across all these roles is the same: repetitive, text-based, rule-following work with low ambiguity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many jobs will AI eliminate by 2030?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The World Economic Forum's 2025 Future of Jobs Report estimates 85 million jobs could be displaced by automation and AI by 2025, while 97 million new roles could emerge. McKinsey estimates 12 million workers may need to change occupations by 2030 in the US alone. These numbers represent transitions, not just eliminations — many displaced roles shift rather than disappear entirely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is India's BPO sector at risk from AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. India's BPO sector employs over 1.5 million people in voice and non-voice processes. AI-powered chatbots and IVR systems now handle 60-70% of basic customer queries that previously required human agents. The non-voice segment — data processing, document review, basic research — faces even higher automation risk. Companies like Infosys, TCS, and Wipro have publicly reduced headcount in entry-level IT roles citing automation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which jobs are safe from AI replacement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jobs that require genuine human creativity, physical dexterity, emotional intelligence, or ethical judgment are least at risk. These include surgeons, therapists, teachers, skilled tradespeople, social workers, creative directors, and senior strategy roles. The common factor is that these jobs require reading unpredictable human situations and responding with nuanced judgment — something current AI cannot replicate reliably."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Job Losses 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Pink Slips 2026: Jobs Being Quietly Eliminated by AI Right Now</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI job losses 2026 — employee clearing desk after AI replaces role"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI job displacement is not a future headline. Millions of roles are being quietly reduced or eliminated right now, without public announcements.</figcaption>
+  </figure>
+
+  <p><strong>AI job losses</strong> are not a prediction. They are a current event. Data entry teams are being cut. Customer support centres are running with half the staff. Content writing farms have collapsed. Legal research assistants are being let go without replacement. None of this makes front-page news because it happens one role at a time, in one company at a time.</p>
+
+  <p>The World Economic Forum's 2025 Future of Jobs Report estimates 85 million roles globally could be displaced by automation. McKinsey puts the number of workers who may need to change occupations entirely at 12 million in the US alone by 2030. For India, which has built an entire export economy on knowledge-process outsourcing, the numbers are concentrated and immediate.</p>
+
+  <p>This guide covers which specific jobs are being automated right now, which sectors are hit hardest, what the data actually says, and what workers in at-risk roles are doing to stay employed.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#jobs-being-automated">Which Jobs Are Being Automated Right Now</a></li>
+      <li><a href="#sectors-hit-hardest">Sectors Hit Hardest: BPO, Media, Legal, Finance</a></li>
+      <li><a href="#india-impact">India-Specific Impact: BPO and IT Services</a></li>
+      <li><a href="#jobs-safe">Which Jobs Are Safe and Why</a></li>
+      <li><a href="#reskilling">What Displaced Workers Are Doing</a></li>
+      <li><a href="#government-response">Government Responses Globally</a></li>
+      <li><a href="#risk-table">AI Displacement Risk Table by Role</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="jobs-being-automated">Which Specific Jobs Are Being Automated Right Now</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>AI job displacement</strong> is actively reducing headcount in roles that involve repetitive text processing, rule-following, and pattern recognition. The jobs most affected in 2026 are not factory workers — they are white-collar knowledge workers doing high-volume, low-ambiguity tasks.</p>
+  </div>
+
+  <h3>Data Entry and Processing Clerks</h3>
+
+  <p>This category is the clearest case. Data entry — reading information from one source and typing it into another system — is precisely what AI does without error, fatigue, or payroll costs. Companies processing invoices, insurance claims, medical records, and logistics data have cut entry-level data teams by 30–60% since 2024. Tools like UiPath, Automation Anywhere, and custom GPT-4o integrations handle the volume that previously required dozens of staff.</p>
+
+  <h3>Tier-1 Customer Support Agents</h3>
+
+  <p>The most common customer service queries — order status, password resets, refund requests, basic troubleshooting — are now handled by AI chatbots at companies like Klarna, Airbnb, and Shopify. Klarna publicly stated in 2024 that its AI assistant was handling the equivalent workload of 700 full-time support agents. Tier-1 support roles, which were already entry-level and high-turnover, are disappearing fastest.</p>
+
+  <h3>Junior Content Writers and Copywriters</h3>
+
+  <p>Content marketing agencies have been contracting since 2023. Product description writers, SEO article writers, and social media caption writers doing volume work at $5–$15 per piece have been almost entirely replaced. What remains is senior editorial work — brand voice, strategic messaging, investigative content, and anything requiring genuine expertise or a recognisable human perspective.</p>
+
+  <h3>Basic Legal Research Assistants</h3>
+
+  <p>Law firms use junior associates and paralegals to search case law, flag relevant precedents, and summarise documents. Tools like Harvey AI, Casetext, and Lexis+ AI now do this work in minutes. Firms like Allen &amp; Overy and Paul Weiss have publicly adopted AI legal research tools. The junior research role — long used as an entry point to legal careers — is shrinking at large firms while smaller firms cut costs by skipping the hire entirely.</p>
+
+  <h3>Financial Analysts Doing Routine Reporting</h3>
+
+  <p>Quarterly report drafting, variance analysis, and portfolio performance summaries are being automated with tools like Microsoft Copilot for Finance and custom GPT integrations inside Excel and Bloomberg. Senior analysts who build models, interpret strategy, and advise clients are not at risk. The analyst whose primary job was assembling the same report format every month is.</p>
+
+  <h2 id="sectors-hit-hardest">Sectors Hit Hardest in 2026</h2>
+
+  <h3>Business Process Outsourcing (BPO)</h3>
+
+  <p>BPO is the sector most immediately and severely affected. The entire value proposition of BPO — providing low-cost human labour for repetitive knowledge tasks — competes directly with what AI does better, faster, and cheaper. Voice processes (call centres) are facing AI IVR systems that handle 70–80% of inbound queries without human escalation. Non-voice processes (data annotation, document processing, transcription) are even further along in automation.</p>
+
+  <h3>Media and Publishing</h3>
+
+  <p>News wire services, sports report generators, and financial news summaries have used AI-generated text since 2019. By 2026, the scale has expanded dramatically. Local news outlets are using AI to write police blotter summaries, council meeting notes, and weather reports. Staff journalists are not being replaced at major outlets — but the entry-level jobs that once fed those newsrooms with junior talent are gone.</p>
+
+  <h3>Legal Services</h3>
+
+  <p>Document review in litigation — reading thousands of pages of discovery to flag relevant content — is now a core AI function at major law firms. What previously took a team of contract attorneys six weeks now takes an AI tool six hours. This specific role, known as "document review attorney," has contracted sharply and is unlikely to recover.</p>
+
+  <h3>Retail and E-Commerce Operations</h3>
+
+  <p>Inventory management, demand forecasting, supplier communication, and customer service chat in retail are all heavily automated. Amazon has been reducing its customer service headcount as a percentage of total orders for three consecutive years. Smaller e-commerce operations are skipping customer service hires entirely by deploying AI chatbots from day one.</p>
+
+  <h2 id="india-impact">India-Specific Impact: BPO, IT Services, and Content Farms</h2>
+
+  <p>India employs over 1.5 million people directly in BPO and business services. The IT services sector — where India holds a globally significant share — is facing a different but related pressure: AI-assisted coding tools mean senior engineers can deliver the same output with fewer junior engineers.</p>
+
+  <div class="mdl-callout">
+    <strong>India headline numbers:</strong> TCS reduced its fresher hiring target by 40% in 2024-25 compared to the pre-AI baseline. Infosys and Wipro have both publicly cited automation as a factor in reduced entry-level headcount. NASSCOM estimates 600,000–800,000 BPO jobs in India face high automation risk by 2027.
+  </div>
+
+  <p>Content farms — companies that produced high-volume SEO articles using low-cost Indian writers — have largely collapsed since 2023. The market for $3–$10 per article bulk content evaporated when GPT-4 arrived. Writers who have survived pivoted to editorial oversight, AI prompt engineering, or niche expertise that cannot be replicated by a general model. Understanding how <a href="/blog/what-is-ai-automation-small-business-2026">AI automation is reshaping small business operations</a> helps contextualise why these market shifts are structural, not cyclical.</p>
+
+  <p>The India-specific risk is concentrated at the entry level. Senior engineers, experienced analysts, and specialist consultants are not being replaced. The pipeline of entry-level jobs that historically provided the first rung of the career ladder is shrinking — which has long-term implications for talent development and social mobility.</p>
+
+  <h2 id="jobs-safe">Which Jobs Are Safe and Why</h2>
+
+  <p>The pattern across every analysis is the same. Jobs requiring genuine physical dexterity in unpredictable environments, deep emotional intelligence, ethical accountability, or original creative synthesis are least at risk. This is not because AI is incapable of these things in controlled demos — it is because deploying AI reliably in these contexts involves unsolved technical and legal problems.</p>
+
+  <ul>
+    <li><strong>Surgeons and procedural healthcare workers</strong> — Physical dexterity in variable environments, legal liability, immediate life consequences</li>
+    <li><strong>Therapists and counsellors</strong> — Authentic human relationship, emotional attunement, ethical boundaries</li>
+    <li><strong>Skilled tradespeople</strong> — Plumbers, electricians, carpenters — physical work in non-standard environments</li>
+    <li><strong>Teachers and education professionals</strong> — Human mentorship, relationship building, real-time adaptation</li>
+    <li><strong>Creative directors and senior brand strategists</strong> — Cultural insight, original synthesis, taste-making</li>
+    <li><strong>Social workers and community support roles</strong> — Trust-dependent, ethically complex, physically present</li>
+    <li><strong>Senior engineers and architects</strong> — Novel problem-solving, judgment on incomplete information</li>
+  </ul>
+
+  <h2 id="reskilling">What Displaced Workers Are Doing in 2026</h2>
+
+  <p>Three pivot patterns are emerging among workers leaving AI-displaced roles:</p>
+
+  <h3>Moving Into AI-Adjacent Roles</h3>
+
+  <p>Prompt engineers, AI trainers, AI output reviewers (called RLHF annotators), and AI implementation consultants are all roles that did not exist in 2021. Former customer support agents are becoming chatbot trainers. Former content writers are becoming AI content editors who review and humanise machine output. These roles pay less than senior positions but more than the entry-level jobs they replaced.</p>
+
+  <h3>Reskilling for Technical Roles</h3>
+
+  <p>Government-backed and private reskilling programs are growing fast. India's NASSCOM FutureSkills platform, Google's AI Essentials course, and Microsoft's AI training programs are seeing enrolment numbers in the millions. The challenge is that reskilling takes 6–18 months, and many displaced workers lack the financial runway to sustain that gap. For businesses looking to automate responsibly, our <a href="/ai-agent-automation-services">AI agent automation services</a> include workflow design that identifies which roles to augment versus which to automate.</p>
+
+  <h3>Moving Into High-Touch Local Services</h3>
+
+  <p>A counterintuitive shift: some workers are moving away from knowledge work and into high-touch local services — personal training, skilled trades, care work, and local service businesses. These roles cannot be outsourced, cannot be digitised, and face growing demand as aging populations in developed countries require more human care.</p>
+
+  <h2 id="government-response">Government Responses Globally</h2>
+
+  <p>Government responses to AI-driven displacement range from proactive to non-existent. The EU's AI Act includes provisions for worker transparency when AI makes decisions about employment. The US has no federal AI labour law but several states are passing transparency requirements. India's IT Ministry has announced skilling programs but no displacement safety nets specifically for AI-affected workers.</p>
+
+  <p>Several countries — Denmark, Finland, and Canada — are studying or piloting expanded unemployment benefits and retraining grants for workers in high-automation-risk roles. The political will to act scales with the visibility of the problem, and because AI job losses happen quietly — one role at a time, framed as "restructuring" — the public pressure for policy response lags the actual displacement.</p>
+
+  <h2 id="risk-table">AI Displacement Risk by Role: 2026 Table</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Role</th>
+        <th>Risk Level</th>
+        <th>Primary Automation Driver</th>
+        <th>Timeline</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Data entry clerk</td>
+        <td><strong>Very High</strong></td>
+        <td>RPA + LLM document processing</td>
+        <td>Underway now</td>
+      </tr>
+      <tr>
+        <td>Tier-1 customer support</td>
+        <td><strong>Very High</strong></td>
+        <td>AI chatbots, voice AI</td>
+        <td>Underway now</td>
+      </tr>
+      <tr>
+        <td>Junior content writer</td>
+        <td><strong>High</strong></td>
+        <td>LLM content generation</td>
+        <td>Underway now</td>
+      </tr>
+      <tr>
+        <td>Legal document reviewer</td>
+        <td><strong>High</strong></td>
+        <td>AI legal research tools</td>
+        <td>Underway now</td>
+      </tr>
+      <tr>
+        <td>Financial report analyst</td>
+        <td><strong>High</strong></td>
+        <td>Copilot for Finance, AI analytics</td>
+        <td>2024–2026</td>
+      </tr>
+      <tr>
+        <td>Medical transcriptionist</td>
+        <td><strong>High</strong></td>
+        <td>AI voice transcription</td>
+        <td>2025–2026</td>
+      </tr>
+      <tr>
+        <td>Junior software developer</td>
+        <td><strong>Medium</strong></td>
+        <td>GitHub Copilot, AI code generation</td>
+        <td>2026–2028</td>
+      </tr>
+      <tr>
+        <td>Graphic designer (production)</td>
+        <td><strong>Medium</strong></td>
+        <td>AI image generation, Canva AI</td>
+        <td>2025–2027</td>
+      </tr>
+      <tr>
+        <td>Senior engineer</td>
+        <td><strong>Low</strong></td>
+        <td>AI as productivity tool, not replacement</td>
+        <td>Not imminent</td>
+      </tr>
+      <tr>
+        <td>Therapist / counsellor</td>
+        <td><strong>Very Low</strong></td>
+        <td>Trust + ethics barriers remain high</td>
+        <td>Not foreseeable</td>
+      </tr>
+      <tr>
+        <td>Surgeon</td>
+        <td><strong>Very Low</strong></td>
+        <td>Physical + legal complexity</td>
+        <td>Not foreseeable</td>
+      </tr>
+      <tr>
+        <td>Skilled tradesperson</td>
+        <td><strong>Very Low</strong></td>
+        <td>Physical environment unpredictability</td>
+        <td>Not foreseeable</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The clearest signal from every credible report is the same: roles involving repetitive text-based judgment at high volume are being automated now. Roles requiring genuine human presence, physical adaptability, or ethical accountability are not. The middle ground — roles requiring some judgment, some creativity, and some human interaction — is where the outcomes are least predictable and most worth watching. The best response for individuals and businesses is to understand <a href="/blog/ai-agents-explained-2026">how AI agents actually work</a> and to identify where human and AI capability genuinely complement each other.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>Which jobs are being replaced by AI right now?</h3>
+    <p>In 2026, the roles with the most active displacement are data entry clerks, Tier-1 customer support agents, junior content writers, basic legal document reviewers, and routine financial report analysts. These are all high-volume, text-based, rule-following roles with low ambiguity — exactly what large language models do well. The displacement is happening without press releases, embedded in quarterly restructuring announcements framed as efficiency gains.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How many jobs will AI eliminate globally?</h3>
+    <p>The WEF 2025 Future of Jobs Report estimates 85 million roles could be displaced by automation globally, while 97 million new roles emerge. McKinsey estimates 12 million US workers may need to change occupations by 2030. These are transitions, not just eliminations — but the transition timeline is often faster than reskilling programs can accommodate, creating a gap that falls hardest on entry-level workers.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is India's IT and BPO sector at risk from AI?</h3>
+    <p>Yes, significantly. India's BPO sector employs over 1.5 million people in processes that are directly automatable. NASSCOM estimates 600,000–800,000 BPO roles face high automation risk by 2027. The IT services sector is seeing reduced fresher hiring at TCS, Infosys, and Wipro as AI coding tools increase senior developer productivity, reducing the need to hire juniors for volume work.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Which jobs are completely safe from AI?</h3>
+    <p>No job is entirely immune, but roles with the lowest displacement risk in the foreseeable future include surgeons, therapists, skilled tradespeople (plumbers, electricians, carpenters), social workers, teachers, and senior creative or strategy roles. The common factor is that these jobs require physical presence in unpredictable environments, deep human trust relationships, or ethical accountability that cannot be delegated to a machine without serious legal and social consequences.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">World Economic Forum — Future of Jobs Report 2025: Global displacement and emergence estimates</a></li>
+    <li><a href="https://www.mckinsey.com/featured-insights/future-of-work/the-future-of-work-after-covid-19" target="_blank" rel="noopener">McKinsey Global Institute — The Future of Work: occupational transition estimates by 2030</a></li>
+    <li><a href="https://nasscom.in/knowledge-center/publications" target="_blank" rel="noopener">NASSCOM — India IT-BPO sector AI impact reports and FutureSkills initiative</a></li>
+    <li><a href="https://www.ilo.org/global/research/global-reports/world-employment-social-outlook/lang--en/index.htm" target="_blank" rel="noopener">ILO — World Employment and Social Outlook: AI and the changing nature of work</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>
