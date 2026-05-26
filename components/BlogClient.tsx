@@ -15,6 +15,9 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Sticky-note workflow board: AI automation services for small business
+  "ai-automation-services-for-small-business-2026":
+    "https://images.pexels.com/photos/3182814/pexels-photo-3182814.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI abstract / circuit board: blue-teal tech feel
   "what-is-mcp-model-context-protocol":
     "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
