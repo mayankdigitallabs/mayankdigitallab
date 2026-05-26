@@ -17,9 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<BlogPagePar
 
   if (!post) {
     return {
-      title: "Blog post not found | Mayank Digital Lab",
+      title: "Blog post not found",
       description: "The requested blog post could not be found.",
-      robots: { index: false, follow: false }
     };
   }
 

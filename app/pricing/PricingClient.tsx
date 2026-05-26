@@ -1,18 +1,19 @@
 "use client";
 
-import { useRouter, useSearchParams } from "next/navigation";
+import React from "react";
+import { useRouter } from "next/navigation";
 import { PricingCard } from "@/components/PricingCard";
 import { Container } from "@/components/ui/Container";
 import { type PricingSection } from "@/lib/types";
 
 export function PricingClient({ sections }: { sections: PricingSection[] }) {
-  const searchParams = useSearchParams();
   const router = useRouter();
-  const activeId = searchParams.get("category") ?? sections[0]?.id;
+  const [activeId, setActiveId] = React.useState(sections[0]?.id ?? "");
   const active = sections.find((s) => s.id === activeId) ?? sections[0];
 
   function setCategory(id: string) {
-    router.push(`/pricing?category=${id}`, { scroll: false });
+    setActiveId(id);
+    router.replace(`/pricing#${id}`, { scroll: false });
   }
 
   return (

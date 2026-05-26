@@ -383,6 +383,93 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184318/pexels-photo-3184318.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-amritsar-2026":
     "https://images.pexels.com/photos/3184321/pexels-photo-3184321.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI technology abstract — Google I/O 2026 AI launches
+  "google-io-2026-ai-launches-gemini":
+    "https://images.pexels.com/photos/8386450/pexels-photo-8386450.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Robot arm / autonomous AI worker — AI agents explained
+  "ai-agents-explained-2026":
+    "https://images.pexels.com/photos/9786234/pexels-photo-9786234.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person describing app on laptop — vibe coding no code AI
+  "vibe-coding-no-code-ai-apps-2026":
+    "https://images.pexels.com/photos/5473258/pexels-photo-5473258.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person sleeping with wearable device — AI sleep analysis
+  "ai-sleep-analysis-wearables-2026":
+    "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Abstract data generation / AI training data — synthetic data
+  "synthetic-data-ai-training-2026":
+    "https://images.pexels.com/photos/8438956/pexels-photo-8438956.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Call center headset / voice waveform — AI voice cloning
+  "ai-voice-cloning-customer-service-2026":
+    "https://images.pexels.com/photos/7679822/pexels-photo-7679822.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Hacker / dark cyber security — prompt injection attacks
+  "prompt-injection-attacks-guide-2026":
+    "https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Indian farmer with smartphone in field — AI agriculture India
+  "ai-agriculture-india-2026":
+    "https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // City/factory digital blueprint — digital twins AI
+  "digital-twins-ai-guide-2026":
+    "https://images.pexels.com/photos/3862131/pexels-photo-3862131.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Brain / memory concept — AI memory ChatGPT Claude
+  "ai-memory-chatgpt-claude-2026":
+    "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone chip close-up — multimodal AI on device
+  "multimodal-ai-on-device-2026":
+    "https://images.pexels.com/photos/9649205/pexels-photo-9649205.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-hallucinations-why-ai-lies-2026":
+    "https://images.pexels.com/photos/3761553/pexels-photo-3761553.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "shadow-ai-employees-chatgpt-work-2026":
+    "https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-slop-fake-internet-content-2026":
+    "https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-emergent-behavior-guide-2026":
+    "https://images.pexels.com/photos/8386445/pexels-photo-8386445.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-tokens-explained-2026":
+    "https://images.pexels.com/photos/730557/pexels-photo-730557.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-job-losses-2026":
+    "https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-meeting-bots-zoom-otter-2026":
+    "https://images.pexels.com/photos/4974912/pexels-photo-4974912.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "agentic-commerce-ai-shopping-2026":
+    "https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-cfo-small-business-accounting-2026":
+    "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "micro-saas-ai-solo-builder-2026":
+    "https://images.pexels.com/photos/3182810/pexels-photo-3182810.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-cancer-detection-radiology-2026":
+    "https://images.pexels.com/photos/3786157/pexels-photo-3786157.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-therapist-mental-health-apps-2026":
+    "https://images.pexels.com/photos/4101143/pexels-photo-4101143.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-drug-discovery-medicine-2026":
+    "https://images.pexels.com/photos/3873755/pexels-photo-3873755.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-nutrition-coach-food-camera-2026":
+    "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "brain-computer-interface-neuralink-2026":
+    "https://images.pexels.com/photos/8386398/pexels-photo-8386398.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-election-manipulation-deepfakes-2026":
+    "https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-in-indian-courts-2026":
+    "https://images.pexels.com/photos/5669604/pexels-photo-5669604.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-religious-leaders-temples-2026":
+    "https://images.pexels.com/photos/2873387/pexels-photo-2873387.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-bias-discrimination-guide-2026":
+    "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-climate-energy-water-cost-2026":
+    "https://images.pexels.com/photos/2559941/pexels-photo-2559941.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-music-ghostwriters-2026":
+    "https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-fashion-design-algorithms-2026":
+    "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-dubbing-hollywood-voice-2026":
+    "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-photography-real-vs-generated-2026":
+    "https://images.pexels.com/photos/1983037/pexels-photo-1983037.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-scam-calls-voice-cloning-2026":
+    "https://images.pexels.com/photos/6930815/pexels-photo-6930815.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-behavioral-fingerprinting-2026":
+    "https://images.pexels.com/photos/5701202/pexels-photo-5701202.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "jailbreaking-ai-safety-bypass-2026":
+    "https://images.pexels.com/photos/8386463/pexels-photo-8386463.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

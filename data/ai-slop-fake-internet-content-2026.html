@@ -1,0 +1,472 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag {
+  font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px;
+}
+.mdl-cta-inner h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: #faf6ee; margin-bottom: 16px;
+}
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span {
+  background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+  color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace;
+}
+.mdl-cta-btn {
+  display: inline-block; background: #d4820a; color: #fff !important;
+  font-weight: 700; padding: 14px 32px; border-radius: 6px;
+  text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+}
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 24px; }
+.mdl-faq > h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin-bottom: 24px;
+}
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item:last-child { border-bottom: none; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { font-size: 15px; color: #2a221a; line-height: 1.7; margin: 0; }
+.mdl-references { max-width: 820px; margin: 40px auto 0; padding: 0 24px 40px; }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #1a1208; margin-bottom: 14px; }
+.mdl-references ul { margin: 0; padding-left: 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+.mdl-references a { color: #d4820a; }
+@media (max-width: 640px) {
+  .mdl-article { padding: 0 16px 40px; }
+  .mdl-breadcrumb { padding: 0 16px; }
+  .mdl-toc { padding: 18px 20px; }
+}
+</style>
+
+<div id="mdl-progress" role="progressbar" aria-label="Reading progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-slop-fake-internet-content-2026#article",
+      "headline": "AI Slop 2026: The Flood of Fake AI Content Taking Over Google, YouTube & Social Media",
+      "description": "AI slop is flooding Google, YouTube, Amazon and LinkedIn with fake low-quality AI content. Learn what it is, how to spot it, and how Google is fighting back in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-26T08:00:00+00:00",
+      "dateModified": "2026-05-26T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-slop-fake-internet-content-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1620,
+      "timeRequired": "PT9M",
+      "articleSection": "AI Technology",
+      "keywords": ["ai slop", "fake ai content", "ai generated articles google", "low quality ai content", "ai content flooding internet", "google march 2026 core update", "how to spot ai slop", "ai spam seo", "originality ai gptzero"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Slop 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-slop-fake-internet-content-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AI slop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI slop is low-quality, mass-produced AI-generated content — articles, images, videos, product listings, and social posts — created purely for profit or traffic rather than genuine value. The term reflects the flood of generic, repetitive AI output polluting search results, social feeds, Amazon listings, and YouTube, making it harder for users to find useful information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does AI slop show up most?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI slop appears most visibly in Google News (thin AI articles from content farms), Amazon product listings (AI-generated descriptions and fake reviews), YouTube Shorts (AI-narrated slideshows with stock images), LinkedIn posts (generic AI-written industry commentary), and stock photo sites flooded with AI-generated images that displace real photographers' work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Google detect and penalise AI slop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google targets AI slop through its Helpful Content System and Core Updates. The March 2026 Core Update specifically targeted thin, unhelpful AI content that lacked original insight, first-hand experience, or demonstrable expertise. Sites relying on high-volume AI content without original value saw significant ranking drops. Google's approach focuses on content quality signals, not just AI detection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I spot AI slop content?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tells of AI slop include: generic structure with no original opinions, no specific examples or data, vague sentences that could apply to anything, no author bio or credentials, publication dates clustered around the same period across many articles, and unusually high publication frequency. Tools like GPTZero, Originality.ai, and Copyleaks can detect AI-generated text with reasonable accuracy."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Slop 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <h1>AI Slop 2026: The Flood of Fake AI Content Taking Over Google, YouTube &amp; Social Media</h1>
+
+  <figure>
+    <img
+      class="mdl-hero-img"
+      src="https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI slop 2026 — fake AI generated articles flooding search results"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>AI-generated content farms are producing thousands of articles per day, flooding search results with low-quality material that displaces genuinely useful content.</figcaption>
+  </figure>
+
+  <p><strong>AI slop</strong> is the term that stuck in 2024 and has only become more relevant in 2026. It describes the massive flood of low-quality, AI-generated content — articles, product listings, YouTube videos, LinkedIn posts, stock images — that is polluting every major platform on the internet. Most people encounter it daily without realising it.</p>
+
+  <p>This is not about all AI content. It is specifically about content created purely to fill space, game algorithms, or generate affiliate revenue — with no original research, no first-hand experience, and no genuine value for the reader. Content that looks like an answer but contains nothing useful.</p>
+
+  <p>This guide covers what AI slop is, where it shows up, why it is being made, how it harms you, and what the platforms and creators are doing about it.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>What's in this article</h2>
+    <ol>
+      <li><a href="#what-is-ai-slop">What AI Slop Is</a></li>
+      <li><a href="#where-it-shows-up">Where AI Slop Floods the Internet</a></li>
+      <li><a href="#why-its-created">Why People Create It</a></li>
+      <li><a href="#how-it-harms">How AI Slop Harms You</a></li>
+      <li><a href="#how-to-spot">How to Spot AI Slop</a></li>
+      <li><a href="#what-google-doing">What Google Is Doing — March 2026 Core Update</a></li>
+      <li><a href="#quality-vs-slop">How Real Creators Compete</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is-ai-slop">What AI Slop Is</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>AI slop</strong> is mass-produced, low-quality AI-generated content — articles, videos, images, and product listings — created at scale for traffic or profit rather than genuine usefulness. The word "slop" captures the idea of filler: content that takes up space but provides no real nourishment.</p>
+  </div>
+
+  <p>The term emerged organically in online creator communities around 2024 when AI writing tools became cheap enough that anyone could generate hundreds of articles per day. Content farms — operations that publish at massive volume to capture search traffic — adopted AI wholesale. Instead of paying writers, they ran ChatGPT prompts in bulk.</p>
+
+  <p>The output looks like content. It has headings, paragraphs, and structure. It includes keywords in the right places. But read it carefully and it says nothing you could not have guessed before reading. No original data. No personal experience. No specific examples. Just a reshuffling of commonly known information into a plausible article shape.</p>
+
+  <h2 id="where-it-shows-up">Where AI Slop Floods the Internet</h2>
+
+  <h3>Google Search and Google News</h3>
+
+  <p>The most visible front is Google News, where AI content farms have published thousands of thin news articles — rephrasing press releases, rewriting competitor articles, and generating "summaries" of topics without original reporting. Google News publishers discovered that high volume correlated with clicks, and AI made volume nearly free.</p>
+
+  <p>In search results, AI slop shows up as "informational" articles that rank for long-tail queries but contain padded, generic content with no specific insights. Searchers click, find nothing useful, and return to the SERP immediately — what Google measures as "pogo-sticking."</p>
+
+  <h3>Amazon Product Listings</h3>
+
+  <p>Amazon's marketplace has been flooded with AI-generated product descriptions and, more problematically, AI-generated reviews. Products that have never been purchased appear with dozens of detailed five-star reviews in multiple languages, all written by AI. The reviews sound specific but are structurally identical: a compliment, a use case, a minor caveat, and a recommendation.</p>
+
+  <h3>YouTube Shorts and Long-Form Videos</h3>
+
+  <p>YouTube Shorts channels operating as AI content farms generate videos by combining stock footage or AI-generated images with AI-narrated scripts. Some channels publish 20–50 shorts per day on topics from finance to health — all AI-generated, none with original research. Long-form channels use the same formula with AI voiceovers and slideshows, gaming YouTube's algorithm for watch time.</p>
+
+  <h3>LinkedIn</h3>
+
+  <p>LinkedIn has become one of the most visibly AI-saturated platforms in 2025–2026. Generic posts about "leadership", "resilience", and "growth mindset" — often framed as personal anecdotes — are frequently AI-generated by users who want engagement without the effort of original thought. The visual uniformity of these posts (bold opening line, three bullet points, closing call-to-action) has made them easy to recognise.</p>
+
+  <h3>Stock Photo and Image Sites</h3>
+
+  <p>AI image generators have flooded stock photo platforms with millions of images. Legitimate photographers find their real photos buried under AI-generated alternatives that are technically cleaner but photographically meaningless — no real lighting, no real moment, no real person. Sites like Shutterstock and Getty now explicitly label AI-generated content, but not all platforms have followed.</p>
+
+  <h2 id="why-its-created">Why People Create AI Slop</h2>
+
+  <p>AI slop is created because it is cheap and it works — at least in the short term. The economics are straightforward:</p>
+
+  <ul>
+    <li><strong>SEO arbitrage:</strong> Rank for 1,000 low-competition keywords, get 500 monthly visitors each, earn ₹2–5 per click from display ads. 500,000 visitors × ₹3 average = ₹15 lakh per month from a content farm with near-zero production cost</li>
+    <li><strong>Affiliate revenue:</strong> AI-generated "best of" and "review" articles funnel readers to affiliate product links. The article never tested the product. The commission is real</li>
+    <li><strong>Amazon seller manipulation:</strong> Fake reviews boost search ranking inside Amazon's algorithm. Higher ranking = more sales. The cost of generating 50 AI reviews is effectively zero</li>
+    <li><strong>Social media engagement farming:</strong> AI-generated posts optimised for engagement boost account metrics, which are then monetised through brand deals or follower-selling</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>The scale problem:</strong> A single person with access to ChatGPT, a publishing tool, and basic SEO knowledge can now produce more content in one day than a team of 10 writers produced in a month five years ago. The barrier to creating AI slop is close to zero.
+  </div>
+
+  <h2 id="how-it-harms">How AI Slop Harms You</h2>
+
+  <p><strong>Misinformation spreads faster.</strong> AI content farms have published health articles, legal guides, and financial advice that is factually wrong — generated without any subject expertise. When these articles rank high, people make real decisions based on false information.</p>
+
+  <p><strong>Search results become less useful.</strong> Every AI slop article that ranks means a genuinely useful resource — written by someone with real expertise — ranks lower or not at all. The signal-to-noise ratio of Google search has measurably declined for many topics since 2023.</p>
+
+  <p><strong>Fake reviews damage purchasing decisions.</strong> AI-generated Amazon reviews have directly misled consumers into purchasing low-quality or even harmful products. The reviews sound specific and credible. The product is not what was described.</p>
+
+  <p><strong>Real content creators lose income.</strong> Journalists, photographers, writers, and subject-matter experts who invest time and expertise in creating genuinely useful content compete against AI factories that produce 100x the volume at 1/100th the cost. Many have left platforms as a result.</p>
+
+  <h2 id="how-to-spot">How to Spot AI Slop</h2>
+
+  <h3>Content Tells</h3>
+
+  <ul>
+    <li>Generic structure: intro → three sections → conclusion, with no surprises or original angle</li>
+    <li>No specific data: claims like "studies show" or "experts agree" with no citation</li>
+    <li>Vague examples: "for instance, a company might..." rather than naming a real company with real results</li>
+    <li>No author bio, or an author bio with no verifiable credentials or social media presence</li>
+    <li>High publishing volume: the site publishes 20+ articles per day across dozens of topics</li>
+    <li>No unique opinion: the article never takes a position or says anything the reader would find surprising</li>
+  </ul>
+
+  <h3>Detection Tools</h3>
+
+  <ul>
+    <li><strong>GPTZero</strong> — free AI content detector with reasonable accuracy for English text</li>
+    <li><strong>Originality.ai</strong> — paid tool used by publishers and agencies; higher accuracy for long-form content</li>
+    <li><strong>Copyleaks</strong> — detects AI and plagiarism; useful for academic and editorial contexts</li>
+    <li><strong>Winston AI</strong> — popular in education for detecting AI-written student submissions</li>
+  </ul>
+
+  <p>No detection tool is 100% accurate. Well-edited AI content and genuinely bad human writing can both confuse detectors. Use them as a signal, not a verdict.</p>
+
+  <h2 id="what-google-doing">What Google Is Doing — March 2026 Core Update</h2>
+
+  <p>Google's <strong>March 2026 Core Update</strong> was the most significant algorithm update since the September 2023 Helpful Content Update. It specifically targeted the pattern of high-volume, thin AI content that had been accumulating in search results for two years.</p>
+
+  <p>Sites that relied on AI content without original expertise, first-hand experience, or clear E-E-A-T signals (Experience, Expertise, Authoritativeness, Trustworthiness) saw dramatic ranking drops — some losing 60–80% of organic traffic overnight. Sites with genuine subject-matter expertise, proper author attribution, original research, and cited sources were mostly unaffected or saw gains.</p>
+
+  <div class="mdl-callout">
+    <strong>Key signal from the March 2026 update:</strong> Google now evaluates whether a piece of content demonstrates genuine first-hand experience with the topic — not just semantic keyword coverage. "I tested this product for 30 days" signals experience. "This product is known for its quality" signals AI filler.
+  </div>
+
+  <p>Google has not banned AI content. It has banned <em>unhelpful</em> content — whether AI-written or human-written. The distinction matters for legitimate businesses using AI as a drafting tool while maintaining genuine expertise and editorial standards.</p>
+
+  <h2 id="quality-vs-slop">How Real Creators Compete — AI Slop vs Quality Content</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Signal</th>
+        <th>AI Slop</th>
+        <th>Quality Content</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Author credentials</td>
+        <td>None or unverifiable</td>
+        <td>Named expert with verifiable profile</td>
+      </tr>
+      <tr>
+        <td>Original data</td>
+        <td>No — all generic claims</td>
+        <td>Yes — surveys, experiments, original analysis</td>
+      </tr>
+      <tr>
+        <td>First-hand experience</td>
+        <td>No — AI cannot experience anything</td>
+        <td>Yes — personal testing, case studies</td>
+      </tr>
+      <tr>
+        <td>Publication frequency</td>
+        <td>20–100 articles per day</td>
+        <td>1–5 per week with depth</td>
+      </tr>
+      <tr>
+        <td>Citations</td>
+        <td>None or vague</td>
+        <td>Specific sources with links</td>
+      </tr>
+      <tr>
+        <td>Unique opinion</td>
+        <td>None — deliberately neutral</td>
+        <td>Takes a clear position with reasoning</td>
+      </tr>
+      <tr>
+        <td>Google ranking (post-March 2026)</td>
+        <td>Declining rapidly</td>
+        <td>Stable or improving</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>For businesses building content strategies in 2026, the answer is not to avoid AI — it is to use AI as a drafting tool while investing in genuine expertise, original research, and editorial review. Our <a href="/services">content and SEO services</a> are built around this model: AI-assisted production with human expertise driving the insights that make content rank and convert.</p>
+
+  <p>For a deeper look at how AI is changing what Google values in content, see our analysis of <a href="/blog/google-io-2026-ai-launches-gemini">Google I/O 2026 AI updates</a> and how AI Mode in Search is reshaping what gets traffic and what does not. Understanding how <a href="/blog/ai-hallucinations-why-ai-lies-2026">AI hallucinations affect content quality</a> is also essential for any team using AI in content workflows.</p>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Implementing AI in Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <div class="mdl-cta-services">
+      <span>✅ SEO &amp; Content Marketing</span>
+      <span>✅ AI Automation &amp; n8n Workflows</span>
+      <span>✅ Zoho CRM &amp; Salesforce Setup</span>
+      <span>✅ Website Design &amp; Development</span>
+      <span>✅ Performance Marketing (Google &amp; Meta Ads)</span>
+      <span>✅ WhatsApp &amp; CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>What is AI slop?</h3>
+    <p>AI slop is low-quality, mass-produced AI-generated content — articles, images, videos, product listings, and social posts — created purely for profit or traffic rather than genuine value. The term reflects the flood of generic, repetitive AI output polluting search results, social feeds, Amazon listings, and YouTube, making it harder to find useful, expert-driven information.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Where does AI slop show up most?</h3>
+    <p>AI slop appears most visibly in Google News (thin AI articles from content farms), Amazon product listings (AI-generated descriptions and fake reviews), YouTube Shorts (AI-narrated slideshows with stock images), LinkedIn posts (generic AI-written commentary), and stock photo sites flooded with AI-generated images that displace real photographers' work.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How does Google detect and penalise AI slop?</h3>
+    <p>Google targets AI slop through its Helpful Content System and Core Updates. The March 2026 Core Update specifically targeted thin, unhelpful AI content lacking original insight, first-hand experience, or demonstrable expertise. Sites relying on high-volume AI content without original value saw significant ranking drops. Google focuses on content quality signals rather than simply detecting AI authorship.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How can I spot AI slop content?</h3>
+    <p>Tells of AI slop include: generic structure with no original opinions or unexpected angles, no specific examples or original data, vague claims without citations, no verifiable author credentials, and unusually high publication frequency. Tools like GPTZero, Originality.ai, and Copyleaks can detect AI-generated text. Use them as a signal, not a definitive verdict — well-edited AI content can fool detectors.</p>
+  </div>
+</section>
+
+<div class="mdl-references">
+  <h2>References &amp; Further Reading</h2>
+  <ul>
+    <li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">Google Search Central — Creating Helpful, Reliable, People-First Content guidelines</a></li>
+    <li><a href="https://gptzero.me/" target="_blank" rel="noopener">GPTZero — AI content detection tool for articles and written content</a></li>
+    <li><a href="https://originality.ai/" target="_blank" rel="noopener">Originality.ai — Publisher-grade AI and plagiarism detection for content teams</a></li>
+    <li><a href="https://searchengineland.com/google-march-2025-core-update-ai-content-farms-440001" target="_blank" rel="noopener">Search Engine Land — Analysis of Google Core Updates targeting AI content farms</a></li>
+  </ul>
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

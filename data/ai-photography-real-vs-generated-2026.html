@@ -1,0 +1,278 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:#d4820a;z-index:9999;width:0%;transition:width 0.1s linear;}
+.mdl-article{max-width:820px;margin:0 auto;padding:0 24px 60px;font-family:'Instrument Sans',sans-serif;color:#2a221a;font-size:17px;line-height:1.75;background:#faf6ee;}
+.mdl-article h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);color:#1a1208;line-height:1.2;margin:40px 0 20px;}
+.mdl-article h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:#1a1208;margin:48px 0 16px;line-height:1.3;}
+.mdl-article h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.4rem);color:#1a1208;margin:32px 0 12px;}
+.mdl-article p{margin:0 0 18px;}
+.mdl-article ul,.mdl-article ol{margin:0 0 20px 24px;padding:0;}
+.mdl-article li{margin-bottom:8px;}
+.mdl-article a{color:#d4820a;text-decoration:underline;text-underline-offset:3px;}
+.mdl-article a:hover{color:#b86e08;}
+.mdl-article strong{color:#1a1208;}
+.mdl-article table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;}
+.mdl-article th{background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;letter-spacing:0.5px;}
+.mdl-article td{padding:10px 16px;border-bottom:1px solid rgba(26,18,8,0.1);}
+.mdl-article tr:nth-child(even) td{background:rgba(212,130,10,0.05);}
+.mdl-hero-img{width:100%;height:auto;border-radius:8px;margin:24px 0 8px;display:block;}
+.mdl-article figcaption{font-family:'DM Mono',monospace;font-size:12px;color:#72665a;text-align:center;margin-bottom:32px;}
+.mdl-toc{background:#fff8ee;border:1px solid rgba(212,130,10,0.25);border-radius:8px;padding:24px 28px;margin:32px 0;}
+.mdl-toc h2{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d4820a;margin:0 0 14px !important;}
+.mdl-toc ol{margin:0;padding-left:20px;}
+.mdl-toc li{margin-bottom:6px;font-size:15px;}
+.mdl-toc a{color:#2a221a;text-decoration:none;}
+.mdl-toc a:hover{color:#d4820a;}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a;}
+.mdl-callout{background:rgba(212,130,10,0.08);border-left:3px solid #d4820a;padding:14px 18px;margin:20px 0;border-radius:0 6px 6px 0;font-size:15px;}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:0.5px;}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none;}
+.mdl-breadcrumb a:hover{text-decoration:underline;}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:0.5;}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center;}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px;}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px;}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px;}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;}
+.mdl-cta-services span{background:rgba(212,130,10,0.15);border:1px solid rgba(212,130,10,0.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace;}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px;}
+.mdl-cta-btn:hover{background:#b86e08;}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0;}
+.mdl-faq{max-width:820px;margin:60px auto 0;padding:0 24px;}
+.mdl-faq h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);color:#1a1208;margin-bottom:32px;}
+.mdl-faq-item{border-bottom:1px solid rgba(26,18,8,0.1);padding:24px 0;}
+.mdl-faq-item h3{font-family:'Fraunces',serif;font-size:1.1rem;color:#1a1208;margin:0 0 12px;}
+.mdl-faq-item p{color:#2a221a;margin:0;line-height:1.7;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-photography-real-vs-generated-2026#article",
+      "headline": "Real vs AI-Generated Photos: How to Tell the Difference in 2026",
+      "description": "AI photos now fool trained journalists. Learn 8 visual tells of AI-generated images, best detection tools, why it matters for news, and how to protect yourself online.",
+      "image": {"@type": "ImageObject", "url": "https://images.pexels.com/photos/1983037/pexels-photo-1983037.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630},
+      "author": {"@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in"},
+      "publisher": {"@type": "Organization", "name": "Mayank Digital Labs", "logo": {"@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished": "2026-05-27T08:00:00+00:00",
+      "dateModified": "2026-05-27T08:00:00+00:00",
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/ai-photography-real-vs-generated-2026"},
+      "inLanguage": "en",
+      "wordCount": 1350,
+      "timeRequired": "PT7M",
+      "articleSection": "AI & Society",
+      "keywords": ["AI generated photos detection", "real vs AI images", "deepfake photos", "AI image detection tools", "fake photos online", "DALL-E Midjourney photos"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog"},
+        {"@type": "ListItem", "position": 3, "name": "Real vs AI Photography 2026", "item": "https://www.mayankdigitallabs.in/blog/ai-photography-real-vs-generated-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How can I tell if a photo is AI-generated?", "acceptedAnswer": {"@type": "Answer", "text": "Look for: incorrect hands (wrong number of fingers), unnatural backgrounds with repeating patterns, teeth that look too perfect or blurry, jewelry or text that makes no sense, lighting inconsistencies, and skin texture that looks like smooth plastic. Use tools like Google Reverse Image Search, Hive Moderation, or Illuminarty."}},
+        {"@type": "Question", "name": "What are the best AI image detection tools?", "acceptedAnswer": {"@type": "Answer", "text": "Best tools in 2026: Hive Moderation (highest accuracy for DALL-E/Midjourney), AI or Not (fast, free), Illuminarty (detailed analysis), Hugging Face Spaces (multiple models), and Google's SynthID watermarking for Gemini-generated images."}},
+        {"@type": "Question", "name": "Can journalists and news organizations detect AI photos?", "acceptedAnswer": {"@type": "Answer", "text": "Major news organizations use reverse image search, metadata analysis, and AI detection tools. The AP, Reuters, and Getty Images have policies requiring AI disclosure. However, highly realistic AI images from models like Midjourney v6 or Stable Diffusion XL have fooled professional fact-checkers."}},
+        {"@type": "Question", "name": "Are AI-generated images illegal?", "acceptedAnswer": {"@type": "Answer", "text": "AI-generated images are not inherently illegal. However, using them to defame real people, create non-consensual intimate images, spread election misinformation, or commit fraud is illegal in many jurisdictions. The EU AI Act mandates disclosure labelling for AI-generated content in high-risk contexts."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Real vs AI Photography 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <h1>Real vs AI-Generated Photos: How to Tell the Difference in 2026</h1>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1983037/pexels-photo-1983037.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="real vs AI-generated photography comparison — camera and digital screen"
+      width="1200" height="630" loading="eager" class="mdl-hero-img" />
+    <figcaption>The line between real and AI-generated photography is blurring — knowing how to tell the difference is increasingly important</figcaption>
+  </figure>
+
+  <p>A photo of a protest that never happened. A celebrity in a situation they were never in. A news event that was entirely fabricated. <strong>AI-generated images</strong> are now realistic enough to fool trained journalists, and they're spreading faster than fact-checkers can work.</p>
+
+  <p>Midjourney v6, DALL-E 3, and Stable Diffusion XL can produce photorealistic images in seconds. Learning to spot them is a skill everyone needs in 2026 — not just journalists.</p>
+
+  <div class="mdl-toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#how-good-ai-images-are">How Good Are AI Images Now?</a></li>
+      <li><a href="#8-visual-tells">8 Visual Tells of AI-Generated Photos</a></li>
+      <li><a href="#detection-tools">Best AI Image Detection Tools</a></li>
+      <li><a href="#metadata-check">The Metadata Check</a></li>
+      <li><a href="#why-it-matters">Why It Matters: Real Harms</a></li>
+      <li><a href="#watermarking">AI Watermarking: The Industry Response</a></li>
+      <li><a href="#protect-yourself">How to Protect Yourself</a></li>
+    </ol>
+  </div>
+
+  <h2 id="how-good-ai-images-are">How Good Are AI Images Now?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI-generated photos</strong> are images created entirely by AI tools like Midjourney, DALL-E 3, or Stable Diffusion, rather than captured by a camera. In 2026, the best AI image generators produce photos indistinguishable from real photographs to the naked eye. However, they still contain subtle artifacts — particularly in hands, text, complex backgrounds, and reflections — that careful examination can reveal.</p>
+  </div>
+
+  <p>In 2022, the classic tell was "weird hands" — AI models consistently produced hands with the wrong number of fingers. By 2025, Midjourney v6 generates near-perfect hands. The challenge has shifted from obvious errors to subtle inconsistencies that require more careful analysis.</p>
+
+  <h2 id="8-visual-tells">8 Visual Tells of AI-Generated Photos</h2>
+
+  <h3>1. Hands and Fingers</h3>
+  <p>Still the most reliable tell for older model generations. Even with improvement, look for: extra fingers, fingers merging together, unnatural bending, rings that wrap incorrectly, or knuckles in wrong positions. Check both hands if visible.</p>
+
+  <h3>2. Teeth</h3>
+  <p>AI-generated smiles often show teeth that are too uniformly white, slightly blurred, merged together, or extending in unnatural ways. Real teeth show subtle colour variations, gaps, and individual shapes.</p>
+
+  <h3>3. Jewelry and Accessories</h3>
+  <p>Earrings that don't match between left and right. Necklaces that pass through shoulders. Glasses with asymmetric frames. Watches with meaningless text or wrong numbers on the face. AI frequently gets symmetrical accessories wrong.</p>
+
+  <h3>4. Text in the Background</h3>
+  <p>AI models are notoriously bad at generating readable text. Signs, labels, newspapers, and shirts in AI images usually contain garbled, misspelled, or nonsensical text. Even when words look right at first glance, individual letters are often subtly wrong.</p>
+
+  <h3>5. Hair and Flyaways</h3>
+  <p>Real hair has individual strands that behave physically — some catch light, some curl differently. AI hair tends to look uniformly smooth with a "plastic" quality, or has flyaways that float oddly or merge into the background.</p>
+
+  <h3>6. Background Inconsistencies</h3>
+  <p>AI backgrounds often have repeating patterns, architectural features that don't make structural sense, people in the background who are blurry or partially formed, and depth-of-field effects that aren't physically consistent with the focal length implied.</p>
+
+  <h3>7. Lighting Inconsistencies</h3>
+  <p>The most technically difficult tell to spot but most reliable: check whether light sources are consistent. If the sun appears to be coming from the right in the background but the subject's face is lit from the left, the image was likely generated. Also check catch lights (reflections in eyes) — they should match the environment.</p>
+
+  <h3>8. Skin Texture</h3>
+  <p>AI skin often looks too smooth — airbrushed to perfection. Real skin has pores, slight discolouration, texture variations, and the occasional blemish. Extreme close-ups of AI-generated faces often show skin with a "digital plastic" quality.</p>
+
+  <h2 id="detection-tools">Best AI Image Detection Tools</h2>
+
+  <table>
+    <thead><tr><th>Tool</th><th>Best For</th><th>Accuracy</th><th>Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Hive Moderation</td><td>DALL-E, Midjourney detection</td><td>High</td><td>Paid API / Free demo</td></tr>
+      <tr><td>AI or Not (aiornot.com)</td><td>Quick checks</td><td>Medium-High</td><td>Free</td></tr>
+      <tr><td>Illuminarty</td><td>Detailed analysis with probability</td><td>Medium</td><td>Free tier</td></tr>
+      <tr><td>Sensity AI</td><td>Enterprise deepfake detection</td><td>High</td><td>Paid</td></tr>
+      <tr><td>Google Reverse Image Search</td><td>Finding original source</td><td>N/A</td><td>Free</td></tr>
+      <tr><td>TinEye</td><td>Finding where image appeared first</td><td>N/A</td><td>Free</td></tr>
+    </tbody>
+  </table>
+
+  <div class="mdl-callout">
+    <strong>Important:</strong> No AI detection tool is 100% accurate. Even the best tools give false positives (calling real photos fake) and false negatives (calling fake photos real) at meaningful rates. Use multiple tools and visual inspection together — never rely on a single detector.
+  </div>
+
+  <h2 id="metadata-check">The Metadata Check</h2>
+
+  <p>Real photographs contain EXIF metadata: camera make and model, lens, focal length, GPS coordinates, shutter speed, ISO. AI-generated images typically lack this data or contain suspicious metadata.</p>
+
+  <p>How to check: right-click the image → Properties → Details (Windows) or use an online EXIF viewer. A photo claiming to show an event in Delhi but with GPS coordinates placing it in New York, or with no camera data at all, warrants extreme scepticism.</p>
+
+  <p>Limitation: EXIF data can be stripped or fabricated. Its absence proves nothing — it can be removed from legitimate photos. Its presence doesn't prove authenticity either.</p>
+
+  <h2 id="why-it-matters">Why It Matters: Real Harms</h2>
+
+  <ul>
+    <li><strong>Election manipulation</strong>: AI photos of candidates in compromising situations spread virally before fact-checkers can respond</li>
+    <li><strong>Stock market manipulation</strong>: A fake photo of a fire at a factory can cause a stock to drop before the fake is exposed</li>
+    <li><strong>Non-consensual intimate images</strong>: AI generation of explicit images using real people's likenesses — a serious harm that is now illegal in several countries</li>
+    <li><strong>Conflict documentation</strong>: Fake war crime photos and atrocity images complicate accountability journalism</li>
+    <li><strong>Insurance and legal fraud</strong>: AI-generated photos of fake damage, accidents, or evidence</li>
+  </ul>
+
+  <h2 id="watermarking">AI Watermarking: The Industry Response</h2>
+
+  <p>The Coalition for Content Provenance and Authenticity (C2PA) is an industry standard for attaching cryptographically signed metadata to images at creation. Major platforms including Adobe, Google, Microsoft, and the Associated Press have adopted C2PA.</p>
+
+  <p>Google's SynthID embeds an imperceptible watermark into AI-generated images from Gemini — detectable by Google's tools but invisible to humans. OpenAI has committed to watermarking DALL-E generated images.</p>
+
+  <p>The limitation: watermarks can be removed by screenshotting, resizing, or converting images. C2PA metadata can be stripped. Watermarking helps with provenance in controlled environments but doesn't solve viral spread of manipulated images.</p>
+
+  <h2 id="protect-yourself">How to Protect Yourself</h2>
+
+  <ul>
+    <li><strong>Pause before sharing</strong> — emotional images (outrage, shock, cuteness) are disproportionately likely to be AI-generated for manipulation</li>
+    <li><strong>Check with reverse image search</strong> — does this image appear in credible news sources with matching context?</li>
+    <li><strong>Look for the source</strong> — who first posted it? A brand-new account with no history is a red flag</li>
+    <li><strong>Use detection tools for anything newsworthy</strong> — if an image is surprising, check it before believing or sharing</li>
+    <li><strong>Check the hands</strong> — still often the quickest tell</li>
+  </ul>
+
+  <p>Related reading: <a href="/blog/ai-election-manipulation-deepfakes-2026">How AI Deepfakes Are Being Used to Manipulate Elections</a> and <a href="/blog/ai-hallucinations-why-ai-lies-2026">AI Hallucinations: Why AI Makes Things Up</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Build Trust With Authentic Digital Marketing</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we build marketing campaigns grounded in authentic content — real results, transparent communication, and strategies that last.</p>
+      <div class="mdl-cta-services">
+        <span>✅ SEO & Content Marketing</span>
+        <span>✅ AI Automation & n8n Workflows</span>
+        <span>✅ Website Design & Development</span>
+        <span>✅ Performance Marketing</span>
+        <span>✅ Zoho CRM & Salesforce Setup</span>
+        <span>✅ WhatsApp & CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How can you tell if a photo is AI-generated?</h3>
+      <p>Check for: incorrect hands (wrong finger count or shape), too-perfect teeth, garbled text in backgrounds, mismatched jewelry, skin with a "plastic" smooth texture, and lighting inconsistencies. Use AI detection tools like Hive Moderation or AI or Not, plus reverse image search to find original sources.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Are AI image detectors reliable?</h3>
+      <p>Partially. The best tools (Hive Moderation, Sensity AI) achieve 80–95% accuracy on known AI generators but struggle with images that have been cropped, resized, or screenshot. Accuracy drops for AI models the detector wasn't trained on. Always use multiple checks — visual inspection + tool + source check.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is it illegal to use AI-generated images of real people?</h3>
+      <p>Using AI to create realistic fake images of real people can be illegal in many contexts: defamation law, non-consensual intimate image laws, and election interference laws. The EU AI Act requires watermarking and disclosure for AI-generated content used in certain contexts. Laws are still evolving globally.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is C2PA and how does it help?</h3>
+      <p>C2PA (Coalition for Content Provenance and Authenticity) is a technical standard that attaches cryptographically signed origin data to images and videos at creation. It lets you verify where content came from. Adopted by Adobe, Google, Microsoft, and major news agencies — but it requires the entire chain (creator, platform, viewer) to support it to be effective.</p>
+    </div>
+  </section>
+
+  <h2>References & Further Reading</h2>
+  <ul>
+    <li><a href="https://contentauthenticity.org/" target="_blank" rel="noopener">Content Authenticity Initiative — Adobe</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Deepfake" target="_blank" rel="noopener">Deepfake — Wikipedia</a></li>
+    <li><a href="https://www.c2pa.org/" target="_blank" rel="noopener">Coalition for Content Provenance and Authenticity (C2PA)</a></li>
+  </ul>
+</article>
+
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  if(!bar)return;
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement.scrollTop||document.body.scrollTop;
+    var h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+    bar.style.width=(h>0?(s/h*100):0)+'%';
+  });
+})();
+</script>
