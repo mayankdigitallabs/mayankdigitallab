@@ -444,17 +444,17 @@ const coverImages: Record<string, string> = {
   "ai-therapist-mental-health-apps-2026":
     "https://images.pexels.com/photos/4101143/pexels-photo-4101143.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-drug-discovery-medicine-2026":
-    "https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8940471/pexels-photo-8940471.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-nutrition-coach-food-camera-2026":
     "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800",
   "brain-computer-interface-neuralink-2026":
-    "https://images.pexels.com/photos/3912979/pexels-photo-3912979.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/17483868/pexels-photo-17483868.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-election-manipulation-deepfakes-2026":
     "https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-in-indian-courts-2026":
     "https://images.pexels.com/photos/5669604/pexels-photo-5669604.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-religious-leaders-temples-2026":
-    "https://images.pexels.com/photos/3551236/pexels-photo-3551236.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/6673989/pexels-photo-6673989.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-bias-discrimination-guide-2026":
     "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-climate-energy-water-cost-2026":
@@ -468,7 +468,7 @@ const coverImages: Record<string, string> = {
   "ai-photography-real-vs-generated-2026":
     "https://images.pexels.com/photos/1983037/pexels-photo-1983037.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-scam-calls-voice-cloning-2026":
-    "https://images.pexels.com/photos/5935794/pexels-photo-5935794.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/4114787/pexels-photo-4114787.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-behavioral-fingerprinting-2026":
     "https://images.pexels.com/photos/5701202/pexels-photo-5701202.jpeg?auto=compress&cs=tinysrgb&w=800",
   "jailbreaking-ai-safety-bypass-2026":
