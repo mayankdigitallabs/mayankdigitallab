@@ -424,11 +424,11 @@ const coverImages: Record<string, string> = {
   "shadow-ai-employees-chatgpt-work-2026":
     "https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-slop-fake-internet-content-2026":
-    "https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-emergent-behavior-guide-2026":
     "https://images.pexels.com/photos/8386445/pexels-photo-8386445.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-tokens-explained-2026":
-    "https://images.pexels.com/photos/730557/pexels-photo-730557.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/18069695/pexels-photo-18069695.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-job-losses-2026":
     "https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-meeting-bots-zoom-otter-2026":
