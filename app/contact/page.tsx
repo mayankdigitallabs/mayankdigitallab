@@ -139,10 +139,8 @@ export default function ContactPage() {
         heading={
           <>
             Speak to the team<br />
-            growing your{" "}
-            <span style={{ color: "#d4820a" }}>digital</span>
-            <br />
-            <span style={{ color: "#d4820a" }}>brand.</span>
+            growing your<br />
+            <span style={{ color: "#d4820a" }}>digital brand.</span>
           </>
         }
         subtitle="Tell us about your business goals and marketing challenges. We reply within one business day with a practical roadmap."
