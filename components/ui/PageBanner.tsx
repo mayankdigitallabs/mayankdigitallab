@@ -37,26 +37,26 @@ export function PageBanner({
         priority={priority}
         quality={80}
       />
-      <div className="absolute inset-0 bg-black/65" />
+      <div className="absolute inset-0 bg-black/60" />
 
-      <div className="relative z-10 mx-auto max-w-[1200px] px-6 py-20 sm:px-10 sm:py-24 lg:py-28">
-        <div className={right ? "grid items-center gap-10 lg:grid-cols-[1fr_1px_360px]" : ""}>
+      <div className="relative z-10 mx-auto max-w-[1280px] px-6 py-16 sm:px-10 sm:py-20 lg:py-24">
+        <div className={right ? "grid items-end gap-12 lg:grid-cols-[1fr_1px_340px]" : ""}>
 
           {/* ── Left ── */}
           <div>
             {label && (
-              <div className="mb-5 flex items-center gap-3">
+              <div className="mb-6 flex items-center gap-3">
                 <span style={{ fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a" }}>
                   {label}
                 </span>
-                <div style={{ height: 1, width: 36, background: "#d4820a" }} />
+                <div style={{ height: 1, width: 40, background: "#d4820a" }} />
               </div>
             )}
-            <h1 style={{ fontFamily: "'Inter',sans-serif", fontSize: "clamp(2.5rem,5vw,4.4rem)", fontWeight: 900, lineHeight: 1.02, letterSpacing: "-0.025em", color: "#ffffff", margin: 0 }}>
+            <h1 style={{ fontFamily: "'Inter',sans-serif", fontSize: "clamp(3.2rem,8vw,7rem)", fontWeight: 500, lineHeight: 0.96, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
               {heading}
             </h1>
             {subtitle && (
-              <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 15, lineHeight: 1.7, color: "rgba(255,255,255,0.62)", maxWidth: 460, marginTop: 18 }}>
+              <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 15, lineHeight: 1.7, color: "rgba(255,255,255,0.58)", maxWidth: 480, marginTop: 24 }}>
                 {subtitle}
               </p>
             )}
@@ -67,7 +67,7 @@ export function PageBanner({
           {right && (
             <div
               className="hidden lg:block"
-              style={{ height: 200, width: 1, background: "rgba(255,255,255,0.16)", justifySelf: "center" }}
+              style={{ height: 220, width: 1, background: "rgba(255,255,255,0.15)", justifySelf: "center" }}
             />
           )}
 
