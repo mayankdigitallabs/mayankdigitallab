@@ -7,6 +7,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "SEO Agency Gurugram: Rank #1 on Google",
@@ -142,42 +143,14 @@ export default function SEOAgencyGurugramPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
 
-      {/* Hero */}
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            SEO Agency · Gurugram
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            SEO Agency in Gurugram: Rank Higher on Google
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            <strong className="text-white">Mayank Digital Labs</strong> is a dedicated SEO agency in Gurugram helping local businesses rank on the first page of Google. We cover technical SEO, local SEO, content strategy, and link building: everything your site needs to outrank competitors in Gurugram and across India.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Get Free SEO Audit</PrimaryLink>
-            <Link
-              href="/pricing?category=seo-retainers"
-              className="inline-flex items-center justify-center rounded-full border border-slate-400 px-6 py-3 text-sm font-semibold text-white transition hover:border-brand-300 hover:text-brand-200"
-            >
-              View SEO Pricing
-            </Link>
-          </div>
-          <ul className="mt-6 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-            {[
-              "Free SEO audit for new clients",
-              "Local SEO + Google Maps ranking",
-              "Monthly ranking reports included",
-              "Works on WordPress, Shopify, Next.js"
-            ].map((point) => (
-              <li key={point} className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="SEO agency in Gurugram - rank higher on Google with Mayank Digital Labs"
+        label="SEO AGENCY · GURUGRAM"
+        heading={<>Rank higher on<br /><span style={{ color: "#d4820a" }}>Google</span><br />in Gurugram.</>}
+        subtitle="Technical SEO, local SEO, content strategy, and link building - everything your site needs to outrank competitors across Delhi NCR and India."
+        right={<BannerContactRight />}
+      />
 
       {/* What SEO does */}
       <section className="py-16 sm:py-20">

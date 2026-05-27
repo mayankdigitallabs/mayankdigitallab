@@ -16,6 +16,7 @@ import { Container } from "@/components/ui/Container";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "AI Agent Automation Services Worldwide",
@@ -207,44 +208,14 @@ export default function AIAgentAutomationServicesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="relative overflow-hidden bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <div className="absolute inset-0 bg-hero-grid opacity-90" />
-        <div className="pointer-events-none absolute -left-20 top-10 h-72 w-72 rounded-full bg-brand-500/20 blur-3xl" />
-        <Container className="relative max-w-5xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            AI Agent Automation Services
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Build AI agents that capture leads, automate follow-ups, and scale operations
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            We design and deploy AI agents for global businesses that need faster response times, cleaner CRM data,
-            and better conversion from every inbound lead.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Book AI Automation Call</PrimaryLink>
-            <Link
-              href="/pricing?category=ai-agent-automation"
-              className="inline-flex items-center justify-center rounded-full border border-slate-500 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-white hover:bg-white/5"
-            >
-              View AI Pricing
-            </Link>
-          </div>
-          <ul className="mt-7 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-            {[
-              "Global implementation for service and product businesses",
-              "Modern 2026 market pricing benchmarks",
-              "CRM, WhatsApp, and email automation support",
-              "Human-handoff safeguards and QA controls"
-            ].map((point) => (
-              <li key={point} className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="AI agent automation services - build AI agents that scale your business"
+        label="AI AUTOMATION"
+        heading={<>AI agents that<br /><span style={{ color: "#d4820a" }}>scale your</span><br />business.</>}
+        subtitle="We design and deploy AI agents for businesses that need faster response times, cleaner CRM data, and better conversion from every inbound lead."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { testimonials } from "@/data/testimonials";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "Client Testimonials & Reviews",
@@ -24,20 +25,19 @@ export const metadata: Metadata = {
 export default function TestimonialsPage() {
   return (
     <div>
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Testimonials
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            What clients say about working with Mayank Digital Labs
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            Specific feedback from founders and teams across real estate, e-commerce, education, and local
-            services.
-          </p>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Client testimonials - Mayank Digital Labs reviews from founders and teams"
+        label="TESTIMONIALS"
+        heading={<>What our<br /><span style={{ color: "#d4820a" }}>clients say</span><br />about us.</>}
+        subtitle="Specific feedback from founders and teams across real estate, e-commerce, education, and local services."
+        right={<BannerStatsRight stats={[
+          { value: "4.9/5", label: "Average Client Rating" },
+          { value: "40+", label: "Verified Reviews" },
+          { value: "12+", label: "Countries Served" },
+          { value: "7+", label: "Years of Experience" },
+        ]} />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

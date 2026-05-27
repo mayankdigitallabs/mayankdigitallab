@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";
 
@@ -48,41 +48,28 @@ export default function BlogPage() {
 
   return (
     <>
-      <section className="bg-ink-900 pb-14 pt-20 text-white sm:pt-24">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="grid items-center gap-10 lg:grid-cols-[1fr_420px]">
-            <div>
-              <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-                Blog
-              </p>
-              <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-                Digital Marketing &amp; AI Blog 2026
-              </h1>
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-                Practical guides on SEO, Google Ads, AI automation, n8n workflows, MCP integrations, and
-                website development - written for Indian businesses and global teams. Every article is
-                researched, actionable, and updated regularly to reflect the latest platforms and tools.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-2">
-                {["SEO", "Google Ads", "AI Automation", "n8n", "MCP", "Website Development", "Content Marketing", "Social Media"].map(tag => (
-                  <span key={tag} className="rounded-full border border-brand-400/30 bg-brand-500/10 px-3 py-1 text-xs font-medium text-brand-300">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-            <div className="relative hidden h-80 overflow-hidden rounded-2xl lg:block">
-              <Image
-                src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80"
-                alt="Digital marketing and AI blog - content creation and SEO strategies"
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Digital marketing and AI blog - SEO content creation"
+        label="BLOG"
+        heading={
+          <>
+            Digital Marketing<br />
+            &amp; <span style={{ color: "#d4820a" }}>AI Blog</span>
+            <br />
+            2026
+          </>
+        }
+        subtitle="Practical guides on SEO, Google Ads, AI automation, n8n workflows, MCP integrations, and website development - written for Indian businesses and global teams."
+        right={
+          <BannerStatsRight stats={[
+            { value: "200+", label: "Expert Articles Published" },
+            { value: "Weekly", label: "New Content Added" },
+            { value: "5+", label: "Core Topic Areas" },
+            { value: "Free", label: "All Content to Read" },
+          ]} />
+        }
+      />
 
       <BlogClient initialBlogPosts={blogPosts} />
 

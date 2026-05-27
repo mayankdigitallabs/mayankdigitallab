@@ -3,6 +3,7 @@ import { GalleryGrid } from "@/components/GalleryGrid";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "Gallery | Creative Design Work",
@@ -22,20 +23,14 @@ export const metadata: Metadata = {
 export default function GalleryPage() {
   return (
     <div>
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Gallery
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Creative assets and growth campaign snapshots
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            Explore website concepts, social media visuals, ad screenshots, and branding systems built by
-            Mayank Digital Labs for modern digital brands.
-          </p>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Mayank Digital Labs creative work - website design and digital marketing gallery"
+        label="GALLERY"
+        heading={<>Our work in<br /><span style={{ color: "#d4820a" }}>design &amp;</span><br /><span style={{ color: "#d4820a" }}>digital.</span></>}
+        subtitle="Website concepts, social media visuals, ad creatives, and branding systems built for modern digital brands."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

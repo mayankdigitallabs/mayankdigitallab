@@ -19,6 +19,7 @@ import { siteConfig } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IconResolver } from "@/components/IconResolver";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Services India 2026",
@@ -162,64 +163,29 @@ export default function ServicesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesWebPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesItemListSchema) }} />
 
-      {/* ── HERO: dark with gradient + stats ── */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] pb-24 pt-20 text-white sm:pt-28">
-        {/* Decorative gradient blobs */}
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-brand-600/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-40 -left-40 h-[500px] w-[500px] rounded-full bg-brand-400/10 blur-3xl" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,130,10,0.12),transparent_60%)]" />
-
-        <Container className="relative">
-          <div className="max-w-4xl">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-400/30 bg-brand-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-brand-200">
-              <Sparkles className="h-3.5 w-3.5" />
-              Our Services
-            </div>
-            <h1 className="font-heading text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-              Growth systems that <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-brand-500 bg-clip-text text-transparent">actually convert</span>
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl">
-              Websites, SEO, paid ads, AI automation, email, and design: engineered to generate leads, revenue, and
-              brand authority for businesses worldwide.
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact#lead-form"
-                className="group inline-flex items-center gap-2 rounded-full bg-brand-600 px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/30 transition hover:bg-brand-700 hover:shadow-xl hover:shadow-brand-600/40"
-              >
-                Book a Free Strategy Call
-                <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="#services"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10"
-              >
-                Explore Services
-              </Link>
-            </div>
-
-            <div className="mt-10">
-              <CurrencyToggle />
-              <p className="mt-2 text-xs text-slate-400">Toggle pricing between USD and INR.</p>
-            </div>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Mayank Digital Labs services - SEO, Google Ads, web development, AI automation"
+        label="OUR SERVICES"
+        heading={<>Growth systems that<br /><span style={{ color: "#d4820a" }}>actually convert.</span></>}
+        subtitle="Websites, SEO, paid ads, AI automation, email, and design - engineered to generate leads, revenue, and brand authority for businesses worldwide."
+        cta={
+          <div className="flex flex-wrap gap-4">
+            <a href="/contact#lead-form" style={{ display:"inline-flex", alignItems:"center", gap:8, background:"#385df7", color:"#fff", fontFamily:"'Inter',sans-serif", fontWeight:700, fontSize:14, padding:"12px 28px", borderRadius:999, textDecoration:"none" }}>
+              Book a Free Strategy Call
+            </a>
+            <a href="#services" style={{ display:"inline-flex", alignItems:"center", gap:8, border:"1px solid rgba(255,255,255,0.25)", color:"#fff", fontFamily:"'Inter',sans-serif", fontWeight:600, fontSize:14, padding:"12px 28px", borderRadius:999, textDecoration:"none", background:"rgba(255,255,255,0.06)" }}>
+              Explore Services
+            </a>
           </div>
-
-          {/* Stats strip */}
-          <div className="mt-16 grid grid-cols-2 gap-4 border-t border-white/10 pt-10 sm:grid-cols-4 sm:gap-8">
-            {heroStats.map((stat) => (
-              <div key={stat.label}>
-                <div className="font-heading text-3xl font-bold text-white sm:text-4xl">
-                  {stat.value}
-                </div>
-                <div className="mt-1 text-xs uppercase tracking-wider text-slate-400 sm:text-sm">
-                  {stat.label}
-                </div>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </section>
+        }
+        right={<BannerStatsRight stats={[
+          { value: "40+", label: "Happy Clients Worldwide" },
+          { value: "150+", label: "Projects Delivered" },
+          { value: "12+", label: "Countries Served" },
+          { value: "7 yrs", label: "Industry Experience" },
+        ]} />}
+      />
 
       {/* ── WHY CHOOSE US ── */}
       <section className="relative -mt-12 pb-8">

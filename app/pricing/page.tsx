@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { pricingSections } from "@/data/pricing";
 import { PricingClient } from "./PricingClient";
 
@@ -24,21 +25,26 @@ export const metadata: Metadata = {
 export default function PricingPage() {
   return (
     <>
-      <section className="bg-ink-900 pb-10 pt-20 text-white sm:pt-24">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 text-center">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Transparent Pricing
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Digital Marketing Pricing Plans 2026
-          </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            Fixed-scope packages for SEO, Google Ads, social media management, website development,
-            and AI automation. Clear deliverables, no hidden fees, no long-term lock-ins. Every plan
-            includes a monthly report and a dedicated point of contact.
-          </p>
-        </div>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Digital marketing pricing plans - transparent and fixed scope"
+        label="PRICING"
+        heading={
+          <>
+            Transparent pricing.<br />
+            <span style={{ color: "#d4820a" }}>No hidden fees.</span>
+          </>
+        }
+        subtitle="Fixed-scope packages for SEO, Google Ads, social media, website development, and AI automation. Clear deliverables, no lock-ins, monthly reports included."
+        right={
+          <BannerStatsRight stats={[
+            { value: "Fixed", label: "Scope - No Surprises" },
+            { value: "0", label: "Hidden Fees" },
+            { value: "Monthly", label: "Performance Reports" },
+            { value: "No", label: "Long-term Lock-in" },
+          ]} />
+        }
+      />
 
       <Suspense fallback={<div className="min-h-screen bg-slate-50" />}>
         <PricingClient sections={pricingSections} />

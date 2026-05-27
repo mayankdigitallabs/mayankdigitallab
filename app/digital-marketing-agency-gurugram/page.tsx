@@ -7,6 +7,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Gurugram",
@@ -205,32 +206,14 @@ export default function DigitalMarketingAgencyGurugramPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
 
-      {/* Hero */}
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Gurugram · Delhi NCR
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Digital Marketing Agency in Gurugram
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            <strong className="text-white">Mayank Digital Labs</strong> is a digital marketing agency in Gurugram helping local businesses and startups grow through SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation workflows. We are based in Sector 39, Gurugram, and serve clients across Delhi NCR and worldwide.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Book Free Strategy Call</PrimaryLink>
-            <Link
-              href="/pricing"
-              className="inline-flex items-center justify-center rounded-full border border-slate-400 px-6 py-3 text-sm font-semibold text-white transition hover:border-brand-300 hover:text-brand-200"
-            >
-              View Pricing
-            </Link>
-          </div>
-          <p className="mt-4 text-xs text-slate-400">
-            📍 Sector 39, Gurugram, Haryana 122022 · {siteConfig.phone}
-          </p>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Digital marketing agency in Gurugram - Mayank Digital Labs"
+        label="GURUGRAM · DELHI NCR"
+        heading={<>Digital marketing<br />that drives<br /><span style={{ color: "#d4820a" }}>results.</span></>}
+        subtitle="SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation for businesses in Gurugram and across India."
+        right={<BannerContactRight />}
+      />
 
       {/* Why Us */}
       <section className="py-16 sm:py-20">

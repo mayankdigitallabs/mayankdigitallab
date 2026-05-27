@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
+import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
@@ -81,29 +82,14 @@ export default function WebsiteDevelopmentCompanyDelhiNCRPage() {
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Delhi NCR
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Website Development Company in Delhi NCR
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            We build conversion-focused business websites and landing pages for brands in Delhi, Noida, and
-            Gurugram with strong UX, SEO-ready structure, and lead-focused performance.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Get Website Proposal</PrimaryLink>
-            <Link
-              href="/services#website-design-development"
-              className="inline-flex items-center justify-center rounded-full border border-slate-400 px-6 py-3 text-sm font-semibold text-white transition hover:border-brand-300 hover:text-brand-200"
-            >
-              View Website Service
-            </Link>
-          </div>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Website development company in Delhi NCR - Mayank Digital Labs"
+        label="WEB DEVELOPMENT · DELHI NCR"
+        heading={<>Websites built to<br /><span style={{ color: "#d4820a" }}>rank, convert,</span><br />and grow.</>}
+        subtitle="Next.js, WordPress, and Shopify websites for Delhi NCR businesses - fast, SEO-optimised, and built for conversions."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container className="grid gap-8 lg:grid-cols-2">

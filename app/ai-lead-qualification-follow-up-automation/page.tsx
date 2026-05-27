@@ -5,6 +5,7 @@ import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
 import { PriceText } from "@/components/currency/PriceText";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
+import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
@@ -199,44 +200,14 @@ export default function AILeadQualificationFollowUpAutomationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="relative overflow-hidden bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <div className="absolute inset-0 bg-hero-grid opacity-90" />
-        <div className="pointer-events-none absolute -left-16 top-16 h-72 w-72 rounded-full bg-violet-500/20 blur-3xl" />
-        <Container className="relative max-w-5xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            AI Lead Qualification + Follow-Up Automation
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Score leads with AI and send follow-ups that book more sales calls
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            We build AI systems that score your leads and send follow-up messages on time, every time.
-            Your sales team works only on the best leads. Less manual work. More booked calls.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Get Lead Automation Plan</PrimaryLink>
-            <Link
-              href="/pricing?category=ai-agent-automation"
-              className="inline-flex items-center justify-center rounded-full border border-slate-500 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-white hover:bg-white/5"
-            >
-              View AI Pricing
-            </Link>
-          </div>
-          <ul className="mt-7 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-            {[
-              "Lead scoring and funnel-stage routing",
-              "Automated reminders and nurture workflows",
-              "No-show recovery and reactivation logic",
-              "Global support across regions and time zones"
-            ].map((point) => (
-              <li key={point} className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="AI lead qualification and follow-up automation - Mayank Digital Labs"
+        label="LEAD AUTOMATION"
+        heading={<>Qualify leads<br />with <span style={{ color: "#d4820a" }}>AI</span> - follow<br />up automatically.</>}
+        subtitle="AI-powered lead scoring, automated follow-up sequences, and CRM integration that converts more prospects into paying clients."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

@@ -5,6 +5,7 @@ import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
 import { PriceText } from "@/components/currency/PriceText";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
+import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
@@ -199,44 +200,14 @@ export default function AIChatbotCRMAutomationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="relative overflow-hidden bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <div className="absolute inset-0 bg-hero-grid opacity-90" />
-        <div className="pointer-events-none absolute -right-16 top-12 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl" />
-        <Container className="relative max-w-5xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            AI Chatbot + CRM Automation
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Connect chatbot conversations directly to your CRM and sales pipeline
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            Replace disconnected chat replies with a CRM-integrated AI system that captures context, updates your
-            pipeline, and triggers the right next action automatically.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Request CRM Automation Plan</PrimaryLink>
-            <Link
-              href="/pricing?category=ai-agent-automation"
-              className="inline-flex items-center justify-center rounded-full border border-slate-500 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-white hover:bg-white/5"
-            >
-              View AI Pricing
-            </Link>
-          </div>
-          <ul className="mt-7 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-            {[
-              "Lead-to-CRM sync with stage and owner mapping",
-              "Conversation-driven appointment workflows",
-              "Smart follow-up orchestration by intent",
-              "Global deployment for sales and support teams"
-            ].map((point) => (
-              <li key={point} className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="AI chatbot and CRM automation - Mayank Digital Labs"
+        label="AI CHATBOT & CRM"
+        heading={<>Automate your CRM<br />with <span style={{ color: "#d4820a" }}>AI chatbots</span><br />that convert.</>}
+        subtitle="WhatsApp chatbots, lead capture automation, and CRM workflows that respond instantly and qualify leads 24/7."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

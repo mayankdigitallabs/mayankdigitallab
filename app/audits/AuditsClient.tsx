@@ -2,6 +2,7 @@
 
 import Script from "next/script";
 import { useState } from "react";
+import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 declare global {
   interface Window {
@@ -174,18 +175,14 @@ export function AuditsClient() {
       />
 
       {/* Hero */}
-      <section className="bg-gradient-to-b from-ink-900 to-[#0d1633] px-6 py-20 text-center">
-        <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
-          Fixed-Price Services
-        </p>
-        <h1 className="mx-auto max-w-2xl font-heading text-4xl font-bold leading-tight text-white sm:text-5xl">
-          Get a clear answer.<br />Pay a fixed price.
-        </h1>
-        <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-slate-400">
-          No retainers, no vague quotes. Pick one of these, pay online, get a
-          concrete deliverable. Everything else starts with the Strategy Call.
-        </p>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Website and SEO audit services - Mayank Digital Labs"
+        label="FREE AUDIT"
+        heading={<>Your website<br />audit starts<br /><span style={{ color: "#d4820a" }}>here.</span></>}
+        subtitle="We audit your website, SEO, Google Ads, and conversion funnel - then deliver a clear action plan."
+        right={<BannerContactRight />}
+      />
 
       {/* Cards */}
       <section className="mx-auto max-w-5xl px-6 py-16">

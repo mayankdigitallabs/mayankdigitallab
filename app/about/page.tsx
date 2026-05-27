@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
+import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { seoKeywords } from "@/data/seo";
 import { siteConfig } from "@/data/site";
 import { Container } from "@/components/ui/Container";
@@ -184,34 +185,28 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutOrganizationSchema) }} />
 
       {/* ── HERO ── */}
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-6xl">
-          <div className="grid items-center gap-10 lg:grid-cols-[1fr_420px]">
-            <div>
-              <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-                About Mayank Digital Labs
-              </p>
-              <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-                We build digital growth engines for ambitious brands worldwide
-              </h1>
-              <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-                Mayank Digital Labs was founded by Mayank Kumar Prajapati - a web developer, SEO strategist, and ads
-                specialist with 7+ years of experience helping startups, coaches, local businesses, and growth-stage
-                brands scale with digital marketing and AI automation.
-              </p>
-            </div>
-            <div className="relative hidden h-80 overflow-hidden rounded-2xl lg:block">
-              <Image
-                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80"
-                alt="Mayank Digital Labs team working on digital marketing strategy"
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
-          </div>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Mayank Digital Labs team - digital marketing agency"
+        label="ABOUT US"
+        heading={
+          <>
+            We build brands that<br />
+            <span style={{ color: "#d4820a" }}>rank, convert,</span>
+            <br />
+            and grow.
+          </>
+        }
+        subtitle="Mayank Digital Labs was founded by Mayank Kumar Prajapati - a web developer, SEO strategist, and ads specialist with 7+ years of experience."
+        right={
+          <BannerStatsRight stats={[
+            { value: "40+", label: "Happy Clients Worldwide" },
+            { value: "150+", label: "Projects Delivered" },
+            { value: "12+", label: "Countries Served" },
+            { value: "7 yrs", label: "Industry Experience" },
+          ]} />
+        }
+      />
 
       {/* ── BY THE NUMBERS ── */}
       <section className="border-b border-slate-200 bg-slate-50 py-14">

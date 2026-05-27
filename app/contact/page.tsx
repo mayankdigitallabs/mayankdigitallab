@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from "next";
-import Image from "next/image";
 import { MapPin, Phone, Mail, Clock, CalendarDays } from "lucide-react";
+import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
@@ -132,33 +132,22 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactLocalBusinessSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactFaqSchema) }} />
 
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-6xl">
-          <div className="grid items-center gap-10 lg:grid-cols-[1fr_420px]">
-            <div>
-              <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-                Contact
-              </p>
-              <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-                Let&apos;s Build Your Next Growth Engine
-              </h1>
-              <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-                Share your goals, current marketing challenges, and growth targets. We&apos;ll respond with a practical
-                roadmap tailored to your business.
-              </p>
-            </div>
-            <div className="relative hidden h-80 overflow-hidden rounded-2xl lg:block">
-              <Image
-                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
-                alt="Contact Mayank Digital Labs for digital marketing and AI automation services"
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
-          </div>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Contact Mayank Digital Labs - digital marketing agency Gurugram"
+        label="GET IN TOUCH"
+        heading={
+          <>
+            Speak to the team<br />
+            growing your{" "}
+            <span style={{ color: "#d4820a" }}>digital</span>
+            <br />
+            <span style={{ color: "#d4820a" }}>brand.</span>
+          </>
+        }
+        subtitle="Tell us about your business goals and marketing challenges. We reply within one business day with a practical roadmap."
+        right={<BannerContactRight />}
+      />
 
       {/* Calendly quick-book strip */}
       <section className="border-b border-slate-100 bg-brand-50 py-8">

@@ -5,6 +5,7 @@ import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
 import { PriceText } from "@/components/currency/PriceText";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
+import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/data/site";
@@ -196,44 +197,14 @@ export default function GraphicDesignServicesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="relative overflow-hidden bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <div className="absolute inset-0 bg-hero-grid opacity-90" />
-        <div className="pointer-events-none absolute -right-20 top-6 h-72 w-72 rounded-full bg-violet-500/20 blur-3xl" />
-        <Container className="relative max-w-5xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Graphic Design Services
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Creative design systems that make your brand impossible to ignore
-          </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
-            We craft visual identity, campaign creatives, and channel-ready design assets that improve trust,
-            engagement, and ad performance for global brands.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <PrimaryLink href="/contact#lead-form">Book Design Consultation</PrimaryLink>
-            <Link
-              href="/pricing?category=graphic-design"
-              className="inline-flex items-center justify-center rounded-full border border-slate-500 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-white hover:bg-white/5"
-            >
-              View Design Pricing
-            </Link>
-          </div>
-          <ul className="mt-7 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-            {[
-              "Branding, ads, social, and website design support",
-              "Creative systems built for consistent growth execution",
-              "Editable assets and clean handoff process",
-              "Global service delivery across time zones"
-            ].map((point) => (
-              <li key={point} className="flex items-center gap-2">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Graphic design services - Mayank Digital Labs branding and visual design"
+        label="GRAPHIC DESIGN"
+        heading={<>Designs that make<br />brands <span style={{ color: "#d4820a" }}>unforgettable.</span></>}
+        subtitle="Brand identities, social media creatives, ad banners, and presentation design that communicate your value clearly."
+        right={<BannerContactRight />}
+      />
 
       <section className="py-16 sm:py-20">
         <Container>

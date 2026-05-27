@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ProjectCard } from "@/components/ProjectCard";
+import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
@@ -23,20 +24,28 @@ export const metadata: Metadata = {
 export default function PortfolioPage() {
   return (
     <div>
-      <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Portfolio
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Case studies from startups, coaches, e-commerce, and local businesses
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            We partner with ambitious teams to build websites, SEO systems, and ad campaigns that turn digital
-            traffic into predictable growth.
-          </p>
-        </Container>
-      </section>
+      <PageBanner
+        image="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80"
+        imageAlt="Mayank Digital Labs portfolio - case studies and results"
+        label="OUR WORK"
+        heading={
+          <>
+            Real results from<br />
+            <span style={{ color: "#d4820a" }}>40+ brands</span>
+            <br />
+            worldwide.
+          </>
+        }
+        subtitle="Case studies from startups, coaches, e-commerce, and local businesses. Websites, SEO systems, and ad campaigns that turn digital traffic into predictable growth."
+        right={
+          <BannerStatsRight stats={[
+            { value: "40+", label: "Clients Served" },
+            { value: "150+", label: "Projects Delivered" },
+            { value: "12+", label: "Industries Covered" },
+            { value: "12+", label: "Countries Reached" },
+          ]} />
+        }
+      />
 
       <section className="py-16 sm:py-20">
         <Container>
