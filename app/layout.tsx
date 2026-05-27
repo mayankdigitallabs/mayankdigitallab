@@ -1,7 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
-import { Sora, Manrope } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -15,14 +15,8 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { AmplitudeInit } from "@/components/AmplitudeInit";
 import { MixpanelInit } from "@/components/MixpanelInit";
 
-const heading = Sora({
-  variable: "--font-sora",
-  subsets: ["latin"],
-  display: "swap"
-});
-
-const body = Manrope({
-  variable: "--font-manrope",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
   display: "swap"
 });
@@ -344,7 +338,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
       </head>
-      <body className={`${heading.variable} ${body.variable} font-body`}>
+      <body className={`${inter.variable} font-body`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
