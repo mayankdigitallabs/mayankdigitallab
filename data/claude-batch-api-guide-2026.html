@@ -1,4 +1,4 @@
-<script type="application/ld+json">
+﻿<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -6,7 +6,7 @@
       "@type": "Article",
       "@id": "https://www.mayankdigitallabs.in/blog/claude-batch-api-guide-2026#article",
       "headline": "Claude Batch API Guide 2026: Process Thousands of Prompts at 50% Lower Cost",
-      "description": "Claude Batch API 2026 — process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API.",
+      "description": "Claude Batch API 2026 - process thousands of prompts at 50% lower cost, async results, Python + TypeScript examples, and when to use it vs standard API.",
       "image": {"@type":"ImageObject","url":"https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800","width":1200,"height":630},
       "author": {"@type":"Organization","name":"Mayank Digital Labs","url":"https://www.mayankdigitallabs.in"},
       "publisher": {"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
@@ -32,7 +32,7 @@
       "mainEntity": [
         {"@type":"Question","name":"What is the Claude Batch API?","acceptedAnswer":{"@type":"Answer","text":"The Claude Batch API lets you send large numbers of AI requests at once and retrieve results later. It costs 50% less than the standard API and is designed for non-real-time workloads like data processing and bulk content generation."}},
         {"@type":"Question","name":"How much cheaper is the Claude Batch API?","acceptedAnswer":{"@type":"Answer","text":"The Batch API costs 50% less per token compared to the standard Claude API. For example, Claude Sonnet 3.5 standard costs $3 per million input tokens; batch costs $1.50 per million input tokens."}},
-        {"@type":"Question","name":"How long do batch results take?","acceptedAnswer":{"@type":"Answer","text":"Batch results are typically available within 24 hours. Most batches complete much faster — often within a few minutes for smaller jobs. You poll the API to check when results are ready."}},
+        {"@type":"Question","name":"How long do batch results take?","acceptedAnswer":{"@type":"Answer","text":"Batch results are typically available within 24 hours. Most batches complete much faster - often within a few minutes for smaller jobs. You poll the API to check when results are ready."}},
         {"@type":"Question","name":"When should I NOT use the Batch API?","acceptedAnswer":{"@type":"Answer","text":"Don't use the Batch API for real-time applications like chatbots, live search, or anything where users are waiting for an immediate response. Use it only for background, offline processing tasks."}},
         {"@type":"Question","name":"What is the maximum batch size?","acceptedAnswer":{"@type":"Answer","text":"Each batch can contain up to 10,000 requests, and the total batch size is limited to 256 MB. You can run multiple batches in parallel to process larger datasets."}}
       ]
@@ -167,7 +167,7 @@
     <img
       class="mdl-hero"
       src="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800"
-      alt="claude batch api — server racks processing large volumes of AI requests in a data center"
+      alt="claude batch api - server racks processing large volumes of AI requests in a data center"
       width="1200"
       height="630"
       loading="eager"
@@ -190,7 +190,7 @@
     <h2>Table of Contents</h2>
     <ol>
       <li><a href="#what-is-batch-api">What is the Claude Batch API?</a></li>
-      <li><a href="#how-it-works">How It Works — Step by Step</a></li>
+      <li><a href="#how-it-works">How It Works - Step by Step</a></li>
       <li><a href="#pricing">Batch API Pricing Comparison</a></li>
       <li><a href="#use-cases">Best Use Cases</a></li>
       <li><a href="#python-example">Python Example</a></li>
@@ -206,21 +206,21 @@
 
   <!-- AEO ANSWER BLOCK -->
   <div class="mdl-aeo-answer">
-    <p><strong>The Claude Batch API</strong> is an asynchronous endpoint that lets you submit large groups of AI requests at once and retrieve results when they're ready — at 50% lower cost than the standard API. It is designed for workloads where users are not waiting for an instant response.</p>
+    <p><strong>The Claude Batch API</strong> is an asynchronous endpoint that lets you submit large groups of AI requests at once and retrieve results when they're ready - at 50% lower cost than the standard API. It is designed for workloads where users are not waiting for an instant response.</p>
   </div>
 
   <p>
-    The standard Claude API is synchronous — you send a request, and you wait for a response before sending the next one.
+    The standard Claude API is synchronous - you send a request, and you wait for a response before sending the next one.
     This is perfect for chatbots and interactive tools. But if you're running AI across 10,000 product descriptions,
     you don't need instant results. You just need results.
   </p>
   <p>
     The Batch API changes the model: you queue up all your requests in one call, Anthropic processes them in the background,
-    and you retrieve the results when they're done. The trade-off is latency (up to 24 hours) — and the reward is
+    and you retrieve the results when they're done. The trade-off is latency (up to 24 hours) - and the reward is
     a <strong>50% discount on every token</strong>.
   </p>
 
-  <h2 id="how-it-works">How It Works — Step by Step</h2>
+  <h2 id="how-it-works">How It Works - Step by Step</h2>
 
   <ol>
     <li><strong>Create a batch:</strong> POST a list of up to 10,000 requests to the Batch API endpoint.</li>
@@ -285,7 +285,7 @@
 
   <p>Install the Anthropic SDK: <code>pip install anthropic</code></p>
 
-  <h3>Step 1 — Create a Batch</h3>
+  <h3>Step 1 - Create a Batch</h3>
 <pre><code>import anthropic
 
 client = anthropic.Anthropic(api_key="your-api-key")
@@ -316,7 +316,7 @@ batch = client.messages.batches.create(requests=requests)
 print(f"Batch created: {batch.id}")
 print(f"Status: {batch.processing_status}")</code></pre>
 
-  <h3>Step 2 — Poll for Completion</h3>
+  <h3>Step 2 - Poll for Completion</h3>
 <pre><code>import time
 
 batch_id = batch.id
@@ -332,10 +332,10 @@ while True:
         print(f"Batch failed with status: {status}")
         break
 
-    print(f"Status: {status} — waiting 30 seconds...")
+    print(f"Status: {status} - waiting 30 seconds...")
     time.sleep(30)</code></pre>
 
-  <h3>Step 3 — Retrieve Results</h3>
+  <h3>Step 3 - Retrieve Results</h3>
 <pre><code>results = {}
 
 for result in client.messages.batches.results(batch_id):
@@ -345,7 +345,7 @@ for result in client.messages.batches.results(batch_id):
         results[custom_id] = text
         print(f"{custom_id}: {text[:80]}...")
     else:
-        print(f"{custom_id}: Error — {result.result.error.type}")</code></pre>
+        print(f"{custom_id}: Error - {result.result.error.type}")</code></pre>
 
   <h2 id="typescript-example">TypeScript Example</h2>
 
@@ -449,7 +449,7 @@ runBatch();</code></pre>
     <li><strong>Start small.</strong> Test with 10–50 requests before scaling to 10,000. Confirm your prompts produce the right output format first.</li>
     <li><strong>Handle errors per request.</strong> Individual requests in a batch can fail without failing the whole batch. Check each result's type.</li>
     <li><strong>Use Claude Haiku for high-volume, simple tasks.</strong> At $0.40 / MTok input (batch), it's the most cost-effective option for classification and short-form generation.</li>
-    <li><strong>Download results before day 29.</strong> Set a reminder — results expire and are deleted after 29 days.</li>
+    <li><strong>Download results before day 29.</strong> Set a reminder - results expire and are deleted after 29 days.</li>
     <li><strong>Combine with prompt caching.</strong> If many requests share a long system prompt, add prompt caching to reduce costs further. See our <a href="/blog/prompt-caching-claude-api-2026">prompt caching guide</a>.</li>
   </ul>
 
@@ -458,7 +458,7 @@ runBatch();</code></pre>
       <span class="mdl-cta-tag">Mayank Digital Labs</span>
       <h2>Need Help Building AI Pipelines for Your Business?</h2>
       <p>
-        At <strong>Mayank Digital Labs</strong>, we build custom AI automation systems — from Claude API integrations
+        At <strong>Mayank Digital Labs</strong>, we build custom AI automation systems - from Claude API integrations
         and batch processing pipelines to n8n workflows and CRM automation.
         Whether you're a startup or an established brand, we build systems that get real results.
       </p>
@@ -482,7 +482,7 @@ runBatch();</code></pre>
       <h3>What is the Claude Batch API?</h3>
       <p>
         The Claude Batch API is an asynchronous endpoint that lets you submit up to 10,000 AI requests at once and retrieve results later
-        — at 50% lower cost than the real-time standard API. It's designed for non-interactive, background processing workloads.
+        - at 50% lower cost than the real-time standard API. It's designed for non-interactive, background processing workloads.
       </p>
     </div>
 
@@ -497,7 +497,7 @@ runBatch();</code></pre>
     <div class="mdl-faq-item">
       <h3>How long do batch results take?</h3>
       <p>
-        Results are available within 24 hours, but most batches complete much faster — sometimes within minutes for smaller jobs.
+        Results are available within 24 hours, but most batches complete much faster - sometimes within minutes for smaller jobs.
         You check the status by polling the API with your batch ID.
       </p>
     </div>
@@ -522,10 +522,10 @@ runBatch();</code></pre>
   <section class="mdl-references">
     <h2>References &amp; Further Reading</h2>
     <ul>
-      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/message-batches" target="_blank" rel="noopener">Anthropic Docs — Message Batches</a></li>
-      <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic Pricing — Official API Pricing Page</a></li>
-      <li><a href="/blog/prompt-caching-claude-api-2026">Prompt Caching in Claude API 2026 — Save 90% on Tokens</a></li>
-      <li><a href="/blog/claude-agent-sdk-guide-2026">Claude Agent SDK Guide 2026 — Build Custom AI Agents</a></li>
+      <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/message-batches" target="_blank" rel="noopener">Anthropic Docs - Message Batches</a></li>
+      <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic Pricing - Official API Pricing Page</a></li>
+      <li><a href="/blog/prompt-caching-claude-api-2026">Prompt Caching in Claude API 2026 - Save 90% on Tokens</a></li>
+      <li><a href="/blog/claude-agent-sdk-guide-2026">Claude Agent SDK Guide 2026 - Build Custom AI Agents</a></li>
     </ul>
   </section>
 

@@ -1,4 +1,4 @@
-<!-- Google Fonts -->
+﻿<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -178,7 +178,7 @@
           "name": "What is a token in AI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A token is a small chunk of text that an AI model reads and generates — roughly 0.75 words on average. The word 'running' is one token, 'unbelievable' might be two or three. AI models do not read full words or sentences — they process these subword pieces, which is why token counts never match word counts exactly."
+            "text": "A token is a small chunk of text that an AI model reads and generates - roughly 0.75 words on average. The word 'running' is one token, 'unbelievable' might be two or three. AI models do not read full words or sentences - they process these subword pieces, which is why token counts never match word counts exactly."
           }
         },
         {
@@ -202,7 +202,7 @@
           "name": "Why does AI forget earlier parts of a long conversation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AI does not have long-term memory between sessions. Inside a single conversation, everything you type — including all previous messages — is fed back to the model each time. When the total conversation exceeds the model's context window, the oldest messages get dropped to make room, making the AI appear to 'forget' what was said earlier."
+            "text": "AI does not have long-term memory between sessions. Inside a single conversation, everything you type - including all previous messages - is fed back to the model each time. When the total conversation exceeds the model's context window, the oldest messages get dropped to make room, making the AI appear to 'forget' what was said earlier."
           }
         },
         {
@@ -235,15 +235,15 @@
     <img
       class="mdl-hero-img"
       src="https://images.pexels.com/photos/730557/pexels-photo-730557.jpeg?auto=compress&cs=tinysrgb&w=1200"
-      alt="AI tokens explained 2026 — hidden currency powering every AI conversation"
+      alt="AI tokens explained 2026 - hidden currency powering every AI conversation"
       width="1200"
       height="630"
       loading="eager"
     />
-    <figcaption>Every AI response — from a single sentence to a 10,000-word report — has a token cost you never see on screen.</figcaption>
+    <figcaption>Every AI response - from a single sentence to a 10,000-word report - has a token cost you never see on screen.</figcaption>
   </figure>
 
-  <p>Every time you send a message to ChatGPT, Claude, or Gemini, a meter is running. Not on words. Not on characters. On <strong>tokens</strong> — the invisible unit of measurement that determines what AI can read, what it can say, and what you get charged.</p>
+  <p>Every time you send a message to ChatGPT, Claude, or Gemini, a meter is running. Not on words. Not on characters. On <strong>tokens</strong> - the invisible unit of measurement that determines what AI can read, what it can say, and what you get charged.</p>
 
   <p>Most people never think about tokens until something goes wrong: the AI cuts off mid-sentence, forgets the start of a long conversation, or a monthly API bill arrives and seems too high. Understanding <strong>AI tokens</strong> explains all of it.</p>
 
@@ -265,7 +265,7 @@
 
   <!-- AEO ANSWER BLOCK -->
   <div class="mdl-aeo-answer">
-    <p><strong>An AI token</strong> is a small chunk of text — roughly 0.75 words on average — that a language model reads and generates one piece at a time. Tokens are not words, syllables, or characters. They are subword fragments determined by the model's vocabulary, which is why "token" and "tokenization" count differently than you might expect.</p>
+    <p><strong>An AI token</strong> is a small chunk of text - roughly 0.75 words on average - that a language model reads and generates one piece at a time. Tokens are not words, syllables, or characters. They are subword fragments determined by the model's vocabulary, which is why "token" and "tokenization" count differently than you might expect.</p>
   </div>
 
   <p>Here is what that looks like in practice. The sentence "The quick brown fox" breaks into approximately five tokens: "The", " quick", " brown", " fox". But a word like "unbelievable" might split into three tokens: "un", "believ", "able". Rare words, technical jargon, and words in languages other than English almost always cost more tokens per word.</p>
@@ -276,51 +276,51 @@
 
   <h3>Why AI Models Use Tokens Instead of Words</h3>
 
-  <p>Tokens exist because language models are trained on raw text data. The tokenization system — called a <strong>Byte Pair Encoding (BPE)</strong> vocabulary — groups common character sequences together. This lets the model handle any text, including code, URLs, numbers, and emoji, without needing a separate rule for every possible word in every language.</p>
+  <p>Tokens exist because language models are trained on raw text data. The tokenization system - called a <strong>Byte Pair Encoding (BPE)</strong> vocabulary - groups common character sequences together. This lets the model handle any text, including code, URLs, numbers, and emoji, without needing a separate rule for every possible word in every language.</p>
 
   <p>OpenAI uses a tokenizer called <strong>tiktoken</strong>. You can paste any text into the OpenAI tokenizer playground and see exactly how it splits. Claude and Gemini use similar but not identical tokenizers, so the same sentence may cost slightly different token amounts across models.</p>
 
   <h3>Code and Numbers Cost More Tokens Than You Think</h3>
 
-  <p>Plain English prose is the most token-efficient content. Code, JSON, HTML, and mathematical expressions cost significantly more tokens per line. A 200-line Python function might consume 800–1,200 tokens. This matters if you are using AI via API and pasting code for review — you are spending tokens faster than the word count suggests.</p>
+  <p>Plain English prose is the most token-efficient content. Code, JSON, HTML, and mathematical expressions cost significantly more tokens per line. A 200-line Python function might consume 800–1,200 tokens. This matters if you are using AI via API and pasting code for review - you are spending tokens faster than the word count suggests.</p>
 
   <h2 id="context-window">Context Windows: Why AI Has a Memory Limit</h2>
 
-  <p>Every AI model has a <strong>context window</strong> — the maximum number of tokens it can hold in active memory at one time. This includes both what you send (input) and what the model generates (output). Once the combined total hits the limit, something must be dropped.</p>
+  <p>Every AI model has a <strong>context window</strong> - the maximum number of tokens it can hold in active memory at one time. This includes both what you send (input) and what the model generates (output). Once the combined total hits the limit, something must be dropped.</p>
 
   <h3>What Happens When You Hit the Limit</h3>
 
   <p>Different models handle context overflow differently. Some truncate the oldest messages silently. Others return an error. Some simply stop generating output mid-sentence. The result from the user's perspective is always the same: the conversation breaks in a way that feels random or frustrating.</p>
 
-  <p>Context windows in 2026 are dramatically larger than they were two years ago. GPT-4o supports 128,000 tokens. Claude 3.5 Sonnet handles 200,000 tokens. Gemini 1.5 Pro goes up to 2,000,000 tokens — enough to hold an entire novel and still have room to answer questions about it. But larger windows do not mean unlimited. They mean longer before you hit the wall.</p>
+  <p>Context windows in 2026 are dramatically larger than they were two years ago. GPT-4o supports 128,000 tokens. Claude 3.5 Sonnet handles 200,000 tokens. Gemini 1.5 Pro goes up to 2,000,000 tokens - enough to hold an entire novel and still have room to answer questions about it. But larger windows do not mean unlimited. They mean longer before you hit the wall.</p>
 
   <div class="mdl-callout">
-    <strong>Practical context check:</strong> 128,000 tokens is roughly 96,000 English words — about the length of a typical business book. If your conversation thread is shorter than that, you are unlikely to hit GPT-4o's limit. But paste a 200-page PDF and ask multiple follow-up questions and you will get there quickly.
+    <strong>Practical context check:</strong> 128,000 tokens is roughly 96,000 English words - about the length of a typical business book. If your conversation thread is shorter than that, you are unlikely to hit GPT-4o's limit. But paste a 200-page PDF and ask multiple follow-up questions and you will get there quickly.
   </div>
 
   <h2 id="token-pricing">Token Pricing in 2026: Input vs Output Tokens</h2>
 
-  <p>When you use AI through an API — meaning you are building something, not just chatting on a website — you pay per token. There are two categories: <strong>input tokens</strong> (everything you send to the model) and <strong>output tokens</strong> (everything the model generates back).</p>
+  <p>When you use AI through an API - meaning you are building something, not just chatting on a website - you pay per token. There are two categories: <strong>input tokens</strong> (everything you send to the model) and <strong>output tokens</strong> (everything the model generates back).</p>
 
   <p>Output tokens consistently cost more than input tokens, often by 3–5 times. The reason is computational: generating text requires far more processing than reading text. Each output token is a new prediction the model makes from scratch, while input tokens are processed in a single efficient pass.</p>
 
   <h3>Real 2026 Pricing Examples</h3>
 
-  <p>Here is a worked example. You send a 500-word prompt to GPT-4o (approximately 667 input tokens). GPT-4o generates a 1,000-word response (approximately 1,333 output tokens). At current pricing ($2.50 per million input tokens, $10 per million output tokens), that single exchange costs: $0.0017 for input + $0.013 for output = roughly $0.015 per exchange. At 1,000 exchanges per day, that is $15 per day — or $450 per month for one busy user or application.</p>
+  <p>Here is a worked example. You send a 500-word prompt to GPT-4o (approximately 667 input tokens). GPT-4o generates a 1,000-word response (approximately 1,333 output tokens). At current pricing ($2.50 per million input tokens, $10 per million output tokens), that single exchange costs: $0.0017 for input + $0.013 for output = roughly $0.015 per exchange. At 1,000 exchanges per day, that is $15 per day - or $450 per month for one busy user or application.</p>
 
-  <p>Scale this to a business sending 50,000 exchanges per day and the bill becomes $750 per day. Token efficiency is not just a technical curiosity — it is a direct cost variable for anyone building AI applications. For a deeper look at building cost-efficient AI workflows, see our guide on <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n vs Make vs Zapier for AI automation</a>.</p>
+  <p>Scale this to a business sending 50,000 exchanges per day and the bill becomes $750 per day. Token efficiency is not just a technical curiosity - it is a direct cost variable for anyone building AI applications. For a deeper look at building cost-efficient AI workflows, see our guide on <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">n8n vs Make vs Zapier for AI automation</a>.</p>
 
   <h2 id="why-ai-forgets">Why AI "Forgets" Earlier Parts of Long Conversations</h2>
 
-  <p>AI models do not have memory in the way humans do. Each time you send a message, the system sends the entire conversation history — every message from both you and the model — back to the model as fresh input. This is called the <strong>context window</strong> being "filled" with conversation history.</p>
+  <p>AI models do not have memory in the way humans do. Each time you send a message, the system sends the entire conversation history - every message from both you and the model - back to the model as fresh input. This is called the <strong>context window</strong> being "filled" with conversation history.</p>
 
   <p>When the accumulated conversation exceeds the model's limit, the system must make a choice: what gets dropped? Most implementations remove the oldest messages first. The model then responds with no knowledge of what was said at the start of your chat. To the user, it looks like amnesia. The technical cause is token budget exhaustion.</p>
 
   <h3>Why This Cannot Be Fully Solved by Bigger Context Windows</h3>
 
-  <p>Even with Gemini's 2-million-token window, there are still limits. More importantly, larger context windows cost more per request — because every token in that window is processed. A system that holds 2 million tokens of context and responds to each message is billing you for 2 million input tokens every single time. Efficient systems summarize or compress older context rather than holding everything verbatim.</p>
+  <p>Even with Gemini's 2-million-token window, there are still limits. More importantly, larger context windows cost more per request - because every token in that window is processed. A system that holds 2 million tokens of context and responds to each message is billing you for 2 million input tokens every single time. Efficient systems summarize or compress older context rather than holding everything verbatim.</p>
 
-  <p>Understanding this dynamic is essential if you are using AI agents for long-running tasks — a topic covered in detail in our <a href="/blog/ai-agents-explained-2026">AI agents explained guide</a>.</p>
+  <p>Understanding this dynamic is essential if you are using AI agents for long-running tasks - a topic covered in detail in our <a href="/blog/ai-agents-explained-2026">AI agents explained guide</a>.</p>
 
   <h2 id="use-fewer-tokens">How to Use Fewer Tokens Without Losing Quality</h2>
 
@@ -328,7 +328,7 @@
 
   <h3>1. Use Bullet Points Instead of Paragraphs in Prompts</h3>
 
-  <p>A paragraph explaining your task in flowing sentences takes more tokens than a bulleted list of the same instructions. "Please write a 500-word product description for a wireless keyboard that is compact, has RGB lighting, works on Mac and Windows, and costs under $80" uses roughly 40 tokens. A bulleted version of the same instructions saves 5–8 tokens per instruction — small per request, significant at scale.</p>
+  <p>A paragraph explaining your task in flowing sentences takes more tokens than a bulleted list of the same instructions. "Please write a 500-word product description for a wireless keyboard that is compact, has RGB lighting, works on Mac and Windows, and costs under $80" uses roughly 40 tokens. A bulleted version of the same instructions saves 5–8 tokens per instruction - small per request, significant at scale.</p>
 
   <h3>2. Reference, Don't Repeat</h3>
 
@@ -344,7 +344,7 @@
 
   <h3>5. Be Specific, Not Comprehensive, in Your System Prompt</h3>
 
-  <p>System prompts — the instructions that define AI behavior before you even type — are charged as input tokens on every single request. A 2,000-token system prompt costs those 2,000 tokens on every API call. Keep system prompts lean: define the role and constraints, skip the examples unless they are truly necessary.</p>
+  <p>System prompts - the instructions that define AI behavior before you even type - are charged as input tokens on every single request. A 2,000-token system prompt costs those 2,000 tokens on every API call. Keep system prompts lean: define the role and constraints, skip the examples unless they are truly necessary.</p>
 
   <h2 id="comparison-table">AI Model Token Limits &amp; Prices Comparison 2026</h2>
 
@@ -412,7 +412,7 @@
   </table>
   <p><em>*Llama pricing varies by hosting provider. Self-hosted cost depends on compute.</em></p>
 
-  <p>Tokens are the unit of value exchange between you and every AI model you use. The more you understand how they work — what they cost, why they run out, and how to use them efficiently — the more control you have over what AI can do for you. For businesses using <a href="/ai-agent-automation-services">AI agent automation services</a>, token management is often the difference between a profitable system and one that bleeds cost at scale.</p>
+  <p>Tokens are the unit of value exchange between you and every AI model you use. The more you understand how they work - what they cost, why they run out, and how to use them efficiently - the more control you have over what AI can do for you. For businesses using <a href="/ai-agent-automation-services">AI agent automation services</a>, token management is often the difference between a profitable system and one that bleeds cost at scale.</p>
 
 </article>
 
@@ -420,7 +420,7 @@
   <div class="mdl-cta-inner">
     <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
     <h2>Need Help Implementing AI in Your Business?</h2>
-    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand — we build systems that get results.</p>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand - we build systems that get results.</p>
     <div class="mdl-cta-services">
       <span>✅ SEO &amp; Content Marketing</span>
       <span>✅ AI Automation &amp; n8n Workflows</span>
@@ -439,12 +439,12 @@
 
   <div class="mdl-faq-item">
     <h3>What is a token in AI?</h3>
-    <p>A token is a small chunk of text — roughly 0.75 words on average — that AI models use as their basic unit of reading and writing. Tokens are not full words. The word "unbelievable" might be three tokens: "un", "believ", "able". AI models process text as a stream of tokens, not a stream of words, which is why token counts and word counts are always different numbers.</p>
+    <p>A token is a small chunk of text - roughly 0.75 words on average - that AI models use as their basic unit of reading and writing. Tokens are not full words. The word "unbelievable" might be three tokens: "un", "believ", "able". AI models process text as a stream of tokens, not a stream of words, which is why token counts and word counts are always different numbers.</p>
   </div>
 
   <div class="mdl-faq-item">
     <h3>Why does AI stop mid-sentence?</h3>
-    <p>AI cuts off when it hits its maximum output token limit for a single response. If your prompt is very long and uses most of the available token budget, the model has fewer tokens left to generate its reply. When that budget runs out, generation stops — even mid-sentence. Starting a shorter prompt or asking for a shorter response fixes this in most cases.</p>
+    <p>AI cuts off when it hits its maximum output token limit for a single response. If your prompt is very long and uses most of the available token budget, the model has fewer tokens left to generate its reply. When that budget runs out, generation stops - even mid-sentence. Starting a shorter prompt or asking for a shorter response fixes this in most cases.</p>
   </div>
 
   <div class="mdl-faq-item">
@@ -454,22 +454,22 @@
 
   <div class="mdl-faq-item">
     <h3>Why does AI forget earlier parts of a long conversation?</h3>
-    <p>Every message you send includes all prior conversation history as input tokens. When the total exceeds the model's context window limit, the oldest messages get dropped to make room. The AI has no memory of what was dropped. This is not a bug — it is a fundamental design constraint of transformer-based language models. Starting a new chat resets the counter.</p>
+    <p>Every message you send includes all prior conversation history as input tokens. When the total exceeds the model's context window limit, the oldest messages get dropped to make room. The AI has no memory of what was dropped. This is not a bug - it is a fundamental design constraint of transformer-based language models. Starting a new chat resets the counter.</p>
   </div>
 
   <div class="mdl-faq-item">
     <h3>Which AI model has the largest context window in 2026?</h3>
-    <p>Gemini 1.5 Pro has the largest publicly available context window in 2026 at 2,000,000 tokens — enough to process an entire novel plus extensive follow-up discussion. Claude 3.5 Sonnet supports 200,000 tokens, which handles most long-document tasks. GPT-4o supports 128,000 tokens. Larger context windows cost more per request because every token in the window is processed each time.</p>
+    <p>Gemini 1.5 Pro has the largest publicly available context window in 2026 at 2,000,000 tokens - enough to process an entire novel plus extensive follow-up discussion. Claude 3.5 Sonnet supports 200,000 tokens, which handles most long-document tasks. GPT-4o supports 128,000 tokens. Larger context windows cost more per request because every token in the window is processed each time.</p>
   </div>
 </section>
 
 <div class="mdl-references">
   <h2>References &amp; Further Reading</h2>
   <ul>
-    <li><a href="https://platform.openai.com/tokenizer" target="_blank" rel="noopener">OpenAI Tokenizer — Interactive tool to see exactly how text splits into tokens for GPT models</a></li>
-    <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic Pricing — Official Claude token pricing for Haiku, Sonnet, and Opus models</a></li>
-    <li><a href="https://ai.google.dev/pricing" target="_blank" rel="noopener">Google AI Pricing — Official Gemini token pricing for Flash and Pro models</a></li>
-    <li><a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">OpenAI API Pricing — Current GPT-4o and GPT-4o Mini token rates</a></li>
+    <li><a href="https://platform.openai.com/tokenizer" target="_blank" rel="noopener">OpenAI Tokenizer - Interactive tool to see exactly how text splits into tokens for GPT models</a></li>
+    <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic Pricing - Official Claude token pricing for Haiku, Sonnet, and Opus models</a></li>
+    <li><a href="https://ai.google.dev/pricing" target="_blank" rel="noopener">Google AI Pricing - Official Gemini token pricing for Flash and Pro models</a></li>
+    <li><a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">OpenAI API Pricing - Current GPT-4o and GPT-4o Mini token rates</a></li>
   </ul>
 </div>
 
