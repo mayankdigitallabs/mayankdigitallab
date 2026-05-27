@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import Image from "next/image";
 import { MapPin, Phone, Mail, Clock, CalendarDays } from "lucide-react";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { FAQAccordion } from "@/components/FAQAccordion";
@@ -132,17 +133,30 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactFaqSchema) }} />
 
       <section className="bg-ink-900 pb-16 pt-20 text-white sm:pt-24">
-        <Container className="max-w-4xl">
-          <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-            Contact
-          </p>
-          <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Let&apos;s Build Your Next Growth Engine
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            Share your goals, current marketing challenges, and growth targets. We&apos;ll respond with a practical
-            roadmap tailored to your business.
-          </p>
+        <Container className="max-w-6xl">
+          <div className="grid items-center gap-10 lg:grid-cols-[1fr_420px]">
+            <div>
+              <p className="mb-4 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
+                Contact
+              </p>
+              <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
+                Let&apos;s Build Your Next Growth Engine
+              </h1>
+              <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
+                Share your goals, current marketing challenges, and growth targets. We&apos;ll respond with a practical
+                roadmap tailored to your business.
+              </p>
+            </div>
+            <div className="relative hidden h-80 overflow-hidden rounded-2xl lg:block">
+              <Image
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                alt="Contact Mayank Digital Labs for digital marketing and AI automation services"
+                fill
+                className="object-cover"
+                priority
+              />
+            </div>
+          </div>
         </Container>
       </section>
 

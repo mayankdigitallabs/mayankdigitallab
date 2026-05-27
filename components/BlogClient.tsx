@@ -428,7 +428,7 @@ const coverImages: Record<string, string> = {
   "ai-emergent-behavior-guide-2026":
     "https://images.pexels.com/photos/8386445/pexels-photo-8386445.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-tokens-explained-2026":
-    "https://images.pexels.com/photos/18069695/pexels-photo-18069695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/18069695/pexels-photo-18069695.png?auto=compress&cs=tinysrgb&w=800",
   "ai-job-losses-2026":
     "https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-meeting-bots-zoom-otter-2026":
