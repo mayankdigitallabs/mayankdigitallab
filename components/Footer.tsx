@@ -97,7 +97,7 @@ export function Footer() {
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <a href="/checkout" aria-label="Pay with Razorpay">
                 <img
-                  src="/razorpay-logo.png"
+                  src="/razorpay-logo.svg"
                   alt="Pay with Razorpay"
                   width="140"
                   height="36"
