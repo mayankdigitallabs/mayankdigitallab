@@ -140,7 +140,7 @@ export default function ContactPage() {
           <>
             Speak to the team<br />
             growing your<br />
-            <span style={{ color: "#d4820a" }}>digital brand.</span>
+            <span style={{ color: "#d4820a", whiteSpace: "nowrap" }}>digital brand.</span>
           </>
         }
         subtitle="Tell us about your business goals and marketing challenges. We reply within one business day with a practical roadmap."
