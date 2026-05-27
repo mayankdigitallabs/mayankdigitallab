@@ -23,10 +23,10 @@ export function PageBanner({
   priority = true,
 }: PageBannerProps) {
   return (
-    <section className="relative min-h-[460px] overflow-hidden">
+    <section style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
       <style
         dangerouslySetInnerHTML={{
-          __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');`,
+          __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');`,
         }}
       />
       <Image
@@ -35,47 +35,64 @@ export function PageBanner({
         fill
         className="object-cover"
         priority={priority}
-        quality={80}
+        quality={85}
       />
-      <div className="absolute inset-0 bg-black/60" />
+      <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,8,0.62)" }} />
 
-      <div className="relative z-10 mx-auto max-w-[1280px] px-6 py-16 sm:px-10 sm:py-20 lg:py-24">
-        <div className={right ? "grid items-end gap-12 lg:grid-cols-[1fr_1px_340px]" : ""}>
-
-          {/* ── Left ── */}
-          <div>
-            {label && (
-              <div className="mb-6 flex items-center gap-3">
-                <span style={{ fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a" }}>
-                  {label}
-                </span>
-                <div style={{ height: 1, width: 40, background: "#d4820a" }} />
-              </div>
-            )}
-            <h1 style={{ fontFamily: "'Inter',sans-serif", fontSize: "clamp(3.2rem,8vw,7rem)", fontWeight: 500, lineHeight: 0.96, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
-              {heading}
-            </h1>
-            {subtitle && (
-              <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 15, lineHeight: 1.7, color: "rgba(255,255,255,0.58)", maxWidth: 480, marginTop: 24 }}>
-                {subtitle}
-              </p>
-            )}
-            {cta && <div className="mt-8">{cta}</div>}
-          </div>
-
-          {/* ── Divider ── */}
-          {right && (
-            <div
-              className="hidden lg:block"
-              style={{ height: 220, width: 1, background: "rgba(255,255,255,0.15)", justifySelf: "center" }}
-            />
+      {/* Full-bleed grid — no max-width container */}
+      <div
+        style={{
+          position: "relative",
+          zIndex: 1,
+          minHeight: 640,
+          display: "grid",
+          gridTemplateColumns: right ? "1fr 1px 400px" : "1fr",
+          alignItems: "center",
+        }}
+      >
+        {/* ── Left ── */}
+        <div style={{ padding: "72px 56px 72px 64px" }}>
+          {label && (
+            <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 28 }}>
+              <span style={{ fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a" }}>
+                {label}
+              </span>
+              <div style={{ height: 1, width: 44, background: "#d4820a" }} />
+            </div>
           )}
-
-          {/* ── Right ── */}
-          {right && (
-            <div className="hidden lg:block">{right}</div>
+          <h1 style={{
+            fontFamily: "'Inter',sans-serif",
+            fontSize: "clamp(3rem,8vw,7.5rem)",
+            fontWeight: 500,
+            lineHeight: 0.95,
+            letterSpacing: "-0.03em",
+            color: "#F5F1E8",
+            margin: 0,
+          }}>
+            {heading}
+          </h1>
+          {subtitle && (
+            <p style={{ fontFamily: "'Inter',sans-serif", fontSize: 15, lineHeight: 1.72, color: "rgba(255,255,255,0.55)", maxWidth: 500, marginTop: 28 }}>
+              {subtitle}
+            </p>
           )}
+          {cta && <div style={{ marginTop: 32 }}>{cta}</div>}
         </div>
+
+        {/* ── Vertical divider ── */}
+        {right && (
+          <div
+            className="hidden lg:block"
+            style={{ height: "60%", width: 1, background: "rgba(255,255,255,0.18)", alignSelf: "center" }}
+          />
+        )}
+
+        {/* ── Right ── */}
+        {right && (
+          <div className="hidden lg:block" style={{ padding: "72px 64px 72px 56px" }}>
+            {right}
+          </div>
+        )}
       </div>
     </section>
   );
