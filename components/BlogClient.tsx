@@ -509,9 +509,9 @@ const coverImages: Record<string, string> = {
   // AI border surveillance - smart fence cameras
   "ai-border-surveillance-india-smart-fence-2026":
     "https://images.pexels.com/photos/3779760/pexels-photo-3779760.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI submarine detection - deep ocean
+  // AI submarine detection - deep ocean water
   "ai-submarine-detection-guide-2026":
-    "https://images.pexels.com/photos/1295138/pexels-photo-1295138.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/417142/pexels-photo-417142.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI crop disease detection - diseased leaf closeup
   "ai-crop-disease-detection-farmers-2026":
     "https://images.pexels.com/photos/2518861/pexels-photo-2518861.jpeg?auto=compress&cs=tinysrgb&w=800",
