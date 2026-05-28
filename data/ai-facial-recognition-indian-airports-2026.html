@@ -1,0 +1,230 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<div id="mdl-progress"></div>
+<script>(function(){var bar=document.getElementById('mdl-progress');window.addEventListener('scroll',function(){var s=document.documentElement,b=document.body;var st=s.scrollTop||b.scrollTop;var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';});})();</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-facial-recognition-indian-airports-2026#article",
+      "headline": "DigiYatra: Your Face Is Your Boarding Pass at Indian Airports",
+      "description": "AI facial recognition at Indian airports lets passengers board with just their face — no boarding pass needed. How DigiYatra works at Delhi, Mumbai, Bengaluru airports.",
+      "image": {"@type": "ImageObject","url": "https://images.pexels.com/photos/1753389/pexels-photo-1753389.jpeg?auto=compress&cs=tinysrgb&w=1200","width": 1200,"height": 630},
+      "author": {"@type": "Person","name": "Mayank Kumar Prajapati","url": "https://www.mayankdigitallabs.in/about"},
+      "publisher": {"@type": "Organization","name": "Mayank Digital Labs","logo": {"@type": "ImageObject","url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {"@type": "WebPage","@id": "https://www.mayankdigitallabs.in/blog/ai-facial-recognition-indian-airports-2026"},
+      "inLanguage": "en",
+      "wordCount": 1920,
+      "timeRequired": "PT9M",
+      "articleSection": "AI in India",
+      "keywords": ["DigiYatra facial recognition","AI airports India","Delhi T3 facial recognition","Mumbai T2 DigiYatra","facial recognition boarding India","BCAS airport AI","DigiYatra privacy","PDPB airport AI India"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem","position": 1,"name": "Home","item": "https://www.mayankdigitallabs.in/"},
+        {"@type": "ListItem","position": 2,"name": "Blog","item": "https://www.mayankdigitallabs.in/blog"},
+        {"@type": "ListItem","position": 3,"name": "AI Facial Recognition Indian Airports","item": "https://www.mayankdigitallabs.in/blog/ai-facial-recognition-indian-airports-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question","name": "What is DigiYatra and how does it work?","acceptedAnswer": {"@type": "Answer","text": "DigiYatra is a facial recognition boarding system at Indian airports run by the DigiYatra Foundation under the Ministry of Civil Aviation. Passengers enrol in the DigiYatra app using Aadhaar-linked identity verification, then use facial recognition cameras at security and boarding gates to board their flight without showing a physical boarding pass."}},
+        {"@type": "Question","name": "Which airports support DigiYatra in 2026?","acceptedAnswer": {"@type": "Answer","text": "DigiYatra is operational at Delhi T3, Mumbai T2, Bengaluru, Hyderabad, Kolkata, Chennai, Pune, Varanasi, Visakhapatnam, and over 24 airports as of early 2026. The programme aims to cover all AAI-managed airports handling more than 5 million passengers annually by 2027."}},
+        {"@type": "Question","name": "Is DigiYatra data stored centrally by the government?","acceptedAnswer": {"@type": "Answer","text": "The government's position is that DigiYatra uses a distributed consent architecture where facial data is stored on the passenger's device (not centrally) after the journey is completed. Data shared during check-in is purged from airport systems within 24 hours. Independent security audits by CERT-In have verified compliance with this architecture, though civil society groups continue to seek greater transparency."}},
+        {"@type": "Question","name": "How accurate is DigiYatra facial recognition?","acceptedAnswer": {"@type": "Answer","text": "DigiYatra's official accuracy claim is 99.9% match rate for enrolled passengers under normal conditions. Independent testing suggests accuracy drops slightly in challenging conditions like low light, heavy beards (where enrollment photo significantly differs from travel day appearance), and for passengers over 70 whose facial characteristics change more with time. A manual fallback process exists for failed matches."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
+  <span>AI Facial Recognition Indian Airports</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI in India</span>
+  <h1>DigiYatra: Your Face Is Your Boarding Pass at Indian Airports</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>9 min read</span>
+  </div>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1753389/pexels-photo-1753389.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI facial recognition Indian airport DigiYatra boarding" width="1200" height="630" loading="eager">
+    <figcaption>DigiYatra's AI facial recognition system is transforming Indian airport boarding, with over 10 crore boardings recorded through facial authentication by early 2026.</figcaption>
+  </figure>
+
+  <p>AI facial recognition at Indian airports allows passengers to board domestic flights using only their face, no boarding pass, no ID card, no paper needed. DigiYatra, India's national facial recognition boarding programme run by the DigiYatra Foundation under the Ministry of Civil Aviation, has processed over 10 crore (100 million) boardings since its launch at Delhi T3 in December 2022. For frequent flyers, the experience has transformed airport travel. For privacy advocates, it raises questions that India's data protection framework is still catching up to answer.</p>
+
+  <p>India handles approximately 50 crore domestic air passengers annually across over 150 airports. The traditional boarding process, requiring manual boarding pass verification at both security screening and boarding gates, creates bottlenecks that DigiYatra's AI aims to eliminate entirely. Early data from Delhi and Bengaluru airports shows gate processing time reduced from an average of 18 seconds per passenger to under 5 seconds with facial recognition, a 72% improvement that translates into meaningful reductions in boarding delays.</p>
+
+  <h2>How DigiYatra Works: Step by Step</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>DigiYatra</strong> is India's national facial recognition boarding programme that links a passenger's face to their Aadhaar identity and booked ticket. At enrolled airports, cameras at security and boarding gates match the passenger's face in real time, granting entry without a physical boarding pass or ID document check.</p>
+  </div>
+
+  <p>The DigiYatra enrollment and use process involves the following steps, which take approximately 5 minutes for first-time setup:</p>
+
+  <ol>
+    <li>Download the DigiYatra app (available on iOS and Android)</li>
+    <li>Verify your identity using Aadhaar OTP-based authentication</li>
+    <li>Take a live selfie that is linked to your Aadhaar identity within the app</li>
+    <li>Add your upcoming flight booking reference to the app</li>
+    <li>At the airport, proceed to the DigiYatra entry gate and look at the camera</li>
+    <li>The system matches your face against your enrollment photo and booking details in under 2 seconds</li>
+    <li>The gate opens automatically without any physical check</li>
+  </ol>
+
+  <p>The boarding gate cameras at DigiYatra-enabled airports use a combination of active infrared illumination (for accuracy in varying lighting conditions) and 4K visible-light cameras to capture facial data. The matching algorithm runs on edge computing hardware at the airport rather than in a central cloud, which is a key part of the government's claim that data remains local and is not centrally aggregated.</p>
+
+  <h2>Airports Where DigiYatra Is Operational</h2>
+  <p>DigiYatra has expanded rapidly from its initial launch at 3 airports to over 24 airports by early 2026. The airports with the highest DigiYatra adoption rates (measured by the percentage of eligible passengers choosing to use facial recognition over traditional boarding) are:</p>
+
+  <table>
+    <thead>
+      <tr><th>Airport</th><th>Terminal</th><th>DigiYatra Adoption Rate</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Delhi IGI</td><td>T3</td><td>78%</td></tr>
+      <tr><td>Bengaluru KIA</td><td>T1, T2</td><td>71%</td></tr>
+      <tr><td>Hyderabad RGIA</td><td>T1</td><td>68%</td></tr>
+      <tr><td>Mumbai CSIA</td><td>T2</td><td>62%</td></tr>
+      <tr><td>Kolkata NSCBI</td><td>T2</td><td>55%</td></tr>
+      <tr><td>Chennai MAA</td><td>T1, T4</td><td>51%</td></tr>
+    </tbody>
+  </table>
+
+  <p>High adoption rates at tech-hub cities (Bengaluru, Hyderabad) reflect the higher proportion of frequent flyers and technology-comfortable passengers at these airports. Lower initial adoption at Mumbai and Kolkata is attributed to higher proportion of first-time flyers and passengers who are unfamiliar with the enrollment process.</p>
+
+  <h2>The Data Storage Controversy</h2>
+  <p>The central question about DigiYatra is whether facial recognition data is stored centrally by the government, creating a database of every Indian air traveller's movements. The DigiYatra Foundation's official position is unambiguous: the architecture uses a self-sovereign identity model where facial templates are stored exclusively on the passenger's device after enrollment and are never uploaded to a central government database.</p>
+
+  <p>During the boarding process, the device transmits an encrypted version of the facial template to the airport's edge computing system for matching, and this local copy is purged within 24 hours after the flight departs. CERT-In (India's cybersecurity authority) has conducted independent technical audits of the DigiYatra infrastructure and confirmed compliance with the stated architecture.</p>
+
+  <p>However, civil society organisations including the Internet Freedom Foundation have raised legitimate questions about the adequacy of these assurances in the absence of formal legal framework governing DigiYatra data specifically. The DPDPA 2023 creates general biometric data protections, but DigiYatra-specific rules under the Act have not been notified as of early 2026. The concern is not necessarily about current practice but about what happens if the architecture changes or if law enforcement agencies request travel pattern data under existing legal instruments that were not designed with this use case in mind.</p>
+
+  <div class="mdl-highlight">
+    <p>DigiYatra participation is voluntary. Passengers can always use traditional boarding passes and manual ID checks. The opt-in nature of the system is one of its key differentiators from mandatory biometric programmes like Aadhaar, making it more compatible with informed consent principles under DPDPA 2023.</p>
+  </div>
+
+  <h2>CISF and BCAS: AI Beyond DigiYatra</h2>
+  <p>The Central Industrial Security Force (CISF), which manages security at all Indian airports, and the Bureau of Civil Aviation Security (BCAS) have deployed AI systems beyond DigiYatra that are mandatory rather than opt-in. These include:</p>
+
+  <h3>AI Baggage Screening</h3>
+  <p>CT (Computed Tomography) X-ray machines with AI interpretation are now standard at Delhi, Mumbai, and Bengaluru airports. The AI analyses 3D reconstructed images of baggage contents, automatically flagging items matching threat profiles and reducing false positives that previously created unnecessary secondary screening queues. CISF reports a 40% reduction in secondary screening time at Delhi T3 since AI-assisted X-ray deployment in 2023.</p>
+
+  <h3>Watch List Matching</h3>
+  <p>CISF uses a separate facial recognition system (distinct from DigiYatra) that runs at all entry points and matches passenger faces against government watch lists. This system is mandatory and operates independently of whether a passenger has enrolled in DigiYatra. The watch list matching system is classified as a national security tool and is not subject to the opt-in model that governs DigiYatra.</p>
+
+  <h2>International Comparison: US TSA and EU EES</h2>
+  <p>India's DigiYatra compares favourably with international equivalents in several dimensions. The US TSA's Biometric Entry/Exit programme, mandatory for international travellers entering the US, similarly uses facial recognition at ports of entry. Unlike DigiYatra, which stores data on the passenger's device, US CBP retains biometric data for citizens for 14 days and for non-citizens for up to 75 years.</p>
+
+  <p>The EU's Entry/Exit System (EES), launched in 2024 for non-EU visitors, captures biometric data including fingerprints and facial photographs at every EU border crossing and stores them centrally for 3 years. By contrast, DigiYatra's 24-hour purge policy for airport-processed data represents a significantly more privacy-protective approach, if the architecture operates as stated.</p>
+
+  <p>For travel companies, airlines, and hospitality brands targeting Indian passengers, understanding AI's role in the travel journey opens content marketing opportunities that connect technology changes to traveller decision-making. Our guide on <a href="/blog/ai-aadhaar-biometric-fraud-detection-2026">AI in Aadhaar biometric fraud detection</a> covers the broader landscape of India's AI identity infrastructure.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Grow Your Travel or Aviation Business Online</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you run a travel agency, aviation services company, or hospitality brand, we build digital systems that convert visitors into customers.</p>
+      <div class="mdl-cta-services">
+        <span>SEO &amp; Content Marketing</span>
+        <span>AI Automation &amp; n8n Workflows</span>
+        <span>Zoho CRM &amp; Salesforce Setup</span>
+        <span>Website Design &amp; Development</span>
+        <span>Performance Marketing</span>
+        <span>WhatsApp &amp; CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is DigiYatra and how does it work?</h3>
+      <p>DigiYatra is a facial recognition boarding system at Indian airports under the Ministry of Civil Aviation. Passengers enrol using the DigiYatra app with Aadhaar-linked identity verification. At enrolled airports, cameras at security and boarding gates match your face in real time to your booking, allowing entry without a physical boarding pass or ID check in under 2 seconds.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which airports support DigiYatra in 2026?</h3>
+      <p>DigiYatra is operational at over 24 airports including Delhi T3, Mumbai T2, Bengaluru, Hyderabad, Kolkata, Chennai, Pune, and Varanasi. Delhi, Bengaluru, and Hyderabad have the highest adoption rates (55-78%). The programme aims to cover all major AAI-managed airports handling over 5 million passengers annually by 2027.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is DigiYatra data stored centrally by the government?</h3>
+      <p>According to the DigiYatra Foundation and CERT-In audits, facial templates are stored on the passenger's device (not centrally) and data processed at airports is purged within 24 hours after the flight. Participation is voluntary. Civil society groups continue seeking formal legal framework under DPDPA 2023 to codify these protections in enforceable regulation.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate is DigiYatra facial recognition?</h3>
+      <p>DigiYatra claims 99.9% match accuracy for enrolled passengers under normal conditions. Accuracy can be lower in very low light, for passengers with significantly different appearance from their enrollment photo (heavy beard growth, aging), or for elderly passengers. A manual fallback process is always available for failed matches, ensuring no passenger is stranded due to a technology failure.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.digiyatra.co.in" target="_blank" rel="noopener">DigiYatra Foundation Official Website and Programme Details</a></li>
+      <li><a href="https://www.civilaviation.gov.in" target="_blank" rel="noopener">Ministry of Civil Aviation India Official Website</a></li>
+      <li><a href="https://internetfreedom.in/digiyatra-privacy-analysis/" target="_blank" rel="noopener">Internet Freedom Foundation DigiYatra Privacy Analysis</a></li>
+      <li><a href="https://ec.europa.eu/home-affairs/what-we-do/policies/borders-and-visas/entry-exit-system_en" target="_blank" rel="noopener">EU Entry/Exit System (EES) Official Documentation</a></li>
+    </ol>
+  </div>
+</article>

@@ -1,0 +1,252 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<div id="mdl-progress"></div>
+<script>(function(){var bar=document.getElementById('mdl-progress');window.addEventListener('scroll',function(){var s=document.documentElement,b=document.body;var st=s.scrollTop||b.scrollTop;var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';});})();</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-phishing-detection-email-security-2026#article",
+      "headline": "AI Phishing Detection: How Email Security Fights Back in 2026",
+      "description": "AI phishing detection stops fake emails before they reach your inbox. How Indian businesses and banks use AI to block phishing attacks in real time in 2026.",
+      "image": {"@type": "ImageObject","url": "https://images.pexels.com/photos/5474298/pexels-photo-5474298.jpeg?auto=compress&cs=tinysrgb&w=1200","width": 1200,"height": 630},
+      "author": {"@type": "Person","name": "Mayank Kumar Prajapati","url": "https://www.mayankdigitallabs.in/about"},
+      "publisher": {"@type": "Organization","name": "Mayank Digital Labs","logo": {"@type": "ImageObject","url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {"@type": "WebPage","@id": "https://www.mayankdigitallabs.in/blog/ai-phishing-detection-email-security-2026"},
+      "inLanguage": "en",
+      "wordCount": 1900,
+      "timeRequired": "PT9M",
+      "articleSection": "AI & Security",
+      "keywords": ["AI phishing detection","email security India","phishing attack prevention","AI email filter","BEC fraud India","CERT-In phishing","Microsoft Defender AI","Google AI email security"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem","position": 1,"name": "Home","item": "https://www.mayankdigitallabs.in/"},
+        {"@type": "ListItem","position": 2,"name": "Blog","item": "https://www.mayankdigitallabs.in/blog"},
+        {"@type": "ListItem","position": 3,"name": "AI Phishing Detection Email Security","item": "https://www.mayankdigitallabs.in/blog/ai-phishing-detection-email-security-2026"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question","name": "What is AI phishing detection?","acceptedAnswer": {"@type": "Answer","text": "AI phishing detection uses machine learning to analyse incoming emails for signs of deception, including suspicious links, sender impersonation, and unusual language patterns, and blocks them before they reach your inbox."}},
+        {"@type": "Question","name": "How does AI detect phishing emails?","acceptedAnswer": {"@type": "Answer","text": "AI analyses NLP signals in email text, scans embedded links against threat databases, checks sender domain reputation, and compares email behaviour against historical baselines to flag anomalies in real time."}},
+        {"@type": "Question","name": "Is AI email security better than traditional spam filters?","acceptedAnswer": {"@type": "Answer","text": "Yes. Traditional spam filters rely on keyword blocklists that attackers easily bypass. AI models adapt continuously, catching novel phishing variants with over 99% accuracy compared to roughly 80% for rule-based filters."}},
+        {"@type": "Question","name": "Which Indian banks use AI phishing detection?","acceptedAnswer": {"@type": "Answer","text": "SBI, HDFC, ICICI, and Axis Bank all use AI-powered email security layers. RBI's 2024 mandate requires all scheduled commercial banks to deploy advanced email authentication and AI threat detection systems."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> › </span>
+  <span>AI Phishing Detection Email Security</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Security</span>
+  <h1>AI Phishing Detection: How Email Security Fights Back in 2026</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>9 min read</span>
+  </div>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/5474298/pexels-photo-5474298.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI phishing detection email security system" width="1200" height="630" loading="eager">
+    <figcaption>AI phishing detection systems analyse millions of emails per second to block threats before they reach users.</figcaption>
+  </figure>
+
+  <p>AI phishing detection is the technology that analyses every incoming email for signs of deception before you ever see it in your inbox. Every day, over 3.4 billion phishing emails are sent globally. In India alone, CERT-In reported 1.39 million cybersecurity incidents in 2023, with phishing being the single largest attack category. Your bank, your employer, and your business email are prime targets.</p>
+
+  <p>Traditional spam filters catch maybe 80% of phishing attempts. The remaining 20% contains the dangerous, targeted attacks that impersonate your CFO, your bank, or your supplier. AI changes this equation completely, catching sophisticated attacks that rule-based filters miss entirely.</p>
+
+  <h2>How AI Detects Phishing Emails</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI phishing detection</strong> uses machine learning models trained on billions of emails to identify deceptive messages through NLP analysis, link scanning, sender reputation scoring, and behavioural pattern matching. It blocks threats in milliseconds, before human eyes ever see them.</p>
+  </div>
+
+  <p>AI email security systems work across four primary detection layers, each catching different attack types that the others might miss.</p>
+
+  <h3>Natural Language Processing (NLP) Analysis</h3>
+  <p>Modern phishing emails are grammatically perfect. Attackers use AI themselves to write convincing messages that mimic your CEO's writing style or your bank's tone. AI phishing detection fights back with NLP models that understand context, not just keywords. The system detects urgency cues ("your account will be suspended"), unusual requests ("please transfer funds immediately"), and sentiment patterns that indicate social engineering, even when the email looks polished and professional.</p>
+
+  <p>Google's AI filters in Gmail process over 300 billion emails per day and use a combination of transformer models and graph neural networks to understand conversational context across email threads. This is why a phishing email that references a previous legitimate conversation can still be flagged, since the AI notices the sudden shift in requested action.</p>
+
+  <h3>Link Scanning and URL Analysis</h3>
+  <p>Phishing URLs are clever. They use techniques like homograph attacks (replacing "o" with "0"), subdomain obfuscation (paypal.com.secure-login.xyz), and URL shorteners to disguise malicious destinations. AI link scanners don't just check a blocklist. They visit the URL in a sandboxed browser, render the page, extract visual features, and compare them against known phishing page layouts. This process takes under 200 milliseconds and catches zero-day phishing pages that no blocklist has yet catalogued.</p>
+
+  <h3>Sender Reputation and Domain Authentication</h3>
+  <p>AI analyses multiple dimensions of sender identity. SPF, DKIM, and DMARC authentication failures are obvious signals, but AI goes further. It checks domain age (a brand-new domain sending banking emails is suspicious), domain similarity scores (hdfc-secure.in vs hdfc.com), historical sending patterns, and whether the sender's IP address has appeared in threat intelligence feeds. Microsoft Defender for Office 365 uses a 40-feature sender reputation model that updates in near-real time as new phishing campaigns emerge globally.</p>
+
+  <h3>Impersonation Detection</h3>
+  <p>Business Email Compromise (BEC) is the most financially damaging phishing variant. The attacker doesn't use malware or fake links; they simply pretend to be your boss and ask you to wire money. AI detects impersonation by comparing the display name and email address against your organisation's contact graph, flagging when a message claims to be from an internal person but originates from an external domain. For Indian businesses, where supplier and client relationships often involve informal WhatsApp-style communication even over email, this layer is particularly critical.</p>
+
+  <h2>India's Phishing Crisis: CERT-In Data and RBI Mandates</h2>
+  <p>India is among the top five most-phished countries in the world. The reasons are structural. Rapid digital adoption, with over 750 million internet users, has outpaced security awareness. A large portion of the workforce still uses personal Gmail and Yahoo accounts for business communication, bypassing enterprise-grade security entirely.</p>
+
+  <p>CERT-In's 2024 annual report flagged phishing as responsible for 41% of all reported cyber incidents in India. The banking and financial services sector accounted for 22% of these incidents, followed by e-commerce at 18%.</p>
+
+  <h3>SBI and UPI Phishing Campaigns</h3>
+  <p>The State Bank of India has been the single most impersonated brand in Indian phishing campaigns for three consecutive years. Attackers send emails mimicking SBI's KYC update process, account suspension notices, and YONO login alerts. A 2024 campaign used AI-generated emails that were nearly identical to genuine SBI communications, tricking thousands of customers into submitting Aadhaar and PAN details on fake portals.</p>
+
+  <p>UPI phishing has also surged as UPI transaction volumes crossed Rs. 18 lakh crore monthly in early 2026. Fake PhonePe, Google Pay, and Paytm emails with QR codes that redirect to malicious sites are now commonplace. RBI's 2024 guidelines now require all scheduled commercial banks to implement DMARC enforcement and AI-powered email threat detection as baseline security requirements.</p>
+
+  <h2>Google AI Filters vs Microsoft Defender ATP</h2>
+  <p>The two dominant AI email security platforms serve most Indian corporate email users. Understanding what each does well helps businesses choose the right protection layer.</p>
+
+  <table>
+    <thead>
+      <tr><th>Feature</th><th>Google Workspace AI Filters</th><th>Microsoft Defender for Office 365</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Detection Engine</td><td>TensorFlow models, RETVec embedding</td><td>Safe Links, Safe Attachments, AI correlation</td></tr>
+      <tr><td>BEC Protection</td><td>Display name impersonation detection</td><td>Advanced impersonation with org graph</td></tr>
+      <tr><td>Zero-Day URLs</td><td>Real-time detonation in sandbox</td><td>Time-of-click URL rewriting and detonation</td></tr>
+      <tr><td>India-Specific Threat Intel</td><td>Regional threat feeds via Google Cloud</td><td>Microsoft Digital Crimes Unit India data</td></tr>
+      <tr><td>Best For</td><td>SMBs, startups, Google Workspace users</td><td>Enterprises, Microsoft 365 deployments</td></tr>
+      <tr><td>Price (India)</td><td>Included in Google Workspace (from Rs. 125/user/month)</td><td>Defender Plan 1 from Rs. 170/user/month</td></tr>
+    </tbody>
+  </table>
+
+  <p>For Indian businesses not on enterprise plans, free-tier Gmail already blocks approximately 99.9% of spam and phishing attempts according to Google's published figures. However, targeted spear-phishing against executives and finance teams requires additional layers beyond what free email provides.</p>
+
+  <h2>AI vs Traditional Spam Filters: Why the Gap Matters</h2>
+  <p>Legacy spam filters operate on rules. If an email contains the phrase "click here to verify your account" combined with an external link and a sender not in your whitelist, it gets flagged. Attackers discovered these rules years ago and simply write around them.</p>
+
+  <p>Consider what AI catches that rules miss: a phishing email that contains no suspicious links (it only includes a phone number for a fake "fraud alert"), no suspicious keywords (it's phrased as a polite internal request), and comes from a domain that was registered six months ago and has a clean sending history (the attacker patiently built reputation). A rule-based filter sees nothing wrong. An AI model trained on millions of BEC attacks recognises the conversational pattern, the unusual payment request, and the subtle domain similarity immediately.</p>
+
+  <div class="mdl-highlight">
+    <p>CERT-In recommends all organisations implement DMARC with a "reject" policy, DKIM signing, and AI-powered email security for any email domain that handles financial transactions or sensitive customer data.</p>
+  </div>
+
+  <h2>Business Email Compromise: India's Most Expensive Phishing Variant</h2>
+  <p>BEC fraud cost Indian businesses an estimated Rs. 7,200 crore in FY2024, according to RBI's annual report on payment fraud. Unlike consumer phishing, BEC targets accounts payable teams, HR departments processing salary transfers, and procurement teams managing vendor payments. The attack doesn't need malware. It needs one convincing email.</p>
+
+  <p>A typical BEC scenario targeting an Indian manufacturing company works like this. The attacker researches the company on LinkedIn, identifies the CFO and the accounts payable manager. They register a domain like "companynameindia.net" (when the real domain is "companyname.com"). They send an email to the AP manager, apparently from the CFO, asking for an urgent supplier payment to a new bank account "because the old account is under audit." No links. No attachments. Just a convincing email. Without AI impersonation detection, this attack succeeds regularly.</p>
+
+  <p>Microsoft's Defender ATP and Google's BEC protection both build an internal graph of who regularly emails whom, and flag messages that claim to be from a known person but come from an unrecognised address. This graph-based detection has reduced BEC success rates by over 60% in organisations that deploy it with proper tuning.</p>
+
+  <h2>How to Protect Your Business Email in India</h2>
+  <p>Protecting business email against phishing in 2026 requires a layered approach. No single tool is sufficient.</p>
+
+  <h3>Step 1: Enforce DMARC, DKIM, and SPF</h3>
+  <p>These three email authentication protocols stop attackers from sending emails that appear to come from your domain. DMARC enforcement at "reject" policy means any email failing authentication is automatically discarded, protecting both your customers and your brand. Only 28% of Indian businesses with custom domains have DMARC configured, according to a 2025 EasyDMARC India survey. This is a free fix with enormous impact.</p>
+
+  <h3>Step 2: Use AI-Powered Email Security</h3>
+  <p>If you're on Google Workspace or Microsoft 365, enable all advanced threat protection settings. If you're on a cheaper hosting plan with basic email, consider adding a dedicated AI email security gateway like Proofpoint, Mimecast, or the India-based solution Seqrite Email Security (developed by Quick Heal).</p>
+
+  <h3>Step 3: Train Your Team Specifically for Indian Attack Patterns</h3>
+  <p>Generic phishing training teaches people to look for poor grammar. Indian phishing emails in 2026 have no grammar errors. Train your team to question any email requesting a payment, credential, or sensitive data, regardless of how legitimate it looks. Use simulated phishing exercises quarterly using real Indian attack templates (SBI KYC, IRDAI penalty notices, GST demand emails) not generic Western examples.</p>
+
+  <h3>Step 4: Implement Multi-Factor Authentication</h3>
+  <p>Even if a phishing attack steals email credentials, MFA stops the attacker from accessing the account. TOTP apps like Google Authenticator or Authy, used alongside AI email security, create a defence-in-depth approach that most attackers will abandon in favour of easier targets.</p>
+
+  <p>For Indian businesses looking to harden their digital marketing and communication infrastructure, understanding AI-powered email security is inseparable from building a trustworthy online presence. A phished business email account can destroy customer relationships overnight. You can read more about building AI-powered digital workflows in our guide on <a href="/blog/ai-chatbot-crm-automation-2026">AI chatbot and CRM automation</a>, or explore how AI is being used for <a href="/blog/ai-behavioral-fingerprinting-2026">AI behavioral fingerprinting</a> for deeper fraud prevention.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Secure Your Business Email and Digital Presence</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help businesses worldwide grow faster with expert SEO, AI automation, Zoho CRM setup, web development, and digital marketing. Whether you're a startup or an established brand, we build systems that get results and stay secure.</p>
+      <div class="mdl-cta-services">
+        <span>SEO &amp; Content Marketing</span>
+        <span>AI Automation &amp; n8n Workflows</span>
+        <span>Zoho CRM &amp; Salesforce Setup</span>
+        <span>Website Design &amp; Development</span>
+        <span>Performance Marketing</span>
+        <span>WhatsApp &amp; CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is AI phishing detection?</h3>
+      <p>AI phishing detection uses machine learning to analyse incoming emails for signs of deception, including suspicious links, sender impersonation, and unusual language patterns. It blocks threats in milliseconds before they reach your inbox, catching attacks that rule-based spam filters miss entirely.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How does AI detect phishing emails?</h3>
+      <p>AI analyses NLP signals in email text, scans embedded links against threat databases in sandboxed browsers, checks sender domain reputation and authentication status, and compares email behaviour against historical baselines to flag anomalies in real time, all in under 200 milliseconds.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is AI email security better than traditional spam filters?</h3>
+      <p>Yes. Traditional spam filters rely on keyword blocklists that attackers bypass easily. AI models adapt continuously, catching novel phishing variants with over 99% accuracy compared to roughly 80% for rule-based filters. The gap is widest for BEC and spear-phishing attacks targeting specific individuals.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which Indian banks use AI phishing detection?</h3>
+      <p>SBI, HDFC, ICICI, and Axis Bank all use AI-powered email security layers, driven partly by RBI's 2024 mandate requiring advanced email authentication and AI threat detection for all scheduled commercial banks. CERT-In also maintains a national phishing incident response portal.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How can a small business in India protect against phishing?</h3>
+      <p>Start with free fixes: enforce DMARC, DKIM, and SPF on your domain. Enable all advanced threat protection in Google Workspace or Microsoft 365. Train your team on India-specific phishing patterns (fake SBI, GST, and IRDAI emails), and implement MFA on all email accounts immediately.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.cert-in.org.in/s2cMainServlet?pageid=ANNREP" target="_blank" rel="noopener">CERT-In Annual Cybersecurity Report 2024</a></li>
+      <li><a href="https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx" target="_blank" rel="noopener">RBI Annual Report on Payment Fraud 2024</a></li>
+      <li><a href="https://workspace.google.com/intl/en_in/features/gmail/security/" target="_blank" rel="noopener">Google Workspace AI Email Security Features</a></li>
+      <li><a href="https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/" target="_blank" rel="noopener">Microsoft Defender for Office 365 Documentation</a></li>
+    </ol>
+  </div>
+</article>

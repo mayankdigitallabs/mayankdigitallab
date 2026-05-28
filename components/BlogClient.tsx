@@ -575,6 +575,48 @@ const coverImages: Record<string, string> = {
   // AI warehouse robots - logistics warehouse
   "ai-warehouse-robots-logistics-2026":
     "https://images.pexels.com/photos/236722/pexels-photo-236722.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI tax evasion - financial documents IT department
+  "ai-tax-evasion-detection-india-2026":
+    "https://images.pexels.com/photos/4386367/pexels-photo-4386367.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI phishing detection - email cybersecurity
+  "ai-phishing-detection-email-security-2026":
+    "https://images.pexels.com/photos/5474298/pexels-photo-5474298.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI in Aadhaar - biometric verification phone
+  "ai-aadhaar-biometric-fraud-detection-2026":
+    "https://images.pexels.com/photos/3943727/pexels-photo-3943727.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI adaptive learning - student personalised study
+  "ai-adaptive-learning-personalized-curriculum-2026":
+    "https://images.pexels.com/photos/1438072/pexels-photo-1438072.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI smart home brain - smart home technology
+  "ai-smart-home-brain-automation-2026":
+    "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI mortgage underwriting - house/property loan
+  "ai-mortgage-underwriting-home-loan-2026":
+    "https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI sports coaching - cricket/athlete training
+  "ai-sports-coaching-india-athletes-2026":
+    "https://images.pexels.com/photos/163452/pexels-photo-163452.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI quality control manufacturing - factory inspection
+  "ai-quality-control-manufacturing-2026":
+    "https://images.pexels.com/photos/3825573/pexels-photo-3825573.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI legal aid - legal documents/justice
+  "ai-legal-aid-poor-india-2026":
+    "https://images.pexels.com/photos/5673521/pexels-photo-5673521.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI loan recovery - banking/financial recovery
+  "ai-loan-recovery-default-prediction-2026":
+    "https://images.pexels.com/photos/3943732/pexels-photo-3943732.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI campus security - school/college building
+  "ai-campus-security-facial-recognition-2026":
+    "https://images.pexels.com/photos/1595391/pexels-photo-1595391.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI NEET JEE - student exam preparation
+  "ai-neet-jee-preparation-top-rankers-2026":
+    "https://images.pexels.com/photos/267669/pexels-photo-267669.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI airports DigiYatra - airport terminal
+  "ai-facial-recognition-indian-airports-2026":
+    "https://images.pexels.com/photos/1753389/pexels-photo-1753389.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI urban planning smart cities - city skyline
+  "ai-urban-planning-smart-cities-india-2026":
+    "https://images.pexels.com/photos/374074/pexels-photo-374074.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
