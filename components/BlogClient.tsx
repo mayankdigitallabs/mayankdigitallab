@@ -426,7 +426,7 @@ const coverImages: Record<string, string> = {
   "ai-slop-fake-internet-content-2026":
     "https://images.pexels.com/photos/16094041/pexels-photo-16094041.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-emergent-behavior-guide-2026":
-    "https://images.pexels.com/photos/8386445/pexels-photo-8386445.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8386421/pexels-photo-8386421.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-tokens-explained-2026":
     "https://images.pexels.com/photos/18069695/pexels-photo-18069695.png?auto=compress&cs=tinysrgb&w=800",
   "ai-job-losses-2026":
@@ -476,9 +476,9 @@ const coverImages: Record<string, string> = {
   // AI heart attack prediction - cardiac monitoring screen
   "ai-heart-attack-prediction-2026":
     "https://images.pexels.com/photos/4386340/pexels-photo-4386340.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI pathology - laboratory blood analysis microscope
+  // AI pathology - lab microscope blood analysis
   "ai-pathology-blood-report-analysis-2026":
-    "https://images.pexels.com/photos/5726560/pexels-photo-5726560.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI in ICU - critical care hospital monitoring
   "ai-icu-monitoring-critical-patients-2026":
     "https://images.pexels.com/photos/2324837/pexels-photo-2324837.jpeg?auto=compress&cs=tinysrgb&w=800",
