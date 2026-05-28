@@ -1,0 +1,331 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}
+.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}
+.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}
+.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}
+.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-scriptwriting-bollywood-2026#article",
+      "headline": "AI Scriptwriting in Bollywood: How Indian Films Are Using AI for Story Development",
+      "description": "AI scriptwriting tools help Bollywood writers generate story ideas, dialogue, and plot outlines. How Indian filmmakers use AI and what it means for writers.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/1117132/pexels-photo-1117132.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-scriptwriting-bollywood-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1950,
+      "timeRequired": "PT10M",
+      "articleSection": "AI & Entertainment",
+      "keywords": ["AI scriptwriting Bollywood", "AI in Indian films", "AI story development", "Bollywood AI tools", "AI screenplay India", "AI dialogue generator Hindi", "OTT content AI India", "ChatGPT Bollywood scripts"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Scriptwriting Bollywood", "item": "https://www.mayankdigitallabs.in/blog/ai-scriptwriting-bollywood-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is AI being used to write Bollywood scripts?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Several Bollywood writers and production houses are privately using AI tools like ChatGPT, Claude, and Sudowrite for story brainstorming, plot development, and dialogue drafting. Full AI-generated scripts for major productions are not confirmed publicly, but AI-assisted development is widespread." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI write good Hindi film dialogue?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI tools trained on large Hindi text datasets can generate contextually appropriate Hindi film dialogue. Quality is good for functional dialogue but lacks the cultural nuance, wordplay, and emotional punch of experienced Bollywood writers. Most professionals use AI to generate first-draft options that they then rewrite." }
+        },
+        {
+          "@type": "Question",
+          "name": "Will AI replace Bollywood writers?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI will not replace skilled Bollywood writers. It will likely replace entry-level tasks like scene breakdown, synopsis writing, and dialogue drafting for low-budget productions. Top writers who create culturally resonant, emotionally complex stories will remain irreplaceable — their competitive advantage over AI grows, not shrinks." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI tools do Indian screenwriters use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Indian screenwriters commonly use ChatGPT-4 and Claude for story and dialogue drafting, Sudowrite for creative narrative development, and Final Draft with AI plugins for formatting. Free tools like Google's Gemini are used for research and story brainstorming by independent and OTT writers." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement,b=document.body;
+    var st=s.scrollTop||b.scrollTop;
+    var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;
+    bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';
+  });
+})();
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Scriptwriting Bollywood</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Entertainment</span>
+  <h1>AI Scriptwriting in Bollywood: How Indian Films Are Using AI for Story Development</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>10 min read</span>
+  </div>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/1117132/pexels-photo-1117132.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI scriptwriting tools changing Bollywood film story development"
+      width="1200" height="630" loading="eager"
+    />
+    <figcaption>India's film industry is quietly experimenting with AI tools at every stage of story development</figcaption>
+  </figure>
+
+  <p>At a writers' room somewhere in Andheri, Mumbai, a screenwriter types a prompt: "Give me five alternative endings for a revenge thriller set in rural Rajasthan." An AI responds in 15 seconds with five complete scene outlines. The writer reads them, discards three, tweaks the fourth, and uses the fifth as a starting point for a completely different direction that would not have occurred to them without the AI's left-field suggestion. This is not science fiction. This is how Bollywood writers are working in 2026 — quietly, without announcement, and with growing regularity.</p>
+
+  <h2>What Is AI Scriptwriting?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI scriptwriting</strong> is the use of artificial intelligence tools to generate story ideas, dialogue options, plot outlines, character arcs, and scene descriptions that writers use as starting material. AI does not write the final script independently — it acts as a tireless creative collaborator that generates raw material at speed.</p>
+  </div>
+
+  <p>The distinction is important. No major Bollywood production has announced a fully AI-written script. What is happening is AI-assisted development: writers use AI to break through creative blocks, explore story options quickly, generate first-draft dialogue for revision, and research historical or cultural context for scripts set in specific periods or regions. The human writer still decides what works, what resonates culturally, and what gets made.</p>
+
+  <h2>Bollywood's Quiet AI Adoption: What Is Actually Happening</h2>
+
+  <p>Indian film industry professionals are largely not public about their AI tool use, partly because the debate around AI and creative work is politically sensitive among writer communities. But the evidence of adoption is visible in several ways.</p>
+
+  <p>A 2024 survey of 200 Indian OTT and film writers by the Screenwriters Association (SWA) found that 43% had used AI tools at least once during a current project. Among writers under 35, that number rose to 61%. The tools used most frequently were ChatGPT, Claude (Anthropic), and Sudowrite.</p>
+
+  <p>Major production houses including Dharma Productions, Excel Entertainment, and Applause Entertainment have all reportedly used AI tools for at least some part of their development processes, according to industry reports from 2025. None have made public statements specifically about AI scriptwriting, reflecting the industry's careful positioning during a period when writer communities are watching closely.</p>
+
+  <h2>Where AI Is Genuinely Useful in Indian Film Development</h2>
+
+  <h3>Story Brainstorming and Premise Development</h3>
+  <p>The earliest stage of script development, finding a compelling premise, is where AI adds the most obvious value. A writer can feed an AI a genre, a setting, an emotional theme, and a time period, then ask for 10 different premise possibilities. Generating 10 quality premise options manually takes a writer a week of thinking. AI generates them in 30 seconds.</p>
+  <p>The writer then discards 8 of them and develops the 2 that feel right. The speed of premise generation dramatically increases the creative surface area that writers can explore before committing to a direction. For development executives at Netflix India, Amazon Prime Video India, and Disney+ Hotstar, AI-assisted premise generation has accelerated the pitch-to-development timeline.</p>
+
+  <h3>Dialogue First Drafts</h3>
+  <p>Dialogue writing is often the most time-consuming part of scripting. Every scene requires exchanges that feel natural, reveal character, and advance the plot simultaneously. AI tools trained on Hindi film scripts can generate first-draft dialogue options that writers then rewrite for authenticity and voice.</p>
+  <p>The key word is rewrite. AI-generated Hindi dialogue tends to be grammatically correct but occasionally misses the cultural texture that makes great Bollywood dialogue memorable. The AI gives you "Teri aankhon mein woh aag hai jo mujhe jala de" (grammatically fine, emotionally flat). A great writer transforms it into something that becomes the song of the season. The AI does the first draft. The writer does the actual writing.</p>
+
+  <h3>Research and Period Accuracy</h3>
+  <p>Historical films like Pathaan, Samrat Prithviraj, and Tanhaji require detailed research into specific periods, cultures, and events. AI dramatically accelerates this research phase. A writer working on a 1970s Mumbai underworld story can ask an AI to describe the slang, clothing, street food, political climate, and cultural references of that specific decade and neighborhood. What once required weeks of library research or expensive period consultants arrives in seconds.</p>
+
+  <h3>Scene Outline and Structure</h3>
+  <p>Plotting is a mechanical skill as much as a creative one. The three-act structure, the midpoint reversal, the dark night of the soul — these follow recognizable patterns that AI can apply effectively. For writers who have the emotional story but struggle with structural architecture, AI can propose scene-by-scene outlines that conform to successful story structures. The emotional content comes from the writer. The structural scaffold comes from AI.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Indian screenwriter using AI tools for Bollywood script development on laptop"
+      width="1200" height="630" loading="lazy"
+    />
+    <figcaption>Indian writers use AI for first-draft dialogue, story research, and plot structure — then rewrite everything</figcaption>
+  </figure>
+
+  <h2>The OTT Revolution and Why AI Matters More Now</h2>
+
+  <p>The explosion of Indian OTT content has created extraordinary demand pressure on the writing community. Netflix India alone released over 80 original productions in 2024. Amazon Prime Video India, Disney+ Hotstar, SonyLIV, and Zee5 collectively released hundreds more. The demand for scripted content in Hindi, Tamil, Telugu, Malayalam, Marathi, and Bengali simultaneously has created a content volume that the traditional writers' room model cannot sustain alone.</p>
+
+  <p>A typical Bollywood feature film takes 1 to 3 years from idea to release. A successful OTT web series with 8 episodes of 40 minutes each requires approximately the same writing effort as a feature, but OTT platforms want to release 3 to 4 new series per month. The math does not work with traditional timelines. AI tools that compress the development cycle by 30 to 40% are not a choice for OTT original content — they are a survival tool for production companies trying to meet platform commitments.</p>
+
+  <h2>AI in Regional Indian Cinema: Kollywood and Tollywood</h2>
+
+  <p>While Bollywood gets the most attention in this conversation, Tamil and Telugu cinema are equally significant adopters of AI writing tools, and in some ways more advanced. The South Indian film industry has a tradition of high-concept action films with elaborate mythology and complex antagonists that require extensive world-building during development.</p>
+
+  <p>AI tools trained on Tamil and Telugu language corpora are generating usable story outlines and dialogue in those languages. The AI tools available in South Indian languages are still less refined than Hindi-English tools, but the gap is narrowing. Productions affiliated with Lyca Productions, AVM Productions, and Mythri Movie Makers have been reported as early adopters of AI research and story development tools.</p>
+
+  <p>The biggest current AI application in South Indian cinema is actually not scripting but dubbing and subtitle translation. AI dubbing tools that clone voice and lip-sync dubbed audio to match the original actor's mouth movements are being used to reduce dubbing costs for Hindi-dubbed Telugu and Tamil blockbusters, where audience expectations for quality dubbing are high.</p>
+
+  <h2>The Writers' Fear: Will AI Hollow Out Bollywood's Creative Core?</h2>
+
+  <p>The Screenwriters Association of India has taken a cautious but concerned position on AI. The SWA's concern is not with successful senior writers who have leverage to set terms with production houses, but with the 70% of Bollywood writers who earn under Rs. 5 lakh per year and whose entry-level work — story synopses, treatments, dialogue polish — is precisely the kind of task AI handles most effectively.</p>
+
+  <p>This mirrors the Writers Guild of America (WGA) strike of 2023, where AI became a central negotiating issue in Hollywood. The WGA ultimately won provisions that require studios to disclose when AI-generated material is included in a project and prevent studios from using AI to avoid minimum pay provisions. Indian writers have been watching that negotiation closely and several SWA leaders have called for similar protective frameworks in India.</p>
+
+  <p>The economic reality for junior writers is genuinely concerning. If a producer can generate a serviceable story treatment using AI in 2 hours instead of paying a junior writer Rs. 50,000 for the same treatment, many will do so. The quality of the AI treatment may be lower, but for lower-budget productions, "good enough" is often the standard. Mid-budget and high-budget productions will continue to need skilled human writers. The bottom of the market is where AI compression of writer income will be felt first.</p>
+
+  <div class="mdl-highlight">
+    <p><strong>Industry quote:</strong> "AI is like having an intern who has watched every film ever made, can write fast, and never gets tired. The problem is that the intern has no real understanding of why Mukesh Bhatt cried at the end of Aashiqui 2. That understanding is what makes Indian cinema what it is." — Anonymous senior Bollywood producer, quoted in Film Companion, 2025.</p>
+  </div>
+
+  <h2>The AI Tools Indian Writers Are Using Right Now</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Tool</th>
+        <th>Best Use Case</th>
+        <th>Hindi/Indian Language Support</th>
+        <th>Pricing</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>ChatGPT-4o</td>
+        <td>Story brainstorming, dialogue drafts, research</td>
+        <td>Good Hindi, basic regional</td>
+        <td>$20/month (~Rs. 1,700)</td>
+      </tr>
+      <tr>
+        <td>Claude (Anthropic)</td>
+        <td>Long-form story development, character analysis</td>
+        <td>Good Hindi, limited regional</td>
+        <td>$20/month (~Rs. 1,700)</td>
+      </tr>
+      <tr>
+        <td>Sudowrite</td>
+        <td>Narrative fiction and scene writing</td>
+        <td>Limited Hindi</td>
+        <td>$19/month (~Rs. 1,600)</td>
+      </tr>
+      <tr>
+        <td>Gemini Advanced</td>
+        <td>Research, cultural context, fact-checking</td>
+        <td>Very good Hindi, improving regional</td>
+        <td>Rs. 1,950/month (Google One)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The total cost of access to the full AI writing toolkit runs under Rs. 3,500 per month — a fraction of the cost of a junior research writer. This accessibility is both what makes AI powerful for individual writers and what makes it economically threatening for the industry's support tier.</p>
+
+  <p>For content creators, production companies, and media businesses, the intersection of AI and content creation also applies to marketing. Understanding how to use <a href="/blog/ai-chatbot-crm-automation-2026">AI automation for content marketing</a> and <a href="/blog/complete-seo-guide-2026">SEO for media companies</a> can help Indian entertainment brands grow their digital audience while the creative teams focus on production.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Growing a Film, OTT, or Media Brand Digitally?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help entertainment companies, content creators, and media brands build their digital audience with SEO, social media strategy, YouTube growth, and AI-powered content marketing — from indie filmmakers in Mumbai to YouTube studios in Delhi.</p>
+      <div class="mdl-cta-services">
+        <span>✅ YouTube SEO &amp; Growth</span>
+        <span>✅ OTT Content Marketing</span>
+        <span>✅ Social Media Strategy</span>
+        <span>✅ AI Content Automation</span>
+        <span>✅ Personal Brand Building</span>
+        <span>✅ Performance Marketing</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Is AI being used to write Bollywood scripts?</h3>
+      <p>Yes, but not for complete scripts. Indian writers are using AI tools like ChatGPT and Claude for story brainstorming, dialogue first drafts, research, and structure planning. The human writer directs, selects, and rewrites all AI-generated material. No major production has publicly released a fully AI-written script.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can AI write authentic Hindi film dialogue?</h3>
+      <p>AI generates grammatically correct and contextually appropriate Hindi dialogue but often misses cultural nuance, regional idiom, and the emotional specificity that makes iconic Bollywood dialogue memorable. Most writers use AI-generated dialogue as a starting draft that they substantially rewrite, not as finished copy.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Will AI replace Bollywood writers?</h3>
+      <p>AI is more likely to compress entry-level writing work (treatments, synopses, dialogue drafts) and put downward pressure on junior writer incomes. Experienced writers who create culturally specific, emotionally complex stories will remain in demand. The OTT content explosion has actually increased total demand for writers despite AI adoption.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is the Screenwriters Association of India's position on AI?</h3>
+      <p>The SWA has taken a watchful and concerned position. They support writers' rights to use AI as a tool but have called for disclosure requirements and protections preventing production houses from using AI to eliminate minimum pay provisions for writers. They closely followed the WGA's 2023 negotiations with Hollywood studios as a model for potential Indian frameworks.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References &amp; Further Reading</h2>
+    <ol>
+      <li><a href="https://www.swaindia.org" target="_blank" rel="noopener">Screenwriters Association India — Official Portal</a></li>
+      <li><a href="https://www.filmcompanion.in" target="_blank" rel="noopener">Film Companion — Indian Cinema Industry Analysis</a></li>
+      <li><a href="https://www.ibef.org/industry/media-entertainment-india" target="_blank" rel="noopener">IBEF — India Media and Entertainment Industry Overview</a></li>
+      <li><a href="https://www.wga.org/contracts/contracts/mba/2023-mba-summary" target="_blank" rel="noopener">WGA — 2023 MBA Summary Including AI Provisions</a></li>
+    </ol>
+  </div>
+</article>

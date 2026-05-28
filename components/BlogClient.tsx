@@ -545,6 +545,36 @@ const coverImages: Record<string, string> = {
   // AI return fraud detection - packages ecommerce returns
   "ai-return-fraud-detection-ecommerce-2026":
     "https://images.pexels.com/photos/4393426/pexels-photo-4393426.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI real estate chatbot - modern residential building
+  "ai-real-estate-chatbot-property-2026":
+    "https://images.pexels.com/photos/1546168/pexels-photo-1546168.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI KYC - person using financial app on phone
+  "ai-kyc-bank-account-verification-2026":
+    "https://images.pexels.com/photos/4386346/pexels-photo-4386346.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI chatbot CRM automation - business team with tech
+  "ai-chatbot-crm-automation-2026":
+    "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI grading system - teacher classroom
+  "ai-grading-system-teachers-2026":
+    "https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI scriptwriting Bollywood - cinema seats
+  "ai-scriptwriting-bollywood-2026":
+    "https://images.pexels.com/photos/1117132/pexels-photo-1117132.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI personal finance manager - analytics dashboard
+  "ai-personal-finance-manager-2026":
+    "https://images.pexels.com/photos/534229/pexels-photo-534229.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI insurance claims - documents and professional review
+  "ai-insurance-claims-automation-2026":
+    "https://images.pexels.com/photos/3760102/pexels-photo-3760102.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI scholarship finder - students studying
+  "ai-scholarship-finder-students-2026":
+    "https://images.pexels.com/photos/5905440/pexels-photo-5905440.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI news anchors - newsroom media
+  "ai-news-anchors-synthetic-journalists-2026":
+    "https://images.pexels.com/photos/3760269/pexels-photo-3760269.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI warehouse robots - logistics warehouse
+  "ai-warehouse-robots-logistics-2026":
+    "https://images.pexels.com/photos/236722/pexels-photo-236722.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
@@ -1083,207 +1113,260 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
 
       {/* ── MAIN CONTENT ── */}
       <div style={{ maxWidth: 1180, margin: "0 auto", padding: "36px 24px 64px" }}>
+        <div style={{ display: "flex", gap: 28, alignItems: "flex-start" }}>
 
-        {/* TOP SECTION: Latest Post + Editor's Picks */}
-        {isDefaultView && latestPost && (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
-            {/* Left: Latest Post */}
-            <div>
-              <p
-                style={{
-                  fontFamily: fontMono,
-                  fontSize: 11,
-                  letterSpacing: "0.18em",
-                  textTransform: "uppercase",
-                  color: C.muted,
-                  margin: "0 0 14px",
-                }}
-              >
-                Latest Post
-              </p>
-              <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} />
+          {/* ── LEFT: Posts ── */}
+          <div style={{ flex: 1, minWidth: 0 }}>
+
+            {/* Mobile filter strip (hidden on lg+) */}
+            <div
+              className="lg:hidden"
+              style={{ overflowX: "auto", paddingBottom: 10, marginBottom: 20, borderBottom: `1px solid ${C.border}` }}
+            >
+              <div style={{ display: "flex", gap: 8, width: "max-content", paddingBottom: 2 }}>
+                {categories.map((cat) => {
+                  const isActive = activeCategory === cat;
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => setActiveCategory(cat)}
+                      style={{
+                        padding: "6px 14px",
+                        borderRadius: 999,
+                        border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
+                        background: isActive ? C.orange : C.cardBg,
+                        color: isActive ? "#fff" : C.muted,
+                        fontSize: 12,
+                        fontWeight: 600,
+                        fontFamily: fontSans,
+                        cursor: "pointer",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {cat}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
-            {/* Right: Editor's Picks */}
-            {editorsPicks.length > 0 && (
-              <div>
-                <p
-                  style={{
-                    fontFamily: fontMono,
-                    fontSize: 11,
-                    letterSpacing: "0.18em",
-                    textTransform: "uppercase",
-                    color: C.muted,
-                    margin: "0 0 14px",
-                  }}
-                >
-                  Editor&apos;s Picks
-                </p>
-                <div className="grid grid-cols-2 gap-4">
-                  {editorsPicks.map((post) => (
-                    <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
-                  ))}
+            {/* TOP SECTION: Latest Post + Editor's Picks */}
+            {isDefaultView && latestPost && (
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+                {/* Left: Latest Post */}
+                <div>
+                  <p
+                    style={{
+                      fontFamily: fontMono,
+                      fontSize: 11,
+                      letterSpacing: "0.18em",
+                      textTransform: "uppercase",
+                      color: C.muted,
+                      margin: "0 0 14px",
+                    }}
+                  >
+                    Latest Post
+                  </p>
+                  <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} />
                 </div>
+
+                {/* Right: Editor's Picks */}
+                {editorsPicks.length > 0 && (
+                  <div>
+                    <p
+                      style={{
+                        fontFamily: fontMono,
+                        fontSize: 11,
+                        letterSpacing: "0.18em",
+                        textTransform: "uppercase",
+                        color: C.muted,
+                        margin: "0 0 14px",
+                      }}
+                    >
+                      Editor&apos;s Picks
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      {editorsPicks.map((post) => (
+                        <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             )}
-          </div>
-        )}
 
-        {/* ── FILTER BAR ── */}
-        <div
-          style={{
-            borderTop: `1px solid ${C.border}`,
-            paddingTop: 24,
-            marginBottom: 28,
-          }}
-        >
-          <div className="flex flex-wrap items-center gap-3">
-            <span
+            {/* ── GRID POSTS ── */}
+            <div style={{ borderTop: `1px solid ${C.border}`, paddingTop: 24 }}>
+              {sortedPosts.length === 0 ? (
+                <div style={{ textAlign: "center", padding: "60px 0 40px", color: C.muted }}>
+                  <p style={{ fontSize: 15, marginBottom: 16 }}>No posts found. Try a different search or category.</p>
+                  <button
+                    type="button"
+                    onClick={() => { setActiveCategory("All"); setSearchTerm(""); }}
+                    style={{
+                      padding: "9px 22px",
+                      borderRadius: 999,
+                      background: C.orange,
+                      color: "#fff",
+                      border: "none",
+                      cursor: "pointer",
+                      fontSize: 13,
+                      fontWeight: 600,
+                      fontFamily: fontSans,
+                    }}
+                  >
+                    Clear filters
+                  </button>
+                </div>
+              ) : gridPosts.length > 0 || !isDefaultView ? (
+                <>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {visibleGridPosts.map((post) => (
+                      <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+                    ))}
+                  </div>
+
+                  {hasMore && (
+                    <div style={{ textAlign: "center", marginTop: 40 }}>
+                      <button
+                        type="button"
+                        onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+                        style={{
+                          padding: "12px 32px",
+                          borderRadius: 999,
+                          background: "transparent",
+                          color: C.orange,
+                          border: `1.5px solid ${C.orange}`,
+                          fontSize: 13,
+                          fontWeight: 700,
+                          fontFamily: fontSans,
+                          cursor: "pointer",
+                          transition: "background 0.15s, color 0.15s",
+                        }}
+                        onMouseEnter={(e) => {
+                          const btn = e.currentTarget;
+                          btn.style.background = C.orange;
+                          btn.style.color = "#fff";
+                        }}
+                        onMouseLeave={(e) => {
+                          const btn = e.currentTarget;
+                          btn.style.background = "transparent";
+                          btn.style.color = C.orange;
+                        }}
+                      >
+                        Load More ({gridPosts.length - visibleCount} remaining)
+                      </button>
+                    </div>
+                  )}
+                </>
+              ) : null}
+            </div>
+
+            {/* Newsletter: shown below grid */}
+            <NewsletterBanner />
+          </div>
+
+          {/* ── RIGHT SIDEBAR: Filters ── */}
+          <div
+            style={{
+              width: 260,
+              flexShrink: 0,
+              position: "sticky",
+              top: 20,
+              background: C.cardBg,
+              borderRadius: 14,
+              border: `1px solid ${C.border}`,
+              padding: "20px 18px 24px",
+              boxShadow: "0 2px 12px rgba(26,18,8,0.06)",
+            }}
+            className="hidden lg:block"
+          >
+            {/* Search */}
+            <input
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              placeholder="Search..."
+              style={{
+                padding: "9px 16px",
+                borderRadius: 999,
+                border: `1.5px solid ${C.border}`,
+                background: C.cream,
+                fontSize: 13,
+                color: C.body,
+                outline: "none",
+                fontFamily: fontSans,
+                width: "100%",
+                marginBottom: 20,
+                transition: "border-color 0.15s",
+                boxSizing: "border-box",
+              }}
+              onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
+              onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
+            />
+
+            {/* Filters label */}
+            <p
               style={{
                 fontFamily: fontMono,
-                fontSize: 11,
+                fontSize: 10,
                 color: C.muted,
-                letterSpacing: "0.12em",
+                letterSpacing: "0.14em",
                 textTransform: "uppercase",
-                marginRight: 4,
+                margin: "0 0 12px",
               }}
             >
               Filters
-            </span>
+            </p>
 
-            {categories.map((cat) => {
-              const isActive = activeCategory === cat;
-              return (
-                <button
-                  key={cat}
-                  type="button"
-                  onClick={() => setActiveCategory(cat)}
-                  style={{
-                    padding: "6px 16px",
-                    borderRadius: 999,
-                    border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
-                    background: isActive ? C.orange : C.cardBg,
-                    color: isActive ? "#fff" : C.muted,
-                    fontSize: 12,
-                    fontWeight: 600,
-                    fontFamily: fontSans,
-                    cursor: "pointer",
-                    transition: "all 0.15s",
-                    lineHeight: 1,
-                  }}
-                  onMouseEnter={(e) => {
-                    if (!isActive) {
-                      const btn = e.currentTarget;
-                      btn.style.background = C.orange;
-                      btn.style.borderColor = C.orange;
-                      btn.style.color = "#fff";
-                    }
-                  }}
-                  onMouseLeave={(e) => {
-                    if (!isActive) {
-                      const btn = e.currentTarget;
-                      btn.style.background = C.cardBg;
-                      btn.style.borderColor = C.border;
-                      btn.style.color = C.muted;
-                    }
-                  }}
-                >
-                  {cat}
-                </button>
-              );
-            })}
-
-            <div style={{ marginLeft: "auto" }}>
-              <input
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder="Search..."
-                style={{
-                  padding: "8px 18px",
-                  borderRadius: 999,
-                  border: `1.5px solid ${C.border}`,
-                  background: C.cardBg,
-                  fontSize: 13,
-                  color: C.body,
-                  outline: "none",
-                  fontFamily: fontSans,
-                  width: 190,
-                  transition: "border-color 0.15s",
-                }}
-                onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
-                onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
-              />
+            {/* Category pills — vertical stacked */}
+            <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
+              {categories.map((cat) => {
+                const isActive = activeCategory === cat;
+                return (
+                  <button
+                    key={cat}
+                    type="button"
+                    onClick={() => setActiveCategory(cat)}
+                    style={{
+                      padding: "7px 14px",
+                      borderRadius: 999,
+                      border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
+                      background: isActive ? C.orange : "transparent",
+                      color: isActive ? "#fff" : C.muted,
+                      fontSize: 12,
+                      fontWeight: 600,
+                      fontFamily: fontSans,
+                      cursor: "pointer",
+                      transition: "all 0.15s",
+                      textAlign: "left",
+                      lineHeight: 1.3,
+                    }}
+                    onMouseEnter={(e) => {
+                      if (!isActive) {
+                        const btn = e.currentTarget;
+                        btn.style.background = C.orange;
+                        btn.style.borderColor = C.orange;
+                        btn.style.color = "#fff";
+                      }
+                    }}
+                    onMouseLeave={(e) => {
+                      if (!isActive) {
+                        const btn = e.currentTarget;
+                        btn.style.background = "transparent";
+                        btn.style.borderColor = C.border;
+                        btn.style.color = C.muted;
+                      }
+                    }}
+                  >
+                    {cat}
+                  </button>
+                );
+              })}
             </div>
           </div>
-        </div>
 
-        {/* ── GRID POSTS ── */}
-        {sortedPosts.length === 0 ? (
-          <div style={{ textAlign: "center", padding: "60px 0 40px", color: C.muted }}>
-            <p style={{ fontSize: 15, marginBottom: 16 }}>No posts found. Try a different search or category.</p>
-            <button
-              type="button"
-              onClick={() => { setActiveCategory("All"); setSearchTerm(""); }}
-              style={{
-                padding: "9px 22px",
-                borderRadius: 999,
-                background: C.orange,
-                color: "#fff",
-                border: "none",
-                cursor: "pointer",
-                fontSize: 13,
-                fontWeight: 600,
-                fontFamily: fontSans,
-              }}
-            >
-              Clear filters
-            </button>
-          </div>
-        ) : gridPosts.length > 0 || !isDefaultView ? (
-          <>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {visibleGridPosts.map((post) => (
-                <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
-              ))}
-            </div>
-
-            {hasMore && (
-              <div style={{ textAlign: "center", marginTop: 40 }}>
-                <button
-                  type="button"
-                  onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
-                  style={{
-                    padding: "12px 32px",
-                    borderRadius: 999,
-                    background: "transparent",
-                    color: C.orange,
-                    border: `1.5px solid ${C.orange}`,
-                    fontSize: 13,
-                    fontWeight: 700,
-                    fontFamily: fontSans,
-                    cursor: "pointer",
-                    transition: "background 0.15s, color 0.15s",
-                  }}
-                  onMouseEnter={(e) => {
-                    const btn = e.currentTarget;
-                    btn.style.background = C.orange;
-                    btn.style.color = "#fff";
-                  }}
-                  onMouseLeave={(e) => {
-                    const btn = e.currentTarget;
-                    btn.style.background = "transparent";
-                    btn.style.color = C.orange;
-                  }}
-                >
-                  Load More ({gridPosts.length - visibleCount} remaining)
-                </button>
-              </div>
-            )}
-          </>
-        ) : null}
-
-        {/* Newsletter: always shown below content */}
-        <NewsletterBanner />
+        </div>{/* end flex row */}
 
         {/* Post count footer note */}
         <p

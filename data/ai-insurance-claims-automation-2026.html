@@ -1,0 +1,295 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}
+.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}
+.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}
+.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}
+.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-insurance-claims-automation-2026#article",
+      "headline": "AI Insurance Claims: From Weeks to Minutes in India 2026",
+      "description": "AI insurance claims processing reduces settlement from weeks to minutes. How Indian insurers use AI to verify, assess damage, detect fraud, and pay claims faster.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3760102/pexels-photo-3760102.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-insurance-claims-automation-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1900,
+      "timeRequired": "PT10M",
+      "articleSection": "AI & Finance",
+      "keywords": ["AI insurance claims India", "automated claims processing", "AI motor insurance claim", "health insurance AI India", "claim settlement AI", "LIC AI claims", "HDFC Life AI", "Star Health AI claims"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Insurance Claims", "item": "https://www.mayankdigitallabs.in/blog/ai-insurance-claims-automation-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does AI process insurance claims?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI processes insurance claims by automatically reading claim documents using OCR, verifying policy coverage, assessing damage through photos using computer vision, cross-checking for fraud against historical patterns, and approving straightforward claims instantly without human review. Complex or high-value claims are routed to human adjusters." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does AI insurance claim settlement take?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI-processed straightforward claims settle in minutes to hours. Motor insurance photo assessments are completed in 15-30 minutes. Health insurance cashless claims at network hospitals are processed in 30-60 minutes. Life insurance death claims still require human review but are accelerated from 45 days to 5-7 days with AI assistance." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian insurance companies use AI for claims?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Acko General Insurance was the first fully digital insurer in India to use AI for end-to-end motor claims. HDFC Ergo uses AI photo assessment for motor claims. Star Health Insurance uses AI for health claim verification. Digit Insurance uses app-based AI for motor damage assessment. ICICI Lombard uses AI fraud detection." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI detect insurance fraud?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. AI fraud detection analyses patterns across millions of claims to identify anomalies: staged accidents, inflated medical bills, duplicate claims, and suspicious timing patterns. IRDAI estimates that 35-40% of motor insurance claims contain some element of fraud. AI systems detect 60-80% of fraudulent motor claims before settlement." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement,b=document.body;
+    var st=s.scrollTop||b.scrollTop;
+    var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;
+    bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';
+  });
+})();
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Insurance Claims</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Finance</span>
+  <h1>AI Insurance Claims: From Weeks to Minutes in India 2026</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>10 min read</span>
+  </div>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3760102/pexels-photo-3760102.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI insurance claims processing digital documents review India"
+      width="1200" height="630" loading="eager"
+    />
+    <figcaption>AI claims processing is compressing India's average 45-day settlement window to hours for straightforward cases</figcaption>
+  </figure>
+
+  <p>An insurance claim in India used to mean a thick envelope of photocopied documents, a surveyor visit booked for two weeks later, follow-up calls that went to voicemail, and a settlement that arrived 45 to 90 days after the incident if you were lucky. Acko's motor insurance customers today photograph their damaged car from 8 angles, submit through the app, and receive a claim decision within 20 minutes. No surveyor. No paperwork. No follow-up calls. This is what AI insurance claims automation looks like at its best, and it is spreading rapidly across India's Rs. 10 lakh crore insurance market.</p>
+
+  <h2>How AI Processes Insurance Claims</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI insurance claims processing</strong> uses machine learning to automatically read claim documents, verify policy coverage, assess damage from photographs, detect fraud patterns, and approve straightforward claims in minutes — without human adjusters. Complex or high-value claims are automatically routed to specialists.</p>
+  </div>
+
+  <p>The traditional claims process was designed for a paper world. A policyholder filed a claim, an insurer manually reviewed the documents, a surveyor visited the site, an adjuster calculated the loss, a claims manager approved it, and a payment team processed the cheque. Each handoff added days. Each manual review added the possibility of error, inconsistency, or bias. The average claim touched 7 to 12 human hands before settlement.</p>
+
+  <p>AI compresses this pipeline dramatically. For straightforward claims — a minor car dent, a broken laptop, a planned surgery at a network hospital — AI handles the entire process from submission to approval without human involvement. The human element is preserved for high-complexity claims: major accidents, disputed coverage, fraud investigations, and life insurance death claims where the personal element genuinely matters.</p>
+
+  <h2>AI in Motor Insurance Claims: Photo-Based Damage Assessment</h2>
+
+  <p>Motor insurance is where AI has made the most visible consumer impact in India. The traditional motor claim required a surveyor to physically inspect the damaged vehicle, estimate repair costs, and approve the claim. A surveyor visit involved scheduling delays of 3 to 10 days, geographic limitations (surveyors available only in major cities), and inconsistent assessments depending on which surveyor attended.</p>
+
+  <p>AI photo assessment eliminates all of this. The policyholder photographs the damaged vehicle from specified angles through the insurer's app. Computer vision AI analyzes the photos, identifies the damaged parts, estimates repair costs from a database of workshop rates, and generates a claim assessment in under 30 minutes. For claims below a certain amount, the system approves and initiates payment automatically. For larger claims, the AI assessment serves as the first review that a human adjuster validates within hours rather than days.</p>
+
+  <p><strong>Acko General Insurance</strong> processes 80% of motor claims through fully automated AI pipelines with zero surveyor visits. Their average motor claim settlement time is under 1 hour for minor damage, compared to an industry average of 15 to 20 days. <strong>Digit Insurance</strong> uses a similar app-based model with AI damage assessment. <strong>HDFC Ergo</strong> and <strong>ICICI Lombard</strong> have deployed AI photo assessment for claims below Rs. 50,000, covering the vast majority of routine motor claims by volume.</p>
+
+  <h2>AI in Health Insurance Claims: Cashless in 60 Minutes</h2>
+
+  <p>Health insurance in India operates primarily through a cashless model for planned procedures at network hospitals. The insurer pre-authorizes the treatment, the hospital bills the insurer directly, and the policyholder pays only the non-covered portion. Pre-authorization used to take 4 to 24 hours, keeping patients waiting while insurers manually reviewed medical documents.</p>
+
+  <p>AI has compressed this to 30 to 60 minutes for standard procedures. The hospital submits the treatment proposal digitally. AI verifies the diagnosis codes against the policy coverage, checks the proposed treatment is clinically appropriate for the diagnosis, confirms the hospital is in-network, and approves the amount within the coverage limit. For planned surgeries with standard treatment protocols — cataract removal, hip replacement, appendectomy — the approval is nearly instantaneous.</p>
+
+  <p><strong>Star Health Insurance</strong>, India's largest standalone health insurer, processes over 70% of cashless pre-authorizations through AI in under 30 minutes. <strong>Niva Bupa</strong> (formerly Max Bupa) uses AI to read discharge summaries and hospital bills, identify coverage items automatically, and calculate final settlement amounts before a human reviewer confirms the payment.</p>
+
+  <p>The Ayushman Bharat Health Account (ABHA), India's national digital health ID system, is making AI health insurance claims even more powerful. When a patient's ABHA ID is linked to their health records, AI can cross-check treatment history, identify pre-existing conditions that affect coverage, and flag inconsistencies between stated history and medical records — tasks that previously required expensive medical record reviews.</p>
+
+  <h2>AI Fraud Detection: India's Biggest Insurance Challenge</h2>
+
+  <p>Insurance fraud costs the Indian industry an estimated Rs. 40,000 to Rs. 60,000 crore annually. IRDAI estimates that 35 to 40% of motor insurance claims contain some element of fraudulent inflation — either overstated damage, staged accidents, or fake repair bills from workshop partners. Health insurance fraud through inflated bills and unnecessary procedures costs health insurers thousands of crores per year.</p>
+
+  <p>Manual fraud detection was always a sampling exercise — adjusters could investigate only a fraction of suspicious claims. AI runs fraud pattern analysis on every single claim automatically. It looks for:</p>
+  <ul>
+    <li><strong>Timing anomalies:</strong> Claims filed within days of policy purchase, or clusters of claims from the same geographic area on the same date</li>
+    <li><strong>Network patterns:</strong> Multiple policyholders using the same workshop, doctor, or hospital for claims within a short period</li>
+    <li><strong>Document inconsistencies:</strong> Altered repair bills, inconsistent timestamps, photo metadata that does not match the claimed incident date</li>
+    <li><strong>Medical billing patterns:</strong> Diagnosis-treatment combinations that do not match standard clinical protocols, or billing codes that suggest upcoding</li>
+    <li><strong>Social network fraud rings:</strong> Groups of claimants with shared phone numbers, addresses, or agents — indicating organized fraud rings</li>
+  </ul>
+
+  <p>ICICI Lombard's AI fraud detection system flags approximately 15% of motor claims for investigation — a fraction of the manual review burden compared to reviewing all claims, but targeting the high-risk cases that represent the majority of fraud value. The system has improved fraud detection accuracy by 40% compared to previous manual sampling approaches.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/5668841/pexels-photo-5668841.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI analyzing insurance claim documents and fraud patterns digitally"
+      width="1200" height="630" loading="lazy"
+    />
+    <figcaption>AI analyses every claim for fraud patterns simultaneously — tasks that previously required sampling and human judgment</figcaption>
+  </figure>
+
+  <h2>Life Insurance Claims: AI Assisting, Not Replacing, the Human Process</h2>
+
+  <p>Life insurance death claims are the most emotionally sensitive financial transaction in the industry. A family dealing with grief should not also be dealing with bureaucratic delays. Yet the average life insurance death claim in India took 30 to 60 days to settle before AI automation, primarily due to document verification, medical record review, and anti-money laundering checks.</p>
+
+  <p>AI does not replace the human empathy in death claims, but it dramatically accelerates the document processing. AI reads the death certificate, medical records, and nominee identification documents submitted digitally, cross-checks against the policy records, flags any coverage disputes for human review, and prepares a pre-cleared case file for the claims manager to finalize. What used to take 45 days of document processing can now be ready for final human review in 5 to 7 days.</p>
+
+  <p><strong>LIC</strong>, India's largest insurer with over 25 crore policies, has deployed AI across its 2,048 branches for document digitization and claim pre-processing. LIC's Jeevan Saral digital claims portal uses AI to process standard death claims with complete documentation in under 15 working days — down from the 45-day average of 2022.</p>
+
+  <div class="mdl-highlight">
+    <p><strong>India data point:</strong> IRDAI's 2025 annual report shows that Indian insurers with AI claims processing deployed a claim settlement ratio 11 percentage points higher than those using fully manual processes. Acko settled 97% of valid claims vs the industry average of 84%. Faster, AI-assisted processing reduces disputed claims and legal challenges, directly improving settlement ratios. — IRDAI Annual Report 2024-25</p>
+  </div>
+
+  <h2>IRDAI's InsurTech Push: Regulatory Support for AI Claims</h2>
+
+  <p>IRDAI (Insurance Regulatory and Development Authority of India) has actively supported AI adoption in claims through its InsurTech regulatory sandbox. The sandbox allows insurers and InsurTech startups to pilot new AI-based claims processes in a controlled environment before full deployment, reducing regulatory risk for innovation.</p>
+
+  <p>Key IRDAI initiatives supporting AI claims include: the mandatory 30-day claim settlement rule (which AI helps insurers consistently meet), e-NACH integration for instant claim payments directly to bank accounts, and the IRDAI Bima Trinity reforms of 2024-2025 that standardized digital claim submission formats across all categories of insurance.</p>
+
+  <p>The combination of regulatory support and competitive pressure from digital-native insurers like Acko, Digit, and Go Digit has accelerated AI adoption across traditional insurers. Even LIC and New India Assurance, historically paper-heavy institutions, are now in active deployment phases for AI-assisted claims processing.</p>
+
+  <p>For business owners evaluating insurance as part of financial planning, understanding how AI is changing the claims landscape connects with broader AI automation trends in finance. Read about <a href="/blog/ai-kyc-bank-account-verification-2026">AI KYC verification</a> that is transforming financial onboarding, and how <a href="/blog/ai-personal-finance-manager-2026">AI personal finance tools</a> are making financial management accessible to all.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Growing an Insurance or Financial Services Business?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help insurance companies, InsurTech startups, and financial services brands acquire customers through SEO, content marketing, and AI-powered lead generation systems tailored for regulated industries.</p>
+      <div class="mdl-cta-services">
+        <span>✅ Insurance SEO &amp; Content</span>
+        <span>✅ Lead Generation Systems</span>
+        <span>✅ WhatsApp Claim Follow-up Bot</span>
+        <span>✅ CRM for Insurance Sales</span>
+        <span>✅ Google Ads for Finance</span>
+        <span>✅ App Store Optimization</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How does AI process insurance claims in India?</h3>
+      <p>AI reads claim documents using OCR, verifies policy coverage automatically, assesses damage from photos using computer vision, cross-checks against fraud patterns, and approves straightforward claims without human review. The entire process for minor motor claims takes 20 to 60 minutes. Complex claims are flagged for human specialist review.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which Indian insurer has the fastest AI claims settlement?</h3>
+      <p>Acko General Insurance is considered the fastest, settling 80% of motor claims through fully automated AI in under 1 hour for minor damage cases. Digit Insurance and HDFC Ergo also offer sub-hour settlements for small motor claims via app-based AI assessment. Star Health settles most cashless health pre-authorizations in under 30 minutes.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How does AI detect insurance fraud in India?</h3>
+      <p>AI analyses every claim against patterns of known fraud: staging accidents, inflated repair bills, duplicate claims, workshop networks connected to multiple claims, medical billing irregularities, and timing anomalies. IRDAI estimates 35–40% of motor claims contain fraudulent elements. AI detects 60–80% of these before settlement, saving thousands of crores annually.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is AI replacing insurance adjusters and surveyors in India?</h3>
+      <p>AI is replacing surveyors for minor-to-medium motor claims below Rs. 50,000–1,00,000. For complex accidents, large property claims, and all life insurance death claims, human surveyors and adjusters remain essential. AI handles the routine 60–70% of claims by volume, while humans focus on complex cases where their judgment adds value.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References &amp; Further Reading</h2>
+    <ol>
+      <li><a href="https://irdai.gov.in" target="_blank" rel="noopener">IRDAI — Insurance Regulatory and Development Authority of India</a></li>
+      <li><a href="https://www.acko.com" target="_blank" rel="noopener">Acko General Insurance — India's First AI-Native Insurer</a></li>
+      <li><a href="https://www.nia.co.in" target="_blank" rel="noopener">New India Assurance — India's Largest General Insurer</a></li>
+      <li><a href="https://abdm.gov.in" target="_blank" rel="noopener">ABDM — Ayushman Bharat Digital Mission and ABHA</a></li>
+    </ol>
+  </div>
+</article>

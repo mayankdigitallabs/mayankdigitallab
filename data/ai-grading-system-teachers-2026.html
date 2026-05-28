@@ -1,0 +1,298 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}
+.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}
+.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}
+.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}
+.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-grading-system-teachers-2026#article",
+      "headline": "AI Grading Systems: Teachers No Longer Checking Answer Sheets Manually",
+      "description": "AI grading systems check handwritten answer sheets in seconds and give detailed feedback faster than any teacher. How Indian schools and coaching use AI.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-grading-system-teachers-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1900,
+      "timeRequired": "PT10M",
+      "articleSection": "AI & Education",
+      "keywords": ["AI grading system India", "automated answer sheet checking", "AI education technology", "CBSE AI grading", "automated essay scoring", "AI feedback students", "digital grading platform", "JEE NEET AI assessment"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Grading System", "item": "https://www.mayankdigitallabs.in/blog/ai-grading-system-teachers-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an AI grading system?",
+          "acceptedAnswer": { "@type": "Answer", "text": "An AI grading system uses machine learning and natural language processing to evaluate student answers — including handwritten essays, multiple-choice responses, and short answers. It assigns scores, identifies conceptual gaps, and provides personalized feedback, all in seconds rather than days." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI grade handwritten answer sheets accurately?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Modern AI systems use Intelligent Character Recognition (ICR) to read handwritten text with 95–98% accuracy for standard handwriting. The AI then evaluates content quality, keyword presence, and conceptual correctness. Accuracy is highest for structured subjects like math, science, and factual questions." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AI grading fair and unbiased?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI grading eliminates human biases like presentation bias, halo effect, and fatigue errors. It applies the same rubric consistently to every student. However, AI can inherit biases from its training data and may struggle with creative or unconventional answers. Best practice is AI grading with human review for borderline cases." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian ed-tech platforms use AI grading?",
+          "acceptedAnswer": { "@type": "Answer", "text": "BYJU's uses AI assessment for adaptive learning. Doubtnut uses AI to evaluate student answers to practice questions. Vedantu and Unacademy use AI quiz grading and performance analytics. CBSE conducted limited AI-assisted pilot evaluations for Class 10 English in 2024." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement,b=document.body;
+    var st=s.scrollTop||b.scrollTop;
+    var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;
+    bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';
+  });
+})();
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Grading System</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Education</span>
+  <h1>AI Grading Systems: Teachers No Longer Checking Answer Sheets Manually</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>10 min read</span>
+  </div>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI grading system replacing manual answer sheet checking in Indian schools"
+      width="1200" height="630" loading="eager"
+    />
+    <figcaption>AI grading technology is shifting teacher time from checking papers to teaching and mentoring</figcaption>
+  </figure>
+
+  <p>Every year, more than 20 million students across India sit for Class 10 and Class 12 board examinations. Each student writes 5 to 6 papers. Each paper needs to be checked by a teacher — a task involving 30 to 60 minutes per answer book, multiplied by 100+ papers per examiner. The total: hundreds of millions of hours spent on manual checking, every single year. AI grading systems are beginning to change this calculation. They evaluate answers in seconds, catch mistakes that exhausted teachers miss at 2 AM, and provide personalized feedback that no mass-scale examination system could previously afford to give.</p>
+
+  <h2>What Is an AI Grading System?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>An AI grading system</strong> uses machine learning and natural language processing to evaluate student answers, assign scores, identify knowledge gaps, and generate personalized feedback — automatically. It handles objective questions, short answers, and written essays without human involvement for routine evaluations.</p>
+  </div>
+
+  <p>The concept is not entirely new. Standardized test companies like ETS (Educational Testing Service) in the US have used automated essay scoring since the early 2000s. What has changed in 2024 to 2026 is the accuracy, the accessibility, and the ability to handle handwritten answers rather than just typed text. Today's AI grading systems can read a scanned image of a student's handwritten answer book, understand the content, compare it against a marking scheme, and produce a score with written feedback in under 10 seconds.</p>
+
+  <p>For India, where the teacher-to-student ratio in many states runs below 1:50 and private coaching centers like ALLEN and Aakash run through tens of thousands of test papers per week, AI grading is not a future technology. It is an operational necessity.</p>
+
+  <h2>How AI Grading Works: The Technology Behind the Marks</h2>
+
+  <h3>Step 1: Handwriting Recognition (ICR)</h3>
+  <p>Unlike OCR (Optical Character Recognition) that reads printed text, AI grading systems use Intelligent Character Recognition (ICR) specifically trained to handle the enormous variability of human handwriting. ICR accuracy for standard handwriting in controlled test conditions has reached 95 to 98%. For difficult handwriting, the AI flags those answers for human review rather than guessing.</p>
+  <p>Scanning infrastructure has become affordable: a basic duplex scanner that digitizes answer books at 200 pages per minute costs less than Rs. 80,000. Many large CBSE schools already have this hardware for administrative purposes. The AI grading software connects directly to the scanned images.</p>
+
+  <h3>Step 2: Natural Language Processing for Content Evaluation</h3>
+  <p>Once the handwritten text is digitized, NLP evaluates whether the student has addressed the question correctly. For a question like "Explain the role of the liver in digestion," the AI does not just look for the word "liver." It checks for concepts: bile production, fat emulsification, enzyme activation, and the portal vein connection. An answer can use completely different words and still receive full marks if the underlying concepts are present.</p>
+  <p>This is called semantic similarity scoring. The AI compares the meaning of the student's answer to the meaning of the ideal answer, not just surface-level word matching. Semantic scoring accuracy for 3 to 5 mark answers in structured subjects (biology, chemistry, history) now exceeds 88% correlation with experienced human examiners.</p>
+
+  <h3>Step 3: Rubric Application and Scoring</h3>
+  <p>Every question in an AI grading system is attached to a rubric: a breakdown of what earns each mark. For a 5-mark question, the rubric might allocate 1 mark for definition, 2 marks for explanation, 1 mark for an example, and 1 mark for accuracy. The AI evaluates each component separately and assigns partial marks, just as a human examiner would, but consistently across every paper in the batch.</p>
+
+  <h3>Step 4: Personalized Feedback Generation</h3>
+  <p>After scoring, the AI generates feedback for each student's answer. Not generic feedback like "Review Chapter 5." Specific, targeted feedback: "Your answer correctly explains bile production but misses the role of pancreatic enzymes in lipase activation. Review pages 127–128 of your NCERT biology textbook." This level of individual feedback was previously impossible at scale. A teacher checking 150 papers in a week physically cannot write meaningful feedback for every answer.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/5676744/pexels-photo-5676744.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="student receiving personalized AI feedback on exam performance on digital device"
+      width="1200" height="630" loading="lazy"
+    />
+    <figcaption>Students receive detailed question-by-question AI feedback within hours of submitting a test</figcaption>
+  </figure>
+
+  <h2>The Scale Problem AI Grading Solves for India</h2>
+
+  <p>India's education system faces a structural challenge: the country has approximately 250 million school students and a shortage of qualified subject teachers, particularly in rural and semi-urban areas. The NET-qualified teacher vacancy rate in some states exceeds 40%. When teacher shortage meets examination volume, manual grading becomes the bottleneck that delays result declaration, reduces feedback quality, and burns out educators.</p>
+
+  <p>The numbers illustrate the problem clearly. CBSE Class 12 examinations alone involve over 1.4 crore students each year. If each student writes 6 papers averaging 40 marks each, and each 40-mark paper takes a teacher 45 minutes to grade, the total checking load equals approximately 94.5 million examiner-hours. That is the equivalent of 47,000 teachers working full-time for an entire month, doing nothing but checking.</p>
+
+  <p>AI grading does not eliminate teachers from this process. It eliminates the most repetitive part: reading and scoring individual answers to structured questions. Human teachers review AI scores for borderline cases, evaluate creative or ambiguous responses, and handle moderation for board-level standardization. But the bulk of the mechanical reading-and-marking task can be AI-assisted, compressing result turnaround from 6 to 8 weeks to potentially 5 to 7 days.</p>
+
+  <h2>Where AI Grading Is Already Deployed in India</h2>
+
+  <h3>BYJU's Adaptive Assessment</h3>
+  <p>BYJU's uses AI-powered assessment across its learning platform to evaluate student answers to practice questions in real time. The AI not only marks answers but identifies which specific concept the student has not grasped and recommends a targeted video lesson to address that gap. This is AI grading used not just for evaluation but for adaptive learning.</p>
+
+  <h3>JEE and NEET Coaching Centers</h3>
+  <p>ALLEN Career Institute and Resonance run thousands of full-length mock tests per month across their centers in Kota, Jaipur, and other cities. AI grading systems evaluate objective-answer OMR sheets in real time (this was already automated) and are now being extended to evaluate numerical-type and subjective answers in JEE Advanced preparation materials. Turnaround for a 3-hour JEE mock with 600 students has dropped from 48 hours to under 2 hours.</p>
+
+  <h3>Doubtnut and Vedantu</h3>
+  <p>Both platforms use AI to evaluate typed and image-uploaded answers to practice questions. Doubtnut's AI evaluates mathematical solutions step-by-step, identifying at which step an error occurred rather than just marking the final answer wrong. This step-level error detection is particularly valuable for mathematics and physics, where the method carries marks even when the final number is wrong.</p>
+
+  <h3>CBSE Pilot Program (2024)</h3>
+  <p>CBSE conducted a limited pilot of AI-assisted evaluation for Class 10 English descriptive answers in 2024. Results were used to study AI-human alignment rather than for official marks, but the pilot demonstrated that AI scoring correlated with trained human evaluators at 91% for structured essay responses. A broader rollout for assistance (not replacement) of human evaluators is under active consideration for 2027.</p>
+
+  <h2>The Bias and Fairness Problem: Can AI Grade Fairly?</h2>
+
+  <p>This is the most important question in AI grading, and the answer is nuanced. AI grading eliminates certain human biases definitively: presentation bias (neatly written answers getting higher marks), halo effect (a student known to be bright getting benefit of the doubt), fatigue errors (the 150th paper being graded less carefully than the first), and regional language-style bias (unconventional but correct phrasing being penalized).</p>
+
+  <p>However, AI can inherit different biases from its training data. If the model was trained primarily on high-quality answers from elite urban schools, it may score differently when evaluating answers from students in rural government schools who express correct concepts in simpler vocabulary. This is a real concern that requires careful attention to training data diversity.</p>
+
+  <p>The current best practice endorsed by most education technologists is human-in-the-loop grading: AI provides the first-pass score and detailed analysis, human evaluators review all borderline cases and a sample of all AI-graded responses to ensure quality, and final marks are assigned by humans with AI assistance rather than by AI alone. This preserves the speed benefit while maintaining human accountability for marks that affect students' futures.</p>
+
+  <div class="mdl-highlight">
+    <p><strong>Research finding:</strong> A 2024 study by IIT Bombay's Centre for Distance Engineering Education compared AI grading accuracy against three experienced human evaluators on 2,400 engineering exam answers. For structured science and math questions, AI-human agreement exceeded 89%. For open-ended analysis questions, agreement was 78% — lower, but comparable to the 80–82% inter-examiner agreement among the three human graders themselves.</p>
+  </div>
+
+  <h2>What Teachers Gain When AI Handles Grading</h2>
+
+  <p>The most common fear from teachers is that AI grading replaces their role. The reality is that it redirects their time from its least valuable use to its most valuable one. Manual marking of routine answers is the kind of work that exhausts teachers without requiring their expertise. The expertise lies in the classroom: explaining, questioning, mentoring, noticing when a student is confused, and adjusting teaching in real time.</p>
+
+  <p>When AI handles the marking load, teachers gain time for one-on-one interaction with struggling students, designing better assessments instead of dreading the checking, and professional development. BYJU's internal research found that teachers in AI-augmented classrooms reported 34% higher job satisfaction compared to those in traditional settings, primarily because they spent more time on teaching and less on administrative grading.</p>
+
+  <p>The education industry's transformation through AI connects directly to how businesses market themselves to schools, coaching centers, and ed-tech companies. Understanding <a href="/blog/ai-chatbot-crm-automation-2026">AI automation for education businesses</a> and <a href="/blog/complete-seo-guide-2026">SEO strategies for ed-tech companies</a> can help education businesses reach their target audience more effectively.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Growing an Education or Coaching Business?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help schools, coaching centers, and ed-tech companies grow their enrollment through SEO, digital ads, WhatsApp automation, and AI-powered lead management systems. We have worked with coaching centers across NCR, Jaipur, and Lucknow to build systems that fill batches faster.</p>
+      <div class="mdl-cta-services">
+        <span>✅ Ed-Tech SEO</span>
+        <span>✅ Facebook &amp; Google Ads</span>
+        <span>✅ WhatsApp Enrollment Bot</span>
+        <span>✅ CRM for Coaching Centers</span>
+        <span>✅ Parent Lead Generation</span>
+        <span>✅ Website Development</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is an AI grading system and how does it work?</h3>
+      <p>An AI grading system scans student answer sheets, uses Intelligent Character Recognition to read handwritten text, applies natural language processing to evaluate content against a rubric, assigns scores, and generates personalized feedback. The entire process takes seconds per answer, compared to minutes per answer for manual checking.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can AI read handwritten Hindi and regional language answers?</h3>
+      <p>AI systems trained on Devanagari script can read Hindi handwriting, though accuracy is slightly lower than English ICR at present. Tamil, Telugu, Bengali, and other regional script recognition is improving rapidly. Most current AI grading deployments in India focus on English-medium content, with regional language support expanding through 2026 and 2027.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is AI grading used in CBSE or board examinations yet?</h3>
+      <p>CBSE conducted a limited AI grading pilot for Class 10 English in 2024 as a research exercise. Official AI-assisted grading at scale for CBSE board results is not yet deployed, but is under study. JEE and NEET coaching centers and private ed-tech platforms are the primary current users of AI grading in India.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate is AI grading compared to human grading?</h3>
+      <p>For structured objective questions: 99%+ accuracy. For short structured answers in science and math: 88–92% correlation with trained human examiners. For open-ended essays: 78–85% correlation. This is comparable to inter-examiner agreement among human graders, who agree with each other 80–85% of the time on subjective answers.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References &amp; Further Reading</h2>
+    <ol>
+      <li><a href="https://cbse.gov.in" target="_blank" rel="noopener">CBSE — Central Board of Secondary Education Official Portal</a></li>
+      <li><a href="https://www.ets.org/research/policy_research_reports/automated-scoring" target="_blank" rel="noopener">ETS — Automated Essay Scoring Research</a></li>
+      <li><a href="https://www.niti.aayog.gov.in" target="_blank" rel="noopener">NITI Aayog — National Education Policy and EdTech Reports</a></li>
+      <li><a href="https://doubtnut.com" target="_blank" rel="noopener">Doubtnut — AI-powered Learning Platform for Indian Students</a></li>
+    </ol>
+  </div>
+</article>

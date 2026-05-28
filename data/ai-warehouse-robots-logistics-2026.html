@@ -1,0 +1,296 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}
+.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}
+.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}
+.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}
+.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-warehouse-robots-logistics-2026#article",
+      "headline": "AI Warehouse Robots: Amazon-Style Automation in Indian Logistics 2026",
+      "description": "AI warehouse robots automate picking, sorting, and inventory management. How Amazon India, Flipkart, and logistics firms cut delivery costs with automation.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/236722/pexels-photo-236722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-warehouse-robots-logistics-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2000,
+      "timeRequired": "PT10M",
+      "articleSection": "AI & Logistics",
+      "keywords": ["AI warehouse robots India", "warehouse automation India", "Amazon India robots", "Flipkart warehouse AI", "logistics automation India", "AMR robots ecommerce", "Delhivery AI warehouse", "warehouse management system AI"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI Warehouse Robots India", "item": "https://www.mayankdigitallabs.in/blog/ai-warehouse-robots-logistics-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are AI warehouse robots?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI warehouse robots are autonomous machines that pick, sort, pack, and move goods in fulfillment centers without human involvement. They use computer vision and AI to navigate warehouse floors, identify products, and work 24 hours a day at speeds 3 to 5 times faster than human workers for repetitive tasks." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Amazon India use warehouse robots?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Amazon's Indian fulfillment centers use Autonomous Mobile Robots (AMRs) — the Proteus and Robin systems — that transport shelving units to human pickers, reducing the distance workers walk by 60-70%. Amazon India has deployed thousands of robots across its largest fulfillment centers in Mumbai, Bengaluru, and Delhi NCR." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is warehouse automation eliminating jobs in India?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Warehouse automation is changing job compositions rather than simply eliminating them. Amazon India's robot-assisted warehouses actually employ more workers per facility than previous non-automated centers because higher throughput creates more overall demand for goods and services. However, the nature of work shifts from physical picking to robot supervision, maintenance, and quality control." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cost of warehouse automation in India?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Entry-level conveyor-based sorting automation starts at Rs. 50 to Rs. 80 lakh for small fulfillment centers. A full AMR-based system for a medium fulfillment center runs Rs. 3 to Rs. 8 crore. Enterprise-scale automation for large warehouses (100,000+ sq ft) can cost Rs. 20 to Rs. 100 crore. ROI typically runs 2 to 4 years for high-volume operations." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement,b=document.body;
+    var st=s.scrollTop||b.scrollTop;
+    var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;
+    bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';
+  });
+})();
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI Warehouse Robots India</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Logistics</span>
+  <h1>AI Warehouse Robots: Amazon-Style Automation in Indian Logistics 2026</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>10 min read</span>
+  </div>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/236722/pexels-photo-236722.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI warehouse robots automating picking and sorting in Indian logistics center"
+      width="1200" height="630" loading="eager"
+    />
+    <figcaption>AI-driven warehouse robots work 24 hours a day at 3-5x human picking speed, enabling same-day delivery at scale</figcaption>
+  </figure>
+
+  <p>When an Amazon customer in Bengaluru orders a phone charger at 11:30 PM and receives it at 7 AM the next morning, a human hand touches that order fewer than 3 times between the warehouse shelf and their door. The rest of the work — locating the item, bringing the shelving unit to the packer, scanning, sorting, routing to the right delivery van — is done by robots. India's e-commerce economy generated over Rs. 4 lakh crore in gross merchandise value in 2025, and the fulfillment infrastructure powering same-day and next-day delivery across 700+ cities runs on AI warehouse automation at a scale that most Indians interact with daily without realizing it.</p>
+
+  <h2>What Are AI Warehouse Robots?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI warehouse robots</strong> are autonomous machines that pick, sort, pack, and transport goods in fulfillment centers using computer vision, machine learning, and real-time navigation — without human direction. They work 24/7, navigate dynamic warehouse environments, and process thousands of orders per hour.</p>
+  </div>
+
+  <p>The term covers a wide range of specialized machines that work together as a system. Some robots drive between shelving aisles. Some climb vertical shelves to retrieve items from height. Some sort packages onto conveyor belts at 3,000 units per hour. Some use robotic arms to pack irregular-shaped products. The intelligence connecting them — the AI that coordinates their paths, manages inventory in real time, and routes orders efficiently — is what transforms individual machines into a functioning warehouse operating system.</p>
+
+  <h2>Types of Robots Used in Indian Fulfillment Centers</h2>
+
+  <h3>Autonomous Mobile Robots (AMRs)</h3>
+  <p>AMRs are the most visible category of warehouse robots — the flat, disk-shaped vehicles that glide under shelving units, lift them, and bring them to a stationary human packer. Amazon's Proteus and Robin systems are AMRs. They use LiDAR sensors and AI navigation to move through crowded warehouse floors without collisions, adjusting their paths in real time as other robots, human workers, and obstacles move around them.</p>
+  <p>The AMR model transforms the picking process from "worker walks to the product" to "product comes to the worker." A human picker at a traditional warehouse walks 12 to 18 kilometers per shift navigating the floor. With AMRs, the same picker stands at a stationary station while products arrive — reducing physical fatigue, reducing errors from location navigation, and increasing pick rates by 3 to 5 times.</p>
+
+  <h3>Automated Sorting Systems</h3>
+  <p>High-speed conveyor and sorting systems use AI vision to identify packages, read barcodes and QR codes at speed, and route each package to the correct outbound bay for the right delivery route. Delhivery's automated sorting hubs process over 1 million parcels per day through AI-driven conveyor systems that sort packages by pin code, delivery partner, and time-zone within seconds of entering the facility.</p>
+  <p>Cross-belt sorters, tilt-tray sorters, and pocket sorters each handle different package types. AI determines which sorting mechanism to use for each item based on size, weight, fragility, and destination. A smartphone goes through a different pathway than a bottle of cooking oil or a bicycle.</p>
+
+  <h3>Robotic Arms for Picking and Packing</h3>
+  <p>Robotic arms equipped with computer vision can now identify and grasp irregular objects — a capability that was considered an unsolved problem in robotics as recently as 2020. Systems developed by companies like Covariant and Mujin use AI trained on millions of product images to pick unfamiliar items from bins with 99%+ success rates. For Indian e-commerce, where product catalogues contain millions of SKUs in unpredictable shapes and sizes, this flexibility is critical.</p>
+
+  <h3>Inventory Drones</h3>
+  <p>Inventory drones fly through warehouse aisles, scan shelves, and update inventory records without human involvement. BigBasket and Reliance's JioMart have piloted drone inventory systems that complete a full warehouse stock count in hours rather than the days required for manual counting. Accurate real-time inventory data enables the AI to predict when to reorder items before stockouts occur and to redirect orders dynamically when a local warehouse is out of stock.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3846597/pexels-photo-3846597.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="automated warehouse sorting system with conveyor belts for ecommerce packages India"
+      width="1200" height="630" loading="lazy"
+    />
+    <figcaption>Modern Indian fulfillment centers process hundreds of thousands of packages daily through AI-driven sorting systems</figcaption>
+  </figure>
+
+  <h2>Amazon India: The Benchmark for Warehouse Automation</h2>
+
+  <p>Amazon India's fulfillment network includes over 60 fulfillment centers, 4 sortation centers, and 1,200+ delivery stations. The flagship fulfillment centers in Greater Noida, Bhiwandi (Mumbai), and Hosur (near Bengaluru) are among the most automated in the world.</p>
+
+  <p>Amazon India began deploying Kiva robots (now rebranded as Amazon Robotics) in its Indian facilities in 2021, initially in its largest centers. By 2025, AMRs were operational in 23 Indian fulfillment centers. The robots handle the bulk of "drive-to-picker" functionality in these facilities, while human workers manage packing, exception handling, and quality control.</p>
+
+  <p>Amazon India's same-day and next-day delivery capability — now covering over 500 cities — is only possible at this geographic scale because of the fulfillment speed that automation enables. A human-only warehouse of the same size could not process the peak Diwali and Great Indian Festival order volumes (which reach 5 to 10 million orders per day during peak sales) within delivery time commitments.</p>
+
+  <h2>Flipkart and Meesho: Indian-Origin Automation</h2>
+
+  <p><strong>Flipkart</strong>, now owned by Walmart, operates India's second-largest fulfillment network. Flipkart's large fulfillment centers in Haringhata (West Bengal), Hosur, and Tauru (Gurugram) use automated conveyor and sorting systems, and the company has been actively deploying AMR technology since 2023. Flipkart's Big Billion Days sale process — India's largest 5-day shopping event — processes 1 to 2 million orders per day at peak, a volume that requires near-total automation of the picking and sorting functions to fulfil within the stated delivery windows.</p>
+
+  <p><strong>Meesho</strong>, India's fastest-growing social commerce platform, serves primarily Tier 2 and Tier 3 city customers. Meesho's fulfillment model relies on a network of smaller, distributed warehouses rather than mega-fulfillment centers, with AI routing orders to the nearest warehouse with the required item. This distributed model requires AI logistics coordination across hundreds of locations — a different automation challenge than Amazon's centralized approach, but equally dependent on machine intelligence.</p>
+
+  <h2>Delhivery and Blue Dart: Third-Party Logistics Automation</h2>
+
+  <p>India's third-party logistics sector — companies that handle warehousing and delivery for brands that do not own fulfillment infrastructure — is undergoing rapid automation. <strong>Delhivery</strong>, India's largest third-party logistics company, operates automated sorting hubs in Bilaspur (Gurugram), Tauru, and Mumbai that use AI sorting to process over 2 million parcels daily during peak periods.</p>
+
+  <p>Delhivery's AI also optimizes last-mile delivery routing — calculating the most efficient sequence for delivery agents to cover their assigned pin codes, accounting for traffic patterns, building access times, and customer availability windows. AI routing reduces last-mile delivery cost by 15 to 25% compared to manual route planning.</p>
+
+  <div class="mdl-highlight">
+    <p><strong>India numbers:</strong> The Indian warehouse automation market was valued at Rs. 12,000 crore in 2025 and is projected to reach Rs. 45,000 crore by 2030. E-commerce growth, quick commerce expansion (10-minute delivery from dark stores), and cold chain logistics are the three primary demand drivers. India now has over 40 million square feet of organized warehousing, with 30% of new capacity built to automation-ready specifications. — CBRE India Logistics and Warehousing Report 2025</p>
+  </div>
+
+  <h2>Quick Commerce: The Dark Store Revolution</h2>
+
+  <p>Quick commerce — 10-minute delivery of groceries and essentials — is the most automation-intensive segment of Indian retail. Blinkit (owned by Zomato), Swiggy Instamart, and Zepto operate networks of "dark stores" — small urban fulfillment centers open only for online order picking, not walk-in customers.</p>
+
+  <p>Each dark store is a miniature automated warehouse. AI inventory management predicts demand by neighborhood and hour, ensuring the right products are stocked. AI order routing determines which dark store handles each order based on proximity and current stock. AI picking sequences minimize the time from order confirmation to handover to the delivery partner. The result: Blinkit completes order picking in an average of 3 to 5 minutes for a basket of 15 items.</p>
+
+  <p>Traditional corner shops ("kiranas") take 5 to 10 minutes to locate and bag the same items if the shopkeeper is available. Dark store AI delivers faster service from a further location through better organization and AI coordination of the picking sequence.</p>
+
+  <h2>The Jobs Question: What Happens to Warehouse Workers?</h2>
+
+  <p>India employs an estimated 8 to 10 million people in warehousing and logistics. The rise of warehouse automation raises legitimate concerns about displacement, particularly given that these roles employ workers from economically vulnerable sections of the population.</p>
+
+  <p>The empirical data from India's experience so far is more nuanced than simple displacement. Amazon India's automated fulfillment centers employ more workers per center than the pre-automation facilities they replaced, because higher throughput creates more packing, quality control, and exception-handling demand. However, the composition of the workforce changes: physically demanding picking roles decrease while technical roles (robot maintenance, WMS operation, quality control, returns processing) increase.</p>
+
+  <p>The critical policy challenge is that the new roles require different skills than the old roles. A warehouse worker who has spent 10 years picking products does not automatically transition to maintaining AMR software. The government's National Skill Development Corporation (NSDC) has recognized logistics automation as a priority reskilling area, with courses in warehouse management systems, robot operation, and logistics technology available through the PMKVY framework.</p>
+
+  <p>Manufacturing and logistics companies looking to improve their digital marketing and customer acquisition can explore how <a href="/blog/ai-chatbot-crm-automation-2026">AI-powered sales automation</a> can support B2B growth, or learn about <a href="/blog/ai-demand-forecasting-retail-india-2026">AI demand forecasting</a> that logistics companies use for inventory optimization.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Growing a Logistics, Manufacturing, or B2B Business?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help logistics companies, manufacturers, and B2B businesses build their digital presence with SEO, AI-powered lead generation, and CRM automation systems that convert industrial buyers and enterprise clients.</p>
+      <div class="mdl-cta-services">
+        <span>✅ B2B SEO &amp; Content</span>
+        <span>✅ LinkedIn Lead Generation</span>
+        <span>✅ Enterprise CRM Setup</span>
+        <span>✅ Google Ads for B2B</span>
+        <span>✅ AI Sales Automation</span>
+        <span>✅ Website Development</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What are AI warehouse robots and what do they do?</h3>
+      <p>AI warehouse robots are autonomous machines — including Autonomous Mobile Robots (AMRs), robotic arms, conveyor sorting systems, and inventory drones — that handle picking, sorting, packing, and inventory tracking in fulfillment centers. They use computer vision and AI navigation to work continuously without human instruction, enabling same-day delivery at scale.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Does Amazon India use warehouse robots?</h3>
+      <p>Yes. Amazon India has deployed Autonomous Mobile Robots in 23+ fulfillment centers across Greater Noida, Mumbai, Bengaluru, and other cities. These robots transport shelving units to human packers, reducing worker walking distance by 60–70% and increasing order processing speed 3–5x versus manual operations.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How does warehouse automation affect jobs in India?</h3>
+      <p>Automation changes warehouse job composition rather than simply eliminating jobs. Physical picking roles decrease; technical roles in robot supervision, WMS operation, and quality control increase. Amazon India's automated centers employ more total workers than previous non-automated facilities because throughput growth creates higher total demand. However, reskilling is needed as job requirements change significantly.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which Indian companies are leading warehouse automation?</h3>
+      <p>Amazon India, Flipkart (Walmart), and Meesho lead in e-commerce fulfillment automation. Delhivery and Blue Dart lead in third-party logistics sorting automation. Blinkit, Swiggy Instamart, and Zepto lead in quick commerce dark store automation. Indian robotics companies like GreyOrange (founded in India, now global) provide AMR systems to Indian logistics operators.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References &amp; Further Reading</h2>
+    <ol>
+      <li><a href="https://www.delhivery.com" target="_blank" rel="noopener">Delhivery — India's Largest Third-Party Logistics Platform</a></li>
+      <li><a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=G202135790" target="_blank" rel="noopener">Amazon India Robotics — Fulfillment Center Technology</a></li>
+      <li><a href="https://www.ibef.org/industry/india-logistics" target="_blank" rel="noopener">IBEF — India Logistics Sector Overview 2025</a></li>
+      <li><a href="https://www.greyorange.com" target="_blank" rel="noopener">GreyOrange — Indian-Founded Warehouse Robotics Company</a></li>
+    </ol>
+  </div>
+</article>

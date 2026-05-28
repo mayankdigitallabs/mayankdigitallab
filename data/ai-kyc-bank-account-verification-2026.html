@@ -1,0 +1,361 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Instrument Sans',sans-serif;background:#faf6ee;color:#2a221a;line-height:1.75}
+#mdl-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;width:0%;transition:width .15s}
+.mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px}
+.mdl-breadcrumb a{color:#d4820a;text-decoration:none}
+.mdl-breadcrumb a:hover{text-decoration:underline}
+.mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5}
+.mdl-article{max-width:820px;margin:0 auto;padding:24px 24px 80px}
+.mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;font-weight:500;padding:4px 12px;border-radius:4px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+h1{font-family:'Fraunces',serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;color:#1a1208;margin-bottom:14px;font-weight:700}
+.mdl-meta{font-size:13px;color:#72665a;margin-bottom:32px;font-family:'DM Mono',monospace}
+.mdl-meta span{margin-right:16px}
+figure{margin:0 0 36px;border-radius:10px;overflow:hidden;border:1px solid rgba(26,18,8,.08)}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:#72665a;padding:8px 14px;background:#f5f0e8;font-family:'DM Mono',monospace}
+h2{font-family:'Fraunces',serif;font-size:1.55rem;color:#1a1208;margin:44px 0 16px;font-weight:700}
+h3{font-family:'Instrument Sans',sans-serif;font-size:1.1rem;font-weight:700;color:#2a221a;margin:28px 0 10px}
+p{margin-bottom:18px;font-size:1.025rem;color:#2a221a}
+ul,ol{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:9px;font-size:1.025rem;color:#2a221a}
+table{width:100%;border-collapse:collapse;margin:24px 0;font-size:.95rem}
+th{background:#f5ede0;color:#7c3d02;padding:11px 14px;text-align:left;font-weight:700;border-bottom:2px solid #e8d9c4;font-family:'DM Mono',monospace;font-size:.88rem}
+td{padding:10px 14px;border-bottom:1px solid #f0e8da;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:18px 22px;border-radius:0 8px 8px 0;margin:20px 0 32px;font-size:1rem;line-height:1.7;color:#2a221a}
+.mdl-highlight{background:#fffbf0;border:1px solid #f5c97a;border-radius:8px;padding:18px 22px;margin:28px 0}
+.mdl-highlight p{margin:0;font-size:.97rem;color:#7c3d02}
+.mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;border-radius:12px}
+.mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center}
+.mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px}
+.mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.2rem);color:#faf6ee;margin:0 0 16px;font-weight:700}
+.mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px}
+.mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace}
+.mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px}
+.mdl-cta-btn:hover{background:#b86e08}
+.mdl-cta-sub{font-size:13px;color:#72665a;margin:0}
+.mdl-faq{margin:48px 0 32px}
+.mdl-faq h2{margin-bottom:20px}
+.mdl-faq-item{border:1px solid #e8d9c4;border-radius:8px;padding:18px 22px;margin-bottom:14px;background:#fff}
+.mdl-faq-item h3{margin:0 0 8px;font-size:1rem;color:#1a1208;font-weight:700}
+.mdl-faq-item p{margin:0;font-size:.97rem;color:#3d3028}
+.mdl-refs{margin-top:40px;padding-top:24px;border-top:1px solid #e8d9c4}
+.mdl-refs h2{font-size:1.1rem;margin-bottom:12px;color:#72665a;font-family:'DM Mono',monospace;font-weight:500;letter-spacing:.5px}
+.mdl-refs ol{padding-left:20px}
+.mdl-refs li{font-size:.88rem;color:#72665a;margin-bottom:7px}
+.mdl-refs a{color:#d4820a;text-decoration:none}
+.mdl-refs a:hover{text-decoration:underline}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/ai-kyc-bank-account-verification-2026#article",
+      "headline": "AI KYC India: Opening Bank Accounts in 60 Seconds with Video Verification",
+      "description": "AI KYC lets you open a bank account in 60 seconds using video verification. How Indian banks, Paytm, and fintech apps verify customers instantly with AI.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/4386346/pexels-photo-4386346.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-05-28T08:00:00+05:30",
+      "dateModified": "2026-05-28T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/ai-kyc-bank-account-verification-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1900,
+      "timeRequired": "PT10M",
+      "articleSection": "AI & Finance",
+      "keywords": ["AI KYC India", "video KYC bank account", "digital KYC verification", "open bank account online India", "KYC automation fintech", "Aadhaar eKYC", "CKYC registry India", "face verification banking"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AI KYC India", "item": "https://www.mayankdigitallabs.in/blog/ai-kyc-bank-account-verification-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AI KYC and how does it work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI KYC (Know Your Customer) uses machine learning to verify a person's identity by scanning their Aadhaar, PAN, or passport through OCR, matching their live face to the photo on their ID, and confirming liveness through blink or head-turn detection. The entire process takes 60 to 90 seconds." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Video KYC safe and legal in India?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Video KYC was formally approved by RBI in January 2020 and has since been adopted by SEBI, IRDAI, and PFRDA for all regulated financial services. It meets RBI's Master Direction guidelines and is legally equivalent to in-person KYC for account opening purposes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian banks and apps use Video KYC?",
+          "acceptedAnswer": { "@type": "Answer", "text": "HDFC Bank, SBI, ICICI Bank, Axis Bank, and virtually all private sector banks use video KYC for savings and current account opening. Fintechs including Zerodha, Groww, Paytm Payments Bank, PhonePe, and Jupiter also rely on AI-powered video KYC." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does AI KYC cost for a bank or fintech?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI-powered video KYC costs Indian banks and fintechs approximately Rs. 40–80 per successful verification, compared to Rs. 300–500 for traditional branch-based KYC. For high-volume fintechs processing lakhs of verifications monthly, the savings run into crores per year." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+(function(){
+  var bar=document.getElementById('mdl-progress');
+  window.addEventListener('scroll',function(){
+    var s=document.documentElement,b=document.body;
+    var st=s.scrollTop||b.scrollTop;
+    var sh=(s.scrollHeight||b.scrollHeight)-s.clientHeight;
+    bar.style.width=sh>0?Math.round(st/sh*100)+'%':'0%';
+  });
+})();
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>AI KYC India</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI &amp; Finance</span>
+  <h1>AI KYC India: Opening Bank Accounts in 60 Seconds with Video Verification</h1>
+  <div class="mdl-meta">
+    <span>By Mayank Kumar Prajapati</span>
+    <span>May 28, 2026</span>
+    <span>10 min read</span>
+  </div>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/4386346/pexels-photo-4386346.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="AI KYC video verification for bank account opening in India"
+      width="1200" height="630" loading="eager"
+    />
+    <figcaption>AI-powered video KYC has reduced bank account opening time from days to under 90 seconds</figcaption>
+  </figure>
+
+  <p>Opening a bank account in India used to mean visiting a branch, submitting photocopies, signing forms, and waiting three to seven working days for the account to activate. In 2026, AI KYC verification completes the same process in under 60 seconds from your phone. No branch visit. No paperwork. Just a live video scan and a selfie matched to your Aadhaar or PAN. India has gone from one of the most paper-intensive KYC systems in the world to one of the most digitally advanced, driven entirely by AI.</p>
+
+  <h2>What Is AI KYC (Know Your Customer)?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI KYC</strong> is an automated identity verification process that uses machine learning to scan ID documents, match faces to document photos, and confirm liveness — all within a 60-to-90-second video or selfie session. In India, it replaces branch-based KYC for bank accounts, mutual funds, insurance, and trading platforms.</p>
+  </div>
+
+  <p>The traditional KYC process was designed for a pre-smartphone world. It required physical presence, paper documents, and a bank employee to verify everything manually. When India launched Jan Dhan Yojana and attempted to bring 400+ million unbanked citizens into the formal financial system, the manual KYC bottleneck became impossible to scale.</p>
+
+  <p>AI changed everything. A combination of Optical Character Recognition (OCR) for document reading, facial recognition for identity matching, and liveness detection for fraud prevention created a verification pipeline that is faster, cheaper, and more accurate than any human agent handling paper forms.</p>
+
+  <h2>How AI Video KYC Works: Step by Step</h2>
+
+  <p>When you open a bank account or start a Zerodha trading account today, the AI KYC process follows a precise sequence that takes under 90 seconds:</p>
+
+  <h3>Step 1: Document Capture and OCR</h3>
+  <p>You photograph or upload your Aadhaar card, PAN card, or passport. The AI system uses Optical Character Recognition to instantly extract all text fields: name, date of birth, address, ID number, and issue date. This takes 3 to 5 seconds. The same process that a bank clerk would take 10 minutes to do manually.</p>
+  <p>The AI also validates document authenticity by checking for tamper signs, font inconsistencies, watermark presence, and edge distortion that indicate a fake or altered document. Real-world accuracy for Aadhaar OCR extraction in 2025 exceeded 99.2% across major Indian fintech platforms.</p>
+
+  <h3>Step 2: Facial Recognition and Liveness Detection</h3>
+  <p>After document capture, you take a selfie or do a short video. The AI compares your live face to the photograph on your ID document using facial recognition algorithms. But matching faces is not enough on its own, because a fraudster could simply hold up a printed photo.</p>
+  <p>This is where liveness detection comes in. The system asks you to blink, turn your head, smile, or say a specific number. These micro-challenges confirm that a real human being is present, not a printed photo, a screen replay, or a 3D mask. Modern AI liveness detection accuracy exceeds 99.6% and processes the challenge in under 8 seconds.</p>
+
+  <h3>Step 3: Database Cross-Check</h3>
+  <p>The verified identity details are instantly cross-checked against the Central KYC Registry (CKYC), UIDAI's Aadhaar database, and internal AML (Anti-Money Laundering) watchlists. If the person has previously completed KYC anywhere in the Indian financial system, their CKYC record is retrieved automatically. If not, a new CKYC record is created. This entire step happens in the background in under 10 seconds.</p>
+
+  <h3>Step 4: Account Activation</h3>
+  <p>With identity verified and CKYC confirmed, the account is activated immediately. The user receives their account number, IFSC code, and app access within minutes. The process that once took 3 to 7 days now takes under 2 minutes from the user's perspective.</p>
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/6347/pexels-photo-6347.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="digital KYC verification process on smartphone banking app"
+      width="1200" height="630" loading="lazy"
+    />
+    <figcaption>India's fintech revolution has been largely enabled by AI-powered digital KYC infrastructure</figcaption>
+  </figure>
+
+  <h2>India's KYC Revolution: The Numbers That Show How Big This Is</h2>
+
+  <p>India completes approximately 400 million KYC verifications annually across banking, insurance, mutual funds, and trading platforms. Before AI automation, each verification cost banks Rs. 300 to Rs. 500 in branch staff time, paper processing, and storage. AI-powered video KYC has reduced this to Rs. 40 to Rs. 80 per verification.</p>
+
+  <p>The cost saving across India's financial system is estimated at over Rs. 1 lakh crore annually. For individual fintechs, the mathematics are equally compelling. Zerodha, which onboards hundreds of thousands of new trading accounts each month, processes AI KYC at a cost approximately 85% lower than what traditional paper-based KYC would cost at the same volume.</p>
+
+  <p>The speed improvement is equally dramatic. India's largest payment bank, Paytm Payments Bank, reports that 94% of new accounts are activated within 3 minutes of starting the KYC process. HDFC Bank's video KYC process for savings accounts has reduced average onboarding time from 5 days to 18 minutes. PhonePe's digital wallet KYC completion time dropped from 2 days to under 4 minutes after AI automation.</p>
+
+  <h2>The Regulatory Journey: How RBI Made AI KYC Legal in India</h2>
+
+  <p>The legal foundation for AI-based KYC in India was built in stages:</p>
+
+  <ul>
+    <li><strong>2012:</strong> Aadhaar-based eKYC introduced by UIDAI. First time biometric data could be used for remote identity verification.</li>
+    <li><strong>2016:</strong> SEBI allows eKYC for mutual fund investments below Rs. 50,000.</li>
+    <li><strong>January 2020:</strong> RBI formally approves Video KYC (V-CIP: Video-based Customer Identification Process) for all regulated banks and NBFCs. This was the transformational moment.</li>
+    <li><strong>2021:</strong> IRDAI and PFRDA adopt video KYC for insurance and pension accounts respectively.</li>
+    <li><strong>2023–2026:</strong> Account Aggregator framework and Digital Locker integration allow instant document verification using government-linked APIs, further reducing friction.</li>
+  </ul>
+
+  <p>RBI's Master Direction on KYC now explicitly permits AI-based document verification, facial recognition, and automated liveness detection as valid alternatives to in-person verification, provided the technology meets specified accuracy and audit standards. This regulatory clarity created the confidence for every major Indian bank and fintech to invest in AI KYC infrastructure.</p>
+
+  <h2>CKYC: The Database That Makes AI KYC Even Faster</h2>
+
+  <p>Central KYC (CKYC) is the backbone that makes India's AI KYC ecosystem uniquely efficient. Managed by CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interest of India), the CKYC registry maintains a single KYC record for every verified individual across the entire Indian financial system.</p>
+
+  <p>When you complete KYC for your savings account at HDFC Bank, your record enters the CKYC registry. When you then open a trading account at Zerodha three months later, Zerodha's AI system retrieves your existing CKYC record, and your verification is complete in under 10 seconds without any document upload. The KYC is already done.</p>
+
+  <p>This eliminates the phenomenon of "KYC fatigue" where customers were being asked to submit the same documents to every financial institution they interacted with. By 2026, India's CKYC registry holds over 600 million individual records, meaning most new account openings require near-zero manual verification.</p>
+
+  <h2>Who Uses AI KYC in India: Platform by Platform</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>KYC Use Case</th>
+        <th>Avg. Completion Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>HDFC Bank</td>
+        <td>Savings account opening via NetBanking or app</td>
+        <td>Under 18 minutes</td>
+      </tr>
+      <tr>
+        <td>Zerodha</td>
+        <td>Demat and trading account activation</td>
+        <td>Under 10 minutes</td>
+      </tr>
+      <tr>
+        <td>Paytm Payments Bank</td>
+        <td>Full KYC upgrade for wallet limits</td>
+        <td>Under 3 minutes</td>
+      </tr>
+      <tr>
+        <td>Groww</td>
+        <td>Mutual fund and equity trading KYC</td>
+        <td>Under 8 minutes</td>
+      </tr>
+      <tr>
+        <td>PhonePe</td>
+        <td>Digital wallet and insurance KYC</td>
+        <td>Under 4 minutes</td>
+      </tr>
+      <tr>
+        <td>IRDAI-regulated insurers</td>
+        <td>Term and health insurance policy issuance</td>
+        <td>Under 12 minutes</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Challenges and Limitations of AI KYC in India</h2>
+
+  <p>AI KYC is not perfect, and India's deployment at scale has exposed several real challenges:</p>
+
+  <h3>Connectivity and Device Inequality</h3>
+  <p>Video KYC requires a reasonably stable internet connection and a smartphone with a functional front camera. In rural India, where Jan Dhan accounts matter most, 4G connectivity is inconsistent and many users have low-cost feature phones without adequate cameras. AI KYC has largely benefited urban and semi-urban India first, with rural penetration still incomplete.</p>
+
+  <h3>Aadhaar Linkage Dependency</h3>
+  <p>Much of India's AI KYC speed depends on Aadhaar-linked verification through UIDAI. The Supreme Court's 2018 Aadhaar judgment restricted private companies from using Aadhaar authentication directly, creating a legal grey area that fintech companies have had to work around using alternative verification methods. This adds complexity for non-banking financial entities.</p>
+
+  <h3>Deepfake Vulnerability</h3>
+  <p>As AI face generation technology has improved through 2024 and 2025, deepfake attacks on liveness detection systems have become a growing concern globally. Indian regulators are aware of this and the 2026 draft guidelines from RBI on digital KYC include requirements for certified anti-spoofing technology that meets specific attack detection benchmarks.</p>
+
+  <div class="mdl-highlight">
+    <p><strong>Data point:</strong> India's fintech sector processed over 1.2 billion digital KYC verifications in 2025 across banking, insurance, and capital markets. AI-powered KYC reduced the total cost of financial onboarding in India by an estimated Rs. 1.2 lakh crore compared to equivalent manual processing costs. — NASSCOM Digital Banking Report 2025</p>
+  </div>
+
+  <h2>AI KYC for Businesses: Compliance Without the Friction</h2>
+
+  <p>For companies that need to verify customer identities under RBI, SEBI, IRDAI, or FIU-IND compliance requirements, building AI KYC into their digital onboarding flow is no longer optional. The question is not whether to implement it, but how quickly.</p>
+
+  <p>API-based KYC providers like Digio, IDfy, Signzy, and HyperVerge give Indian businesses ready-built AI verification pipelines that can be embedded into mobile apps or web platforms with minimal development effort. Monthly API costs for mid-sized businesses typically range from Rs. 15,000 to Rs. 60,000 depending on verification volume.</p>
+
+  <p>For businesses building their own digital finance products, <a href="/blog/ai-chatbot-crm-automation-2026">AI chatbot and CRM automation</a> combined with AI KYC creates a seamless onboarding experience where a customer can discover your product, verify their identity, and become an active user entirely within a single app session. Read more about how <a href="/blog/ai-automation-services-for-small-business-2026">AI automation transforms small business operations</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Mayank Digital Labs</span>
+      <h2>Building a Fintech or Finance Product?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help fintech companies and financial services businesses build digital-first customer acquisition and onboarding systems — including AI chatbot integrations, CRM automation, and digital marketing strategies that work for regulated industries.</p>
+      <div class="mdl-cta-services">
+        <span>✅ Fintech Digital Marketing</span>
+        <span>✅ AI Chatbot Integration</span>
+        <span>✅ CRM Automation</span>
+        <span>✅ Lead Generation Campaigns</span>
+        <span>✅ SEO for Financial Services</span>
+        <span>✅ WhatsApp Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call →</a>
+      <p class="mdl-cta-sub">No commitment. 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is AI KYC and how does it work?</h3>
+      <p>AI KYC uses machine learning to verify identity through three steps: OCR reads your Aadhaar or PAN, facial recognition matches your selfie to the ID photo, and liveness detection confirms a real person is present. The whole process takes under 90 seconds and is fully compliant with RBI's V-CIP guidelines.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is Video KYC legally valid in India?</h3>
+      <p>Yes. RBI formally approved Video-based Customer Identification Process (V-CIP) in January 2020. SEBI, IRDAI, and PFRDA have since adopted similar frameworks. AI-based video KYC is legally equivalent to in-person KYC for opening savings accounts, trading accounts, and insurance policies.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which banks and apps use Video KYC in India?</h3>
+      <p>All major private banks (HDFC, ICICI, Axis, Kotak) and most fintech platforms (Zerodha, Groww, Paytm Payments Bank, PhonePe, Jupiter) use AI-powered video KYC. Even public sector banks like SBI have deployed video KYC for savings account opening through their YONO app.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How much does AI KYC cost per verification?</h3>
+      <p>AI video KYC costs approximately Rs. 40–80 per successful verification for Indian financial institutions, compared to Rs. 300–500 for traditional branch-based KYC. API-based KYC providers like IDfy, Signzy, and HyperVerge charge businesses on a per-call basis or through monthly subscription models.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What documents are needed for Video KYC in India?</h3>
+      <p>Most platforms require either Aadhaar (preferred for instant UIDAI verification) or PAN card as the primary document. Some platforms also accept passports, voter IDs, or driving licences. A smartphone with a functional front camera and internet connection is all the equipment you need.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References &amp; Further Reading</h2>
+    <ol>
+      <li><a href="https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11580" target="_blank" rel="noopener">RBI Master Direction on KYC — Official RBI Guidelines</a></li>
+      <li><a href="https://uidai.gov.in" target="_blank" rel="noopener">UIDAI — Unique Identification Authority of India</a></li>
+      <li><a href="https://www.cersai.org.in" target="_blank" rel="noopener">CERSAI — Central KYC Registry Information</a></li>
+      <li><a href="https://www.nasscom.in" target="_blank" rel="noopener">NASSCOM — India Digital Banking and Fintech Reports</a></li>
+    </ol>
+  </div>
+</article>
