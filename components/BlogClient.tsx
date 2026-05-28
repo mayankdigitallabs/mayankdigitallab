@@ -576,7 +576,7 @@ function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTim
         alignItems: "center",
       }}
     >
-      {showAuthor && <span>By Mayank Digital Lab</span>}
+      {showAuthor && <span>By Mayank Kumar Prajapati</span>}
       {showAuthor && <span style={{ opacity: 0.4 }}>·</span>}
       <span>{formatDate(date)}</span>
       <span style={{ opacity: 0.4 }}>·</span>
@@ -958,7 +958,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
       articleSection: post.category,
       url: `${siteConfig.domain}/blog/${post.slug}`,
       datePublished: post.date,
-      author: { "@type": "Organization", name: "Mayank Digital Lab" },
+      author: { "@type": "Person", name: "Mayank Kumar Prajapati", url: "https://www.mayankdigitallabs.in/about" },
     })),
   };
 

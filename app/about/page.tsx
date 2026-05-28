@@ -197,7 +197,7 @@ export default function AboutPage() {
             and grow.
           </>
         }
-        subtitle="Mayank Digital Labs was founded by Mayank Kumar Prajapati - a web developer, SEO strategist, and ads specialist with 7+ years of experience."
+        subtitle="Mayank Digital Labs is founded by Mayank Kumar Prajapati — a web developer and SEO strategist with 7+ years of personal hands-on experience, now serving clients formally as an agency."
         right={
           <BannerStatsRight stats={[
             { value: "40+", label: "Happy Clients Worldwide" },
@@ -271,10 +271,11 @@ export default function AboutPage() {
                   <h3 className="text-xl font-semibold text-ink-900">Mayank Kumar Prajapati</h3>
                   <p className="mt-1 text-sm font-semibold text-brand-700">Founder & Digital Growth Strategist</p>
                   <p className="mt-3 text-sm leading-relaxed text-slate-600">
-                    7+ years of hands-on experience in SEO, performance marketing, website development with
-                    Next.js and React, and AI automation with n8n and LLMs. Mayank started building digital
-                    systems for local businesses in Delhi NCR and has since grown to serving startups and brands
-                    across India, the USA, and the UK.
+                    Mayank Kumar Prajapati brings 7+ years of personal hands-on experience in SEO,
+                    performance marketing, website development with Next.js and React, and AI automation
+                    with n8n and LLMs. He started building digital systems for local businesses in Delhi NCR
+                    in 2019 and has since grown to serving startups and brands across India, the USA, and the UK —
+                    formalising this work as Mayank Digital Labs.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2">
                     {founderSkills.map((skill) => (

@@ -1,4 +1,4 @@
-import { PricingSection } from "@/lib/types";
+﻿import { PricingSection } from "@/lib/types";
 
 // Edit pricing plans and inclusions here.
 export const pricingSections: PricingSection[] = [
@@ -10,7 +10,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Starter Landing Page",
         audience: "Ideal for founders validating offers",
-        price: "USD $95 - $180 | INR 7,999 - 14,999",
+        price: "INR 7,999 - 14,999 | USD $95 - $180",
         timeline: "Timeline: 5-8 working days",
         points: [
           "Single conversion-focused page",
@@ -24,7 +24,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Business Website (5-7 pages)",
         audience: "For service businesses and growing brands",
-        price: "USD $300 - $480 | INR 24,999 - 39,999",
+        price: "INR 24,999 - 39,999 | USD $300 - $480",
         timeline: "Timeline: 2-4 weeks",
         featured: true,
         points: [
@@ -39,7 +39,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "E-Commerce Website",
         audience: "For brands ready to sell online",
-        price: "Starting from USD $720+ | INR 59,999+",
+        price: "Starting from INR 59,999+ | USD $720+",
         timeline: "Timeline: 4-8 weeks",
         points: [
           "Product catalog with category architecture",
@@ -61,7 +61,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "SEO Starter",
         audience: "Local and small businesses",
-        price: "USD $120/month | INR 9,999/month",
+        price: "INR 9,999/month | USD $120/month",
         points: [
           "SEO audit + implementation checklist",
           "5-10 priority keyword tracking",
@@ -74,7 +74,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "SEO Growth",
         audience: "Brands scaling organic acquisition",
-        price: "USD $240/month | INR 19,999/month",
+        price: "INR 19,999/month | USD $240/month",
         featured: true,
         points: [
           "Everything in Starter",
@@ -88,7 +88,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "SEO Domination",
         audience: "Competitive industries and multi-location businesses",
-        price: "USD $420+/month | INR 34,999+/month",
+        price: "INR 34,999+/month | USD $420+/month",
         points: [
           "Aggressive strategy for competitive terms",
           "Advanced technical SEO and site structure",
@@ -108,7 +108,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Basic",
         audience: "Instagram only or LinkedIn only",
-        price: "USD $95/month | INR 7,999/month",
+        price: "INR 7,999/month | USD $95/month",
         points: [
           "8-10 posts per month",
           "Basic creative templates and captions",
@@ -121,7 +121,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Growth",
         audience: "Businesses building stronger brand presence",
-        price: "USD $180/month | INR 14,999/month",
+        price: "INR 14,999/month | USD $180/month",
         featured: true,
         points: [
           "12-16 posts + stories/reels guidance",
@@ -135,7 +135,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Scale",
         audience: "High-activity brands and founders",
-        price: "USD $300+/month | INR 24,999+/month",
+        price: "INR 24,999+/month | USD $300+/month",
         points: [
           "Advanced content production workflow",
           "Growth experiments and ad support alignment",
@@ -155,8 +155,8 @@ export const pricingSections: PricingSection[] = [
     plans: [
       {
         name: "Starter Ads Management",
-        audience: "Ad spend up to USD $480/month | INR 40,000/month",
-        price: "Management fee: USD $120/month | INR 9,999/month",
+        audience: "Ad spend up to INR 40,000/month | USD $480/month",
+        price: "Management fee: INR 9,999/month | USD $120/month",
         points: [
           "Campaign setup and conversion tracking",
           "Keyword/audience research",
@@ -168,8 +168,8 @@ export const pricingSections: PricingSection[] = [
       },
       {
         name: "Growth Ads Management",
-        audience: "Ad spend up to USD $1,200/month | INR 1,00,000/month",
-        price: "Management fee: USD $240/month | INR 19,999/month",
+        audience: "Ad spend up to INR 1,00,000/month | USD $1,200/month",
+        price: "Management fee: INR 19,999/month | USD $240/month",
         featured: true,
         points: [
           "Multi-campaign structure across Google/Meta",
@@ -183,7 +183,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Performance Partner",
         audience: "Higher spends and multi-offer businesses",
-        price: "Management fee: USD $360+/month | INR 29,999+/month",
+        price: "Management fee: INR 29,999+/month | USD $360+/month",
         points: [
           "Full-funnel performance planning",
           "Advanced attribution and tracking stack",
@@ -204,7 +204,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Email Starter",
         audience: "Early-stage email setup",
-        price: "USD $85/month | INR 6,999/month",
+        price: "INR 6,999/month | USD $85/month",
         points: [
           "2 campaigns/month",
           "Template design refresh",
@@ -217,7 +217,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Email Growth",
         audience: "Growing D2C and service businesses",
-        price: "USD $160/month | INR 12,999/month",
+        price: "INR 12,999/month | USD $160/month",
         featured: true,
         points: [
           "4 campaigns/month",
@@ -231,7 +231,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Email Scale",
         audience: "High-LTV brands",
-        price: "USD $240+/month | INR 19,999+/month",
+        price: "INR 19,999+/month | USD $240+/month",
         points: [
           "6+ campaigns/month",
           "Re-engagement and win-back automation",
@@ -251,7 +251,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Creative Starter Pack",
         audience: "For founders and small teams launching visual consistency",
-        price: "USD $180 - $360 | INR 14,999 - 29,999",
+        price: "INR 14,999 - 29,999 | USD $180 - $360",
         timeline: "Timeline: 5-10 working days",
         points: [
           "Logo refinement or mini identity setup",
@@ -265,7 +265,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Brand + Social Design Suite",
         audience: "Growing brands needing recurring creatives",
-        price: "USD $420 - $965/month | INR 34,999 - 79,999/month",
+        price: "INR 34,999 - 79,999/month | USD $420 - $965/month",
         timeline: "Timeline: Monthly retainer",
         featured: true,
         points: [
@@ -280,7 +280,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "Campaign Creative Partner",
         audience: "High-volume brands and agencies",
-        price: "USD $1,085+/month | INR 89,999+/month",
+        price: "INR 89,999+/month | USD $1,085+/month",
         timeline: "Timeline: Ongoing monthly partnership",
         points: [
           "Multi-campaign creative production",
@@ -302,7 +302,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "UX Audit + Wireframe Sprint",
         audience: "For teams improving existing funnels or websites",
-        price: "USD $300 - $720 | INR 24,999 - 59,999",
+        price: "INR 24,999 - 59,999 | USD $300 - $720",
         timeline: "Timeline: 1-2 weeks",
         points: [
           "Current experience audit and friction analysis",
@@ -316,7 +316,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "UI/UX Product Design",
         audience: "For startups and product teams shipping new experiences",
-        price: "USD $965 - $2,410 | INR 79,999 - 1,99,999",
+        price: "INR 79,999 - 1,99,999 | USD $965 - $2,410",
         timeline: "Timeline: 3-6 weeks",
         featured: true,
         points: [
@@ -331,7 +331,7 @@ export const pricingSections: PricingSection[] = [
       {
         name: "UI/UX Growth Partner",
         audience: "Scale-stage teams requiring ongoing UX optimization",
-        price: "USD $1,450+/month | INR 1,20,000+/month",
+        price: "INR 1,20,000+/month | USD $1,450+/month",
         timeline: "Timeline: Ongoing monthly optimization",
         points: [
           "Continuous UX testing and iteration support",
@@ -354,8 +354,8 @@ export const pricingSections: PricingSection[] = [
       {
         name: "AI Lead Capture Starter",
         audience: "Early-stage businesses testing AI-assisted lead handling",
-        price: "Setup: USD $600 - $1,450 | INR 49,999 - 1,20,000",
-        timeline: "Support: USD $180 - $360/month | INR 14,999 - 29,999/month",
+        price: "Setup: INR 49,999 - 1,20,000 | USD $600 - $1,450",
+        timeline: "Support: INR 14,999 - 29,999/month | USD $180 - $360/month",
         points: [
           "Website or WhatsApp AI assistant setup",
           "Lead qualification rules and human handoff",
@@ -368,8 +368,8 @@ export const pricingSections: PricingSection[] = [
       {
         name: "AI Growth Automation",
         audience: "Growing brands needing appointment and follow-up automation",
-        price: "Setup: USD $1,500 - $3,375 | INR 1,25,000 - 2,80,000",
-        timeline: "Support: USD $420 - $965/month | INR 34,999 - 79,999/month",
+        price: "Setup: INR 1,25,000 - 2,80,000 | USD $1,500 - $3,375",
+        timeline: "Support: INR 34,999 - 79,999/month | USD $420 - $965/month",
         featured: true,
         points: [
           "Multi-channel assistant (web + WhatsApp + email)",
@@ -383,8 +383,8 @@ export const pricingSections: PricingSection[] = [
       {
         name: "AI Revenue Ops Partner",
         audience: "Scale-ready teams requiring custom multi-agent systems",
-        price: "Setup: USD $4,220 - $10,250+ | INR 3,50,000 - 8,50,000+",
-        timeline: "Support: USD $1,085 - $3,010/month | INR 89,999 - 2,49,999/month",
+        price: "Setup: INR 3,50,000 - 8,50,000+ | USD $4,220 - $10,250+",
+        timeline: "Support: INR 89,999 - 2,49,999/month | USD $1,085 - $3,010/month",
         points: [
           "Custom multi-agent architecture for sales and support",
           "Approval controls, fallback logic, and QA monitoring",

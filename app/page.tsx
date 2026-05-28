@@ -250,7 +250,7 @@ export default function HomePage() {
                 <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
                 <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
                 <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <span className="ml-1">4.9/5 · 40+ clients</span>
+                <span className="ml-1">4.9/5 · 40+ clients (direct feedback)</span>
               </div>
             </div>
 
@@ -299,7 +299,7 @@ export default function HomePage() {
             </ul>
 
             <p className="mt-5 text-xs text-slate-400">
-              Plans from <span className="font-semibold text-amber-300">USD $85/month</span>{" "}·{" "}
+              Plans from <span className="font-semibold text-amber-300">₹6,999/month</span>{" "}·{" "}
               <Link href="/pricing" className="underline underline-offset-2 transition hover:text-white">
                 See full pricing →
               </Link>
