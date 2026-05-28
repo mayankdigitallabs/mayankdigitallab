@@ -524,9 +524,9 @@ const coverImages: Record<string, string> = {
   // AI precision farming drone - drone over crop field
   "ai-precision-farming-drones-pesticides-2026":
     "https://images.pexels.com/photos/2132126/pexels-photo-2132126.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI fisheries management - fishing boats at sea
+  // AI fisheries management - fishing boats ocean
   "ai-fisheries-management-fish-prediction-2026":
-    "https://images.pexels.com/photos/188796/pexels-photo-188796.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/1482528/pexels-photo-1482528.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI cold chain management - food storage facility
   "ai-cold-chain-management-food-wastage-2026":
     "https://images.pexels.com/photos/3735194/pexels-photo-3735194.jpeg?auto=compress&cs=tinysrgb&w=800",
