@@ -473,6 +473,21 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/5701202/pexels-photo-5701202.jpeg?auto=compress&cs=tinysrgb&w=800",
   "jailbreaking-ai-safety-bypass-2026":
     "https://images.pexels.com/photos/8386463/pexels-photo-8386463.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI heart attack prediction - cardiac monitoring screen
+  "ai-heart-attack-prediction-2026":
+    "https://images.pexels.com/photos/4386340/pexels-photo-4386340.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI pathology - laboratory blood analysis microscope
+  "ai-pathology-blood-report-analysis-2026":
+    "https://images.pexels.com/photos/5726560/pexels-photo-5726560.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI in ICU - critical care hospital monitoring
+  "ai-icu-monitoring-critical-patients-2026":
+    "https://images.pexels.com/photos/2324837/pexels-photo-2324837.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI robotic surgery - robotic arms in operating theatre
+  "ai-robotic-surgery-guide-2026":
+    "https://images.pexels.com/photos/4225920/pexels-photo-4225920.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI mental health voice - person speaking for depression detection
+  "ai-mental-health-voice-depression-2026":
+    "https://images.pexels.com/photos/3808803/pexels-photo-3808803.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
