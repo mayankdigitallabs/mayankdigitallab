@@ -797,10 +797,13 @@ Rules:
 
 | Blog Type | Word Count |
 |---|---|
-| Technical / AI / Tool / Automation blogs | 1200–1800 words |
-| Comparison blogs (A vs B vs C) | 1500–1800 words |
+| Technical / AI / Tool / Automation blogs | 1800–2200 words |
+| Complex analysis blogs (defense, geopolitics, ethics, policy) | 2000–2500 words |
+| Comparison blogs (A vs B vs C) | 1800–2200 words |
 | City / Local agency pages | 600–900 words |
-| Pillar / cluster hub pages | 2000+ words |
+| Pillar / cluster hub pages | 2500+ words |
+
+**Word count rule:** 1800 words is the minimum for ALL technical and AI blogs. If a topic requires deeper explanation (defense tech, geopolitics, ethics, multi-stakeholder systems), write to 2000–2500 words. Never cut content to hit an artificial ceiling — always write as many words as the topic genuinely needs to be understood clearly by the reader.
 
 - Keyword density: 1–2% (never stuff)
 - H2 for main sections, H3 for subsections

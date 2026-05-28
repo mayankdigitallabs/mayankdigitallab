@@ -500,6 +500,18 @@ const coverImages: Record<string, string> = {
   // AI blood bank management - blood bags in storage
   "ai-blood-bank-management-2026":
     "https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI autonomous drones - military drone in flight
+  "ai-autonomous-drones-weapons-guide-2026":
+    "https://images.pexels.com/photos/4709285/pexels-photo-4709285.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI cyber warfare - dark code hacking
+  "ai-cyber-warfare-nations-hacking-2026":
+    "https://images.pexels.com/photos/270700/pexels-photo-270700.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI border surveillance - smart fence cameras
+  "ai-border-surveillance-india-smart-fence-2026":
+    "https://images.pexels.com/photos/3779760/pexels-photo-3779760.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI submarine detection - deep ocean
+  "ai-submarine-detection-guide-2026":
+    "https://images.pexels.com/photos/1295138/pexels-photo-1295138.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
