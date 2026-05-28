@@ -533,9 +533,9 @@ const coverImages: Record<string, string> = {
   // AI demand forecasting - retail warehouse inventory
   "ai-demand-forecasting-retail-india-2026":
     "https://images.pexels.com/photos/3735171/pexels-photo-3735171.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI visual search - phone camera shopping
+  // AI visual search - person using phone to shop
   "ai-visual-search-shopping-2026":
-    "https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI dynamic pricing - price tags retail
   "ai-dynamic-pricing-retail-2026":
     "https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&cs=tinysrgb&w=800",

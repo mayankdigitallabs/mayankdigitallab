@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     description: "AI visual search lets shoppers photograph anything and find identical or similar products instantly. See how Myntra, Amazon, and Flipkart use image search.",
     url: "https://www.mayankdigitallabs.in/blog/ai-visual-search-shopping-2026",
     siteName: "Mayank Digital Labs", type: "article", locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI visual search shopping by photo" }],
+    images: [{ url: "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI visual search shopping by photo" }],
   },
-  twitter: { card: "summary_large_image", title: "AI Visual Search: Shopping by Taking a Photo of Anything", description: "Photograph any product and find it instantly. How Myntra, Amazon, and Flipkart use AI visual search in India.", images: ["https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "AI Visual Search: Shopping by Taking a Photo of Anything", description: "Photograph any product and find it instantly. How Myntra, Amazon, and Flipkart use AI visual search in India.", images: ["https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
