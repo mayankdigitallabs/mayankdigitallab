@@ -488,6 +488,18 @@ const coverImages: Record<string, string> = {
   // AI mental health voice - person speaking for depression detection
   "ai-mental-health-voice-depression-2026":
     "https://images.pexels.com/photos/3808803/pexels-photo-3808803.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI triage system - busy emergency department
+  "ai-triage-system-emergency-medicine-2026":
+    "https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI infection control - hospital clean room prevention
+  "ai-infection-control-hospital-acquired-2026":
+    "https://images.pexels.com/photos/3993212/pexels-photo-3993212.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI nurse assistant - nurse with documentation tablet
+  "ai-nurse-assistant-documentation-2026":
+    "https://images.pexels.com/photos/6129049/pexels-photo-6129049.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI blood bank management - blood bags in storage
+  "ai-blood-bank-management-2026":
+    "https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
