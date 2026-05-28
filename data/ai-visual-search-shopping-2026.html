@@ -1,0 +1,236 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  #mdl-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;transition:width 0.1s linear;}
+  .mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px;}
+  .mdl-breadcrumb a{color:#d4820a;text-decoration:none;}.mdl-breadcrumb a:hover{text-decoration:underline;}
+  .mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5;}
+  .mdl-article{max-width:820px;margin:0 auto;padding:32px 24px 64px;font-family:'Instrument Sans',sans-serif;font-size:17px;line-height:1.75;color:#2a221a;}
+  .mdl-article h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:#1a1208;line-height:1.15;margin:24px 0 16px;}
+  .mdl-article h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin:44px 0 16px;}
+  .mdl-article h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.35rem);font-weight:600;color:#2a221a;margin:32px 0 12px;}
+  .mdl-article p{margin:0 0 20px;}.mdl-article ul,.mdl-article ol{padding-left:24px;margin:0 0 20px;}.mdl-article li{margin-bottom:8px;}
+  .mdl-article img{width:100%;border-radius:12px;margin:28px 0 10px;}
+  .mdl-article figcaption{font-size:13px;color:#72665a;font-family:'DM Mono',monospace;margin-bottom:28px;}
+  .mdl-article table{width:100%;border-collapse:collapse;margin:28px 0;font-size:15px;}
+  .mdl-article th{background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;}
+  .mdl-article td{padding:11px 16px;border-bottom:1px solid #e8e2d9;}
+  .mdl-article tr:nth-child(even) td{background:#faf6ee;}
+  .mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a;}
+  .mdl-search-example{background:#f0f9ff;border:1px solid #93c5fd;border-radius:10px;padding:20px 24px;margin:28px 0;}
+  .mdl-search-example strong{color:#1e40af;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px;}
+  .mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;padding:3px 10px;border-radius:4px;letter-spacing:.06em;margin-bottom:16px;}
+  .mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;}
+  .mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center;}
+  .mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px;}
+  .mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px;}
+  .mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px;}
+  .mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;}
+  .mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace;}
+  .mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px;}
+  .mdl-cta-btn:hover{background:#b86e08;}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0;}
+  .mdl-faq{margin-top:56px;}.mdl-faq h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin-bottom:24px;}
+  .mdl-faq-item{border-top:1px solid #e8e2d9;padding:20px 0;}
+  .mdl-faq-item h3{font-family:'Instrument Sans',sans-serif;font-size:16px;font-weight:600;color:#1a1208;margin:0 0 10px;}
+  .mdl-faq-item p{font-size:15px;color:#4a3f35;margin:0;line-height:1.7;}
+  .mdl-refs{margin-top:48px;padding-top:24px;border-top:1px solid #e8e2d9;}
+  .mdl-refs h2{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;color:#1a1208;margin-bottom:12px;}
+  .mdl-refs ul{padding-left:20px;}.mdl-refs li{font-size:14px;color:#72665a;margin-bottom:6px;}
+  .mdl-refs a{color:#d4820a;text-decoration:none;}.mdl-refs a:hover{text-decoration:underline;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "@id":"https://www.mayankdigitallabs.in/blog/ai-visual-search-shopping-2026#article",
+      "headline":"AI Visual Search: Shopping by Taking a Photo of Anything",
+      "description":"AI visual search lets shoppers photograph anything and find identical or similar products instantly. See how Myntra, Amazon, and Flipkart use image search.",
+      "image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},
+      "author":{"@type":"Person","name":"Mayank Kumar Prajapati","url":"https://www.mayankdigitallabs.in/about"},
+      "publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished":"2026-05-28T16:00:00+00:00",
+      "dateModified":"2026-05-28T16:00:00+00:00",
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/ai-visual-search-shopping-2026"},
+      "inLanguage":"en","wordCount":1900,"timeRequired":"PT9M",
+      "articleSection":"AI & Retail",
+      "keywords":["AI visual search shopping","Myntra visual search","Amazon visual search India","Flipkart Snap Search","Google Lens shopping","AI image search retail 2026"]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"AI Visual Search Shopping","item":"https://www.mayankdigitallabs.in/blog/ai-visual-search-shopping-2026"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"What is AI visual search in shopping?","acceptedAnswer":{"@type":"Answer","text":"AI visual search allows shoppers to photograph any product, outfit, or item and instantly find identical or visually similar products available for purchase online. It uses computer vision and deep learning to match visual features like color, shape, pattern, and style rather than requiring keyword text search."}},
+        {"@type":"Question","name":"Which Indian apps have AI visual search?","acceptedAnswer":{"@type":"Answer","text":"Myntra has the most advanced visual search in Indian fashion, letting users photograph any outfit and find similar styles. Flipkart's Snap Search feature enables image-based product discovery. Amazon India integrates Google Lens-compatible visual search. Meesho uses AI visual product matching for its social commerce marketplace."}},
+        {"@type":"Question","name":"How accurate is AI visual search for fashion?","acceptedAnswer":{"@type":"Answer","text":"AI visual search for fashion achieves 75-85% relevance for exact or near-exact matches in major categories like tops, dresses, and shoes. Style similarity search (find something that looks like this but not identical) achieves 65-75% user satisfaction ratings. Performance drops for highly regional or traditional garments with limited training data like specific regional sarees or dhoti styles."}},
+        {"@type":"Question","name":"Can I use Google Lens to shop in India?","acceptedAnswer":{"@type":"Answer","text":"Yes. Google Lens's Shopping feature is fully supported in India and shows purchase options from Indian e-commerce platforms including Flipkart, Amazon, Myntra, and Nykaa. Tap any product in a real-world image or screenshot, and Google Lens finds where to buy it online, often with price comparison across multiple sellers."}},
+        {"@type":"Question","name":"How does AI visual search work technically?","acceptedAnswer":{"@type":"Answer","text":"AI visual search uses convolutional neural networks to extract a visual feature vector from the query image, representing its color distribution, shape, texture, and pattern characteristics as a numerical embedding. This embedding is compared against a pre-computed embedding database of all catalog products, and products with the smallest embedding distance are returned as visual matches."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll',function(){var el=document.getElementById('mdl-progress');if(!el)return;var s=window.scrollY||document.documentElement.scrollTop;var d=document.documentElement.scrollHeight-document.documentElement.clientHeight;el.style.width=d>0?(s/d*100)+'%':'0%';});
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> > </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> > </span>
+  <span>AI Visual Search: Shopping by Photo</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI & Retail</span>
+  <h1>AI Visual Search: Shopping by Taking a Photo of Anything</h1>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI visual search shopping - person using phone camera to search for products" width="1200" height="630" loading="eager"/>
+    <figcaption>AI visual search eliminates the frustration of describing what you see. Photograph it and find it in seconds across millions of product listings.</figcaption>
+  </figure>
+
+  <p>You see a friend wearing a perfectly cut kurta at a wedding. You want one exactly like it. How do you search for it? "Blue kurta" returns 50,000 results. "Blue short-sleeve cotton kurta with mandarin collar and embroidered placket" might get close, but you will still spend 20 minutes scrolling before you find something similar. And you will never find the exact one, because you cannot perfectly describe what you are looking at visually using words alone.</p>
+
+  <p>AI visual search solves this completely. You photograph the kurta, upload or share the image, and within two seconds the app shows you 40 visually similar kurtas ranked by how closely they match the style, color, cut, and embroidery pattern. No words required. The image speaks directly to the AI.</p>
+
+  <p>This is not a niche feature for fashion obsessives. <strong>AI visual search</strong> is changing how millions of Indian shoppers discover and purchase products across fashion, home decor, electronics, and beyond. Myntra, Flipkart, Amazon, and Google have all built significant visual search capabilities for Indian consumers, and the technology is advancing rapidly toward the point where photographing anything in the physical world seamlessly connects to where you can buy it.</p>
+
+  <h2>What Is AI Visual Search?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI visual search</strong> allows shoppers to photograph any product, outfit, or item and instantly find identical or visually similar products available for purchase, using computer vision and deep learning to match visual features like color, shape, pattern, and style rather than requiring keyword text search.</p>
+  </div>
+
+  <p>Text search has a fundamental limitation: it requires the searcher to accurately describe what they are looking for in words, and it requires those words to match how the product is described in the catalog. These two vocabularies frequently do not align. A shopper who calls something "teal" might find nothing because the catalog describes it as "peacock blue." A shopper looking for "geometric pattern shirt" might miss the product cataloged as "chevron print top."</p>
+
+  <p>Visual search bypasses language entirely. The query is the image. The matching algorithm does not care what either the shopper or the cataloger called the item. It matches visual similarity directly, measured in the abstract mathematical space of image feature vectors where similar-looking items cluster together regardless of how they are described in words.</p>
+
+  <h2>How AI Visual Search Works: The Technical Picture</h2>
+
+  <h3>Step 1: Feature Extraction</h3>
+  <p>When a shopper uploads a photo, a convolutional neural network analyzes the image and extracts a feature vector: a numerical representation of the image's visual characteristics. This vector captures color distribution, edge patterns, texture, spatial relationships between elements, and higher-level visual concepts like "floral," "striped," "fitted," or "oversized."</p>
+  <p>The feature vector for a red floral kurta will be similar to vectors for other red floral kurtas, moderately similar to vectors for blue floral kurtas or red geometric kurtas, and very different from vectors for sneakers or sofas. This mathematical similarity structure is what makes visual search work.</p>
+
+  <h3>Step 2: Catalog Embedding Index</h3>
+  <p>Every product in the retailer's catalog has already been processed through the same CNN to generate its own feature vector. These millions of product vectors are stored in a searchable index. When a query arrives, the search engine finds the catalog products whose vectors are mathematically closest to the query vector.</p>
+  <p>This approximate nearest-neighbor search across a catalog of 10 million products takes 50-200 milliseconds on modern vector search infrastructure, which is why visual search results appear nearly instantaneously.</p>
+
+  <h3>Step 3: Ranking and Filtering</h3>
+  <p>Raw visual similarity scores are combined with other signals for final ranking: the product's popularity and conversion rate (because a visually similar but rarely-bought product is less useful than a visually similar best-seller), the shopper's purchase history and style preferences (personalizing the results), availability (in-stock products ranked above out-of-stock), and price range (if the shopper has shown price sensitivity in their behavior).</p>
+
+  <div class="mdl-search-example">
+    <strong>How Myntra visual search works in practice</strong>
+    <p>A user screenshots a celebrity Instagram outfit showing a block-print cotton dress. They tap the camera icon in the Myntra app and upload the screenshot.<br><br>
+    Myntra's AI detects the dominant product in the image (dress, not the accessories or background), crops to focus on it, extracts visual features, and searches 500,000+ dress listings by visual similarity.<br><br>
+    Within 1.5 seconds, the results show 36 block-print cotton dresses in similar color palettes, ranked by visual similarity score combined with the user's past browsing behavior in the boho-casual style category. The top 5 results are near-exact visual matches at different price points. The user finds and buys a Rs. 849 version of what the celebrity was wearing for Rs. 28,000.</p>
+  </div>
+
+  <h2>AI Visual Search in India: Who Is Doing It Best</h2>
+
+  <table>
+    <thead><tr><th>Platform</th><th>Feature Name</th><th>Strongest Category</th><th>Key Capability</th></tr></thead>
+    <tbody>
+      <tr><td>Myntra</td><td>Myntra Lens / Visual Search</td><td>Fashion and apparel</td><td>Outfit decomposition (finds each item separately)</td></tr>
+      <tr><td>Flipkart</td><td>Snap Search</td><td>Electronics, furniture, fashion</td><td>Cross-category visual search</td></tr>
+      <tr><td>Amazon India</td><td>Amazon StyleSnap / Google Lens integration</td><td>Fashion, home decor</td><td>Style-match with price comparison</td></tr>
+      <tr><td>Google Lens (India)</td><td>Shopping tab in Lens results</td><td>All categories</td><td>Real-world object to purchase instantly</td></tr>
+      <tr><td>Nykaa</td><td>Shade match / visual search</td><td>Beauty and cosmetics</td><td>Skin tone matching for makeup products</td></tr>
+      <tr><td>Pinterest India</td><td>Lens visual search</td><td>Home decor, fashion inspiration</td><td>Finds similar items within pins and on partner sites</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Fashion: Where AI Visual Search Delivers Most Value</h2>
+
+  <p>Fashion is the highest-value application for visual search in India for three reasons. First, fashion is inherently visual: the "right" item is defined by how it looks, and words are a poor proxy for visual styling. Second, fashion search intent is often inspiration-driven: shoppers see something they like and want something similar, not necessarily identical. Third, India's fashion vocabulary is extremely diverse, with regional naming conventions for garments (salwar kameez vs churidar vs Punjabi suit for essentially similar garments) that create text search fragmentation that visual search bypasses entirely.</p>
+
+  <p>Myntra processes 1-1.5 million visual searches per month in India. Internal data shows that users who use visual search convert at 2.5-3x the rate of users who use text search alone, because they arrive at product pages that genuinely match what they had in mind rather than spending time filtering through keyword-matched results that are visually irrelevant.</p>
+
+  <p>Myntra has also developed "outfit decomposition" AI that goes beyond product-to-product matching. Upload a full outfit photo and the AI separately identifies and searches for the top, bottom, footwear, and accessories as individual items, allowing the shopper to mix and match to recreate the look at different price points or with different brands.</p>
+
+  <h2>Google Lens: Visual Search for Everything</h2>
+
+  <p>Google Lens has made visual search a mainstream consumer behavior in India at a scale no single retailer can match. The feature is built into the default Android camera app and Google Search, meaning every Android smartphone user in India has visual search capability without installing anything additional.</p>
+
+  <p>When a user takes a photo or circles an object in a screenshot with Google Lens, the Shopping tab shows purchase options from Indian e-commerce platforms including Flipkart, Amazon, Myntra, and Nykaa, with price comparison and in-stock status. This is particularly powerful for home decor and furniture (where shoppers see items in physical spaces and want to find where to buy them) and for products seen in advertisements or social media where no purchase link is visible.</p>
+
+  <p>In India, Google Lens processes billions of queries monthly. Shopping-related queries represent approximately 15-20% of total Lens usage, making it one of the largest single visual commerce discovery channels in the country, operating quietly but at enormous scale.</p>
+
+  <h2>Visual Try-On: The Next Layer</h2>
+
+  <p>AI visual search is evolving into AI visual try-on, where instead of just showing you similar products, the system shows you how those products would look on you specifically. Google's "virtual try-on" feature, launched in 2023 and expanding globally, allows users to see how garments would fit on diverse body types. Nykaa's shade match feature uses face analysis to show how different lipstick and foundation shades would look on a user's specific skin tone.</p>
+  <p>In India, Myntra has launched AR try-on for selected categories including glasses and watches. Lenskart built its entire business model around AR try-on for eyewear, letting customers virtually try hundreds of frames before purchasing, which dramatically reduced their return rate. AI visual search feeding into visual try-on creates a complete discovery-to-decision pipeline that is faster, more accurate, and more confidence-inducing than any pure text-based shopping experience.</p>
+
+  <h2>Challenges: Where AI Visual Search Struggles</h2>
+
+  <ul>
+    <li><strong>Regional Indian garments:</strong> AI trained predominantly on international fashion data underperforms on traditional Indian garments. Specific saree weave types (Kanjeevaram versus Banarasi versus Chanderi), regional salwar kameez styles, and traditional jewelry forms are less well-represented in training data, resulting in lower visual search accuracy for these categories.</li>
+    <li><strong>Complex multi-product scenes:</strong> A street scene photo or a room interior may contain dozens of products. Decomposing the image to identify the specific item the shopper wants (the lamp, not the sofa) requires object detection before visual search, adding complexity that degrades end-to-end performance.</li>
+    <li><strong>Low-light and blur:</strong> Visual search accuracy degrades significantly with poor-quality images. Outdoor market photos, dim indoor shots, and blurry smartphone captures all reduce the quality of the extracted feature vector.</li>
+    <li><strong>Counterfeit risk:</strong> Visual search that finds a product "identical to" a branded item may surface counterfeit products alongside genuine ones if catalog quality control is not strict.</li>
+  </ul>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI visual search fashion shopping - finding similar products from photo" width="1200" height="630" loading="lazy"/>
+    <figcaption>Visual search converts casual visual inspiration from social media and daily life into direct purchase intent, closing the gap between seeing something and buying it.</figcaption>
+  </figure>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>E-Commerce Brand, Fashion Label, or Retail Business?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we build performance websites, SEO, Google Ads, and AI automation for e-commerce and retail brands. We help you get discovered, convert browsers into buyers, and retain customers for repeat purchase.</p>
+      <div class="mdl-cta-services">
+        <span>E-Commerce Website Design</span><span>Fashion Brand SEO</span><span>Google Shopping Ads</span><span>Meta Ads</span><span>AI Automation</span><span>Performance Marketing</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is AI visual search in shopping?</h3>
+      <p>AI visual search allows shoppers to photograph any product and instantly find identical or visually similar items for purchase online, using computer vision to match color, shape, pattern, and style rather than text keywords. It eliminates the frustration of describing what you see in words when the image communicates it directly.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which Indian apps have AI visual search?</h3>
+      <p>Myntra (Myntra Lens) leads in fashion visual search, processing 1-1.5 million monthly queries. Flipkart's Snap Search covers multiple categories. Amazon India uses StyleSnap and Google Lens integration. Nykaa has shade-match visual search for beauty. Google Lens is the largest-scale visual commerce discovery channel in India, built into every Android camera.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate is AI visual search for fashion?</h3>
+      <p>For major categories, AI visual search achieves 75-85% relevance for exact or near-exact matches. Myntra reports users who use visual search convert at 2.5-3x the rate of text search users. Performance drops for traditional Indian regional garments with limited training data, low-quality images, and complex multi-product scenes.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can I use Google Lens to shop in India?</h3>
+      <p>Yes. Google Lens Shopping is fully supported in India and shows purchase options from Flipkart, Amazon, Myntra, and Nykaa. Photograph or circle any product and Google finds where to buy it online with price comparison across sellers. It is built into every Android camera in India, making it the most accessible visual search tool available.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How does AI visual search work technically?</h3>
+      <p>A convolutional neural network extracts a numerical feature vector from the query image representing color, shape, texture, and pattern. This vector is compared against pre-computed vectors for every catalog product using approximate nearest-neighbor search. Products with the smallest vector distance (most visually similar) are returned as results, all within 50-200 milliseconds.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://www.myntra.com/" target="_blank" rel="noopener">Myntra: AI-powered fashion visual search</a></li>
+      <li><a href="https://lens.google/" target="_blank" rel="noopener">Google Lens: Visual search and shopping</a></li>
+      <li><a href="https://www.flipkart.com/" target="_blank" rel="noopener">Flipkart: Snap Search visual product discovery</a></li>
+      <li><a href="https://arxiv.org/abs/1712.02512" target="_blank" rel="noopener">Research: Deep learning for fashion visual search</a></li>
+    </ul>
+  </div>
+</article>

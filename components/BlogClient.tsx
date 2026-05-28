@@ -530,6 +530,21 @@ const coverImages: Record<string, string> = {
   // AI cold chain management - food storage facility
   "ai-cold-chain-management-food-wastage-2026":
     "https://images.pexels.com/photos/3735194/pexels-photo-3735194.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI demand forecasting - retail warehouse inventory
+  "ai-demand-forecasting-retail-india-2026":
+    "https://images.pexels.com/photos/3735171/pexels-photo-3735171.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI visual search - phone camera shopping
+  "ai-visual-search-shopping-2026":
+    "https://images.pexels.com/photos/1305269/pexels-photo-1305269.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI dynamic pricing - price tags retail
+  "ai-dynamic-pricing-retail-2026":
+    "https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI customer emotion detection - retail store shopper
+  "ai-customer-emotion-detection-retail-2026":
+    "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI return fraud detection - packages ecommerce returns
+  "ai-return-fraud-detection-ecommerce-2026":
+    "https://images.pexels.com/photos/4393426/pexels-photo-4393426.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

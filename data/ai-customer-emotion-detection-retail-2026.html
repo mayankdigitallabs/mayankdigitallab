@@ -1,0 +1,221 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  #mdl-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;transition:width 0.1s linear;}
+  .mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px;}
+  .mdl-breadcrumb a{color:#d4820a;text-decoration:none;}.mdl-breadcrumb a:hover{text-decoration:underline;}
+  .mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5;}
+  .mdl-article{max-width:820px;margin:0 auto;padding:32px 24px 64px;font-family:'Instrument Sans',sans-serif;font-size:17px;line-height:1.75;color:#2a221a;}
+  .mdl-article h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:#1a1208;line-height:1.15;margin:24px 0 16px;}
+  .mdl-article h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin:44px 0 16px;}
+  .mdl-article h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.35rem);font-weight:600;color:#2a221a;margin:32px 0 12px;}
+  .mdl-article p{margin:0 0 20px;}.mdl-article ul,.mdl-article ol{padding-left:24px;margin:0 0 20px;}.mdl-article li{margin-bottom:8px;}
+  .mdl-article img{width:100%;border-radius:12px;margin:28px 0 10px;}
+  .mdl-article figcaption{font-size:13px;color:#72665a;font-family:'DM Mono',monospace;margin-bottom:28px;}
+  .mdl-article table{width:100%;border-collapse:collapse;margin:28px 0;font-size:15px;}
+  .mdl-article th{background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;}
+  .mdl-article td{padding:11px 16px;border-bottom:1px solid #e8e2d9;}
+  .mdl-article tr:nth-child(even) td{background:#faf6ee;}
+  .mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a;}
+  .mdl-ethics-box{background:#fef2f2;border:1px solid #fca5a5;border-radius:10px;padding:20px 24px;margin:28px 0;}
+  .mdl-ethics-box strong{color:#991b1b;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px;}
+  .mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;padding:3px 10px;border-radius:4px;letter-spacing:.06em;margin-bottom:16px;}
+  .mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;}
+  .mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center;}
+  .mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px;}
+  .mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px;}
+  .mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px;}
+  .mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;}
+  .mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace;}
+  .mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px;}
+  .mdl-cta-btn:hover{background:#b86e08;}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0;}
+  .mdl-faq{margin-top:56px;}.mdl-faq h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin-bottom:24px;}
+  .mdl-faq-item{border-top:1px solid #e8e2d9;padding:20px 0;}
+  .mdl-faq-item h3{font-family:'Instrument Sans',sans-serif;font-size:16px;font-weight:600;color:#1a1208;margin:0 0 10px;}
+  .mdl-faq-item p{font-size:15px;color:#4a3f35;margin:0;line-height:1.7;}
+  .mdl-refs{margin-top:48px;padding-top:24px;border-top:1px solid #e8e2d9;}
+  .mdl-refs h2{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;color:#1a1208;margin-bottom:12px;}
+  .mdl-refs ul{padding-left:20px;}.mdl-refs li{font-size:14px;color:#72665a;margin-bottom:6px;}
+  .mdl-refs a{color:#d4820a;text-decoration:none;}.mdl-refs a:hover{text-decoration:underline;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "@id":"https://www.mayankdigitallabs.in/blog/ai-customer-emotion-detection-retail-2026#article",
+      "headline":"AI Customer Emotion Detection: Retail Stores Reading Shopper Feelings",
+      "description":"AI emotion detection in retail stores reads shopper feelings from facial expressions and behavior to improve sales. Learn how it works and the ethics debate.",
+      "image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},
+      "author":{"@type":"Person","name":"Mayank Kumar Prajapati","url":"https://www.mayankdigitallabs.in/about"},
+      "publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished":"2026-05-28T17:00:00+00:00",
+      "dateModified":"2026-05-28T17:00:00+00:00",
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/ai-customer-emotion-detection-retail-2026"},
+      "inLanguage":"en","wordCount":1950,"timeRequired":"PT9M",
+      "articleSection":"AI & Retail",
+      "keywords":["AI customer emotion detection retail","AI facial recognition retail India","shopper behavior AI","AI emotion analysis store","retail AI customer experience","AI store analytics India"]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"AI Customer Emotion Detection Retail","item":"https://www.mayankdigitallabs.in/blog/ai-customer-emotion-detection-retail-2026"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"How do retail stores use AI to detect customer emotions?","acceptedAnswer":{"@type":"Answer","text":"Retail AI emotion detection systems use in-store cameras with computer vision to analyze facial micro-expressions, dwell time at product displays, body posture, and movement patterns. AI classifies these signals into emotional states like engaged, frustrated, confused, or happy. Store managers receive real-time dashboards showing customer emotional journey maps through the store."}},
+        {"@type":"Question","name":"Is AI emotion detection in retail happening in India?","acceptedAnswer":{"@type":"Answer","text":"Yes, though at early adoption stages. Large Indian mall operators and retail chains are piloting AI in-store analytics that include footfall counting, heatmapping, and in some cases basic emotion detection. Reliance Retail and some Future Group stores ran AI analytics pilots. International luxury retailers in Indian metro malls (Zara, H&M, Apple) use sophisticated retail analytics including behavior AI."}},
+        {"@type":"Question","name":"Is AI emotion detection in retail legal in India?","acceptedAnswer":{"@type":"Answer","text":"India does not yet have comprehensive facial recognition or biometric data regulations. The Personal Data Protection Bill, if enacted, would require explicit consent for collecting biometric data including facial images. Currently, many retailers implement emotion analytics without explicit customer notification or consent, creating a legal grey area that is likely to be addressed as privacy regulation evolves."}},
+        {"@type":"Question","name":"What does retail emotion AI actually measure?","acceptedAnswer":{"@type":"Answer","text":"Retail emotion AI measures facial action units mapped to basic emotional states (joy, surprise, confusion, frustration), dwell time in front of specific products or displays, path tracking showing how customers move through the store, queue frustration indicators (checking phone, shifting weight repeatedly), and engagement intensity with product interactions."}},
+        {"@type":"Question","name":"How accurate is AI emotion detection?","acceptedAnswer":{"@type":"Answer","text":"Commercial AI emotion detection systems claim 70-80% accuracy for basic emotional states under controlled conditions. Real-world retail accuracy is lower due to varying lighting, partial face occlusion (masks, sunglasses), cultural differences in emotional expression, and the fundamental challenge that observable facial expressions only partly reflect internal emotional states. Many experts dispute whether facial expression AI reliably detects 'emotions' versus displaying facial movements."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll',function(){var el=document.getElementById('mdl-progress');if(!el)return;var s=window.scrollY||document.documentElement.scrollTop;var d=document.documentElement.scrollHeight-document.documentElement.clientHeight;el.style.width=d>0?(s/d*100)+'%':'0%';});
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> > </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> > </span>
+  <span>AI Customer Emotion Detection in Retail</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI & Retail</span>
+  <h1>AI Customer Emotion Detection: Retail Stores Reading Shopper Feelings</h1>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI customer emotion detection in retail store - shopper analytics" width="1200" height="630" loading="eager"/>
+    <figcaption>AI in-store analytics systems track shopper emotions, movement patterns, and engagement levels in real time, giving retailers insights that exit surveys and mystery shoppers never could.</figcaption>
+  </figure>
+
+  <p>When you walk into a retail store, you carry your frustration visibly. You frown at a confusing shelf layout. Your face lights up when you find what you were looking for. You show clear discomfort when a salesperson approaches too aggressively. You glance at the exit when a queue is too long. This emotional information has always been visible. Salespeople learn to read it. Good store managers watch the floor for it. But until recently, it was invisible to technology and impossible to aggregate at scale.</p>
+
+  <p><strong>AI customer emotion detection</strong> is changing this. Computer vision systems mounted on in-store cameras now analyze facial micro-expressions, body posture, and movement patterns in real time. AI classifies these signals into emotional states: engaged, frustrated, confused, neutral, happy. Retailers receive dashboards showing which store zones create positive emotions and which create friction, which product displays generate genuine interest versus passive tolerance, and where in the shopping journey customers are lost, confused, or ready to buy.</p>
+
+  <p>This is one of the most commercially powerful and ethically contested AI applications in retail. The same article covers both dimensions honestly.</p>
+
+  <h2>What Is AI Customer Emotion Detection in Retail?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI customer emotion detection in retail</strong> uses in-store cameras and computer vision to analyze shopper facial expressions, body language, dwell time, and movement patterns in real time. AI classifies these observations into emotional engagement states, giving retailers aggregate data on how different store zones, product placements, and service interactions affect customer experience.</p>
+  </div>
+
+  <p>Traditional retail understood customer emotion through four imperfect proxies: exit surveys (biased toward dissatisfied customers who take time to complain), mystery shoppers (expensive, infrequent, not representative), footfall counters (measure quantity not quality of visits), and purchase data (reveals what was bought but not how the buying decision felt). All of these are retrospective, incomplete, and expensive to scale.</p>
+
+  <p>AI in-store emotion analytics provides something genuinely new: a continuous, real-time, comprehensive picture of how every customer is responding to every element of the store environment, aggregated across thousands of customers and hundreds of interactions per day. This is the difference between asking 20 customers how they felt about the store (exit survey) and observing 2,000 customers' genuine real-time reactions to every zone, product, and interaction (AI analytics).</p>
+
+  <h2>What AI Emotion Systems Measure</h2>
+
+  <h3>Facial Expression Analysis</h3>
+  <p>Facial Action Coding System (FACS), developed by psychologist Paul Ekman, maps observable facial muscle movements (action units) to emotional states. AI systems trained on FACS-annotated datasets can identify combinations of muscle activations that correlate with basic emotions: the zygomatic major muscle (lip corners pulled up and back) for happiness, the corrugator supercilii (brow furrow) for confusion or frustration, the orbicularis oculi (eye narrowing) for genuine versus forced smiles.</p>
+  <p>Commercial retail emotion AI products from companies like Affectiva, Realeyes, and MorphCast can classify facial expressions into 7-12 emotional categories at video frame rates. Aggregated across hundreds of customers, these classifications generate statistically meaningful data about emotional response patterns.</p>
+
+  <h3>Dwell Time and Engagement Mapping</h3>
+  <p>Beyond facial expression, AI tracks how long customers pause in front of specific product displays, how they physically engage with products (pick up, hold, replace, walk away), and whether their body orientation is attentive (facing the display) or disengaged (body angled away while eyes wander). These behavioral signals are often more reliable indicators of genuine product interest than facial expressions, which vary significantly across individuals and cultural groups.</p>
+
+  <h3>Customer Journey Mapping</h3>
+  <p>Computer vision tracks anonymized customer paths through the store, creating journey heat maps showing which zones are visited by most shoppers, which are bypassed, and which are the typical exit points where customers give up and leave without buying. When combined with emotion data, journey mapping reveals not just where customers go but how they feel as they move through the store.</p>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/3184311/pexels-photo-3184311.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Retail store analytics dashboard showing customer emotion heatmap" width="1200" height="630" loading="lazy"/>
+    <figcaption>AI retail analytics dashboards combine emotion data, dwell time, and path tracking into customer experience maps that drive store layout and staffing decisions.</figcaption>
+  </figure>
+
+  <h2>Real Retail Applications and What Retailers Learn</h2>
+
+  <h3>Store Layout Optimization</h3>
+  <p>A major supermarket chain deployed AI in-store analytics and discovered that the fresh produce section, placed at the store entrance as intended to create a positive first impression, was actually generating confusion emotions in 40% of customers because the layout required customers to cross through the produce zone to reach the most frequently purchased staples (oil, dals, spices) at the back. Customer frustration scores peaked in the transition zone between produce and dry goods.</p>
+  <p>Redesigning the entrance layout to allow direct access to the most frequently purchased categories while maintaining produce visibility reduced average shopping time by 4 minutes and increased basket size by 8% (customers who spend less time frustrated buy more). The AI data revealed what years of exit surveys had not: the emotional friction point that was degrading the shopping experience.</p>
+
+  <h3>Staff Deployment</h3>
+  <p>AI emotion detection enables intelligent staff deployment. A confusion emotion spike in a specific store zone (detected by the AI seeing multiple customers frowning or repeatedly looking around for orientation) triggers an alert to the store manager, who can dispatch a staff member to that area immediately. This is more efficient than fixed staff positions or pure queue-length management.</p>
+  <p>In electronics retail, AI detects when a customer has been studying a product for more than 90 seconds with a facial expression pattern indicating consideration rather than casual browsing, and alerts the nearest sales associate that this customer may be ready for assistance. The sales associate approaches at the highest-value moment, when the customer is engaged but not yet at the point of frustration from lack of help.</p>
+
+  <h3>Promotion and Display Effectiveness</h3>
+  <p>Traditional promotional effectiveness is measured by sales uplift. AI adds a richer measure: what is the emotional response to the promotion itself? Does the "2 for 1" offer on biscuits generate genuine positive excitement (measured by facial emotion spikes in front of the display) or is it being ignored? Is the end-of-aisle display driving engagement and dwell time or being walked past without a second glance?</p>
+
+  <h2>AI Emotion Detection in Indian Retail: Current State</h2>
+
+  <p>AI in-store analytics is at early adoption stages in India's organized retail. The technology is most advanced in international retail brands operating in India (Apple, Zara, H&M, IKEA) which bring global in-store analytics capabilities to their Indian operations. Among Indian retailers, the largest mall operators (Phoenix Mills, DLF Malls, Prestige Group) are piloting AI analytics including footfall and behavioral analysis in their managed retail spaces.</p>
+  <p>Reliance Retail and certain Future Group formats ran AI in-store analytics pilots, primarily focused on footfall counting, zone engagement, and queue management. Full emotion detection at the individual facial expression level is less widely deployed in Indian retail, partly due to the cost of required hardware upgrades to existing CCTV infrastructure and partly due to uncertainty about the legal and reputational implications.</p>
+  <p>Customer-facing AI in kiosks and self-service checkout, where emotion detection can trigger assistance ("This customer appears frustrated, send help") is a more accepted application than passive perimeter surveillance emotion monitoring.</p>
+
+  <div class="mdl-ethics-box">
+    <strong>The serious ethical problems with retail emotion AI</strong>
+    <p><strong>No consent:</strong> Shoppers entering a retail store do not consent to having their facial expressions continuously analyzed. In most Indian deployments, there is no disclosure that AI emotion analysis is occurring.<br><br>
+    <strong>Scientific validity questions:</strong> A 2019 review in <em>Psychological Science in the Public Interest</em> by 90 emotion researchers concluded that facial expressions do not reliably reflect internal emotional states, and that AI emotion detection systems are trained on assumptions about emotion-expression mapping that the scientific evidence does not fully support.<br><br>
+    <strong>Manipulation risk:</strong> Real-time emotion data could be used to identify vulnerable shoppers (highly stressed, emotionally upset) and target them with high-pressure sales tactics at their least resistant moments. This crosses from understanding customers to exploiting them.<br><br>
+    <strong>Data security:</strong> Facial image data collected in retail stores is biometric data. A breach exposing this data is more serious than a credit card breach because faces cannot be changed. What security protections are in place for this highly sensitive data?</p>
+  </div>
+
+  <h2>What Ethical Retail Emotion AI Looks Like</h2>
+
+  <p>Retail emotion AI does not have to be predatory. Implemented with appropriate ethical constraints, it can genuinely improve customer experience:</p>
+  <ul>
+    <li><strong>Aggregated, anonymized insights only:</strong> Never store or transmit individual customer images or emotion profiles. Process video on-device and output only aggregate statistics (30% of customers in Zone 3 show confusion expression in the 10-2 PM window).</li>
+    <li><strong>Transparent disclosure:</strong> Clear in-store signage informing customers that AI analytics are in use, what is analyzed, and how data is processed, with opt-out options available.</li>
+    <li><strong>No individual-level targeting:</strong> Use emotion insights for store design and staff training, not for identifying and targeting specific individuals.</li>
+    <li><strong>Independent audit:</strong> Retail AI analytics systems should be subject to regular third-party audits for accuracy, bias, and compliance with evolving privacy regulations.</li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Retail Brand, Mall, or Consumer Business Growing Online?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we build performance websites, SEO, and digital marketing systems for retail brands and consumer businesses. We understand customer behavior and build digital experiences that convert visitors into buyers.</p>
+      <div class="mdl-cta-services">
+        <span>Retail Website Design</span><span>SEO for Retail Brands</span><span>Google Ads</span><span>Meta Ads</span><span>AI Automation</span><span>WhatsApp Commerce</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How do retail stores use AI to detect customer emotions?</h3>
+      <p>Retail AI emotion systems use in-store cameras with computer vision to analyze facial micro-expressions, dwell time at product displays, body posture, and movement patterns. AI classifies these into emotional states like engaged, frustrated, or confused. Managers receive dashboards showing emotional journey maps through the store by zone, time, and product category.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is AI emotion detection in retail happening in India?</h3>
+      <p>Yes, at early adoption stages. International retailers (Apple, Zara, H&M, IKEA) bring global analytics to Indian stores. Large mall operators (Phoenix Mills, DLF) are piloting behavioral AI. Reliance Retail has run AI in-store analytics pilots. Full facial emotion detection is less widely deployed than footfall counting and zone heatmapping.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is AI emotion detection in retail legal in India?</h3>
+      <p>India lacks comprehensive facial recognition regulations. The Personal Data Protection Bill would require explicit consent for biometric data collection. Currently, many retailers deploy emotion analytics without customer notification, creating a legal grey area likely to be addressed as India's privacy framework evolves. Disclosed, anonymized aggregate analytics face less regulatory risk.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What does retail emotion AI actually measure?</h3>
+      <p>Retail emotion AI measures facial action units mapped to emotional states (joy, frustration, confusion), dwell time at products, body orientation (engaged vs turned away), path tracking through the store, queue frustration signals, and engagement intensity with product interactions. Behavioral signals like dwell time are generally more reliable than pure facial expression classification.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate is AI emotion detection?</h3>
+      <p>Commercial systems claim 70-80% accuracy under controlled conditions. Real-world accuracy is lower due to varying lighting, partial face occlusion, and cultural expression differences. A 2019 review by 90 emotion researchers concluded that facial expressions do not reliably reflect internal states, questioning whether these systems measure genuine emotions or only observable facial movements.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://journals.sagepub.com/doi/10.1177/1529100619832930" target="_blank" rel="noopener">Psychological Science in the Public Interest: Facial expression and emotion research review</a></li>
+      <li><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener">MeitY: India Personal Data Protection Framework</a></li>
+      <li><a href="https://www.affectiva.com/" target="_blank" rel="noopener">Affectiva: AI emotion recognition platform</a></li>
+      <li><a href="https://retailtech.in/" target="_blank" rel="noopener">Retail Tech India: In-store analytics and AI adoption</a></li>
+    </ul>
+  </div>
+</article>
