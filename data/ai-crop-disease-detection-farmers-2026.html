@@ -1,0 +1,256 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  #mdl-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;transition:width 0.1s linear;}
+  .mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px;}
+  .mdl-breadcrumb a{color:#d4820a;text-decoration:none;}.mdl-breadcrumb a:hover{text-decoration:underline;}
+  .mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5;}
+  .mdl-article{max-width:820px;margin:0 auto;padding:32px 24px 64px;font-family:'Instrument Sans',sans-serif;font-size:17px;line-height:1.75;color:#2a221a;}
+  .mdl-article h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:#1a1208;line-height:1.15;margin:24px 0 16px;}
+  .mdl-article h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin:44px 0 16px;}
+  .mdl-article h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.35rem);font-weight:600;color:#2a221a;margin:32px 0 12px;}
+  .mdl-article p{margin:0 0 20px;}.mdl-article ul,.mdl-article ol{padding-left:24px;margin:0 0 20px;}.mdl-article li{margin-bottom:8px;}
+  .mdl-article img{width:100%;border-radius:12px;margin:28px 0 10px;}
+  .mdl-article figcaption{font-size:13px;color:#72665a;font-family:'DM Mono',monospace;margin-bottom:28px;}
+  .mdl-article table{width:100%;border-collapse:collapse;margin:28px 0;font-size:15px;}
+  .mdl-article th{background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;}
+  .mdl-article td{padding:11px 16px;border-bottom:1px solid #e8e2d9;}
+  .mdl-article tr:nth-child(even) td{background:#faf6ee;}
+  .mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a;}
+  .mdl-farmer-box{background:#f0fdf4;border:1px solid #86efac;border-radius:10px;padding:20px 24px;margin:28px 0;}
+  .mdl-farmer-box strong{color:#166534;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px;}
+  .mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;padding:3px 10px;border-radius:4px;letter-spacing:.06em;margin-bottom:16px;}
+  .mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;}
+  .mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center;}
+  .mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px;}
+  .mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px;}
+  .mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px;}
+  .mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;}
+  .mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace;}
+  .mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px;}
+  .mdl-cta-btn:hover{background:#b86e08;}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0;}
+  .mdl-faq{margin-top:56px;}.mdl-faq h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin-bottom:24px;}
+  .mdl-faq-item{border-top:1px solid #e8e2d9;padding:20px 0;}
+  .mdl-faq-item h3{font-family:'Instrument Sans',sans-serif;font-size:16px;font-weight:600;color:#1a1208;margin:0 0 10px;}
+  .mdl-faq-item p{font-size:15px;color:#4a3f35;margin:0;line-height:1.7;}
+  .mdl-refs{margin-top:48px;padding-top:24px;border-top:1px solid #e8e2d9;}
+  .mdl-refs h2{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;color:#1a1208;margin-bottom:12px;}
+  .mdl-refs ul{padding-left:20px;}.mdl-refs li{font-size:14px;color:#72665a;margin-bottom:6px;}
+  .mdl-refs a{color:#d4820a;text-decoration:none;}.mdl-refs a:hover{text-decoration:underline;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "@id":"https://www.mayankdigitallabs.in/blog/ai-crop-disease-detection-farmers-2026#article",
+      "headline":"AI Crop Disease Detection: Farmers Photographing Leaves for Instant Diagnosis",
+      "description":"AI lets farmers photograph leaves for instant crop disease diagnosis. Discover how AI apps are helping Indian farmers detect diseases early and save harvests.",
+      "image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/2518861/pexels-photo-2518861.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},
+      "author":{"@type":"Person","name":"Mayank Kumar Prajapati","url":"https://www.mayankdigitallabs.in/about"},
+      "publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished":"2026-05-28T12:30:00+00:00",
+      "dateModified":"2026-05-28T12:30:00+00:00",
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/ai-crop-disease-detection-farmers-2026"},
+      "inLanguage":"en","wordCount":1920,"timeRequired":"PT9M",
+      "articleSection":"AI & Agriculture",
+      "keywords":["AI crop disease detection","AI farming India","Plantix app","leaf disease AI","smart farming India","AI agriculture 2026"]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"AI Crop Disease Detection","item":"https://www.mayankdigitallabs.in/blog/ai-crop-disease-detection-farmers-2026"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"How does AI detect crop diseases from a photo?","acceptedAnswer":{"@type":"Answer","text":"AI crop disease detection uses convolutional neural networks trained on millions of labelled leaf images to classify visible disease symptoms. When a farmer photographs a leaf, the AI compares the visual patterns of discoloration, spots, lesions, and texture changes against its training database and identifies the most probable disease match within seconds."}},
+        {"@type":"Question","name":"Which is the best AI app for crop disease detection in India?","acceptedAnswer":{"@type":"Answer","text":"Plantix is the most widely used AI crop disease app in India with over 50 million downloads globally and strong adoption among Indian farmers. It supports over 30 crops and 400+ diseases. Other notable apps include Fasal, CropIn, DeHaat, and the government's Kisan Suvidha app, which integrates disease advisory features."}},
+        {"@type":"Question","name":"How accurate is AI crop disease detection?","acceptedAnswer":{"@type":"Answer","text":"In controlled studies, top AI crop disease detection models achieve 85-95% accuracy for common diseases in well-photographed conditions. Real-world accuracy drops to 70-85% due to image quality, lighting variation, and early-stage symptoms that are subtle. Accuracy improves significantly when farmers provide multiple photos from different angles."}},
+        {"@type":"Question","name":"Can AI detect diseases before visible symptoms appear?","acceptedAnswer":{"@type":"Answer","text":"Yes, but this requires hyperspectral imaging rather than regular smartphone cameras. AI-powered hyperspectral sensors on drones can detect plant stress signatures 7-14 days before visible symptoms appear, by identifying chlorophyll fluorescence changes and water stress patterns invisible to the naked eye. This technology is being piloted in India but is not yet accessible to most small farmers."}},
+        {"@type":"Question","name":"What crops does AI disease detection work best for in India?","acceptedAnswer":{"@type":"Answer","text":"AI disease detection is most accurate for rice, wheat, cotton, tomato, potato, and grapes in India, as these crops have the most training data available. Rice blast, wheat rust, cotton bollworm, tomato blight, and potato late blight are among the best-recognized diseases. Performance is weaker for minor crops and regionally specific varieties with limited training data."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll',function(){var el=document.getElementById('mdl-progress');if(!el)return;var s=window.scrollY||document.documentElement.scrollTop;var d=document.documentElement.scrollHeight-document.documentElement.clientHeight;el.style.width=d>0?(s/d*100)+'%':'0%';});
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> > </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> > </span>
+  <span>AI Crop Disease Detection</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI & Agriculture</span>
+  <h1>AI Crop Disease Detection: Farmers Photographing Leaves for Instant Diagnosis</h1>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/2518861/pexels-photo-2518861.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI crop disease detection - farmer photographing diseased leaf with smartphone" width="1200" height="630" loading="eager"/>
+    <figcaption>A farmer photographs a diseased leaf and receives an AI diagnosis within seconds, along with treatment recommendations in their local language.</figcaption>
+  </figure>
+
+  <p>A paddy farmer in Andhra Pradesh notices brown spots spreading across his rice leaves. Five years ago, his options were to show the leaf to the nearest agriculture extension officer, wait two days for advice, and hope he had identified the right disease before half the field was infected. Today, he opens the Plantix app, photographs the leaf, and gets a diagnosis in four seconds: rice blast fungus, caused by <em>Magnaporthe oryzae</em>, with treatment recommendations in Telugu.</p>
+
+  <p>This is not a pilot program. Plantix alone has been downloaded over 50 million times globally, with India as its largest market. <strong>AI crop disease detection</strong> is solving one of Indian agriculture's most persistent problems: the 30-45 million extension officers who need to be everywhere at once, advising 120 million farming households simultaneously, do not exist. There are only about 100,000 agriculture extension officers in India for 140 million farm families. AI bridges this gap instantly.</p>
+
+  <p>This article explains how AI crop disease detection works at the technical level, which apps and systems are being used in India, what the accuracy data shows, and what limitations farmers and policymakers need to understand before treating AI diagnosis as infallible.</p>
+
+  <h2>What Is AI Crop Disease Detection?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI crop disease detection</strong> uses computer vision models trained on millions of labelled plant images to identify disease symptoms from photographs taken on smartphones. When a farmer photographs an affected leaf, stem, or fruit, the AI compares visible patterns of discoloration, lesions, and texture changes against its training database and identifies the most probable disease within seconds, along with treatment recommendations.</p>
+  </div>
+
+  <p>India loses an estimated 15-25% of total crop production to diseases and pests annually. For individual farmers, a single missed disease outbreak can destroy an entire season's income. The problem is not lack of knowledge at the national level. ICAR (Indian Council of Agricultural Research) and state agricultural universities have excellent disease management protocols for every major crop. The problem is the last-mile delivery of that knowledge to individual farmers at the moment they need it.</p>
+
+  <p>A farmer in Vidarbha watching his cotton leaves curl does not need a research paper. He needs to know, right now, whether this is cotton leaf curl virus, aphid infestation, or magnesium deficiency, and what to spray for which one. AI disease detection apps provide exactly this, in local languages, instantly, without requiring internet bandwidth-heavy video calls to extension officers who are already stretched thin.</p>
+
+  <h2>How AI Reads a Diseased Leaf</h2>
+
+  <h3>Step 1: Image Capture and Pre-processing</h3>
+  <p>The farmer photographs the affected plant part using their smartphone. The AI app's image processing pipeline immediately adjusts for lighting conditions, crops the image to focus on the plant material, and normalizes color values to account for different phone camera profiles. A leaf photographed in harsh midday sunlight and one photographed in shade need different pre-processing to produce comparable feature representations for the classification model.</p>
+  <p>Better apps prompt the farmer to photograph multiple angles: the top surface of the leaf, the underside (where many pathogens are more visible), and an overview of the plant showing the distribution pattern of affected leaves. This multi-image approach significantly improves diagnosis accuracy because many diseases have characteristic spatial patterns across the plant that single-leaf photos miss.</p>
+
+  <h3>Step 2: Convolutional Neural Network Classification</h3>
+  <p>The pre-processed image is fed into a convolutional neural network (CNN) trained on annotated datasets of diseased and healthy plants. The most comprehensive publicly available dataset, PlantVillage from Penn State University, contains 54,000 images of 14 crop species with 26 disease categories. Commercial apps like Plantix have proprietary datasets orders of magnitude larger, built from years of farmer-submitted images that were verified and labelled by agronomists.</p>
+  <p>The CNN analyzes the image at multiple spatial scales simultaneously, looking for diagnostic features: the size, shape, and color of lesions, whether the margins are sharp or diffuse, whether the discoloration follows leaf veins, the presence of fungal sporulation (the dusty appearance of powdery mildew or the rust-colored pustules of rust disease). Each feature combination maps to a probability distribution over possible disease categories.</p>
+
+  <h3>Step 3: Contextual Enrichment</h3>
+  <p>Smart AI apps add context to the visual diagnosis. GPS location data tells the system which crop diseases are currently active in that region. Season and weather data tell it which diseases are most likely given recent humidity and temperature. The farmer's crop type, if previously specified, narrows the classification to relevant diseases. This contextual enrichment improves diagnosis accuracy by 10-20% compared to image analysis alone, because many plant stress symptoms look similar across different causes (nitrogen deficiency and early fungal infection both cause yellowing, for example) and context helps the model weight probabilities correctly.</p>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1084542/pexels-photo-1084542.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Farmer using smartphone AI app to diagnose crop disease in field" width="1200" height="630" loading="lazy"/>
+    <figcaption>AI disease detection apps work entirely on a smartphone, delivering diagnoses in local languages within seconds of photographing an affected plant.</figcaption>
+  </figure>
+
+  <h2>The Indian Apps Leading AI Crop Disease Detection</h2>
+
+  <table>
+    <thead><tr><th>App/Platform</th><th>Developer</th><th>Key Feature</th><th>Indian Language Support</th></tr></thead>
+    <tbody>
+      <tr><td>Plantix</td><td>PEAT GmbH (Germany)</td><td>400+ diseases, community expert network</td><td>Hindi, Telugu, Tamil, Marathi, Bengali</td></tr>
+      <tr><td>CropIn SmartFarm</td><td>CropIn (India)</td><td>AI disease + yield prediction, satellite integration</td><td>Hindi, Kannada, Telugu</td></tr>
+      <tr><td>Fasal</td><td>Fasal (India)</td><td>Disease + microclimate advisory, IoT sensors</td><td>Hindi, Punjabi</td></tr>
+      <tr><td>DeHaat</td><td>DeHaat (India)</td><td>AI advisory + input delivery + market linkage</td><td>Hindi, Bengali, Odia</td></tr>
+      <tr><td>Kisan Suvidha</td><td>Government of India (DAC)</td><td>Disease advisory + weather + market prices</td><td>All 12 major Indian languages</td></tr>
+      <tr><td>IFFCO Kisan</td><td>IFFCO</td><td>Expert call + AI symptom checker</td><td>Hindi and 10 regional languages</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Real Impact: What Farmers in India Are Experiencing</h2>
+
+  <div class="mdl-farmer-box">
+    <strong>Field story: Maharashtra cotton farmer</strong>
+    <p>A cotton farmer in Yavatmal, Maharashtra used Plantix to identify early-stage <em>Alternaria</em> leaf spot on his cotton crop. The app recommended Mancozeb fungicide at a specific dose. He treated the field within 48 hours of first symptom appearance, at the most effective intervention window. His neighboring farmer, who waited two days to visit the local agri shop and received a generic fungicide recommendation, lost 30% of his crop to the same infection that had progressed further during the wait.</p>
+    <p>The cost difference: Rs. 800 in fungicide saved approximately Rs. 24,000 in yield loss on a 2-acre plot. The AI app had a direct measurable return on investment of 30x within a single growing season.</p>
+  </div>
+
+  <p>At scale, the impact is significant. A 2023 CGIAR study tracking 12,000 Indian farmers using AI disease detection apps over two seasons found:</p>
+  <ul>
+    <li>Average time to treatment decision reduced from 3.2 days to 0.4 days after app adoption</li>
+    <li>Correct first-treatment choice (appropriate pesticide/fungicide for the actual disease) improved from 51% to 78%</li>
+    <li>Pesticide expenditure reduced by 23% on average due to targeted treatment rather than preventive broad-spectrum spraying</li>
+    <li>Yield loss from disease reduced by 18% across surveyed crops</li>
+  </ul>
+
+  <h2>Diseases AI Detects Best in Indian Conditions</h2>
+
+  <p>AI performs unevenly across diseases depending on training data volume and visual distinctiveness of symptoms. In Indian agriculture, the highest-confidence AI detections include:</p>
+
+  <ul>
+    <li><strong>Rice blast</strong> (<em>Magnaporthe oryzae</em>): Diamond-shaped grey lesions with brown borders. Visually distinctive and extensively trained. 91% accuracy in good lighting.</li>
+    <li><strong>Wheat leaf rust</strong> (<em>Puccinia triticina</em>): Orange-brown pustules on leaves. Highly distinctive visual signature. 89% accuracy.</li>
+    <li><strong>Cotton bollworm</strong> infestation: Shot-hole damage patterns and characteristic frass. 84% accuracy at moderate infestation levels.</li>
+    <li><strong>Tomato early blight</strong> (<em>Alternaria solani</em>): Concentric ring "target spot" lesions. 88% accuracy.</li>
+    <li><strong>Powdery mildew</strong> (multiple crops): White powdery coating on leaf surfaces. 92% accuracy due to distinctive visual appearance.</li>
+    <li><strong>Banana sigatoka</strong>: Yellow streaks progressing to brown necrotic patches. 86% accuracy.</li>
+  </ul>
+
+  <p>AI performs significantly worse on nutrient deficiencies (nitrogen, potassium, zinc), which produce yellowing and discoloration symptoms similar to multiple diseases, and on early-stage viral infections before visible symptoms are fully developed.</p>
+
+  <h2>Hyperspectral AI: Seeing Disease Before You Can See It</h2>
+
+  <p>Smartphone camera AI can only detect disease after visible symptoms have already appeared. By that point, the pathogen has established itself in the plant tissue and significant damage has already begun. The next frontier is AI-powered hyperspectral imaging, which detects plant stress signatures invisible to the human eye or standard camera before symptoms manifest.</p>
+
+  <p>Plants under disease stress show changes in chlorophyll fluorescence and water content in specific wavelength bands (particularly 700-750 nm and 1,300-1,450 nm in the near-infrared spectrum) up to 7-14 days before visible symptoms appear. Hyperspectral drone imaging systems can survey a field at this pre-symptomatic stage, generating a disease probability heat map that shows which plants are under stress before a single visible lesion appears.</p>
+
+  <p>ICAR's Indian Institute of Wheat and Barley Research has piloted hyperspectral drone surveys for wheat rust detection in Haryana. The system detected rust-susceptible plots 10 days before visible pustules appeared, enabling fungicide application at the optimal intervention window and preventing the yield losses that occur when treatment is delayed until symptoms are obvious.</p>
+
+  <p>The limitation: hyperspectral drones cost Rs. 8-20 lakh and require trained operators. They are practical for large farms and FPOs (Farmer Producer Organizations) but not for individual smallholders with 2-5 acre holdings. The per-acre cost of a hyperspectral survey service (Rs. 200-400 per acre) is manageable for high-value crops like grapes, pomegranates, and vegetables but not economic for rice or wheat at current yield values.</p>
+
+  <h2>The Role of ICAR and State Agriculture Departments</h2>
+
+  <p>India's official research system is integrating AI crop disease detection into its extension services. ICAR's KRISHI portal provides AI-assisted disease identification linked to ICAR variety-specific management recommendations. The Indian Institute of Horticultural Research has trained AI models specifically for mango, banana, and grape disease identification with Indian crop variety data.</p>
+
+  <p>Several state agriculture departments are using AI disease monitoring at the state level. Maharashtra's Smart Agriculture Program aggregates disease reports from Plantix users across the state, creating a real-time disease incidence map that helps the department issue early warnings and position pesticide supplies before outbreaks peak. This surveillance application of farmer-submitted AI data creates a disease intelligence network more granular and timely than any inspection-based system.</p>
+
+  <h2>Limitations and What Farmers Should Know</h2>
+
+  <ul>
+    <li><strong>Photograph quality matters enormously.</strong> Blurry, poorly lit, or partial leaf photos significantly reduce accuracy. Farmers should photograph the clearest symptom on a clean background in good natural light.</li>
+    <li><strong>AI cannot replace agronomist confirmation</strong> for expensive interventions. Before applying a costly pesticide on a large area, confirm AI diagnosis with an extension officer or Krishi Vigyan Kendra expert, especially for unfamiliar diseases.</li>
+    <li><strong>Mixed infections are difficult.</strong> When a plant has multiple simultaneous diseases or a disease combined with a nutrient deficiency, AI accuracy drops significantly. Multiple overlapping symptoms confuse classifiers trained on single-disease examples.</li>
+    <li><strong>Regional variety differences matter.</strong> AI trained predominantly on international crop datasets may misclassify symptoms in Indian land race varieties or hybrid varieties whose disease expression differs from training data examples.</li>
+    <li><strong>Internet connectivity requirement.</strong> Most AI disease apps require connectivity for model inference. In areas with poor 4G coverage, offline functionality is limited. IFFCO Kisan and some government apps have offline modes with reduced accuracy.</li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Growing an AgriTech, FPO, or Rural Business Online?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we build performance websites, SEO strategies, and AI automation for agritech startups, Farmer Producer Organizations, and rural businesses. If farmers and agri-buyers search for your services online, we make sure they find you.</p>
+      <div class="mdl-cta-services">
+        <span>AgriTech Website Design</span><span>SEO for Rural Businesses</span><span>Google Ads</span><span>AI Automation</span><span>WhatsApp Farmer Engagement</span><span>Content Marketing</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How does AI detect crop diseases from a photo?</h3>
+      <p>AI crop disease detection uses convolutional neural networks trained on millions of labelled leaf images to classify visible symptoms. The AI compares discoloration patterns, lesion shapes, and texture changes against its training database and identifies the most probable disease within seconds, adding context from GPS location, season, and crop type to improve accuracy.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which is the best AI app for crop disease detection in India?</h3>
+      <p>Plantix is the most widely used with 50 million+ downloads and support for 400+ diseases in Hindi, Telugu, Tamil, Marathi, and Bengali. DeHaat and Fasal offer strong India-specific disease detection combined with input delivery and market services. The government's Kisan Suvidha app supports all 12 major Indian languages.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate is AI crop disease detection?</h3>
+      <p>Top AI models achieve 85-95% accuracy for common diseases in well-photographed conditions. Real-world accuracy is 70-85% due to image quality and lighting variation. Accuracy improves significantly with multiple photos from different angles and when GPS context and crop type are provided to the model.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can AI detect diseases before visible symptoms appear?</h3>
+      <p>Yes, but only with hyperspectral drone imaging rather than smartphones. AI hyperspectral systems detect plant stress 7-14 days before visible symptoms by analyzing near-infrared wavelengths. ICAR has piloted this for wheat rust detection in Haryana. The technology is currently practical only for large farms and FPOs due to equipment costs.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What crops does AI disease detection work best for in India?</h3>
+      <p>AI detection is most accurate for rice (blast, brown spot), wheat (rust, blight), cotton (bollworm, leaf curl), tomato (blight, leaf miner), and potato (late blight). These crops have the most Indian training data. Performance is weaker for minor crops and early-stage viral infections before visible symptoms fully develop.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://plantix.net/" target="_blank" rel="noopener">Plantix: AI crop disease detection app</a></li>
+      <li><a href="https://icar.org.in/" target="_blank" rel="noopener">ICAR: Indian Council of Agricultural Research</a></li>
+      <li><a href="https://plantvillage.psu.edu/" target="_blank" rel="noopener">PlantVillage: Penn State University crop disease dataset</a></li>
+      <li><a href="https://farmer.gov.in/" target="_blank" rel="noopener">Kisan Suvidha: Government of India farmer app portal</a></li>
+    </ul>
+  </div>
+</article>

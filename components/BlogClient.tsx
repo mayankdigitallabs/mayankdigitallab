@@ -512,6 +512,24 @@ const coverImages: Record<string, string> = {
   // AI submarine detection - deep ocean
   "ai-submarine-detection-guide-2026":
     "https://images.pexels.com/photos/1295138/pexels-photo-1295138.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI crop disease detection - diseased leaf closeup
+  "ai-crop-disease-detection-farmers-2026":
+    "https://images.pexels.com/photos/2518861/pexels-photo-2518861.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI irrigation management - drip irrigation in field
+  "ai-irrigation-management-smart-farming-2026":
+    "https://images.pexels.com/photos/1084542/pexels-photo-1084542.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI mandi price predictor - vegetable market
+  "ai-mandi-price-predictor-farmers-2026":
+    "https://images.pexels.com/photos/1300357/pexels-photo-1300357.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI precision farming drone - drone over crop field
+  "ai-precision-farming-drones-pesticides-2026":
+    "https://images.pexels.com/photos/2132126/pexels-photo-2132126.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI fisheries management - fishing boats at sea
+  "ai-fisheries-management-fish-prediction-2026":
+    "https://images.pexels.com/photos/188796/pexels-photo-188796.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // AI cold chain management - food storage facility
+  "ai-cold-chain-management-food-wastage-2026":
+    "https://images.pexels.com/photos/3735194/pexels-photo-3735194.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

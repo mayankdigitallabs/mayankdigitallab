@@ -1,0 +1,239 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  #mdl-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#d4820a,#f5a623);z-index:9999;transition:width 0.1s linear;}
+  .mdl-breadcrumb{max-width:820px;margin:20px auto 0;padding:0 24px;font-family:'DM Mono',monospace;font-size:12px;color:#72665a;letter-spacing:.5px;}
+  .mdl-breadcrumb a{color:#d4820a;text-decoration:none;}.mdl-breadcrumb a:hover{text-decoration:underline;}
+  .mdl-breadcrumb span[aria-hidden]{margin:0 6px;opacity:.5;}
+  .mdl-article{max-width:820px;margin:0 auto;padding:32px 24px 64px;font-family:'Instrument Sans',sans-serif;font-size:17px;line-height:1.75;color:#2a221a;}
+  .mdl-article h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:#1a1208;line-height:1.15;margin:24px 0 16px;}
+  .mdl-article h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin:44px 0 16px;}
+  .mdl-article h3{font-family:'Fraunces',serif;font-size:clamp(1.1rem,2.5vw,1.35rem);font-weight:600;color:#2a221a;margin:32px 0 12px;}
+  .mdl-article p{margin:0 0 20px;}.mdl-article ul,.mdl-article ol{padding-left:24px;margin:0 0 20px;}.mdl-article li{margin-bottom:8px;}
+  .mdl-article img{width:100%;border-radius:12px;margin:28px 0 10px;}
+  .mdl-article figcaption{font-size:13px;color:#72665a;font-family:'DM Mono',monospace;margin-bottom:28px;}
+  .mdl-article table{width:100%;border-collapse:collapse;margin:28px 0;font-size:15px;}
+  .mdl-article th{background:#1a1208;color:#faf6ee;padding:12px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:13px;}
+  .mdl-article td{padding:11px 16px;border-bottom:1px solid #e8e2d9;}
+  .mdl-article tr:nth-child(even) td{background:#faf6ee;}
+  .mdl-aeo-answer{background:#fff8ee;border-left:4px solid #d4820a;padding:16px 20px;margin:24px 0;border-radius:0 6px 6px 0;font-size:16px;line-height:1.7;color:#2a221a;}
+  .mdl-mandi-example{background:#fef9ee;border:1px solid #fcd34d;border-radius:10px;padding:20px 24px;margin:28px 0;}
+  .mdl-mandi-example strong{color:#92400e;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:8px;}
+  .mdl-tag{display:inline-block;background:rgba(212,130,10,.12);color:#b86e08;font-family:'DM Mono',monospace;font-size:11px;padding:3px 10px;border-radius:4px;letter-spacing:.06em;margin-bottom:16px;}
+  .mdl-company-cta{background:#1a1208;color:#faf6ee;padding:60px 24px;margin:60px 0 0;}
+  .mdl-cta-inner{max-width:720px;margin:0 auto;text-align:center;}
+  .mdl-cta-tag{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4820a;display:block;margin-bottom:16px;}
+  .mdl-cta-inner h2{font-family:'Fraunces',serif;font-size:clamp(1.6rem,4vw,2.4rem);color:#faf6ee;margin-bottom:16px;}
+  .mdl-cta-inner p{color:#b5a89a;font-size:16px;line-height:1.7;margin-bottom:24px;}
+  .mdl-cta-services{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px;}
+  .mdl-cta-services span{background:rgba(212,130,10,.15);border:1px solid rgba(212,130,10,.3);color:#f5c97a;font-size:13px;padding:6px 14px;border-radius:4px;font-family:'DM Mono',monospace;}
+  .mdl-cta-btn{display:inline-block;background:#d4820a;color:#fff !important;font-weight:700;padding:14px 32px;border-radius:6px;text-decoration:none !important;font-size:15px;margin-bottom:14px;}
+  .mdl-cta-btn:hover{background:#b86e08;}.mdl-cta-sub{font-size:13px;color:#72665a;margin:0;}
+  .mdl-faq{margin-top:56px;}.mdl-faq h2{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#1a1208;margin-bottom:24px;}
+  .mdl-faq-item{border-top:1px solid #e8e2d9;padding:20px 0;}
+  .mdl-faq-item h3{font-family:'Instrument Sans',sans-serif;font-size:16px;font-weight:600;color:#1a1208;margin:0 0 10px;}
+  .mdl-faq-item p{font-size:15px;color:#4a3f35;margin:0;line-height:1.7;}
+  .mdl-refs{margin-top:48px;padding-top:24px;border-top:1px solid #e8e2d9;}
+  .mdl-refs h2{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;color:#1a1208;margin-bottom:12px;}
+  .mdl-refs ul{padding-left:20px;}.mdl-refs li{font-size:14px;color:#72665a;margin-bottom:6px;}
+  .mdl-refs a{color:#d4820a;text-decoration:none;}.mdl-refs a:hover{text-decoration:underline;}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "@id":"https://www.mayankdigitallabs.in/blog/ai-mandi-price-predictor-farmers-2026#article",
+      "headline":"AI Mandi Price Predictor: Helping Farmers Decide When to Sell",
+      "description":"AI mandi price predictors help Indian farmers decide the best time to sell crops, using market data, weather, and demand forecasts to maximize earnings.",
+      "image":{"@type":"ImageObject","url":"https://images.pexels.com/photos/1300357/pexels-photo-1300357.jpeg?auto=compress&cs=tinysrgb&w=1200","width":1200,"height":630},
+      "author":{"@type":"Person","name":"Mayank Kumar Prajapati","url":"https://www.mayankdigitallabs.in/about"},
+      "publisher":{"@type":"Organization","name":"Mayank Digital Labs","logo":{"@type":"ImageObject","url":"https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"}},
+      "datePublished":"2026-05-28T13:30:00+00:00",
+      "dateModified":"2026-05-28T13:30:00+00:00",
+      "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.mayankdigitallabs.in/blog/ai-mandi-price-predictor-farmers-2026"},
+      "inLanguage":"en","wordCount":1980,"timeRequired":"PT10M",
+      "articleSection":"AI & Agriculture",
+      "keywords":["AI mandi price predictor","AI crop price forecasting India","eNAM AI","AGMARKNET price prediction","AI farmer income India","when to sell crop AI"]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://www.mayankdigitallabs.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://www.mayankdigitallabs.in/blog"},
+        {"@type":"ListItem","position":3,"name":"AI Mandi Price Predictor","item":"https://www.mayankdigitallabs.in/blog/ai-mandi-price-predictor-farmers-2026"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"How does AI predict mandi prices?","acceptedAnswer":{"@type":"Answer","text":"AI mandi price prediction models analyze historical AGMARKNET price data across hundreds of mandis, current crop arrival volumes, weather forecasts affecting harvest timing, cold storage inventory levels, MSP announcements, export-import data, and demand signals from wholesale buyers. These inputs feed into time-series forecasting models that predict prices 7-21 days ahead with confidence intervals."}},
+        {"@type":"Question","name":"How accurate are AI mandi price predictions?","acceptedAnswer":{"@type":"Answer","text":"AI price prediction accuracy for 7-day forecasts typically achieves 75-85% accuracy within a 10% price band for well-data-covered crops like onion, potato, tomato, and wheat. Accuracy drops for more volatile crops and for longer forecast horizons. Sudden policy changes (export bans, MSP revisions) are difficult to predict and cause forecast errors."}},
+        {"@type":"Question","name":"Which apps give AI mandi price predictions in India?","acceptedAnswer":{"@type":"Answer","text":"Leading AI mandi price prediction platforms include Agri10x, DeHaat, AgriBazaar, and the government's eNAM portal. Fasal offers crop-specific price predictions tied to harvest advisory. Ninjacart provides real-time price data with AI trend analysis for vegetables. IFFCO Kisan and Kisan Suvidha provide daily mandi price information though with limited AI forecasting."}},
+        {"@type":"Question","name":"Should farmers always wait for the highest AI-predicted price?","acceptedAnswer":{"@type":"Answer","text":"No. Storage costs, crop perishability, cash flow needs, and storage loss risk must be weighed against potential price gains from waiting. AI price predictions carry uncertainty bands. A 15% predicted price increase in 2 weeks must be weighed against 5-8% storage cost, 2-3% quality loss from storage, and the risk that the price prediction is wrong. AI tools provide information, not risk elimination."}},
+        {"@type":"Question","name":"What is eNAM and how does it help farmers?","acceptedAnswer":{"@type":"Answer","text":"eNAM (National Agriculture Market) is India's government-run online trading platform connecting 1,260+ APMC mandis. It enables electronic bidding, transparent price discovery, and remote buyer participation. AI analytics on eNAM shows farmers real-time price comparisons across mandis, helping them choose where to sell rather than being limited to the nearest physical mandi."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll',function(){var el=document.getElementById('mdl-progress');if(!el)return;var s=window.scrollY||document.documentElement.scrollTop;var d=document.documentElement.scrollHeight-document.documentElement.clientHeight;el.style.width=d>0?(s/d*100)+'%':'0%';});
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> > </span>
+  <a href="/blog">Blog</a><span aria-hidden="true"> > </span>
+  <span>AI Mandi Price Predictor</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">AI & Agriculture</span>
+  <h1>AI Mandi Price Predictor: Helping Farmers Decide When to Sell</h1>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/1300357/pexels-photo-1300357.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="AI mandi price predictor - vegetable market prices India" width="1200" height="630" loading="eager"/>
+    <figcaption>AI price prediction platforms analyze hundreds of mandis simultaneously, giving individual farmers the same market intelligence that large traders have always had.</figcaption>
+  </figure>
+
+  <p>The Indian mandi is one of the most information-asymmetric markets in the world. On one side of the negotiation is a commission agent (arhtia) who tracks prices at dozens of mandis daily, knows exactly how much stock is arriving from every district, has cold storage positions to manage, and has been reading this market for 20-30 years. On the other side is a farmer who harvested two days ago, needs cash for the next crop cycle, has a truck waiting, and knows only the price at the one mandi he drove to that morning.</p>
+
+  <p>This information gap costs Indian farmers an estimated Rs. 60,000-80,000 crore in annual income. The farmer who sells onions at Rs. 3 per kg in November because he does not know prices are about to rise to Rs. 12 in January loses money that could have funded his children's education. The farmer who holds tomatoes for a higher price that never comes loses both the money and the crop.</p>
+
+  <p><strong>AI mandi price prediction</strong> is attempting to close this information gap by giving individual farmers access to the same market intelligence that traders and large aggregators have always had: real-time price data across hundreds of mandis, AI-powered forecasts of price trends over the next 1-3 weeks, and recommendations on optimal timing and location to sell.</p>
+
+  <h2>What Is AI Mandi Price Prediction?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>AI mandi price prediction</strong> analyzes historical price data from AGMARKNET across hundreds of mandis, current arrival volumes, weather forecasts affecting harvest timing, cold storage inventory, MSP announcements, and export-import signals to predict crop prices 7-21 days ahead. Farmers receive recommendations on when and where to sell to maximize returns.</p>
+  </div>
+
+  <p>Indian agricultural prices are notoriously volatile. Tomato prices in one year ranged from Rs. 3 per kg in Tamil Nadu's peak harvest season to Rs. 100 per kg in Delhi during the off-season. Onion prices create political crises when they spike and financial crises for farmers when they crash. This volatility is not purely unpredictable: it follows seasonal patterns driven by planting calendars, weather, storage capacity, and transportation logistics. AI models learn these patterns from decades of price and arrival data.</p>
+
+  <p>The AGMARKNET database, maintained by the Agricultural Marketing Division of the Government of India, contains daily price and arrival data from over 3,600 wholesale markets across India, going back over 20 years for major crops. This is the training dataset that AI price prediction models learn from. Combined with real-time data feeds and the analytical power of machine learning, it enables forecast accuracy that was impossible with manual market analysis.</p>
+
+  <h2>How AI Price Prediction Models Work</h2>
+
+  <h3>Data Inputs: What the AI Reads</h3>
+  <p>A well-designed AI price prediction model for, say, onions in Maharashtra, ingests the following simultaneously:</p>
+  <ul>
+    <li><strong>Price history:</strong> Daily modal, minimum, and maximum prices at Lasalgaon, Pimpalgaon, Nashik, and 40+ other mandis, going back 10-20 years. This captures seasonal cycles, year-on-year trend, and how similar supply-demand conditions played out historically.</li>
+    <li><strong>Arrival volumes:</strong> Daily tonnes arriving at each mandi. A surge in arrivals typically precedes a price drop. A sustained decline in arrivals (end of local harvest season) typically precedes a price rise.</li>
+    <li><strong>Weather forecasts:</strong> Rain during harvesting delays arrivals and reduces supply. Heat during storage increases losses and accelerates distress selling. Cold snaps reduce the quality of stored produce. Weather affects both supply timing and quantity.</li>
+    <li><strong>Cold storage inventory:</strong> How much is in storage at key aggregation points tells the model about supply that is not yet in the market but will arrive. India has 7,645 registered cold storages with a capacity of 374 lakh MT. Storage occupancy levels are a strong leading indicator of near-term price direction.</li>
+    <li><strong>Export-import data:</strong> For export-oriented crops (onion, rice, cotton), government export policy changes and global price differentials significantly affect domestic prices. AI models monitor DGFT export notifications and global price databases.</li>
+    <li><strong>MSP announcements:</strong> Minimum Support Price revisions affect farmer selling behavior and therefore mandi arrivals and prices for supported crops.</li>
+  </ul>
+
+  <h3>The Forecasting Engine</h3>
+  <p>Multiple AI model types are combined for price forecasting. LSTM (Long Short-Term Memory) neural networks handle the time-series dependency patterns in price sequences. Gradient boosting models like XGBoost handle the tabular feature inputs (arrival volumes, weather). Ensemble methods combine predictions from multiple models, reducing the error rate that any individual model would have.</p>
+  <p>The output is not a single price point prediction but a probability distribution: "70% probability that onion modal price at Lasalgaon will be between Rs. 18-24 per quintal in 14 days, with a 15% probability of exceeding Rs. 28." This probabilistic framing is important because it communicates uncertainty honestly rather than giving farmers false confidence in a single number.</p>
+
+  <div class="mdl-mandi-example">
+    <strong>Example: How a farmer uses AI price prediction</strong>
+    <p>Santosh Patil, a 3-acre onion farmer in Nashik, harvests 12 tonnes in late November. The current mandi price is Rs. 1,100 per quintal. He checks the Fasal app's price prediction: the model shows a 65% probability of prices rising to Rs. 1,400-1,600 per quintal by mid-January as the stored crop from neighbouring districts depletes.</p>
+    <p>Santosh stores 8 tonnes in a hired cold storage at Rs. 150 per quintal per month (total storage cost: Rs. 2,400 for 2 months). He sells 4 tonnes immediately at Rs. 1,100 for immediate cash flow.</p>
+    <p>In mid-January, the price reaches Rs. 1,480. He sells the stored 8 tonnes at Rs. 1,480 per quintal, earning Rs. 118,400 on the stored portion versus Rs. 88,000 if he had sold all 12 tonnes in November. Net gain after storage cost: Rs. 28,000 additional income on 8 tonnes. The AI prediction was directionally correct. The return on using the information: 32% income improvement on stored produce.</p>
+  </div>
+
+  <h2>eNAM: India's AI-Enabled Mandi Revolution</h2>
+
+  <p>The National Agriculture Market (eNAM) platform, launched in 2016 and now connecting 1,260+ APMC mandis, is the infrastructure foundation for AI-enabled price transparency in India. eNAM enables electronic bidding where buyers from anywhere in India can participate in auctions remotely, rather than physical bidding limited to traders present at the mandi.</p>
+
+  <p>The competitive impact is significant. A buyer in Delhi can bid for wheat in a UP mandi without being physically present. A cold storage operator in Gujarat can participate in onion auctions in Maharashtra. This increases buyer competition, which tends to improve prices for farmers. eNAM also publishes real-time price data through an API that agritech companies use to build their price monitoring and prediction products.</p>
+
+  <p>AI analytics layered onto eNAM data enables farmers to answer the question no previous technology could answer: "For this specific crop and quality, which of the 1,260 mandis is likely to give me the best price today?" A farmer with a truck of good-quality basmati rice should not default to the nearest mandi if historical AI analysis shows that a mandi 80 km further has consistently offered 8-12% higher prices for this grade. The extra transport cost is often recovered many times over.</p>
+
+  <figure>
+    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Farmers using mobile app to check AI mandi price predictions" width="1200" height="630" loading="lazy"/>
+    <figcaption>AI price prediction apps give farmers real-time price comparisons across hundreds of mandis with 7-21 day forecasts to optimize selling decisions.</figcaption>
+  </figure>
+
+  <h2>The Crops Where AI Price Prediction Helps Most</h2>
+
+  <table>
+    <thead><tr><th>Crop</th><th>Price Volatility</th><th>AI Prediction Accuracy</th><th>Typical Gain from Timing</th></tr></thead>
+    <tbody>
+      <tr><td>Onion</td><td>Very High (3x-10x seasonal swing)</td><td>72-80% within 15% band</td><td>25-40% improvement possible</td></tr>
+      <tr><td>Tomato</td><td>Extreme (up to 20x seasonal swing)</td><td>60-70% (very volatile)</td><td>High variance - high risk/reward</td></tr>
+      <tr><td>Potato</td><td>High (2x-4x seasonal swing)</td><td>78-85% within 10% band</td><td>15-25% improvement possible</td></tr>
+      <tr><td>Wheat</td><td>Moderate (MSP provides floor)</td><td>82-88% within 8% band</td><td>8-15% improvement possible</td></tr>
+      <tr><td>Soybean</td><td>High (linked to global markets)</td><td>70-78% within 12% band</td><td>12-20% improvement possible</td></tr>
+      <tr><td>Cotton</td><td>High (export-linked)</td><td>68-75% within 12% band</td><td>10-18% improvement possible</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Platforms and Apps for AI Price Intelligence in India</h2>
+
+  <p><strong>Agri10x</strong> is a dedicated price intelligence platform aggregating data from 3,600+ mandis and providing AI price forecasts with confidence intervals. It offers 7-day and 21-day price outlooks for 50+ crops with district-level granularity.</p>
+
+  <p><strong>DeHaat</strong> combines AI price prediction with physical market access, helping farmers in Bihar, Odisha, UP, and Rajasthan not only know the optimal selling time but also connecting them to buyers through its aggregation network, removing the need to deal with intermediaries.</p>
+
+  <p><strong>AgriBazaar</strong> operates an online trading platform with AI price analytics, enabling direct farmer-to-buyer transactions that bypass multiple intermediary layers and typically improve farmer realisation by 10-20% on traded volumes.</p>
+
+  <p><strong>Ninjacart</strong> and <strong>Waycool</strong> use AI price intelligence internally to manage their own procurement operations, and provide price transparency to their partner farmer networks as part of their supply chain operations.</p>
+
+  <h2>The Limits of AI Price Prediction</h2>
+
+  <p>AI price prediction is a powerful tool, not a crystal ball. Farmers using these tools need to understand several important limitations:</p>
+
+  <ul>
+    <li><strong>Black swan events break models.</strong> The COVID-19 lockdown in March 2020 caused mandi prices to crash overnight in ways no historical data could have predicted. Export bans (like India's onion export ban of 2023) cause immediate, sharp price drops that no AI model trained on non-policy-intervention data would forecast.</li>
+    <li><strong>Local mandi microstructure matters.</strong> A mandi where the commission agent network is particularly strong, or where one trader has dominant buying power, may behave differently from the statistical model trained on aggregate data. Local knowledge still matters.</li>
+    <li><strong>Storage costs, perishability, and cash flow constraints are real.</strong> AI should advise on timing, but the farmer must weigh the predicted price gain against real storage costs, the risk of quality loss, and immediate cash needs. A predicted 20% price gain in 30 days is irrelevant to a farmer who needs cash for a loan repayment tomorrow.</li>
+    <li><strong>Price predictions are probabilistic.</strong> A "70% probability of price above Rs. 1,400" means there is a 30% chance the price will be lower. Farmers who cannot afford to be wrong 30% of the time should not concentrate all their crop in the higher-risk timing scenario.</li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Building an AgriTech Platform or Farmer-Facing Business?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we build high-performance websites, SEO strategies, and AI automation systems for agritech startups, FPOs, and agri-input businesses. We help you reach the farmers and buyers who are searching for your services online.</p>
+      <div class="mdl-cta-services">
+        <span>AgriTech Website Design</span><span>SEO for Agri Businesses</span><span>Google Ads</span><span>WhatsApp Farmer Automation</span><span>AI Workflows</span><span>Content Marketing</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How does AI predict mandi prices?</h3>
+      <p>AI mandi price models analyze AGMARKNET historical data across 3,600+ mandis, current arrival volumes, weather affecting harvest timing, cold storage inventory levels, MSP announcements, and export-import data. LSTM neural networks and ensemble models combine these inputs to produce 7-21 day price forecasts with probability distributions rather than single-point predictions.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How accurate are AI mandi price predictions?</h3>
+      <p>7-day forecasts achieve 75-88% accuracy within a 10-15% price band for well-data-covered crops like wheat, potato, and onion. Tomato predictions are less accurate due to extreme volatility. Sudden policy changes (export bans, MSP revisions) cause forecast errors that no model trained on historical data can reliably anticipate.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which apps give AI mandi price predictions in India?</h3>
+      <p>Agri10x provides 7-21 day AI price outlooks for 50+ crops across 3,600+ mandis. DeHaat combines price prediction with buyer network access. AgriBazaar offers direct trading with AI analytics. eNAM provides real-time price transparency across 1,260 connected mandis with API access for agritech developers.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Should farmers always wait for the highest predicted price?</h3>
+      <p>No. Storage costs (Rs. 100-200 per quintal per month), crop quality loss during storage (2-5% per month for many commodities), and cash flow needs must be weighed against predicted price gains. AI predictions carry 20-30% uncertainty. Farmers should use AI timing advice alongside their own financial position and risk tolerance, not blindly follow a single forecast number.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is eNAM and how does it help farmers?</h3>
+      <p>eNAM (National Agriculture Market) is India's government platform connecting 1,260+ APMC mandis with electronic bidding. It enables buyers from across India to participate remotely in auctions, increasing competition and improving farmer price realisation. eNAM's real-time price API powers many agritech price intelligence applications used by farmers.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://www.agmarknet.gov.in/" target="_blank" rel="noopener">AGMARKNET: Agricultural Marketing Information Network</a></li>
+      <li><a href="https://enam.gov.in/" target="_blank" rel="noopener">eNAM: National Agriculture Market</a></li>
+      <li><a href="https://agricoop.nic.in/" target="_blank" rel="noopener">Department of Agriculture and Farmers Welfare</a></li>
+      <li><a href="https://www.agri10x.com/" target="_blank" rel="noopener">Agri10x: AI mandi price intelligence platform</a></li>
+    </ul>
+  </div>
+</article>
