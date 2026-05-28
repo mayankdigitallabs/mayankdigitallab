@@ -101,7 +101,7 @@ export function Footer() {
                   alt="Pay with Razorpay"
                   width="140"
                   height="36"
-                  className="h-9 w-auto"
+                  className="h-9 w-auto rounded bg-white px-2 py-1"
                 />
               </a>
               <a
