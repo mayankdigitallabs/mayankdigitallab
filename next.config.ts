@@ -67,6 +67,17 @@ const nextConfig: NextConfig = {
         has: [{ type: "host", value: "mayankdigitallabs.in" }],
         destination: "https://www.mayankdigitallabs.in/:path*",
         permanent: true
+      },
+      // Removed off-ICP blogs → blog index
+      {
+        source: "/blog/ai-neet-jee-preparation-top-rankers-2026",
+        destination: "/blog",
+        permanent: true
+      },
+      {
+        source: "/blog/ai-tax-evasion-detection-india-2026",
+        destination: "/blog",
+        permanent: true
       }
     ];
   },
