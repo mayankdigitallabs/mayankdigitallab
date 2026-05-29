@@ -12,29 +12,6 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
-  // ── PUBLISHED TODAY (May 29) ── 5 blogs live ──────────────────────
-  {
-    slug: "ai-neet-jee-preparation-top-rankers-2026",
-    title: "AI for NEET and JEE: How Top Rankers Use AI Differently",
-    description: "Top NEET and JEE rankers use AI tools differently from average students. How AI helps Indian students crack competitive exams with personalised prep in 2026.",
-    date: "2026-05-29",
-    category: "AI & Education",
-    readTime: "10 min read",
-    keywords: ["AI NEET JEE preparation", "AI for competitive exams India", "NEET AI tools 2026", "JEE AI preparation", "Unacademy AI", "Doubtnut AI"],
-    featured: false,
-    published: true,
-  },
-  {
-    slug: "ai-tax-evasion-detection-india-2026",
-    title: "AI Tax Evasion Detection: How India's IT Department Uses Algorithms",
-    description: "AI tax evasion detection helps India's IT department find hidden income, fake GST bills, and shell companies automatically. What business owners must know.",
-    date: "2026-05-29",
-    category: "AI & Finance",
-    readTime: "10 min read",
-    keywords: ["AI tax evasion India", "IT department AI algorithms", "CBDT AI", "GST fraud detection AI", "income tax AI India", "Project Insight CBDT"],
-    featured: false,
-    published: true,
-  },
   // ── SCHEDULED: May 30 ─────────────────────────────────────────────
   {
     slug: "ai-scholarship-finder-students-2026",

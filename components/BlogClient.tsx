@@ -575,9 +575,6 @@ const coverImages: Record<string, string> = {
   // AI warehouse robots - logistics warehouse
   "ai-warehouse-robots-logistics-2026":
     "https://images.pexels.com/photos/236722/pexels-photo-236722.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI tax evasion - financial documents IT department
-  "ai-tax-evasion-detection-india-2026":
-    "https://images.pexels.com/photos/4386367/pexels-photo-4386367.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI phishing detection - email cybersecurity
   "ai-phishing-detection-email-security-2026":
     "https://images.pexels.com/photos/5474298/pexels-photo-5474298.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -608,9 +605,6 @@ const coverImages: Record<string, string> = {
   // AI campus security - school/college building
   "ai-campus-security-facial-recognition-2026":
     "https://images.pexels.com/photos/1595391/pexels-photo-1595391.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI NEET JEE - student exam preparation
-  "ai-neet-jee-preparation-top-rankers-2026":
-    "https://images.pexels.com/photos/267669/pexels-photo-267669.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI airports DigiYatra - airport terminal
   "ai-facial-recognition-indian-airports-2026":
     "https://images.pexels.com/photos/1753389/pexels-photo-1753389.jpeg?auto=compress&cs=tinysrgb&w=800",
