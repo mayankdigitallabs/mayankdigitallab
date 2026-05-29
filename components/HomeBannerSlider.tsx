@@ -100,7 +100,7 @@ export function HomeBannerSlider() {
         style={{ minHeight: 700 }}
       >
         {/* ── LEFT ── */}
-        <div className="flex flex-col justify-between px-6 pb-12 pt-16 sm:px-12 lg:px-16 xl:px-20" style={{ minHeight: 700 }}>
+        <div className="flex flex-col justify-between" style={{ minHeight: 700, paddingTop: 72, paddingBottom: 56, paddingLeft: 64, paddingRight: 32 }}>
 
           {/* Slides area — explicit height so absolute children are visible */}
           <div className="relative flex-1" style={{ minHeight: 480 }}>
