@@ -4,51 +4,38 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import {
-  ArrowRight,
-  BarChart3,
-  CalendarDays,
-  DollarSign,
-  LayoutTemplate,
-  MessageCircle,
-  Palette,
-  Phone,
-  Star,
-  Target,
-  TrendingUp,
-  Zap,
+  ArrowRight, BarChart3, CalendarDays, DollarSign,
+  LayoutTemplate, MessageCircle, Palette, Phone,
+  Star, Target, TrendingUp, Zap,
 } from "lucide-react";
 import { bannerSlides, type BannerSlideRight } from "@/data/home";
 import { cn } from "@/lib/utils";
 
-/* ── resolve icon name → Lucide component ── */
 function SlideIcon({ name, size = 15 }: { name: string; size?: number }) {
-  const props = { size, strokeWidth: 1.6 };
+  const p = { size, strokeWidth: 1.6 };
   switch (name) {
-    case "star":     return <Star {...props} />;
-    case "phone":    return <Phone {...props} />;
-    case "calendar": return <CalendarDays {...props} />;
-    case "dollar":   return <DollarSign {...props} />;
-    case "target":   return <Target {...props} />;
-    case "arrow":    return <ArrowRight {...props} />;
-    case "zap":      return <Zap {...props} />;
-    case "message":  return <MessageCircle {...props} />;
-    case "trending": return <TrendingUp {...props} />;
-    case "bar":      return <BarChart3 {...props} />;
-    case "palette":  return <Palette {...props} />;
-    case "layout":   return <LayoutTemplate {...props} />;
-    default:         return <ArrowRight {...props} />;
+    case "star":     return <Star {...p} />;
+    case "phone":    return <Phone {...p} />;
+    case "calendar": return <CalendarDays {...p} />;
+    case "dollar":   return <DollarSign {...p} />;
+    case "target":   return <Target {...p} />;
+    case "arrow":    return <ArrowRight {...p} />;
+    case "zap":      return <Zap {...p} />;
+    case "message":  return <MessageCircle {...p} />;
+    case "trending": return <TrendingUp {...p} />;
+    case "bar":      return <BarChart3 {...p} />;
+    case "palette":  return <Palette {...p} />;
+    case "layout":   return <LayoutTemplate {...p} />;
+    default:         return <ArrowRight {...p} />;
   }
 }
 
-/* ── right panel (3 rows with dividers) ── */
-function SlideRightPanel({ items }: { items: BannerSlideRight[] }) {
+function RightPanel({ items }: { items: BannerSlideRight[] }) {
   return (
     <div>
       {items.map((item, i) => (
         <div key={item.label}>
-          {i > 0 && (
-            <div style={{ height: 1, background: "rgba(255,255,255,0.12)", margin: "18px 0" }} />
-          )}
+          {i > 0 && <div style={{ height: 1, background: "rgba(255,255,255,0.12)", margin: "18px 0" }} />}
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
             <div style={{
               display: "flex", alignItems: "center", justifyContent: "center",
@@ -59,25 +46,15 @@ function SlideRightPanel({ items }: { items: BannerSlideRight[] }) {
               <SlideIcon name={item.icon} />
             </div>
             <div>
-              <p style={{
-                fontFamily: "'Inter',sans-serif", fontSize: 10, fontWeight: 600,
-                letterSpacing: "0.18em", textTransform: "uppercase",
-                color: "rgba(255,255,255,0.42)", margin: 0,
-              }}>
+              <p style={{ fontFamily: "Inter,sans-serif", fontSize: 10, fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(255,255,255,0.42)", margin: 0 }}>
                 {item.label}
               </p>
               {item.href ? (
-                <Link href={item.href} style={{
-                  fontFamily: "'Inter',sans-serif", fontSize: 14, fontWeight: 700,
-                  color: "#ffffff", margin: "4px 0 0", display: "block", textDecoration: "none",
-                }}>
+                <Link href={item.href} style={{ fontFamily: "Inter,sans-serif", fontSize: 14, fontWeight: 700, color: "#fff", display: "block", marginTop: 4, textDecoration: "none" }}>
                   {item.value}
                 </Link>
               ) : (
-                <p style={{
-                  fontFamily: "'Inter',sans-serif", fontSize: 14, fontWeight: 700,
-                  color: "#ffffff", margin: "4px 0 0",
-                }}>
+                <p style={{ fontFamily: "Inter,sans-serif", fontSize: 14, fontWeight: 700, color: "#fff", margin: "4px 0 0" }}>
                   {item.value}
                 </p>
               )}
@@ -89,153 +66,84 @@ function SlideRightPanel({ items }: { items: BannerSlideRight[] }) {
   );
 }
 
-/* ══════════════════════════════════════════════════════════════════
-   HomeBannerSlider — PageBanner-style full-bleed slider
-   ══════════════════════════════════════════════════════════════════ */
 export function HomeBannerSlider() {
   const [current, setCurrent] = useState(0);
 
   const advance = useCallback(() => {
-    setCurrent((prev) => (prev + 1) % bannerSlides.length);
+    setCurrent((p) => (p + 1) % bannerSlides.length);
   }, []);
 
   useEffect(() => {
-    const timer = setInterval(advance, 5000);
-    return () => clearInterval(timer);
+    const t = setInterval(advance, 5000);
+    return () => clearInterval(t);
   }, [advance]);
 
   return (
-    <section style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
-      {/* Google Fonts — Inter */}
-      <style dangerouslySetInnerHTML={{
-        __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');`,
-      }} />
+    <section className="relative overflow-hidden" style={{ minHeight: 700 }}>
+      {/* Inter font */}
+      <style dangerouslySetInnerHTML={{ __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');` }} />
 
       {/* Background images — crossfade */}
-      {bannerSlides.map((slide, index) => (
+      {bannerSlides.map((slide, i) => (
         <Image
-          key={slide.id}
-          src={slide.image}
-          alt={slide.imageAlt}
-          fill
-          className={cn(
-            "object-cover transition-opacity duration-700",
-            current === index ? "opacity-100" : "opacity-0"
-          )}
-          priority={index === 0}
-          fetchPriority={index === 0 ? "high" : "low"}
-          loading={index === 0 ? "eager" : "lazy"}
-          quality={80}
-          sizes="100vw"
+          key={slide.id} src={slide.image} alt={slide.imageAlt}
+          fill className={cn("object-cover transition-opacity duration-700", i === current ? "opacity-100" : "opacity-0")}
+          priority={i === 0} fetchPriority={i === 0 ? "high" : "low"}
+          loading={i === 0 ? "eager" : "lazy"} quality={80} sizes="100vw"
         />
       ))}
-
-      {/* Dark overlay */}
       <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,8,0.65)" }} />
 
-      {/* Full-bleed grid */}
-      <div style={{
-        position: "relative", zIndex: 1, minHeight: 640,
-        display: "grid",
-        alignItems: "center",
-      }} className="grid-cols-1 lg:grid-cols-[1fr_1px_400px] grid">
+      {/* ── Grid wrapper ── */}
+      <div
+        className="relative z-10 grid grid-cols-1 items-center lg:grid-cols-[1fr_1px_400px]"
+        style={{ minHeight: 700 }}
+      >
+        {/* ── LEFT ── */}
+        <div className="flex flex-col justify-between px-6 pb-12 pt-16 sm:px-12 lg:px-16 xl:px-20" style={{ minHeight: 700 }}>
 
-        {/* ── Left panel ── */}
-        <div style={{
-          padding: "72px 56px 72px 64px",
-          display: "flex", flexDirection: "column", justifyContent: "space-between",
-          minHeight: 640,
-        }}
-          className="px-6 sm:px-14 lg:!px-0"
-          // override padding on mobile via className; keep inline on desktop
-        >
-          {/* Slide content area — absolute transitions */}
-          <div style={{ position: "relative", flex: 1 }}>
-            {bannerSlides.map((slide, index) => (
+          {/* Slides area — explicit height so absolute children are visible */}
+          <div className="relative flex-1" style={{ minHeight: 480 }}>
+            {bannerSlides.map((slide, i) => (
               <div
                 key={slide.id}
                 style={{
                   position: "absolute", inset: 0,
-                  opacity: current === index ? 1 : 0,
-                  transform: `translateY(${current === index ? 0 : 8}px)`,
+                  opacity: i === current ? 1 : 0,
+                  transform: `translateY(${i === current ? 0 : 8}px)`,
                   transition: "opacity 0.5s, transform 0.5s",
-                  pointerEvents: current === index ? "auto" : "none",
-                  paddingTop: 8,
+                  pointerEvents: i === current ? "auto" : "none",
                 }}
               >
                 {/* Label */}
                 <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 28 }}>
-                  <span style={{
-                    fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600,
-                    letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a",
-                  }}>
+                  <span style={{ fontFamily: "Inter,sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a" }}>
                     {slide.label}
                   </span>
                   <div style={{ height: 1, width: 44, background: "#d4820a" }} />
                 </div>
 
                 {/* Heading — last line orange */}
-                <h1 style={{
-                  fontFamily: "'Inter',sans-serif",
-                  fontSize: "clamp(2.8rem,7vw,7rem)",
-                  fontWeight: 500,
-                  lineHeight: 0.95,
-                  letterSpacing: "-0.03em",
-                  color: "#F5F1E8",
-                  margin: 0,
-                }}>
+                <h1 style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(2.6rem,6.5vw,6.8rem)", fontWeight: 500, lineHeight: 0.95, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
                   {slide.titleLines.map((line, li) => (
-                    <span
-                      key={li}
-                      style={{
-                        display: "block",
-                        color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8",
-                      }}
-                    >
+                    <span key={li} style={{ display: "block", color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8" }}>
                       {line}
                     </span>
                   ))}
                 </h1>
 
                 {/* Subtitle */}
-                <p style={{
-                  fontFamily: "'Inter',sans-serif",
-                  fontSize: 15, lineHeight: 1.72,
-                  color: "rgba(255,255,255,0.55)",
-                  maxWidth: 520, marginTop: 28,
-                }}>
+                <p style={{ fontFamily: "Inter,sans-serif", fontSize: 15, lineHeight: 1.72, color: "rgba(255,255,255,0.55)", maxWidth: 500, marginTop: 28 }}>
                   {slide.subtitle}
                 </p>
 
                 {/* Hero CTAs */}
                 {slide.isHero && (
                   <div style={{ display: "flex", gap: 12, marginTop: 32, flexWrap: "wrap" }}>
-                    <Link
-                      href="/contact#lead-form"
-                      style={{
-                        fontFamily: "'Inter',sans-serif",
-                        display: "inline-flex", alignItems: "center", gap: 8,
-                        background: "#d4820a", color: "#fff",
-                        padding: "14px 28px", borderRadius: 9999,
-                        fontSize: 14, fontWeight: 700, textDecoration: "none",
-                        transition: "background 0.2s",
-                      }}
-                    >
+                    <Link href="/contact#lead-form" style={{ fontFamily: "Inter,sans-serif", display: "inline-flex", alignItems: "center", gap: 8, background: "#d4820a", color: "#fff", padding: "13px 28px", borderRadius: 9999, fontSize: 14, fontWeight: 700, textDecoration: "none" }}>
                       Book Free Strategy Call <ArrowRight size={16} />
                     </Link>
-                    <Link
-                      href="#portfolio-teaser"
-                      style={{
-                        fontFamily: "'Inter',sans-serif",
-                        display: "inline-flex", alignItems: "center",
-                        border: "1px solid rgba(255,255,255,0.25)",
-                        background: "rgba(255,255,255,0.05)",
-                        color: "#fff",
-                        padding: "14px 28px", borderRadius: 9999,
-                        fontSize: 14, fontWeight: 600, textDecoration: "none",
-                        backdropFilter: "blur(4px)",
-                      }}
-                    >
+                    <Link href="#portfolio-teaser" style={{ fontFamily: "Inter,sans-serif", display: "inline-flex", alignItems: "center", border: "1px solid rgba(255,255,255,0.25)", background: "rgba(255,255,255,0.05)", color: "#fff", padding: "13px 28px", borderRadius: 9999, fontSize: 14, fontWeight: 600, textDecoration: "none" }}>
                       View Our Work
                     </Link>
                   </div>
@@ -245,58 +153,39 @@ export function HomeBannerSlider() {
           </div>
 
           {/* Dot navigation */}
-          <div style={{ display: "flex", alignItems: "center", gap: 10, paddingTop: 40 }}>
-            {bannerSlides.map((slide, index) => (
+          <div style={{ display: "flex", alignItems: "center", gap: 10, paddingTop: 24 }}>
+            {bannerSlides.map((slide, i) => (
               <button
-                key={slide.id}
-                type="button"
-                onClick={() => setCurrent(index)}
-                style={{
-                  height: 8,
-                  width: current === index ? 32 : 8,
-                  borderRadius: 9999,
-                  background: current === index ? "#d4820a" : "rgba(255,255,255,0.30)",
-                  border: "none", cursor: "pointer",
-                  transition: "all 0.3s ease",
-                  padding: 0,
-                }}
-                aria-label={`Go to slide ${index + 1}`}
+                key={slide.id} type="button" onClick={() => setCurrent(i)}
+                style={{ height: 8, width: i === current ? 32 : 8, borderRadius: 9999, background: i === current ? "#d4820a" : "rgba(255,255,255,0.30)", border: "none", cursor: "pointer", transition: "all 0.3s", padding: 0 }}
+                aria-label={`Slide ${i + 1}`}
               />
             ))}
-            <span style={{
-              fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 500,
-              color: "rgba(255,255,255,0.30)", marginLeft: 8, letterSpacing: "0.05em",
-            }}>
+            <span style={{ fontFamily: "Inter,sans-serif", fontSize: 11, color: "rgba(255,255,255,0.30)", marginLeft: 8 }}>
               {String(current + 1).padStart(2, "0")} / {String(bannerSlides.length).padStart(2, "0")}
             </span>
           </div>
         </div>
 
-        {/* ── Vertical divider ── */}
-        <div
-          className="hidden lg:block"
-          style={{ height: "62%", width: 1, background: "rgba(255,255,255,0.18)", alignSelf: "center" }}
-        />
+        {/* ── DIVIDER ── */}
+        <div className="hidden lg:block" style={{ height: "62%", width: 1, background: "rgba(255,255,255,0.18)", alignSelf: "center" }} />
 
-        {/* ── Right panel ── */}
-        <div
-          className="hidden lg:block"
-          style={{ padding: "72px 64px 72px 56px", position: "relative", minHeight: 200 }}
-        >
-          {bannerSlides.map((slide, index) => (
+        {/* ── RIGHT ── */}
+        <div className="relative hidden lg:block" style={{ minHeight: 700 }}>
+          {bannerSlides.map((slide, i) => (
             <div
               key={slide.id}
               style={{
                 position: "absolute", inset: 0,
-                padding: "72px 64px 72px 56px",
-                opacity: current === index ? 1 : 0,
-                transform: `translateY(${current === index ? 0 : 6}px)`,
-                transition: "opacity 0.5s, transform 0.5s",
-                pointerEvents: current === index ? "auto" : "none",
                 display: "flex", alignItems: "center",
+                padding: "0 56px",
+                opacity: i === current ? 1 : 0,
+                transform: `translateY(${i === current ? 0 : 6}px)`,
+                transition: "opacity 0.5s, transform 0.5s",
+                pointerEvents: i === current ? "auto" : "none",
               }}
             >
-              <SlideRightPanel items={slide.right} />
+              <RightPanel items={slide.right} />
             </div>
           ))}
         </div>
