@@ -1,3 +1,98 @@
+export interface BannerSlide {
+  id: string;
+  isHero?: boolean;
+  label?: string;
+  title: string;
+  subtitle: string;
+  href: string;
+  image: string;
+  imageAlt: string;
+}
+
+export const bannerSlides: BannerSlide[] = [
+  {
+    id: "hero",
+    isHero: true,
+    title: "Digital Marketing Agency in India: Websites, SEO & AI Automation",
+    subtitle: "We help businesses across India scale with website development, SEO, Google & Meta ads, and AI automation.",
+    href: "/contact#lead-form",
+    image: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Digital marketing agency team collaboration and strategy session",
+  },
+  {
+    id: "website",
+    label: "Website Development",
+    title: "Website Development That Converts",
+    subtitle: "Launch trust-building, lead-focused websites built for business growth.",
+    href: "/services#website-design-development",
+    image: "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Developer coding a high-performance website on a laptop",
+  },
+  {
+    id: "ai-automation",
+    label: "AI Automation",
+    title: "AI Agents & Automation for Revenue Ops",
+    subtitle: "Setup from USD $600 (INR 49,999) with monthly support from USD $180 (INR 14,999).",
+    href: "/pricing?category=ai-agent-automation",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "AI automation technology concept for business revenue operations",
+  },
+  {
+    id: "crm",
+    label: "AI Chatbot",
+    title: "AI Chatbot + CRM Automation",
+    subtitle: "Automate lead qualification, CRM updates, and follow-ups across web, WhatsApp, and email.",
+    href: "/ai-chatbot-crm-automation",
+    image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Team collaborating on CRM and customer communication workflows",
+  },
+  {
+    id: "seo",
+    label: "SEO Services",
+    title: "SEO & Content That Compounds",
+    subtitle: "Capture high-intent traffic with technical, on-page, and off-page SEO.",
+    href: "/services#seo-services",
+    image: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "SEO analytics dashboard showing organic traffic and keyword rankings",
+  },
+  {
+    id: "ads",
+    label: "Performance Ads",
+    title: "Google & Meta Ads That Scale",
+    subtitle: "Run ROI-driven paid campaigns with transparent reporting.",
+    href: "/services#performance-ads",
+    image: "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Paid advertising campaign analytics dashboard on laptop screen",
+  },
+  {
+    id: "social",
+    label: "Social & Email",
+    title: "Social + Email Growth Engine",
+    subtitle: "Build brand authority and improve retention across channels.",
+    href: "/services#social-media-marketing",
+    image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Team planning social media and email marketing campaign strategy",
+  },
+  {
+    id: "design",
+    label: "Graphic Design",
+    title: "Graphic Design That Elevates Brands",
+    subtitle: "Build premium visual identity, social creatives, and campaign assets.",
+    href: "/graphic-design-services",
+    image: "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "Graphic designer creating brand identity and visual designs",
+  },
+  {
+    id: "uiux",
+    label: "UI/UX Design",
+    title: "UI/UX Design for Better Conversions",
+    subtitle: "Improve user journeys with wireframes, interfaces, and conversion-first UX.",
+    href: "/ui-ux-design-services",
+    image: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    imageAlt: "UI/UX design wireframes and product interface mockups on desk",
+  },
+];
+
 export const heroSlides = [
   {
     title: "Website Development That Converts",

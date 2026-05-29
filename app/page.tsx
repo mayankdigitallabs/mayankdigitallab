@@ -4,11 +4,8 @@ import Link from "next/link";
 import {
   ArrowRight,
   BarChart3,
-  CheckCircle2,
   Rocket,
   ShieldCheck,
-  Sparkles,
-  Star,
   Target,
   TrendingUp,
   Users,
@@ -17,7 +14,7 @@ import {
   Clock,
   Globe,
 } from "lucide-react";
-import { HeroSlider } from "@/components/HeroSlider";
+import { HomeBannerSlider } from "@/components/HomeBannerSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
 import { ScaleWithConfidence } from "@/components/ScaleWithConfidence";
@@ -228,88 +225,9 @@ export default function HomePage() {
       />
 
       {/* ═══════════════════════════════════════════════════════════
-          HERO: upgraded with gradient blobs, gradient text, stats
+          HERO: full-bleed banner slider (PageBanner style)
          ═══════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] text-white">
-        <div className="absolute inset-0 bg-hero-grid opacity-60" />
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-brand-600/25 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-40 -left-40 h-[500px] w-[500px] rounded-full bg-brand-400/15 blur-3xl" />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(212,130,10,0.15),transparent_60%)]" />
-
-        <Container className="relative grid gap-12 pb-20 pt-20 lg:grid-cols-2 lg:items-center lg:pb-24 lg:pt-24">
-          <div>
-            {/* Rating + location badge */}
-            <div className="mb-6 flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-                <Sparkles className="h-3.5 w-3.5" />
-                Digital Growth Partner
-              </div>
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/30 bg-amber-400/10 px-3 py-1.5 text-xs font-semibold text-amber-200">
-                <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                <span className="ml-1">4.9/5 · 40+ clients (direct feedback)</span>
-              </div>
-            </div>
-
-            <h1 className="font-heading text-balance text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Digital Marketing Agency in India: Websites, SEO &{" "}
-              <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-amber-300 bg-clip-text text-transparent">
-                AI Automation
-              </span>
-            </h1>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              We help businesses across India (with a strong NCR focus: Delhi, Gurugram, Noida, Faridabad)
-              scale with website development, SEO, Instagram & LinkedIn marketing, Google & Meta ads, and
-              lifecycle email campaigns.
-            </p>
-
-            {/* CTAs */}
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                href="/contact#lead-form"
-                className="group inline-flex items-center gap-2 rounded-full bg-brand-600 px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/30 transition hover:bg-brand-700 hover:shadow-xl hover:shadow-brand-600/40"
-              >
-                Book Free Strategy Call
-                <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="#portfolio-teaser"
-                className="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10"
-              >
-                View Our Work
-              </Link>
-            </div>
-
-            {/* Quick check points */}
-            <ul className="mt-7 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-              {[
-                "Conversion-led website architecture",
-                "Performance-focused paid media",
-                "Transparent weekly updates",
-                "Specialized for startups and SMEs",
-              ].map((point) => (
-                <li key={point} className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-brand-300" />
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-
-            <p className="mt-5 text-xs text-slate-400">
-              Plans from <span className="font-semibold text-amber-300">₹6,999/month</span>{" "}·{" "}
-              <Link href="/pricing" className="underline underline-offset-2 transition hover:text-white">
-                See full pricing →
-              </Link>
-            </p>
-          </div>
-
-          <HeroSlider />
-        </Container>
-
-      </section>
+      <HomeBannerSlider />
 
       {/* ═══════════════════════════════════════════════════════════
           TRUST STRIP: instant credibility under hero
