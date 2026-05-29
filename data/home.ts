@@ -1,95 +1,149 @@
+export interface BannerSlideRight {
+  icon: string;
+  label: string;
+  value: string;
+  href?: string;
+}
+
 export interface BannerSlide {
   id: string;
   isHero?: boolean;
-  label?: string;
-  title: string;
+  label: string;
+  titleLines: string[];
   subtitle: string;
   href: string;
   image: string;
   imageAlt: string;
+  right: BannerSlideRight[];
 }
 
 export const bannerSlides: BannerSlide[] = [
   {
     id: "hero",
     isHero: true,
-    title: "Digital Marketing Agency in India: Websites, SEO & AI Automation",
-    subtitle: "We help businesses across India scale with website development, SEO, Google & Meta ads, and AI automation.",
+    label: "Digital Growth Partner",
+    titleLines: ["Grow your brand", "with SEO, Ads &", "AI Automation."],
+    subtitle: "We help businesses across India (Delhi, Gurugram, Noida, Faridabad) scale with website development, SEO, Google & Meta ads, and lifecycle email campaigns.",
     href: "/contact#lead-form",
     image: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Digital marketing agency team collaboration and strategy session",
+    right: [
+      { icon: "star", label: "Client Rating", value: "4.9/5 · 40+ clients worldwide" },
+      { icon: "phone", label: "Call Us", value: "+91 8882663340", href: "tel:+918882663340" },
+      { icon: "calendar", label: "Free Strategy Call", value: "Book a 30-min roadmap →", href: "/contact#lead-form" },
+    ],
   },
   {
     id: "website",
     label: "Website Development",
-    title: "Website Development That Converts",
-    subtitle: "Launch trust-building, lead-focused websites built for business growth.",
+    titleLines: ["Websites built", "to convert", "every visitor."],
+    subtitle: "High-performance, lead-focused websites built to turn visitors into qualified leads and sales conversations.",
     href: "/services#website-design-development",
     image: "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Developer coding a high-performance website on a laptop",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $300 / project" },
+      { icon: "target", label: "Best For", value: "Startups & service businesses" },
+      { icon: "arrow", label: "Get Started", value: "Free strategy call →", href: "/contact#lead-form" },
+    ],
   },
   {
     id: "ai-automation",
     label: "AI Automation",
-    title: "AI Agents & Automation for Revenue Ops",
-    subtitle: "Setup from USD $600 (INR 49,999) with monthly support from USD $180 (INR 14,999).",
+    titleLines: ["AI agents that", "run your revenue", "ops nonstop."],
+    subtitle: "Setup from USD $600 (INR 49,999) with monthly support from USD $180 (INR 14,999). Qualify leads, sync CRM, automate follow-ups.",
     href: "/pricing?category=ai-agent-automation",
     image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "AI automation technology concept for business revenue operations",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $600 setup · $180/mo support" },
+      { icon: "zap", label: "Delivery", value: "2–4 weeks to go live" },
+      { icon: "arrow", label: "View Scope", value: "AI automation packages →", href: "/ai-agent-automation-services" },
+    ],
   },
   {
     id: "crm",
     label: "AI Chatbot",
-    title: "AI Chatbot + CRM Automation",
-    subtitle: "Automate lead qualification, CRM updates, and follow-ups across web, WhatsApp, and email.",
+    titleLines: ["Never miss a lead", "with AI chatbot", "& CRM sync."],
+    subtitle: "Automate lead qualification, CRM updates, and follow-ups across web, WhatsApp, and email — 24/7 without adding headcount.",
     href: "/ai-chatbot-crm-automation",
     image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Team collaborating on CRM and customer communication workflows",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $600 setup · $180/mo support" },
+      { icon: "message", label: "Channels", value: "Web, WhatsApp & email" },
+      { icon: "arrow", label: "Learn More", value: "Chatbot + CRM scope →", href: "/ai-chatbot-crm-automation" },
+    ],
   },
   {
     id: "seo",
     label: "SEO Services",
-    title: "SEO & Content That Compounds",
-    subtitle: "Capture high-intent traffic with technical, on-page, and off-page SEO.",
+    titleLines: ["Content that ranks", "and compounds", "over time."],
+    subtitle: "End-to-end SEO covering technical fixes, on-page optimization, content planning, and authority building — results in 90 days.",
     href: "/services#seo-services",
     image: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "SEO analytics dashboard showing organic traffic and keyword rankings",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $120 / month" },
+      { icon: "trending", label: "Avg Result", value: "+250% organic traffic in 90 days" },
+      { icon: "arrow", label: "Get Started", value: "Free SEO strategy →", href: "/contact#lead-form" },
+    ],
   },
   {
     id: "ads",
     label: "Performance Ads",
-    title: "Google & Meta Ads That Scale",
-    subtitle: "Run ROI-driven paid campaigns with transparent reporting.",
+    titleLines: ["ROI-driven ads", "on Google & Meta", "that scale."],
+    subtitle: "Performance marketing campaigns optimised for lower CPA, stronger ROAS, and predictable lead flow — with transparent weekly reporting.",
     href: "/services#performance-ads",
     image: "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Paid advertising campaign analytics dashboard on laptop screen",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $120 / month management" },
+      { icon: "bar", label: "Avg Result", value: "-40% cost per acquisition" },
+      { icon: "arrow", label: "Get Started", value: "Free ads audit →", href: "/audits" },
+    ],
   },
   {
     id: "social",
     label: "Social & Email",
-    title: "Social + Email Growth Engine",
-    subtitle: "Build brand authority and improve retention across channels.",
+    titleLines: ["Build authority", "and grow your", "audience fast."],
+    subtitle: "Brand-led social media strategy, content calendars, and lifecycle email systems that build retention and improve repeat revenue.",
     href: "/services#social-media-marketing",
     image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Team planning social media and email marketing campaign strategy",
+    right: [
+      { icon: "dollar", label: "Social From", value: "USD $95 / month" },
+      { icon: "dollar", label: "Email From", value: "USD $85 / month" },
+      { icon: "arrow", label: "Get Started", value: "Free growth strategy →", href: "/contact#lead-form" },
+    ],
   },
   {
     id: "design",
     label: "Graphic Design",
-    title: "Graphic Design That Elevates Brands",
-    subtitle: "Build premium visual identity, social creatives, and campaign assets.",
+    titleLines: ["Visual identity", "that makes your", "brand unforgettable."],
+    subtitle: "High-impact design systems and campaign creatives built to boost clarity, engagement, and brand recall across every channel.",
     href: "/graphic-design-services",
     image: "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Graphic designer creating brand identity and visual designs",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $180 / project" },
+      { icon: "palette", label: "Deliverables", value: "Brand kit + social templates" },
+      { icon: "arrow", label: "Get Started", value: "Free strategy call →", href: "/contact#lead-form" },
+    ],
   },
   {
     id: "uiux",
     label: "UI/UX Design",
-    title: "UI/UX Design for Better Conversions",
-    subtitle: "Improve user journeys with wireframes, interfaces, and conversion-first UX.",
+    titleLines: ["User journeys", "engineered to", "convert visitors."],
+    subtitle: "User-centred wireframes and interface design for websites, products, and conversion funnels — cleaner journeys, lower friction.",
     href: "/ui-ux-design-services",
     image: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "UI/UX design wireframes and product interface mockups on desk",
+    right: [
+      { icon: "dollar", label: "Starting From", value: "USD $300 / project" },
+      { icon: "layout", label: "Deliverables", value: "Wireframes + high-fidelity UI" },
+      { icon: "arrow", label: "Get Started", value: "Free strategy call →", href: "/contact#lead-form" },
+    ],
   },
 ];
 

@@ -3,10 +3,95 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { ArrowRight, CheckCircle2, Sparkles, Star } from "lucide-react";
-import { bannerSlides } from "@/data/home";
+import {
+  ArrowRight,
+  BarChart3,
+  CalendarDays,
+  DollarSign,
+  LayoutTemplate,
+  MessageCircle,
+  Palette,
+  Phone,
+  Star,
+  Target,
+  TrendingUp,
+  Zap,
+} from "lucide-react";
+import { bannerSlides, type BannerSlideRight } from "@/data/home";
 import { cn } from "@/lib/utils";
 
+/* ── resolve icon name → Lucide component ── */
+function SlideIcon({ name, size = 15 }: { name: string; size?: number }) {
+  const props = { size, strokeWidth: 1.6 };
+  switch (name) {
+    case "star":     return <Star {...props} />;
+    case "phone":    return <Phone {...props} />;
+    case "calendar": return <CalendarDays {...props} />;
+    case "dollar":   return <DollarSign {...props} />;
+    case "target":   return <Target {...props} />;
+    case "arrow":    return <ArrowRight {...props} />;
+    case "zap":      return <Zap {...props} />;
+    case "message":  return <MessageCircle {...props} />;
+    case "trending": return <TrendingUp {...props} />;
+    case "bar":      return <BarChart3 {...props} />;
+    case "palette":  return <Palette {...props} />;
+    case "layout":   return <LayoutTemplate {...props} />;
+    default:         return <ArrowRight {...props} />;
+  }
+}
+
+/* ── right panel (3 rows with dividers) ── */
+function SlideRightPanel({ items }: { items: BannerSlideRight[] }) {
+  return (
+    <div>
+      {items.map((item, i) => (
+        <div key={item.label}>
+          {i > 0 && (
+            <div style={{ height: 1, background: "rgba(255,255,255,0.12)", margin: "18px 0" }} />
+          )}
+          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+            <div style={{
+              display: "flex", alignItems: "center", justifyContent: "center",
+              width: 38, height: 38, borderRadius: "50%",
+              border: "1px solid rgba(255,255,255,0.22)",
+              color: "#d4820a", flexShrink: 0,
+            }}>
+              <SlideIcon name={item.icon} />
+            </div>
+            <div>
+              <p style={{
+                fontFamily: "'Inter',sans-serif", fontSize: 10, fontWeight: 600,
+                letterSpacing: "0.18em", textTransform: "uppercase",
+                color: "rgba(255,255,255,0.42)", margin: 0,
+              }}>
+                {item.label}
+              </p>
+              {item.href ? (
+                <Link href={item.href} style={{
+                  fontFamily: "'Inter',sans-serif", fontSize: 14, fontWeight: 700,
+                  color: "#ffffff", margin: "4px 0 0", display: "block", textDecoration: "none",
+                }}>
+                  {item.value}
+                </Link>
+              ) : (
+                <p style={{
+                  fontFamily: "'Inter',sans-serif", fontSize: 14, fontWeight: 700,
+                  color: "#ffffff", margin: "4px 0 0",
+                }}>
+                  {item.value}
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HomeBannerSlider — PageBanner-style full-bleed slider
+   ══════════════════════════════════════════════════════════════════ */
 export function HomeBannerSlider() {
   const [current, setCurrent] = useState(0);
 
@@ -20,7 +105,12 @@ export function HomeBannerSlider() {
   }, [advance]);
 
   return (
-    <section className="relative overflow-hidden min-h-[640px] lg:min-h-[720px]">
+    <section style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
+      {/* Google Fonts — Inter */}
+      <style dangerouslySetInnerHTML={{
+        __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');`,
+      }} />
+
       {/* Background images — crossfade */}
       {bannerSlides.map((slide, index) => (
         <Image
@@ -41,142 +131,174 @@ export function HomeBannerSlider() {
       ))}
 
       {/* Dark overlay */}
-      <div className="absolute inset-0" style={{ background: "rgba(8,8,8,0.68)" }} />
+      <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,8,0.65)" }} />
 
-      {/* Content wrapper */}
-      <div className="relative z-10 flex min-h-[640px] lg:min-h-[720px] flex-col justify-between px-6 pb-10 pt-16 sm:px-12 lg:px-16 xl:px-20">
+      {/* Full-bleed grid */}
+      <div style={{
+        position: "relative", zIndex: 1, minHeight: 640,
+        display: "grid",
+        alignItems: "center",
+      }} className="grid-cols-1 lg:grid-cols-[1fr_1px_400px] grid">
 
-        {/* Slides */}
-        <div className="relative flex-1">
-          {bannerSlides.map((slide, index) => (
-            <div
-              key={slide.id}
-              className={cn(
-                "absolute inset-0 transition-all duration-500",
-                current === index
-                  ? "opacity-100 translate-y-0"
-                  : "pointer-events-none opacity-0 translate-y-3"
-              )}
-            >
-              {slide.isHero ? (
-                /* ── Hero slide ── */
-                <div className="max-w-3xl pt-2">
-                  <div className="mb-6 flex flex-wrap items-center gap-3">
-                    <div className="inline-flex items-center gap-2 rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brand-200">
-                      <Sparkles className="h-3.5 w-3.5" />
-                      Digital Growth Partner
-                    </div>
-                    <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/30 bg-amber-400/10 px-3 py-1.5 text-xs font-semibold text-amber-200">
-                      <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                      <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                      <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                      <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                      <Star className="h-3.5 w-3.5 fill-amber-300 text-amber-300" />
-                      <span className="ml-1">4.9/5 · 40+ clients (direct feedback)</span>
-                    </div>
-                  </div>
+        {/* ── Left panel ── */}
+        <div style={{
+          padding: "72px 56px 72px 64px",
+          display: "flex", flexDirection: "column", justifyContent: "space-between",
+          minHeight: 640,
+        }}
+          className="px-6 sm:px-14 lg:!px-0"
+          // override padding on mobile via className; keep inline on desktop
+        >
+          {/* Slide content area — absolute transitions */}
+          <div style={{ position: "relative", flex: 1 }}>
+            {bannerSlides.map((slide, index) => (
+              <div
+                key={slide.id}
+                style={{
+                  position: "absolute", inset: 0,
+                  opacity: current === index ? 1 : 0,
+                  transform: `translateY(${current === index ? 0 : 8}px)`,
+                  transition: "opacity 0.5s, transform 0.5s",
+                  pointerEvents: current === index ? "auto" : "none",
+                  paddingTop: 8,
+                }}
+              >
+                {/* Label */}
+                <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 28 }}>
+                  <span style={{
+                    fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600,
+                    letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a",
+                  }}>
+                    {slide.label}
+                  </span>
+                  <div style={{ height: 1, width: 44, background: "#d4820a" }} />
+                </div>
 
-                  <h1 className="font-heading text-balance text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
-                    Digital Marketing Agency in India: Websites, SEO &{" "}
-                    <span className="bg-gradient-to-r from-brand-300 via-brand-400 to-amber-300 bg-clip-text text-transparent">
-                      AI Automation
+                {/* Heading — last line orange */}
+                <h1 style={{
+                  fontFamily: "'Inter',sans-serif",
+                  fontSize: "clamp(2.8rem,7vw,7rem)",
+                  fontWeight: 500,
+                  lineHeight: 0.95,
+                  letterSpacing: "-0.03em",
+                  color: "#F5F1E8",
+                  margin: 0,
+                }}>
+                  {slide.titleLines.map((line, li) => (
+                    <span
+                      key={li}
+                      style={{
+                        display: "block",
+                        color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8",
+                      }}
+                    >
+                      {line}
                     </span>
-                  </h1>
+                  ))}
+                </h1>
 
-                  <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
-                    We help businesses across India (with a strong NCR focus: Delhi, Gurugram, Noida, Faridabad) scale with website development, SEO, Instagram & LinkedIn marketing, Google & Meta ads, and lifecycle email campaigns.
-                  </p>
+                {/* Subtitle */}
+                <p style={{
+                  fontFamily: "'Inter',sans-serif",
+                  fontSize: 15, lineHeight: 1.72,
+                  color: "rgba(255,255,255,0.55)",
+                  maxWidth: 520, marginTop: 28,
+                }}>
+                  {slide.subtitle}
+                </p>
 
-                  <div className="mt-7 flex flex-wrap gap-3">
+                {/* Hero CTAs */}
+                {slide.isHero && (
+                  <div style={{ display: "flex", gap: 12, marginTop: 32, flexWrap: "wrap" }}>
                     <Link
                       href="/contact#lead-form"
-                      className="group inline-flex items-center gap-2 rounded-full bg-brand-600 px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand-600/30 transition hover:bg-brand-700 hover:shadow-xl hover:shadow-brand-600/40"
+                      style={{
+                        fontFamily: "'Inter',sans-serif",
+                        display: "inline-flex", alignItems: "center", gap: 8,
+                        background: "#d4820a", color: "#fff",
+                        padding: "14px 28px", borderRadius: 9999,
+                        fontSize: 14, fontWeight: 700, textDecoration: "none",
+                        transition: "background 0.2s",
+                      }}
                     >
-                      Book Free Strategy Call
-                      <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                      Book Free Strategy Call <ArrowRight size={16} />
                     </Link>
                     <Link
                       href="#portfolio-teaser"
-                      className="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10"
+                      style={{
+                        fontFamily: "'Inter',sans-serif",
+                        display: "inline-flex", alignItems: "center",
+                        border: "1px solid rgba(255,255,255,0.25)",
+                        background: "rgba(255,255,255,0.05)",
+                        color: "#fff",
+                        padding: "14px 28px", borderRadius: 9999,
+                        fontSize: 14, fontWeight: 600, textDecoration: "none",
+                        backdropFilter: "blur(4px)",
+                      }}
                     >
                       View Our Work
                     </Link>
                   </div>
+                )}
+              </div>
+            ))}
+          </div>
 
-                  <ul className="mt-6 grid gap-2 text-sm text-slate-300 sm:grid-cols-2">
-                    {[
-                      "Conversion-led website architecture",
-                      "Performance-focused paid media",
-                      "Transparent weekly updates",
-                      "Specialized for startups and SMEs",
-                    ].map((point) => (
-                      <li key={point} className="flex items-center gap-2">
-                        <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-300" />
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <p className="mt-5 text-xs text-slate-400">
-                    Plans from{" "}
-                    <span className="font-semibold text-amber-300">₹6,999/month</span>
-                    {" "}·{" "}
-                    <Link href="/pricing" className="underline underline-offset-2 transition hover:text-white">
-                      See full pricing →
-                    </Link>
-                  </p>
-                </div>
-              ) : (
-                /* ── Service slide ── */
-                <div className="max-w-2xl pt-8 sm:pt-16">
-                  {slide.label && (
-                    <div className="mb-5 flex items-center gap-3">
-                      <span className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-brand-300">
-                        {slide.label}
-                      </span>
-                      <div className="h-px w-10 bg-brand-400 opacity-60" />
-                    </div>
-                  )}
-
-                  <h2 className="font-heading text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
-                    {slide.title}
-                  </h2>
-
-                  <p className="mt-6 max-w-lg text-base leading-relaxed text-slate-300 sm:text-xl">
-                    {slide.subtitle}
-                  </p>
-
-                  <Link
-                    href={slide.href}
-                    className="mt-8 inline-flex items-center gap-2 rounded-full border border-brand-300/40 bg-brand-400/10 px-6 py-3 text-sm font-semibold text-brand-200 backdrop-blur transition hover:border-brand-300/70 hover:bg-brand-400/20 hover:text-white"
-                  >
-                    Learn more <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </div>
-              )}
-            </div>
-          ))}
+          {/* Dot navigation */}
+          <div style={{ display: "flex", alignItems: "center", gap: 10, paddingTop: 40 }}>
+            {bannerSlides.map((slide, index) => (
+              <button
+                key={slide.id}
+                type="button"
+                onClick={() => setCurrent(index)}
+                style={{
+                  height: 8,
+                  width: current === index ? 32 : 8,
+                  borderRadius: 9999,
+                  background: current === index ? "#d4820a" : "rgba(255,255,255,0.30)",
+                  border: "none", cursor: "pointer",
+                  transition: "all 0.3s ease",
+                  padding: 0,
+                }}
+                aria-label={`Go to slide ${index + 1}`}
+              />
+            ))}
+            <span style={{
+              fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 500,
+              color: "rgba(255,255,255,0.30)", marginLeft: 8, letterSpacing: "0.05em",
+            }}>
+              {String(current + 1).padStart(2, "0")} / {String(bannerSlides.length).padStart(2, "0")}
+            </span>
+          </div>
         </div>
 
-        {/* Dots + counter */}
-        <div className="flex items-center gap-3 pt-4">
+        {/* ── Vertical divider ── */}
+        <div
+          className="hidden lg:block"
+          style={{ height: "62%", width: 1, background: "rgba(255,255,255,0.18)", alignSelf: "center" }}
+        />
+
+        {/* ── Right panel ── */}
+        <div
+          className="hidden lg:block"
+          style={{ padding: "72px 64px 72px 56px", position: "relative", minHeight: 200 }}
+        >
           {bannerSlides.map((slide, index) => (
-            <button
+            <div
               key={slide.id}
-              type="button"
-              onClick={() => setCurrent(index)}
-              className={cn(
-                "h-2 rounded-full transition-all duration-300",
-                current === index
-                  ? "w-8 bg-brand-400"
-                  : "w-2 bg-white/35 hover:bg-white/60"
-              )}
-              aria-label={`Go to slide ${index + 1}`}
-            />
+              style={{
+                position: "absolute", inset: 0,
+                padding: "72px 64px 72px 56px",
+                opacity: current === index ? 1 : 0,
+                transform: `translateY(${current === index ? 0 : 6}px)`,
+                transition: "opacity 0.5s, transform 0.5s",
+                pointerEvents: current === index ? "auto" : "none",
+                display: "flex", alignItems: "center",
+              }}
+            >
+              <SlideRightPanel items={slide.right} />
+            </div>
           ))}
-          <span className="ml-2 font-mono text-xs text-white/35">
-            {String(current + 1).padStart(2, "0")} / {String(bannerSlides.length).padStart(2, "0")}
-          </span>
         </div>
       </div>
     </section>
