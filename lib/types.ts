@@ -13,6 +13,7 @@ export type Service = {
   pricingNote: string;
   includeList: string[];
   inHouseEquivalent?: string;
+  bgImage?: string;
 };
 
 export type PricingPlan = {

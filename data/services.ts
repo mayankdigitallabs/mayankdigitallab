@@ -12,6 +12,7 @@ export const services: Service[] = [
     startingPrice: "USD $300 | INR 24,999",
     pricingNote: "Starting at USD $300/project | INR 24,999/project",
     inHouseEquivalent: "$8,000/mo developer",
+    bgImage: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "UI/UX wireframes and custom visual design",
       "Responsive development for desktop, tablet, and mobile",
@@ -30,6 +31,7 @@ export const services: Service[] = [
     startingPrice: "USD $120/month | INR 9,999/month",
     pricingNote: "Starting at USD $120/month | INR 9,999/month",
     inHouseEquivalent: "$4,500/mo SEO manager",
+    bgImage: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Keyword research and keyword-to-page mapping",
       "On-page SEO for service pages and blogs",
@@ -48,6 +50,7 @@ export const services: Service[] = [
     startingPrice: "USD $95/month | INR 7,999/month",
     pricingNote: "Starting at USD $95/month | INR 7,999/month",
     inHouseEquivalent: "$3,500/mo social media manager",
+    bgImage: "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Monthly content themes and publishing plan",
       "Reels/carousel strategy with branded creatives",
@@ -66,6 +69,7 @@ export const services: Service[] = [
     startingPrice: "USD $120/month | INR 9,999/month",
     pricingNote: "Management fee starts at USD $120/month | INR 9,999/month",
     inHouseEquivalent: "$5,000/mo PPC specialist",
+    bgImage: "https://images.pexels.com/photos/905163/pexels-photo-905163.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Campaign architecture and pixel/tracking setup",
       "Keyword and audience research",
@@ -84,6 +88,7 @@ export const services: Service[] = [
     startingPrice: "USD $85/month | INR 6,999/month",
     pricingNote: "Starting at USD $85/month | INR 6,999/month",
     inHouseEquivalent: "$3,000/mo email marketer",
+    bgImage: "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Campaign calendar and segmented list strategy",
       "Template design and persuasive copywriting",
@@ -102,6 +107,7 @@ export const services: Service[] = [
     startingPrice: "USD $180/project | INR 14,999/project",
     pricingNote: "Starting at USD $180/project | INR 14,999/project",
     inHouseEquivalent: "$4,000/mo brand designer",
+    bgImage: "https://images.pexels.com/photos/3194519/pexels-photo-3194519.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Logo refinement and brand direction",
       "Color, typography, and visual guidelines",
@@ -120,6 +126,7 @@ export const services: Service[] = [
     startingPrice: "USD $180/project | INR 14,999/project",
     pricingNote: "Starting at USD $180/project | INR 14,999/project",
     inHouseEquivalent: "$4,000/mo graphic designer",
+    bgImage: "https://images.pexels.com/photos/3153198/pexels-photo-3153198.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Social media and ad creative systems",
       "Campaign banners, deck graphics, and brand collaterals",
@@ -138,6 +145,7 @@ export const services: Service[] = [
     startingPrice: "USD $300/project | INR 24,999/project",
     pricingNote: "Starting at USD $300/project | INR 24,999/project",
     inHouseEquivalent: "$7,000/mo UX designer",
+    bgImage: "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "UX audit, flow mapping, and information architecture",
       "Wireframes and high-fidelity interface design",
@@ -156,6 +164,7 @@ export const services: Service[] = [
     startingPrice: "USD $220/month | INR 17,999/month",
     pricingNote: "Starting at USD $220/month | INR 17,999/month",
     inHouseEquivalent: "$10,000/mo AI engineer",
+    bgImage: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
       "Lead capture, qualification, and routing automation",
       "CRM updates, tagging, and pipeline stage automation",
