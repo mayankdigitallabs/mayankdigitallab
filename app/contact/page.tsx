@@ -213,7 +213,7 @@ export default function ContactPage() {
             <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-soft">
               <iframe
                 title="Mayank Digital Labs Office Map Placeholder"
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}&t=&z=16&ie=UTF8&iwloc=&output=embed`}
                 className="h-72 w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

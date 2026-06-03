@@ -12,7 +12,7 @@ export const siteConfig = {
   businessRegion: "Haryana",
   postalCode: "122022",
   countryCode: "IN",
-  mapEmbedQuery: "Sector 39 Kanhai More, Gurugram, Haryana 122022, India",
+  mapEmbedQuery: "Mayank Digital Labs, Sector 39, Gurugram, Haryana 122022",
   phone: "+91 8882663340",
   email: "mayankdigitallab@gmail.com",
   calendlyUrl: "https://calendly.com/mayankdigitallab",
