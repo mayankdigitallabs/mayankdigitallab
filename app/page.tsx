@@ -32,7 +32,6 @@ import { homeFaqs } from "@/data/faqs";
 import { homeAiAutomationPlans, homePricingSummary } from "@/data/home";
 import { projects } from "@/data/projects";
 import { internalLinkGroups, seoKeywords } from "@/data/seo";
-import { locations, locationServices } from "@/data/location-pages";
 import { highlightCards, services } from "@/data/services";
 import { getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
@@ -660,40 +659,35 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          LOCATION PAGES: Delhi NCR service coverage grid
+          PRIORITY LOCATION PAGES: Top 5 cities
          ═══════════════════════════════════════════════════════════ */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-20">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-500/10 to-transparent" />
         <Container className="relative">
           <SectionHeading
             eyebrow="Delhi NCR Coverage"
-            title="Digital marketing services across Delhi NCR"
-            description="We serve businesses in Noida, Delhi, Faridabad, Ghaziabad, Greater Noida, Dwarka, Rohini, Saket, Indirapuram, and Lajpat Nagar with expert SEO, web development, Google Ads, and social media services."
+            title="Digital marketing agency across Delhi NCR"
+            description="Based in Gurugram, we serve growing businesses across Delhi NCR with SEO, Google Ads, web development, and AI automation. Local knowledge, measurable results."
             align="center"
             dark
           />
-          <div className="space-y-10">
-            {locationServices.map((svc) => (
-              <div key={svc.slug}>
-                <h3 className="mb-4 font-heading text-lg font-semibold text-white flex items-center gap-3">
-                  <span className="inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-200">
-                    {svc.shortName}
-                  </span>
-                  {svc.name} — Delhi NCR
-                </h3>
-                <div className="grid gap-2 grid-cols-2 sm:grid-cols-3 md:grid-cols-5">
-                  {locations.map((loc) => (
-                    <Link
-                      key={`${svc.slug}-${loc.citySlug}`}
-                      href={`/${svc.slug}-${loc.citySlug}`}
-                      className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-brand-300/60 hover:bg-white/10 hover:text-brand-200"
-                    >
-                      <span>{svc.shortName} in {loc.city}</span>
-                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-500 transition group-hover:translate-x-0.5 group-hover:text-brand-300" />
-                    </Link>
-                  ))}
-                </div>
-              </div>
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            {[
+              { city: "Gurugram", href: "/digital-marketing-agency-gurugram", desc: "Our home base. SEO, ads and AI for Gurugram businesses." },
+              { city: "Delhi", href: "/digital-marketing-delhi", desc: "Full-service digital marketing across the capital." },
+              { city: "Noida", href: "/digital-marketing-noida", desc: "IT corridor startups, BPOs and e-commerce brands." },
+              { city: "Faridabad", href: "/digital-marketing-faridabad", desc: "Manufacturing firms and local retail businesses." },
+              { city: "Greater Noida", href: "/digital-marketing-greater-noida", desc: "Smart city growth corridor and tech companies." },
+            ].map((item) => (
+              <Link
+                key={item.city}
+                href={item.href}
+                className="group flex flex-col gap-2 rounded-2xl border border-white/10 bg-white/5 p-5 transition hover:border-brand-300/60 hover:bg-white/10"
+              >
+                <span className="font-heading text-base font-semibold text-white group-hover:text-brand-200">{item.city}</span>
+                <span className="text-xs leading-relaxed text-slate-400">{item.desc}</span>
+                <ArrowRight className="mt-auto h-3.5 w-3.5 text-slate-500 transition group-hover:translate-x-0.5 group-hover:text-brand-300" />
+              </Link>
             ))}
           </div>
         </Container>

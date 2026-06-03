@@ -1,0 +1,652 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem); color: #1a1208; margin: 48px 0 24px; }
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { margin: 0; font-size: 15px; line-height: 1.7; color: #2a221a; }
+</style>
+
+<div id="mdl-progress"></div>
+<script>
+(function() {
+  var bar = document.getElementById('mdl-progress');
+  if (!bar) return;
+  function update() {
+    var s = document.documentElement, b = document.body;
+    var st = s.scrollTop || b.scrollTop;
+    var sh = s.scrollHeight || b.scrollHeight;
+    var ch = s.clientHeight || b.clientHeight;
+    var pct = sh > ch ? (st / (sh - ch)) * 100 : 0;
+    bar.style.width = pct + '%';
+  }
+  document.addEventListener('scroll', update, { passive: true });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/google-ads-vs-meta-ads-india-2026#article",
+      "headline": "Google Ads vs Meta Ads for Indian Businesses 2026: Which Gets You Better ROI?",
+      "description": "Google Ads vs Meta Ads for Indian businesses 2026: compare CPL, audience quality, ROI and which platform wins for B2B, B2C, local and ecommerce in India.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-03T08:00:00+00:00",
+      "dateModified": "2026-06-03T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/google-ads-vs-meta-ads-india-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2000,
+      "timeRequired": "PT11M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["Google Ads vs Meta Ads India", "Google Ads vs Facebook Ads India 2026", "which is better Google Ads or Meta Ads", "Meta Ads India", "Google Ads India 2026", "CPL India digital ads", "paid advertising India 2026", "best ads platform India"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Google Ads vs Meta Ads India 2026", "item": "https://www.mayankdigitallabs.in/blog/google-ads-vs-meta-ads-india-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which is better for Indian businesses: Google Ads or Meta Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your goal. Google Ads works better for high-intent services (dentist, lawyer, plumber) where customers search before buying. Meta Ads works better for D2C, fashion, food, and brand awareness. Most Indian businesses benefit from running both, with budget split based on their industry and funnel stage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average cost per lead on Google Ads in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Average Google Ads CPL in India ranges from Rs 300 to Rs 800 for local services, Rs 500 to Rs 1,500 for education, and Rs 1,000 to Rs 4,000 for B2B and real estate. Competitive industries like insurance and finance can exceed Rs 5,000 per lead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average cost per lead on Meta Ads in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Meta Ads CPL in India is typically 40 to 60 percent lower than Google Ads for the same industry. D2C ecommerce CPL ranges from Rs 80 to Rs 300. Local service leads cost Rs 150 to Rs 600. Lead quality is often lower because users are not actively searching when they see the ad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should a B2B company in India use Google Ads or Meta Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "B2B companies in India should prioritise Google Ads for high-intent decision-maker searches. LinkedIn Ads is often better than Meta Ads for B2B targeting. Meta Ads can work for B2B brand awareness and retargeting warm website visitors, but generates fewer direct conversions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run both Google Ads and Meta Ads with a small budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but you need a minimum of Rs 15,000 to Rs 20,000 per month per platform to generate enough data for optimisation. Below that, you are spreading your budget too thin to get statistically significant results. If budget is under Rs 25,000 per month total, pick one platform and master it first."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Google Ads vs Meta Ads India 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Google Ads vs Meta Ads India 2026 - digital advertising dashboard on screen"
+      width="1200" height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>Google Ads and Meta Ads serve different parts of the buyer journey. Most Indian businesses need both.</figcaption>
+  </figure>
+
+  <h1>Google Ads vs Meta Ads for Indian Businesses 2026: Which Gets You Better ROI?</h1>
+
+  <div class="mdl-meta-row" style="font-family:'DM Mono',monospace;font-size:12px;color:#72665a;margin-bottom:32px;display:flex;flex-wrap:wrap;gap:12px;">
+    <span>By Mayank Digital Labs</span>
+    <span>·</span>
+    <span>June 3, 2026</span>
+    <span>·</span>
+    <span>11 min read</span>
+    <span>·</span>
+    <span>Paid Advertising</span>
+  </div>
+
+  <p>
+    <strong>Google Ads vs Meta Ads</strong> is one of the most common debates for Indian business owners running paid campaigns. Both platforms work. Both can waste your budget. The difference is knowing which one fits your business goal, your industry, and your customer's buying behaviour.
+  </p>
+
+  <p>
+    This is not a generic comparison. The data and recommendations in this guide are specific to how Indian consumers and businesses behave on these two platforms in 2026.
+  </p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>TABLE OF CONTENTS</h2>
+    <ol>
+      <li><a href="#how-google-works">How Google Ads works in India</a></li>
+      <li><a href="#how-meta-works">How Meta Ads works in India</a></li>
+      <li><a href="#head-to-head">Head-to-head comparison table</a></li>
+      <li><a href="#google-wins">When Google Ads wins in India</a></li>
+      <li><a href="#meta-wins">When Meta Ads wins in India</a></li>
+      <li><a href="#cpl-data">Average CPL data across Indian industries</a></li>
+      <li><a href="#b2b">B2B businesses: which platform is better?</a></li>
+      <li><a href="#b2c">B2C and ecommerce: which platform is better?</a></li>
+      <li><a href="#local">Local businesses in Delhi NCR: our recommendation</a></li>
+      <li><a href="#both">Running both together: the right budget split</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="how-google-works">How Google Ads Works in India</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>Google Ads</strong> targets users who are actively searching for a product or service right now (high-intent). <strong>Meta Ads</strong> targets users based on their interests, behaviour, and demographics while they scroll (top-of-funnel). Most Indian businesses need both platforms to cover the full customer journey.</p>
+  </div>
+
+  <p>
+    Google Ads places your business in front of people at the exact moment they search for what you offer. A user typing "emergency plumber Gurugram" or "best CA near me" is ready to buy. You pay only when they click your ad.
+  </p>
+
+  <h3>Google Ads Ad Types Available in India</h3>
+  <ul>
+    <li><strong>Search Ads:</strong> Text ads that appear above Google search results. Most popular for services and B2B.</li>
+    <li><strong>Display Ads:</strong> Visual banner ads shown across millions of websites in the Google Display Network. Good for brand awareness and retargeting.</li>
+    <li><strong>YouTube Ads:</strong> Video ads shown before and during YouTube content. YouTube is the second most used platform in India after Google Search.</li>
+    <li><strong>Shopping Ads:</strong> Product listing ads for ecommerce showing image, price, and store name directly in search results.</li>
+    <li><strong>Performance Max:</strong> AI-driven campaigns that run across all Google surfaces simultaneously.</li>
+  </ul>
+
+  <p>
+    Google Ads works best when there is clear search intent. If people are already searching for what you sell, Google Ads gets your offer in front of them at the highest-converting moment.
+  </p>
+
+  <h2 id="how-meta-works">How Meta Ads Works in India</h2>
+
+  <p>
+    Meta Ads runs across Facebook and Instagram, two platforms with a combined active user base of over 500 million in India. Unlike Google, Meta users are not searching for your product. They are scrolling through their feed when your ad appears.
+  </p>
+
+  <h3>Meta Ads Ad Types Available in India</h3>
+  <ul>
+    <li><strong>Image and Video Ads:</strong> Single creative ads in Feed, Stories, and Reels. Highest reach and lowest CPM.</li>
+    <li><strong>Carousel Ads:</strong> Multiple images or products in one ad. Excellent for ecommerce and product showcases.</li>
+    <li><strong>Lead Gen Forms:</strong> In-app forms that collect name, phone, and email without leaving the platform. Very popular for real estate, education, and services in India.</li>
+    <li><strong>Retargeting Ads:</strong> Ads shown to people who visited your website or engaged with your content before.</li>
+    <li><strong>Lookalike Audiences:</strong> Targeting new users who share characteristics with your existing customers.</li>
+  </ul>
+
+  <p>
+    Meta Ads works best when you need to create demand, not capture it. You show your product to people who did not know they needed it yet. This makes it ideal for D2C products, fashion, food, and lifestyle brands.
+  </p>
+
+  <h2 id="head-to-head">Head-to-Head Comparison: Google Ads vs Meta Ads in India</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Factor</th>
+        <th>Google Ads</th>
+        <th>Meta Ads</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>User Intent</strong></td>
+        <td>High intent (actively searching)</td>
+        <td>Passive (scrolling, not searching)</td>
+      </tr>
+      <tr>
+        <td><strong>Average CPC in India</strong></td>
+        <td>Rs 15 to Rs 80 for most categories</td>
+        <td>Rs 2 to Rs 20 for most categories</td>
+      </tr>
+      <tr>
+        <td><strong>Lead Quality</strong></td>
+        <td>Higher (warm, intent-driven)</td>
+        <td>Variable (cold to warm depending on targeting)</td>
+      </tr>
+      <tr>
+        <td><strong>Audience Size</strong></td>
+        <td>Limited by search volume</td>
+        <td>Unlimited (define by interest and behaviour)</td>
+      </tr>
+      <tr>
+        <td><strong>Visual Creativity</strong></td>
+        <td>Mostly text-based (Search)</td>
+        <td>Video and image-first format</td>
+      </tr>
+      <tr>
+        <td><strong>Conversion Rate</strong></td>
+        <td>Higher (3-8% for well-optimised campaigns)</td>
+        <td>Lower (0.5-3% average)</td>
+      </tr>
+      <tr>
+        <td><strong>Retargeting</strong></td>
+        <td>Available (Display + YouTube)</td>
+        <td>Excellent (pixel-based retargeting)</td>
+      </tr>
+      <tr>
+        <td><strong>Minimum Effective Budget</strong></td>
+        <td>Rs 15,000 to Rs 25,000 per month</td>
+        <td>Rs 10,000 to Rs 20,000 per month</td>
+      </tr>
+      <tr>
+        <td><strong>Learning Curve</strong></td>
+        <td>Moderate to high</td>
+        <td>Moderate (creative quality matters most)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="google-wins">When Google Ads Wins in India</h2>
+
+  <p>
+    Google Ads is the right choice when your customer is already searching for what you offer. The higher CPC is worth it because the person clicking has already decided they want a solution.
+  </p>
+
+  <h3>Best Industries for Google Ads in India</h3>
+  <ul>
+    <li><strong>Local services:</strong> Plumbers, electricians, AC repair, pest control. People search urgently. Google Ads captures that urgency.</li>
+    <li><strong>Professional services:</strong> Chartered accountants, lawyers, doctors, dentists. High-value leads from high-intent searches.</li>
+    <li><strong>B2B SaaS and software:</strong> IT companies, CRM software, HR software. Decision-makers search with specific intent.</li>
+    <li><strong>Emergency categories:</strong> Ambulance, 24-hour pharmacy, breakdown services. Speed of intent is critical.</li>
+    <li><strong>Education institutions:</strong> Universities, coaching institutes. Students search for specific courses and admission requirements.</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>Google's advantage:</strong> A user searching "best ophthalmologist near me" has already decided to see a doctor. You are not convincing them to need the service. You are just competing for their appointment.
+  </div>
+
+  <h2 id="meta-wins">When Meta Ads Wins in India</h2>
+
+  <p>
+    Meta Ads wins when you need to reach large audiences at low cost and when visual storytelling sells your product better than text.
+  </p>
+
+  <h3>Best Industries for Meta Ads in India</h3>
+  <ul>
+    <li><strong>D2C ecommerce:</strong> Fashion, home decor, beauty, gifting. Instagram and Facebook are where Indian consumers discover new brands.</li>
+    <li><strong>Food and restaurant:</strong> Local restaurants, cloud kitchens, food delivery. Instagram is the menu for Indian food buyers.</li>
+    <li><strong>FMCG and lifestyle brands:</strong> Skincare, supplements, everyday products. Meta's reach is unmatched at low CPM.</li>
+    <li><strong>Real estate (awareness):</strong> New project launches, pre-sales, site visit campaigns. Meta generates volume; Google captures the hot leads.</li>
+    <li><strong>Events and entertainment:</strong> Concerts, workshops, webinars. Event attendance campaigns perform well on Meta in India.</li>
+    <li><strong>Retargeting:</strong> Reaching your website visitors again while they browse Instagram. Meta is the undisputed winner for retargeting.</li>
+  </ul>
+
+  <h2 id="cpl-data">Average CPL Data: Google Ads vs Meta Ads Across Indian Industries</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Industry</th>
+        <th>Google Ads CPL</th>
+        <th>Meta Ads CPL</th>
+        <th>Recommended Platform</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Local services (plumber, AC repair)</td>
+        <td>Rs 300-800</td>
+        <td>Rs 150-400</td>
+        <td>Google (higher intent)</td>
+      </tr>
+      <tr>
+        <td>Education / coaching</td>
+        <td>Rs 500-1,500</td>
+        <td>Rs 200-600</td>
+        <td>Both (Google for high-intent; Meta for awareness)</td>
+      </tr>
+      <tr>
+        <td>D2C ecommerce</td>
+        <td>Rs 400-900 (Shopping)</td>
+        <td>Rs 80-300</td>
+        <td>Meta (lower CPL, better discovery)</td>
+      </tr>
+      <tr>
+        <td>Real estate</td>
+        <td>Rs 1,500-4,000</td>
+        <td>Rs 800-2,000</td>
+        <td>Both (Meta volume; Google quality)</td>
+      </tr>
+      <tr>
+        <td>B2B / SaaS</td>
+        <td>Rs 800-2,500</td>
+        <td>Rs 600-1,800</td>
+        <td>Google (better intent match)</td>
+      </tr>
+      <tr>
+        <td>Healthcare / clinic</td>
+        <td>Rs 400-1,200</td>
+        <td>Rs 250-700</td>
+        <td>Google (urgent searches)</td>
+      </tr>
+      <tr>
+        <td>Restaurants / food</td>
+        <td>Rs 200-500</td>
+        <td>Rs 80-250</td>
+        <td>Meta (discovery-driven)</td>
+      </tr>
+      <tr>
+        <td>Finance / insurance</td>
+        <td>Rs 2,000-6,000</td>
+        <td>Rs 1,200-3,500</td>
+        <td>Google (high trust required)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Note: CPL figures are averages based on well-optimised campaigns with proper landing pages and audience targeting. Poor account setup can double or triple these numbers.
+  </p>
+
+  <h2 id="b2b">B2B Businesses: Which Platform Is Better?</h2>
+
+  <p>
+    For B2B companies in India, Google Ads is generally the stronger platform. Here is why: B2B buying decisions start with a search. A procurement manager looking for "ERP software for manufacturing company India" types that into Google, not Facebook.
+  </p>
+
+  <p>
+    Meta Ads can support B2B campaigns in two specific ways:
+  </p>
+
+  <ul>
+    <li><strong>Brand awareness:</strong> Building recognition among decision-makers who will later search for you on Google</li>
+    <li><strong>Retargeting:</strong> Re-engaging website visitors who browsed your solution page but did not fill the form</li>
+  </ul>
+
+  <p>
+    For B2B with budgets above Rs 50,000 per month, running Google Ads for intent capture and Meta Ads for retargeting is a powerful combination. For tighter budgets, start with Google Ads only.
+  </p>
+
+  <div class="mdl-callout">
+    <strong>LinkedIn Ads note:</strong> For senior decision-maker targeting in B2B (CTO, CFO, CEO), LinkedIn Ads in India costs Rs 400 to Rs 800 per click but delivers far better job-title targeting than Meta or Google. Worth testing for enterprise deals.
+  </div>
+
+  <h2 id="b2c">B2C and Ecommerce: Which Platform Is Better?</h2>
+
+  <p>
+    For B2C businesses, especially ecommerce and D2C brands, Meta Ads holds a structural advantage. Indian consumers discover new products on Instagram. They buy because of visual appeal and social proof. Meta's ad formats (Reels, Carousels, Stories) match how Indian shoppers browse.
+  </p>
+
+  <p>
+    Google Shopping Ads is the exception. If your products have active search demand (people search "buy noise-cancelling headphones India"), Google Shopping delivers excellent ROAS for ecommerce.
+  </p>
+
+  <p>
+    The ideal B2C stack for Indian ecommerce:
+  </p>
+  <ol>
+    <li><strong>Meta Ads for top-of-funnel:</strong> Reach new audiences with video and image ads on Instagram</li>
+    <li><strong>Meta retargeting:</strong> Recover abandoned carts and re-engage warm visitors</li>
+    <li><strong>Google Shopping Ads:</strong> Capture high-intent buyers who are already searching your product category</li>
+    <li><strong>Google branded search:</strong> Protect your brand from competitors bidding on your name</li>
+  </ol>
+
+  <h2 id="local">Local Businesses in Delhi NCR: Our Recommendation</h2>
+
+  <p>
+    For local businesses in Gurugram, Delhi, Noida, and Faridabad, the audience is large enough for both platforms to work well. Our recommendation based on category:
+  </p>
+
+  <ul>
+    <li><strong>Service businesses (salon, gym, clinic, repair):</strong> Start with Google Ads. Local intent searches are high-volume in NCR. Add Meta later for offers and retargeting.</li>
+    <li><strong>Restaurants and cafes:</strong> Meta Ads on Instagram is essential. Food is a visual category. Google My Business + Meta = powerful local combination.</li>
+    <li><strong>Real estate agents:</strong> Both platforms. Google for warm buyers; Meta lead gen forms for volume at lower CPL.</li>
+    <li><strong>Coaching institutes and tutors:</strong> Google Ads for specific course queries. Meta for seasonal awareness campaigns around exam periods.</li>
+    <li><strong>Retail shops:</strong> Meta for festive campaigns, offers, and local reach. Google Shopping for specific product searches.</li>
+  </ul>
+
+  <p>
+    At <strong>Mayank Digital Labs</strong>, we manage Google Ads and Meta Ads campaigns for businesses across Delhi NCR. Visit our <a href="/services">services page</a> for campaign packages, or <a href="/contact">contact us</a> to discuss your specific business case.
+  </p>
+
+  <h2 id="both">Running Both Together: The Right Budget Split</h2>
+
+  <p>
+    Most businesses get better results running both platforms together because they cover different stages of the buyer journey. The question is how to split your budget.
+  </p>
+
+  <p>
+    A practical starting framework for Indian businesses:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Business Type</th>
+        <th>Google Ads %</th>
+        <th>Meta Ads %</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Local service business</td>
+        <td>70%</td>
+        <td>30%</td>
+        <td>Google captures high-intent; Meta for offers</td>
+      </tr>
+      <tr>
+        <td>D2C ecommerce</td>
+        <td>30%</td>
+        <td>70%</td>
+        <td>Meta drives discovery; Google captures searches</td>
+      </tr>
+      <tr>
+        <td>B2B company</td>
+        <td>80%</td>
+        <td>20%</td>
+        <td>Meta only for retargeting warm visitors</td>
+      </tr>
+      <tr>
+        <td>Real estate</td>
+        <td>50%</td>
+        <td>50%</td>
+        <td>Meta for volume; Google for quality</td>
+      </tr>
+      <tr>
+        <td>Education / coaching</td>
+        <td>60%</td>
+        <td>40%</td>
+        <td>Google for course searches; Meta for seasonal push</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    These are starting splits, not rules. After 60 days of data, shift budget toward whichever platform is delivering better cost per acquisition for your specific business.
+  </p>
+
+  <div class="mdl-callout">
+    <strong>The one rule that matters most:</strong> Track everything. Without proper conversion tracking (GA4 + Google Ads tag + Meta Pixel), you are making budget decisions based on guesswork. Set up tracking before spending a single rupee on ads.
+  </div>
+
+  <p>
+    For a broader look at digital marketing strategy, see our <a href="/services">full service breakdown</a>. You can also check our guide on <a href="/blog/what-to-expect-digital-marketing-agency-90-days">what to expect from a digital marketing agency in the first 90 days</a> before committing to an agency for your ad management.
+  </p>
+
+  <h2>References and Further Reading</h2>
+  <ul>
+    <li><a href="https://ads.google.com/intl/en_in/home/how-it-works/" target="_blank" rel="noopener">Google Ads: How It Works</a></li>
+    <li><a href="https://www.facebook.com/business/ads" target="_blank" rel="noopener">Meta Ads: Business Advertising Overview</a></li>
+    <li><a href="https://searchengineland.com/google-ads-vs-facebook-ads" target="_blank" rel="noopener">Search Engine Land: Google Ads vs Facebook Ads Comparison</a></li>
+  </ul>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Growing Your Business Online?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses across India grow with expert SEO, Google Ads, web development, and AI automation. Delhi NCR focus with global delivery.</p>
+    <div class="mdl-cta-services">
+      <span>SEO and Content Marketing</span>
+      <span>Google Ads and Meta Ads</span>
+      <span>AI Automation and n8n Workflows</span>
+      <span>Website Design and Development</span>
+      <span>Social Media Marketing</span>
+      <span>WhatsApp and CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+    <p class="mdl-cta-sub">No commitment. 30 minutes. Just results.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>Which is better for Indian businesses: Google Ads or Meta Ads?</h3>
+    <p>It depends on your goal. Google Ads works better for high-intent services where customers search before buying. Meta Ads works better for D2C, fashion, food, and brand awareness. Most Indian businesses benefit from running both, with budget split based on industry and funnel stage.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What is the average cost per lead on Google Ads in India?</h3>
+    <p>Google Ads CPL in India ranges from Rs 300 to Rs 800 for local services, Rs 500 to Rs 1,500 for education, and Rs 1,000 to Rs 4,000 for B2B and real estate. Competitive categories like insurance and finance can exceed Rs 5,000 per lead with proper audience targeting.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What is the average cost per lead on Meta Ads in India?</h3>
+    <p>Meta Ads CPL in India is typically 40 to 60 percent lower than Google Ads for the same industry. D2C ecommerce CPL ranges from Rs 80 to Rs 300. Local service leads cost Rs 150 to Rs 600. Lead quality is often lower because users are not actively searching when they see the ad.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Should a B2B company in India use Google Ads or Meta Ads?</h3>
+    <p>B2B companies in India should prioritise Google Ads for high-intent decision-maker searches. Meta Ads can support B2B for brand awareness and retargeting warm website visitors, but generates fewer direct conversions compared to Google for most B2B categories.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Can I run both Google Ads and Meta Ads with a small budget?</h3>
+    <p>You need at least Rs 15,000 to Rs 20,000 per month per platform to generate enough data for optimisation. Below that, your budget is too thin for statistically meaningful results. If total monthly budget is under Rs 25,000, pick one platform and master it before expanding.</p>
+  </div>
+</section>

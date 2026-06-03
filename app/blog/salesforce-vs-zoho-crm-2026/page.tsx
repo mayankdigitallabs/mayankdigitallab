@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Salesforce vs Zoho CRM 2026 Guide",
-  description: "Salesforce vs Zoho CRM 2026: honest comparison of features, pricing, automation & support. Find which CRM fits your business size and budget — decide now.",
+  title: "Salesforce to Zoho CRM Migration 2026",
+  description: "Cost to migrate from Salesforce to Zoho CRM: ₹0–50K depending on data size. Step-by-step migration guide, real timeline, hidden costs & what changes after switching.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-2026",
   },
   openGraph: {
-    title: "Salesforce vs Zoho CRM 2026: Which Is Better?",
-    description: "Salesforce vs Zoho CRM 2026 — honest comparison of price, features, automation & support. Find which CRM wins for your business size and budget.",
+    title: "Salesforce to Zoho CRM Migration: Cost & Guide 2026",
+    description: "Cost to migrate from Salesforce to Zoho CRM: ₹0–50K depending on data size. Migration timeline, hidden costs & what to expect after switching.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

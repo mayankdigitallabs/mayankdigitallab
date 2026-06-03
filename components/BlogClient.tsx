@@ -611,6 +611,33 @@ const coverImages: Record<string, string> = {
   // AI urban planning smart cities - city skyline
   "ai-urban-planning-smart-cities-india-2026":
     "https://images.pexels.com/photos/374074/pexels-photo-374074.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Coins and calculator on desk — digital marketing cost India
+  "digital-marketing-cost-india-2026":
+    "https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team reviewing agency proposal — choose digital marketing agency Gurugram
+  "choose-digital-marketing-agency-gurugram-2026":
+    "https://images.pexels.com/photos/5799538/pexels-photo-5799538.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Search bar and ads comparison on screen — SEO vs Google Ads
+  "seo-vs-google-ads-which-is-better-2026":
+    "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Upward growth chart — how long SEO takes results India
+  "how-long-seo-takes-results-india-2026":
+    "https://images.pexels.com/photos/735911/pexels-photo-735911.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Client and agency team in first meeting — what to expect 90 days
+  "what-to-expect-digital-marketing-agency-90-days":
+    "https://images.pexels.com/photos/1587014/pexels-photo-1587014.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Google and Meta ads platforms on laptop — Google Ads vs Meta Ads India
+  "google-ads-vs-meta-ads-india-2026":
+    "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Small business owner using AI tools on phone — AI automation SMB India
+  "ai-automation-small-business-india-2026":
+    "https://images.pexels.com/photos/8386429/pexels-photo-8386429.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Shopify store dashboard with AI integration — Shopify Claude AI connector
+  "shopify-claude-ai-connector-2026":
+    "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Three AI model boxes on screen — which Claude model uses fewer tokens
+  "which-claude-model-uses-less-tokens-2026":
+    "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

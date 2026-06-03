@@ -1,0 +1,685 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --orange: #d4820a;
+    --brown-dark: #1a1208;
+    --cream: #faf6ee;
+    --body-text: #2a221a;
+    --muted: #72665a;
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
+  }
+
+  body { background: var(--cream); color: var(--body-text); }
+
+  #mdl-progress {
+    position: fixed; top: 0; left: 0; height: 3px;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
+  }
+
+  .mdl-breadcrumb {
+    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    color: var(--muted); letter-spacing: 0.5px;
+  }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+
+  article.mdl-blog {
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
+  }
+
+  .mdl-hero { margin: 32px 0 48px; border-radius: 12px; overflow: hidden; position: relative; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.4px;
+  }
+  .mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .mdl-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
+  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+
+  p { margin-bottom: 20px; }
+  ul, ol { margin: 0 0 20px 24px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--brown-dark); font-weight: 600; }
+  a { color: var(--orange); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .mdl-aeo-answer {
+    background: #fff8ee;
+    border-left: 4px solid var(--orange);
+    padding: 16px 20px; margin: 24px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 16px; line-height: 1.7; color: var(--body-text);
+  }
+
+  .mdl-toc {
+    background: var(--accent-light); border: 1px solid var(--border);
+    border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); margin-bottom: 14px;
+  }
+  .mdl-toc ol { margin: 0 0 0 16px; }
+  .mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+  .mdl-toc a { color: var(--body-text); }
+  .mdl-toc a:hover { color: var(--orange); }
+
+  .mdl-table-wrap { overflow-x: auto; margin: 24px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  thead { background: var(--brown-dark); color: #fff; }
+  th { padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.5px; }
+  td { padding: 11px 16px; border-bottom: 1px solid var(--border); }
+  tbody tr:nth-child(even) { background: var(--accent-light); }
+  tbody tr:hover { background: #fdf0d8; }
+
+  .mdl-callout {
+    background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+    border-radius: 8px; padding: 18px 22px; margin: 24px 0;
+  }
+  .mdl-callout-label {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--orange); margin-bottom: 8px; display: block;
+  }
+
+  .mdl-checklist { list-style: none; margin-left: 0; }
+  .mdl-checklist li { padding-left: 28px; position: relative; margin-bottom: 10px; }
+  .mdl-checklist li::before {
+    content: ''; position: absolute; left: 0; top: 6px;
+    width: 16px; height: 16px; border: 2px solid var(--orange);
+    border-radius: 3px;
+  }
+
+  .mdl-number-list { counter-reset: mdl-counter; list-style: none; margin-left: 0; }
+  .mdl-number-list li {
+    counter-increment: mdl-counter; padding-left: 40px;
+    position: relative; margin-bottom: 20px;
+  }
+  .mdl-number-list li::before {
+    content: counter(mdl-counter); position: absolute; left: 0; top: 0;
+    background: var(--orange); color: #fff;
+    width: 26px; height: 26px; border-radius: 50%;
+    font-family: 'DM Mono', monospace; font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: #d4820a; display: block; margin-bottom: 16px;
+  }
+  .mdl-cta-inner h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    color: #faf6ee; margin-bottom: 16px;
+  }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span {
+    background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+    color: #f5c97a; font-size: 13px; padding: 6px 14px;
+    border-radius: 4px; font-family: 'DM Mono', monospace;
+  }
+  .mdl-cta-btn {
+    display: inline-block; background: #d4820a; color: #fff !important;
+    font-weight: 700; padding: 14px 32px; border-radius: 6px;
+    text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+  }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+
+  .mdl-faq { max-width: 820px; margin: 60px auto 0; padding: 0 24px; }
+  .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 {
+    font-family: 'Fraunces', serif; font-size: 1.1rem;
+    color: var(--brown-dark); margin: 0 0 10px;
+  }
+  .mdl-faq-item p { margin: 0; font-size: 16px; color: var(--body-text); }
+
+  .mdl-refs { margin: 40px 0; }
+  .mdl-refs h2 { margin-top: 0; }
+  .mdl-refs ul { margin-left: 20px; }
+  .mdl-refs li { margin-bottom: 8px; font-size: 15px; }
+
+  @media (max-width: 640px) {
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-breadcrumb { padding: 0 16px; }
+    .mdl-faq { padding: 0 16px; }
+    th, td { padding: 9px 12px; }
+  }
+</style>
+
+<div id="mdl-progress"></div>
+<script>
+  (function() {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var s = document.documentElement;
+      var pct = (s.scrollTop || document.body.scrollTop) / ((s.scrollHeight || document.body.scrollHeight) - s.clientHeight) * 100;
+      bar.style.width = Math.min(pct, 100) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/choose-digital-marketing-agency-gurugram-2026#article",
+      "headline": "How to Choose a Digital Marketing Agency in Gurugram 2026: 7 Questions to Ask",
+      "description": "How to choose a digital marketing agency in Gurugram: 7 questions to ask, red flags to avoid and what real results look like. Free agency audit checklist 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-03T08:00:00+00:00",
+      "dateModified": "2026-06-03T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/choose-digital-marketing-agency-gurugram-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2000,
+      "timeRequired": "PT10M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency gurugram", "choose digital marketing agency gurugram", "best digital marketing agency gurugram 2026", "how to hire digital marketing agency india", "gurugram marketing agency checklist"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Choose Agency Gurugram 2026", "item": "https://www.mayankdigitallabs.in/blog/choose-digital-marketing-agency-gurugram-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I choose a digital marketing agency in Gurugram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start by checking their portfolio and case studies. Ask who will actually do your work, what tools they use, how they report results, and what their contract exit terms are. Request a trial project before committing to a long-term contract. Agencies with verifiable results and transparent reporting are the ones worth trusting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a digital marketing agency in Gurugram charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gurugram digital marketing agencies typically charge Rs 20,000 to Rs 1,50,000 per month for full-service packages. SEO-only retainers start at Rs 12,000/month. Google Ads management starts at Rs 8,000/month plus ad spend. Prices are 20 to 40 percent higher in Gurugram compared to Tier 2 cities due to operating costs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I look for in a digital marketing agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for verified case studies with real data, clear reporting practices, a dedicated account manager, and transparent contract terms. The agency should use industry-standard tools like Google Analytics, Search Console, and SEMrush. Avoid agencies that guarantee rankings or refuse to share access to your own analytics data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it better to hire a local or national digital marketing agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Gurugram businesses targeting local or Delhi NCR customers, a local agency understands the market, competition, and buying behavior better. They can also meet in person for strategy sessions. National agencies have broader resources but may treat your account as a smaller priority. For pan-India campaigns, a national agency may offer more scale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the red flags of a bad digital marketing agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Red flags include guaranteed Page 1 rankings, no visible case studies, long lock-in contracts without exit clauses, one person doing all services, buying fake followers, and refusing to give you admin access to your own Google Analytics or Ads account. Any agency that cannot rank their own website is also a warning sign."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Choose Agency Gurugram 2026</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="choosing a digital marketing agency in Gurugram - business team in strategy meeting"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">Photo: Pexels / fauxels</p>
+  </div>
+
+  <div class="mdl-hero-meta">
+    <span class="mdl-tag">Agency Selection</span>
+    <span class="mdl-date">June 3, 2026</span>
+    <span class="mdl-date">10 min read</span>
+  </div>
+
+  <h1>How to Choose a Digital Marketing Agency in Gurugram 2026: 7 Questions to Ask</h1>
+
+  <p>
+    Gurugram has over 400 digital marketing agencies. Less than 10 percent of them deliver real, measurable ROI.
+    The rest sell packages that look impressive on paper but produce traffic reports with no leads, follower counts with no sales,
+    and ranking promises that evaporate after the first Google update.
+    This guide gives you the exact framework to separate agencies that deliver from the ones that disappear.
+  </p>
+
+  <div class="mdl-toc">
+    <div class="mdl-toc-title">Table of Contents</div>
+    <ol>
+      <li><a href="#why-local-partner">Why Gurugram businesses need a local partner</a></li>
+      <li><a href="#7-questions">7 questions to ask before hiring</a></li>
+      <li><a href="#red-flags">Red flags of bad agencies in Gurugram</a></li>
+      <li><a href="#what-services">What services a good agency should offer</a></li>
+      <li><a href="#local-vs-national">Local vs national agency</a></li>
+      <li><a href="#evaluate-work">How to evaluate past work</a></li>
+      <li><a href="#checklist">Checklist before signing</a></li>
+    </ol>
+  </div>
+
+  <h2 id="why-local-partner">Why Gurugram Businesses Need a Local Digital Marketing Partner</h2>
+
+  <div class="mdl-aeo-answer">
+    <p>
+      <strong>Choosing a digital marketing agency in Gurugram</strong> means finding a team that understands the local business landscape, knows who your competitors are, and can build campaigns targeting Delhi NCR customers specifically.
+      A good local agency saves you 3 to 6 months of learning time compared to onboarding a national agency unfamiliar with your market.
+    </p>
+  </div>
+
+  <p>
+    Gurugram is not just another Indian city. It is home to multinational corporations, India's fastest-growing startup ecosystem,
+    and one of the most competitive consumer markets in the country.
+    Real estate, retail, education, hospitality, healthcare, and B2B services all operate here at a density that makes digital marketing strategy more nuanced than in smaller markets.
+  </p>
+
+  <p>
+    A local agency understands:
+  </p>
+  <ul>
+    <li>Which Gurugram neighbourhoods to geo-target for your specific audience</li>
+    <li>Local competitor brands and their marketing tactics</li>
+    <li>Seasonal demand patterns (festive campaigns around Diwali, New Year, IPL)</li>
+    <li>Language preferences (Hindi vs English split for different demographics)</li>
+    <li>Delhi NCR-specific buying intent and search behaviour</li>
+  </ul>
+
+  <p>
+    This local intelligence cannot be replicated by an agency in Bangalore or Mumbai managing your Gurugram campaigns remotely.
+  </p>
+
+  <h2 id="7-questions">7 Questions to Ask Before Hiring a Digital Marketing Agency in Gurugram</h2>
+
+  <p>
+    Use these seven questions in every discovery call. The answers reveal whether an agency is genuinely capable or just good at selling themselves.
+  </p>
+
+  <ol class="mdl-number-list">
+    <li>
+      <strong>Can you show me case studies from clients in my industry?</strong>
+      <p>
+        Generic case studies mean nothing. You want evidence from businesses similar to yours, ideally in Gurugram or Delhi NCR.
+        Look for specific numbers: organic traffic growth percentages, cost-per-lead figures, revenue attribution.
+        Vague statements like "we grew their social presence significantly" are worthless.
+      </p>
+    </li>
+    <li>
+      <strong>Who will actually do my work, and can I meet them?</strong>
+      <p>
+        Many agencies in India sell work that gets outsourced to third-party vendors or junior executives with six months of experience.
+        Ask to meet the SEO lead, the content writer, and the ads manager who will handle your account.
+        If they are not willing to introduce you before signing, they are hiding something.
+      </p>
+    </li>
+    <li>
+      <strong>What does your monthly reporting look like?</strong>
+      <p>
+        Ask for a sample report from a current client (with data anonymised). Reports should show keyword rankings, organic traffic,
+        paid campaign performance (ROAS, CPC, conversion rate), and clearly attribute leads or sales to channels.
+        Activity reports showing "we published 8 blogs this month" without traffic data are not performance reports.
+      </p>
+    </li>
+    <li>
+      <strong>What tools do you use, and will I have access to my own data?</strong>
+      <p>
+        A serious agency uses Google Search Console, Google Analytics 4, Google Ads Manager, and at minimum one SEO tool like Semrush or Ahrefs.
+        More importantly, you must have admin access to your own accounts. If the agency refuses to grant admin access to your Google Analytics or your Google Ads, walk away.
+      </p>
+    </li>
+    <li>
+      <strong>What are the contract terms, and how can I exit?</strong>
+      <p>
+        Be very careful here. Some Gurugram agencies lock clients into 12-month contracts with no exit clause.
+        A confident agency offers a 3-month trial with 30-day notice. If they need a year-long lock-in to feel secure, their work does not speak for itself.
+      </p>
+    </li>
+    <li>
+      <strong>How do you measure ROI for my specific business?</strong>
+      <p>
+        An agency that cannot answer this question clearly has never thought about your business model.
+        A good answer ties marketing activities directly to lead generation, sales pipeline, or revenue.
+        Vanity metrics like impressions, reach, and likes are not ROI.
+      </p>
+    </li>
+    <li>
+      <strong>Can you share references I can call directly?</strong>
+      <p>
+        Not testimonials on their website. Actual client names and phone numbers. Most agencies will share 2 to 3 references if they are confident in their work.
+        If they say all clients are confidential, that is a significant red flag.
+      </p>
+    </li>
+  </ol>
+
+  <h2 id="red-flags">Red Flags of Bad Digital Marketing Agencies in Gurugram</h2>
+
+  <p>
+    The Gurugram market has a specific subset of agencies that are expert at selling but poor at delivering. Watch for these warning signs:
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Red Flag</th>
+          <th>What It Actually Means</th>
+          <th>What to Do</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Guaranteed Page 1 rankings</td>
+          <td>They will use black-hat SEO that gets penalised later</td>
+          <td>Ask which Google guidelines they follow</td>
+        </tr>
+        <tr>
+          <td>Price under Rs 8,000/month for full digital marketing</td>
+          <td>One junior person, no strategy, template content</td>
+          <td>Calculate the realistic cost of quality work</td>
+        </tr>
+        <tr>
+          <td>No case studies or only testimonials</td>
+          <td>Cannot demonstrate actual results</td>
+          <td>Ask for GSC screenshots with traffic data</td>
+        </tr>
+        <tr>
+          <td>12-month contract with no exit clause</td>
+          <td>They know clients want to leave after 3 months</td>
+          <td>Negotiate a 3-month trial period</td>
+        </tr>
+        <tr>
+          <td>Agency cannot rank its own website</td>
+          <td>They cannot practice what they preach</td>
+          <td>Search "digital marketing agency Gurugram" and see if they appear</td>
+        </tr>
+        <tr>
+          <td>Refuses admin access to your accounts</td>
+          <td>Hiding poor performance or using your accounts for black-hat activity</td>
+          <td>Hard requirement: never sign without admin access</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-label">Quick Audit</span>
+    <p>Before your first call with any Gurugram agency, Google "digital marketing agency Gurugram" and note if they appear in the top 10 organic results. If they cannot rank their own business for a local keyword, they are unlikely to rank yours.</p>
+  </div>
+
+  <h2 id="what-services">What Services a Good Agency in Gurugram Should Offer</h2>
+
+  <p>
+    A full-service digital marketing agency in Gurugram should cover all major channels under one roof.
+    Piece-meal vendors for each service create communication gaps, conflicting strategies, and diffused accountability.
+  </p>
+
+  <ul>
+    <li><strong>Search Engine Optimisation (SEO):</strong> On-page, technical, local, and content SEO</li>
+    <li><strong>Google Ads (PPC):</strong> Search, Display, Performance Max, and Shopping campaigns</li>
+    <li><strong>Meta Ads:</strong> Facebook and Instagram paid campaigns with conversion tracking</li>
+    <li><strong>Social Media Marketing:</strong> Organic content, community management, and influencer coordination</li>
+    <li><strong>Content Marketing:</strong> Blog writing, video scripts, landing page copy, and email campaigns</li>
+    <li><strong>Website Design and Development:</strong> Conversion-optimised websites that load fast</li>
+    <li><strong>Analytics and Reporting:</strong> GA4 setup, custom dashboards, and monthly performance reviews</li>
+    <li><strong>WhatsApp and CRM Automation:</strong> Lead nurturing workflows and retargeting sequences</li>
+  </ul>
+
+  <p>
+    If an agency offers only two or three of these, they are a specialist, not a full-service partner.
+    That is fine if you only need those specific services, but be clear about what you are buying.
+  </p>
+
+  <h2 id="local-vs-national">Local vs National Agency: Which is Better for Gurugram Businesses?</h2>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Factor</th>
+          <th>Local Gurugram Agency</th>
+          <th>National Agency (Mumbai/Bangalore)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Local market knowledge</td>
+          <td>High: understands Delhi NCR buyer psychology</td>
+          <td>Low: generic national strategy</td>
+        </tr>
+        <tr>
+          <td>Meeting availability</td>
+          <td>In-person meetings possible</td>
+          <td>Video calls only</td>
+        </tr>
+        <tr>
+          <td>Price</td>
+          <td>Rs 20,000 - Rs 1,00,000/month</td>
+          <td>Rs 60,000 - Rs 3,00,000/month</td>
+        </tr>
+        <tr>
+          <td>Resources and team size</td>
+          <td>Smaller, more agile teams</td>
+          <td>Larger teams, more specialised roles</td>
+        </tr>
+        <tr>
+          <td>Accountability</td>
+          <td>Easier to escalate issues</td>
+          <td>Account manager layers can slow resolution</td>
+        </tr>
+        <tr>
+          <td>Best for</td>
+          <td>Local, NCR, and regional campaigns</td>
+          <td>Pan-India, national brand campaigns</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    For most Gurugram-based businesses targeting Delhi NCR customers, a local agency wins on market knowledge, communication speed, and cost efficiency.
+    Choose a national agency only when you are running pan-India campaigns that require scale.
+  </p>
+
+  <h2 id="evaluate-work">How to Evaluate an Agency's Past Work</h2>
+
+  <p>
+    Do not just look at the case study document. Dig into the actual evidence. Here is what to look for:
+  </p>
+
+  <h3>For SEO Case Studies</h3>
+  <ul>
+    <li>Ask to see Google Search Console screenshots showing keyword position changes over time</li>
+    <li>Verify the client website is real and actually ranking for the claimed keywords</li>
+    <li>Check if the traffic growth was organic or came from one viral post</li>
+    <li>Ask how long it took to achieve the results and what the starting baseline was</li>
+  </ul>
+
+  <h3>For Google Ads Case Studies</h3>
+  <ul>
+    <li>Ask for ROAS (Return on Ad Spend) and Cost Per Lead figures, not just click volume</li>
+    <li>Verify conversion tracking was set up properly, not just clicks being counted as conversions</li>
+    <li>Ask what happened to campaign performance after the first month, as optimisation matters more than initial setup</li>
+  </ul>
+
+  <h3>For Social Media Case Studies</h3>
+  <ul>
+    <li>Follower growth means nothing without engagement rate and lead generation</li>
+    <li>Ask for real revenue or enquiry attribution from social media campaigns</li>
+    <li>Viral posts are luck; consistent 5 to 10 percent engagement on organic content is skill</li>
+  </ul>
+
+  <h2 id="checklist">Checklist Before Signing with a Gurugram Digital Marketing Agency</h2>
+
+  <p>Run through this checklist before committing to any contract:</p>
+
+  <ul class="mdl-checklist">
+    <li>Agency appears in Google search results for their own keywords</li>
+    <li>You have spoken to at least 2 current or past clients directly</li>
+    <li>Case studies show real traffic and lead data, not just activity counts</li>
+    <li>You will have admin access to all your own Google accounts</li>
+    <li>Monthly reporting format reviewed and approved</li>
+    <li>Contract has a 30-day exit clause after the trial period</li>
+    <li>Clear deliverables defined for each month (not vague "full digital marketing")</li>
+    <li>Agency uses Google Search Console, GA4, and proper conversion tracking</li>
+    <li>You know exactly who on their team will work on your account</li>
+    <li>Pricing is itemised by service, not bundled into one opaque monthly fee</li>
+  </ul>
+
+  <p>
+    For a full breakdown of what digital marketing costs in India, see our guide on
+    <a href="/blog/digital-marketing-cost-india-2026">digital marketing pricing in India 2026</a>.
+    If you are comparing SEO versus paid ads for your Gurugram business, read
+    <a href="/blog/seo-vs-google-ads-which-is-better-2026">SEO vs Google Ads: which is better in 2026</a>.
+  </p>
+
+  <p>
+    Mayank Digital Labs is a Gurugram-based agency. Visit our
+    <a href="/digital-marketing-agency-gurugram">Gurugram digital marketing</a> page or our
+    <a href="/services">services page</a> to see what we offer and how we report results.
+  </p>
+
+  <section class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://ads.google.com/intl/en_in/home/" target="_blank" rel="noopener">Google Ads India - Official platform overview</a></li>
+      <li><a href="https://moz.com/learn/seo/what-is-seo" target="_blank" rel="noopener">Moz: What is SEO - Fundamental SEO reference</a></li>
+      <li><a href="https://searchengineland.com/guide/ppc/what-is-paid-search-ppc" target="_blank" rel="noopener">Search Engine Land: What is PPC - Paid search fundamentals</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with Digital Marketing in Gurugram?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help businesses across India grow with expert SEO, Google Ads, web development, and AI automation. Delhi NCR focus with global delivery.</p>
+      <div class="mdl-cta-services">
+        <span>SEO and Content Marketing</span>
+        <span>Google Ads and Meta Ads</span>
+        <span>AI Automation and n8n Workflows</span>
+        <span>Website Design and Development</span>
+        <span>Social Media Marketing</span>
+        <span>WhatsApp and CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. 30 minutes. Just results.</p>
+    </div>
+  </section>
+
+</article>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>How do I choose a digital marketing agency in Gurugram?</h3>
+    <p>Start by checking their portfolio and case studies with real data. Ask who will actually do your work, what tools they use, how they report results, and what the contract exit terms are. Request a 3-month trial before a long-term commitment. Agencies with verifiable results and transparent reporting are the ones worth trusting.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How much does a digital marketing agency in Gurugram charge?</h3>
+    <p>Gurugram digital marketing agencies typically charge Rs 20,000 to Rs 1,50,000 per month for full-service packages. SEO-only retainers start at Rs 12,000/month. Google Ads management starts at Rs 8,000/month plus ad spend. Prices in Gurugram are 20 to 40 percent higher than Tier 2 cities due to operating costs and talent costs.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What should I look for in a digital marketing agency?</h3>
+    <p>Look for verified case studies with real data, clear reporting practices, a dedicated account manager, and transparent contract terms. The agency should use Google Analytics, Search Console, and SEMrush or Ahrefs. Avoid agencies that guarantee rankings or refuse to share admin access to your own analytics data.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is it better to hire a local or national digital marketing agency?</h3>
+    <p>For Gurugram businesses targeting local or Delhi NCR customers, a local agency understands the market, competition, and buying behavior better. They can also meet in person for strategy sessions. National agencies have broader resources but may treat your account as a smaller priority. For pan-India campaigns, a national agency may offer more scale.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What are the red flags of a bad digital marketing agency?</h3>
+    <p>Red flags include guaranteed Page 1 rankings, no visible case studies, long lock-in contracts without exit clauses, one person doing all services, buying fake followers, and refusing to give you admin access to your own Google Analytics or Ads account. Any agency that cannot rank their own website for local keywords is also a warning sign.</p>
+  </div>
+</section>

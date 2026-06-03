@@ -1,0 +1,525 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-toc { background: #faf6ee; border: 1px solid #e8dcc8; border-radius: 6px; padding: 20px 24px; margin: 32px 0; }
+  .mdl-toc h3 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin: 0 0 12px; }
+  .mdl-toc ol { margin: 0; padding-left: 20px; }
+  .mdl-toc li { margin-bottom: 6px; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; font-size: 14px; }
+  .mdl-toc a:hover { text-decoration: underline; }
+  .mdl-callout { background: #f0e8d8; border-left: 4px solid #d4820a; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
+  .mdl-code { background: #1a1208; color: #f5c97a; font-family: 'DM Mono', monospace; font-size: 13px; padding: 16px 20px; border-radius: 6px; overflow-x: auto; margin: 20px 0; line-height: 1.6; white-space: pre; }
+  .mdl-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 14px; }
+  .mdl-table th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-table td { padding: 11px 16px; border-bottom: 1px solid #e8dcc8; vertical-align: top; }
+  .mdl-table tr:nth-child(even) td { background: #faf6ee; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-faq-item { border-bottom: 1px solid #e8dcc8; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { margin: 0; color: #2a221a; line-height: 1.7; }
+  #mdl-progress { position: fixed; top: 0; left: 0; width: 0%; height: 3px; background: #d4820a; z-index: 9999; transition: width 0.1s; }
+  .mdl-highlight { background: #fff8ee; border: 1px solid #e8c87a; border-radius: 6px; padding: 12px 16px; display: inline-block; font-family: 'DM Mono', monospace; font-size: 13px; color: #1a1208; margin: 4px 0; }
+</style>
+
+<div id="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', function() {
+    var d = document.documentElement; var s = d.scrollTop || document.body.scrollTop;
+    var h = d.scrollHeight - d.clientHeight; var p = (s / h) * 100;
+    document.getElementById('mdl-progress').style.width = p + '%';
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/which-claude-model-uses-less-tokens-2026#article",
+      "headline": "Which Claude Model Uses Less Tokens in 2026? Haiku vs Sonnet vs Opus",
+      "description": "Which Claude model uses fewer tokens in 2026? Haiku costs 94% less than Opus per token. Full comparison of Haiku vs Sonnet vs Opus: cost, speed and use cases.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-03T08:00:00+00:00",
+      "dateModified": "2026-06-03T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/which-claude-model-uses-less-tokens-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2300,
+      "timeRequired": "PT11M",
+      "articleSection": "Claude AI",
+      "keywords": ["which claude model uses less tokens", "claude haiku tokens", "claude token cost comparison", "claude haiku vs sonnet vs opus", "cheapest claude model", "claude api cost 2026", "reduce claude token usage", "claude model routing"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Which Claude Model Uses Less Tokens 2026", "item": "https://www.mayankdigitallabs.in/blog/which-claude-model-uses-less-tokens-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Claude model uses the fewest tokens?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Claude Haiku 3.5 uses the fewest tokens and costs the least at $0.80 per million input tokens and $4.00 per million output tokens. Compared to Claude Opus 4 at $15/$75 per million tokens, Haiku is 94% cheaper for input and 95% cheaper for output while being fast enough for most real-time applications." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Claude Haiku good enough for production use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Claude Haiku handles 80 to 90% of common tasks well: customer support FAQ responses, data extraction, simple content generation, classification tasks, and routing decisions. For complex reasoning, multi-step analysis, or nuanced writing, Sonnet or Opus delivers better results." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Claude cost per 1,000 API calls?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At 1,000 tokens per call average: Haiku costs approximately $0.001 per call ($1 per 1,000 calls), Sonnet costs approximately $0.009 per call ($9 per 1,000 calls), and Opus costs approximately $0.045 per call ($45 per 1,000 calls). Actual cost depends heavily on your prompt length and output length." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is model routing in Claude?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Model routing means automatically sending each query to the most appropriate Claude model based on its complexity. Simple tasks go to Haiku (cheapest), standard tasks go to Sonnet (balanced), and complex tasks go to Opus (most capable). This can reduce your total Claude API bill by 60 to 80% compared to using Opus for everything." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I switch Claude models without changing my code?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You only need to change the model parameter in your API call. For example, changing 'claude-opus-4-5' to 'claude-haiku-3-5' in your API request is the only code change needed. The API structure, parameters, and response format are identical across all Claude models." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Which Claude Model Uses Less Tokens 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article" style="max-width:820px;margin:0 auto;padding:24px;font-family:'Instrument Sans',sans-serif;line-height:1.8;color:#2a221a">
+
+  <h1 style="font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.2;color:#1a1208;margin-bottom:20px;">Which Claude Model Uses Less Tokens in 2026? Haiku vs Sonnet vs Opus</h1>
+
+  <p>If you are building with Claude API, <strong>which Claude model uses fewer tokens</strong> directly determines your monthly bill. Claude Haiku 3.5 costs $0.80 per million input tokens. Claude Opus 4 costs $15 per million input tokens -- that is 18x more expensive for the same number of tokens. For high-volume applications, choosing the wrong model can turn a $50/month project into a $900/month expense. This guide shows you exactly which model to use and when, with real cost examples.</p>
+
+  <img src="https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="which claude model uses less tokens - developer comparing AI model costs on screen" width="1200" height="630" loading="eager" style="width:100%;border-radius:8px;margin:24px 0;" />
+  <figcaption style="font-size:13px;color:#72665a;font-family:'DM Mono',monospace;margin-top:-16px;margin-bottom:24px;">Choosing the right Claude model is one of the highest-leverage decisions in any AI-powered application.</figcaption>
+
+  <div class="mdl-toc">
+    <h3>Table of Contents</h3>
+    <ol>
+      <li><a href="#why-tokens">Why Token Usage Matters</a></li>
+      <li><a href="#comparison">Token Cost Comparison: Haiku vs Sonnet vs Opus</a></li>
+      <li><a href="#haiku">Claude Haiku: The Token-Efficient Choice</a></li>
+      <li><a href="#sonnet">Claude Sonnet: The Balanced Option</a></li>
+      <li><a href="#opus">Claude Opus: When Extra Tokens Are Worth It</a></li>
+      <li><a href="#reduce">How to Reduce Token Usage in Claude</a></li>
+      <li><a href="#real-cost">Real Cost Examples: 1,000 API Calls</a></li>
+      <li><a href="#routing">Model Routing: Right Model for Each Task</a></li>
+      <li><a href="#india-scale">Running Claude at Scale: India Developer Examples</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </div>
+
+  <h2 id="why-tokens" style="font-family:'Fraunces',serif;color:#1a1208">Why Token Usage Matters (and How It Affects Your Costs)</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>Claude Haiku uses the fewest tokens per dollar</strong> and costs the least: $0.80 per million input tokens vs $15 for Opus (94% cheaper). For simple tasks, Haiku handles 80 to 90% of queries at a fraction of the cost. Model choice is your biggest lever for controlling Claude API spend.</p>
+  </div>
+
+  <p>A token is roughly 4 characters or 0.75 words of text. Every word you send to Claude (your prompt) and every word Claude sends back (the response) costs tokens. The more tokens your application uses, the higher your bill.</p>
+
+  <p>Token costs matter at scale. A single API call might cost $0.001 -- that seems trivial. But a customer support chatbot handling 5,000 conversations per day with an average of 500 tokens per conversation uses 2.5 million tokens daily. At Opus pricing, that is $112.50 per day -- $3,375 per month. The exact same workload on Haiku costs $2 per day -- $60 per month. The difference funds a full-time developer.</p>
+
+  <p>Token usage is determined by two things: the length of your prompts (input tokens) and the length of Claude's responses (output tokens). Output tokens typically cost 3 to 5x more than input tokens across all Claude models. Keeping responses concise is as important as keeping prompts short.</p>
+
+  <h2 id="comparison" style="font-family:'Fraunces',serif;color:#1a1208">Token Usage Comparison: Haiku vs Sonnet vs Opus</h2>
+
+  <p>Here is the full pricing comparison for Claude models in 2026, based on Anthropic's published rates. All prices are in USD per million tokens (MTok).</p>
+
+  <div style="overflow-x:auto;margin:24px 0;">
+    <table class="mdl-table">
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Input ($/MTok)</th>
+          <th>Output ($/MTok)</th>
+          <th>Context Window</th>
+          <th>Speed</th>
+          <th>Best Use Case</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Haiku 3.5</strong></td>
+          <td style="color:#16a34a;font-weight:700;">$0.80</td>
+          <td style="color:#16a34a;font-weight:700;">$4.00</td>
+          <td>200K tokens</td>
+          <td>Fastest</td>
+          <td>High-volume, simple tasks</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Sonnet 4</strong></td>
+          <td>$3.00</td>
+          <td>$15.00</td>
+          <td>200K tokens</td>
+          <td>Fast</td>
+          <td>General production use</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Sonnet 3.7</strong></td>
+          <td>$3.00</td>
+          <td>$15.00</td>
+          <td>200K tokens</td>
+          <td>Fast</td>
+          <td>Coding, reasoning tasks</td>
+        </tr>
+        <tr>
+          <td><strong>Claude Opus 4</strong></td>
+          <td style="color:#dc2626;font-weight:700;">$15.00</td>
+          <td style="color:#dc2626;font-weight:700;">$75.00</td>
+          <td>200K tokens</td>
+          <td>Slower</td>
+          <td>Complex reasoning, creative writing</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mdl-callout">
+    <p><strong>Key takeaway:</strong> Haiku costs 94% less than Opus per input token and 95% less per output token. If your application runs 80% simple tasks and 20% complex tasks, switching to model routing (Haiku for simple, Opus for complex) can reduce your API bill by 75% or more.</p>
+  </div>
+
+  <p>Note: Anthropic also offers prompt caching, which reduces input token costs by 90% for cached content. If your system prompt is long and repeated across calls, enabling caching multiplies your savings further.</p>
+
+  <h2 id="haiku" style="font-family:'Fraunces',serif;color:#1a1208">Claude Haiku: The Token-Efficient Choice for High-Volume Tasks</h2>
+
+  <p>Claude Haiku 3.5 is Anthropic's fastest and cheapest model. It is designed specifically for high-volume, latency-sensitive applications where cost efficiency matters more than maximum intelligence.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">What Haiku Does Well</h3>
+  <ul>
+    <li><strong>Customer support FAQ answers</strong> -- Haiku gives accurate, helpful responses to common questions at 200ms response time</li>
+    <li><strong>Data extraction and classification</strong> -- extracting names, dates, or categories from unstructured text</li>
+    <li><strong>Simple content generation</strong> -- product tags, meta descriptions, email subject lines</li>
+    <li><strong>Moderation and filtering</strong> -- classifying content as safe/unsafe, relevant/irrelevant</li>
+    <li><strong>Translation of short texts</strong> -- product labels, UI strings, short marketing copy</li>
+    <li><strong>Routing decisions</strong> -- deciding which category a request belongs to before sending it to a specialist model</li>
+    <li><strong>Summarisation of short documents</strong> -- meeting notes, customer messages, form inputs</li>
+  </ul>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">Where Haiku Falls Short</h3>
+  <p>Haiku struggles with multi-step reasoning, nuanced creative writing, complex code generation, and tasks requiring deep contextual understanding across long documents. For these, Sonnet or Opus is the right choice. The mistake is using Haiku for everything -- the goal is using it only where it performs well.</p>
+
+  <p>A practical rule: if a task can be solved by a smart junior employee working quickly, Haiku can handle it. If it requires a senior specialist thinking carefully, use Sonnet or Opus.</p>
+
+  <h2 id="sonnet" style="font-family:'Fraunces',serif;color:#1a1208">Claude Sonnet: The Balanced Option (Best ROI for Most Use Cases)</h2>
+
+  <p>Claude Sonnet 4 is Anthropic's flagship production model. It balances capability and cost -- significantly smarter than Haiku, significantly cheaper than Opus. For most AI-powered applications, Sonnet is the right default choice.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">What Sonnet Does Well</h3>
+  <ul>
+    <li><strong>Complex customer support</strong> -- handling multi-turn conversations with context and nuance</li>
+    <li><strong>Content writing and editing</strong> -- blog posts, emails, marketing copy, product descriptions</li>
+    <li><strong>Code review and generation</strong> -- reviewing pull requests, generating functions, explaining code</li>
+    <li><strong>Data analysis</strong> -- interpreting business metrics, identifying patterns, drafting reports</li>
+    <li><strong>Research summaries</strong> -- synthesising multiple sources into coherent summaries</li>
+    <li><strong>Workflow automation logic</strong> -- planning automation steps, writing n8n/Make workflow descriptions</li>
+  </ul>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">Sonnet vs Haiku: When to Upgrade</h3>
+  <p>Upgrade from Haiku to Sonnet when: your task requires consistent tone and brand voice, the output will be published without heavy editing, the query involves reasoning across multiple facts, or accuracy failures have a real cost (wrong information sent to customers).</p>
+
+  <p>At $3/MTok input vs $0.80/MTok for Haiku, Sonnet is 3.75x more expensive. This is worth it for tasks where a bad output from Haiku would require human review and correction -- at which point the "savings" from Haiku disappear anyway.</p>
+
+  <h2 id="opus" style="font-family:'Fraunces',serif;color:#1a1208">Claude Opus: When the Extra Tokens Are Worth It</h2>
+
+  <p>Claude Opus 4 is Anthropic's most capable model. At $15/MTok input and $75/MTok output, it is 18x more expensive than Haiku for input and 19x more expensive for output. This premium is only justified for tasks where maximum quality is critical and volume is low.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">When Opus Is Worth the Cost</h3>
+  <ul>
+    <li><strong>Legal document analysis</strong> -- reviewing contracts, identifying risks, suggesting changes</li>
+    <li><strong>Complex code architecture</strong> -- designing system architecture, reviewing security vulnerabilities</li>
+    <li><strong>Strategic business writing</strong> -- investor decks, executive summaries, high-stakes proposals</li>
+    <li><strong>Advanced research synthesis</strong> -- combining and reasoning across dozens of sources</li>
+    <li><strong>Difficult multi-step reasoning</strong> -- mathematical problem solving, complex diagnosis, strategy planning</li>
+    <li><strong>Creative writing at publication quality</strong> -- long-form content that must be excellent on the first draft</li>
+  </ul>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">When Opus Is Not Worth the Cost</h3>
+  <p>Opus is not worth it for tasks that Sonnet handles well at 80% of the quality. If you are using Opus for email responses, basic data extraction, routine summaries, or high-volume content generation -- you are likely overpaying by 5x to 10x. Run an A/B test: same prompts, Sonnet vs Opus, blind evaluation. Most teams find Sonnet matches Opus quality for 70 to 80% of their tasks.</p>
+
+  <h2 id="reduce" style="font-family:'Fraunces',serif;color:#1a1208">How to Reduce Token Usage in Claude (Practical Techniques)</h2>
+
+  <p>Model choice is the biggest lever, but there are several techniques that reduce token usage regardless of which model you use.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">1. Compress Your System Prompts</h3>
+  <p>Many developers copy-paste long system prompts with repetitive instructions. A 2,000-token system prompt that runs on every call costs $0.0016 on Haiku -- but at 100,000 calls per month, that is $160 per month just for the system prompt. Review your system prompt monthly. Remove redundant sentences. Replace verbose instructions with concise directives. A 500-token system prompt does the same job as a 2,000-token one if written well.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">2. Enable Prompt Caching</h3>
+  <p>Anthropic's prompt caching feature stores frequently used prompt prefixes (like long system prompts or repeated context documents) between API calls. Cached tokens cost 90% less than regular input tokens. If your system prompt is 2,000 tokens and you make 10,000 calls per day, caching saves $14.40 per day on Sonnet -- over $400 per month from one change.</p>
+
+  <div class="mdl-code">// Enable caching for your system prompt
+{
+  "model": "claude-sonnet-4-5",
+  "system": [
+    {
+      "type": "text",
+      "text": "Your long system prompt here...",
+      "cache_control": {"type": "ephemeral"}
+    }
+  ],
+  "messages": [...]
+}</div>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">3. Set max_tokens Explicitly</h3>
+  <p>Claude generates up to its context window by default. For tasks where you need a short response -- a classification label, a yes/no answer, a single sentence -- set max_tokens to a realistic limit. Setting max_tokens to 50 instead of 4096 does not save input tokens, but it prevents runaway output generation that inflates your output token bill.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">4. Use Structured Output Instructions</h3>
+  <p>Instead of asking "Tell me what category this product belongs to," ask "Reply with exactly one word: the product category from this list: [Electronics, Clothing, Food, Other]." The second prompt produces a 1-token response instead of a 50-token explanation. For classification tasks at scale, this alone can reduce output token costs by 90%.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">5. Chunk Long Documents</h3>
+  <p>Claude's 200K token context window is a feature, not an invitation to send everything at once. For document analysis tasks, extract only the relevant sections and send those. A 50,000-token legal contract rarely needs full analysis -- send only the clauses that match the query. This can reduce input tokens by 80% for document-heavy applications.</p>
+
+  <h2 id="real-cost" style="font-family:'Fraunces',serif;color:#1a1208">Real Cost Examples: 1,000 API Calls on Haiku vs Sonnet vs Opus</h2>
+
+  <p>These examples use realistic token counts for common use cases. Input includes system prompt + user message. Output is the Claude response.</p>
+
+  <div style="overflow-x:auto;margin:24px 0;">
+    <table class="mdl-table">
+      <thead>
+        <tr>
+          <th>Use Case</th>
+          <th>Avg Tokens (In/Out)</th>
+          <th>Haiku Cost (1K calls)</th>
+          <th>Sonnet Cost (1K calls)</th>
+          <th>Opus Cost (1K calls)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Customer FAQ response</td>
+          <td>300 in / 150 out</td>
+          <td style="color:#16a34a;font-weight:600;">$0.84</td>
+          <td>$3.15</td>
+          <td>$15.75</td>
+        </tr>
+        <tr>
+          <td>Product description (200 words)</td>
+          <td>200 in / 270 out</td>
+          <td style="color:#16a34a;font-weight:600;">$1.24</td>
+          <td>$4.65</td>
+          <td>$23.25</td>
+        </tr>
+        <tr>
+          <td>Email reply drafting</td>
+          <td>400 in / 200 out</td>
+          <td style="color:#16a34a;font-weight:600;">$1.12</td>
+          <td>$4.20</td>
+          <td>$21.00</td>
+        </tr>
+        <tr>
+          <td>Data extraction from form</td>
+          <td>500 in / 50 out</td>
+          <td style="color:#16a34a;font-weight:600;">$0.60</td>
+          <td>$2.25</td>
+          <td>$11.25</td>
+        </tr>
+        <tr>
+          <td>Blog section draft (400 words)</td>
+          <td>300 in / 540 out</td>
+          <td>$2.40</td>
+          <td style="color:#16a34a;font-weight:600;">$9.00</td>
+          <td>$45.00</td>
+        </tr>
+        <tr>
+          <td>Contract clause analysis</td>
+          <td>2000 in / 500 out</td>
+          <td>$3.60</td>
+          <td>$13.50</td>
+          <td style="color:#16a34a;font-weight:600;">$33.75*</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:13px;color:#72665a;font-family:'DM Mono',monospace;">* Opus is shown here because accuracy is critical for legal work -- though the absolute cost is still highest.</p>
+
+  <h2 id="routing" style="font-family:'Fraunces',serif;color:#1a1208">Model Routing: Using the Right Claude Model for Each Task Type</h2>
+
+  <p>Model routing is the practice of automatically sending each query to the most appropriate model based on what the task requires. It is the single highest-leverage optimisation for teams running Claude at scale.</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">A Simple Routing Framework</h3>
+
+  <div style="overflow-x:auto;margin:24px 0;">
+    <table class="mdl-table">
+      <thead>
+        <tr>
+          <th>Task Type</th>
+          <th>Routing Decision</th>
+          <th>Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Classification (1 of N categories)</td><td>Haiku</td><td>Simple pattern matching, 1-token output</td></tr>
+        <tr><td>Short FAQ answer (under 100 words)</td><td>Haiku</td><td>Factual retrieval, no deep reasoning needed</td></tr>
+        <tr><td>Translation (short text)</td><td>Haiku</td><td>Linguistic task, high Haiku accuracy</td></tr>
+        <tr><td>Content writing (100-500 words)</td><td>Sonnet</td><td>Quality matters, volume is moderate</td></tr>
+        <tr><td>Code generation/review</td><td>Sonnet</td><td>Technical accuracy + reasoning required</td></tr>
+        <tr><td>Multi-turn customer support</td><td>Sonnet</td><td>Context tracking + nuance needed</td></tr>
+        <tr><td>Legal/financial document analysis</td><td>Opus</td><td>Accuracy critical, volume low</td></tr>
+        <tr><td>Complex strategy or architecture</td><td>Opus</td><td>Deep reasoning essential</td></tr>
+        <tr><td>Executive-quality creative writing</td><td>Opus</td><td>Quality paramount over cost</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">How to Implement Routing in Code</h3>
+  <p>The simplest routing approach uses a Haiku call to classify the incoming query, then routes to the appropriate model. A Haiku call costs $0.001 or less -- this overhead is trivial compared to the savings from avoiding Opus on simple queries.</p>
+
+  <div class="mdl-code">// Step 1: Classify query complexity with Haiku
+const complexity = await anthropic.messages.create({
+  model: "claude-haiku-3-5",
+  max_tokens: 10,
+  messages: [{
+    role: "user",
+    content: `Classify this query as SIMPLE, STANDARD, or COMPLEX:\n${userQuery}`
+  }]
+});
+
+// Step 2: Route to appropriate model
+const modelMap = {
+  "SIMPLE": "claude-haiku-3-5",
+  "STANDARD": "claude-sonnet-4-5",
+  "COMPLEX": "claude-opus-4-5"
+};
+
+const model = modelMap[complexity.content[0].text.trim()] || "claude-sonnet-4-5";
+
+// Step 3: Process with selected model
+const response = await anthropic.messages.create({
+  model: model,
+  messages: [{ role: "user", content: userQuery }]
+});</div>
+
+  <h2 id="india-scale" style="font-family:'Fraunces',serif;color:#1a1208">How Much Does Running Claude Cost at Scale? India Developer Examples</h2>
+
+  <p>For Indian developers and startups building on Claude API, here are realistic monthly cost scenarios in both USD and approximate INR (at Rs 83/USD).</p>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">Scenario 1: SaaS Product with 500 Daily Active Users</h3>
+  <p>Each user makes 5 API calls per day with average 400 tokens in / 200 out. That is 2,500 calls per day, 75,000 per month.</p>
+  <ul>
+    <li><strong>All Haiku:</strong> $75/month (Rs 6,225/month)</li>
+    <li><strong>All Sonnet:</strong> $281/month (Rs 23,323/month)</li>
+    <li><strong>All Opus:</strong> $1,406/month (Rs 116,698/month)</li>
+    <li><strong>Routed (70% Haiku, 25% Sonnet, 5% Opus):</strong> ~$148/month (Rs 12,284/month)</li>
+  </ul>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">Scenario 2: Customer Support Chatbot for 100 Chats/Day</h3>
+  <p>Average 8 messages per conversation, 300 tokens each. 800 API calls per day, 24,000 per month.</p>
+  <ul>
+    <li><strong>All Haiku:</strong> $14.40/month (Rs 1,195/month)</li>
+    <li><strong>All Sonnet:</strong> $54/month (Rs 4,482/month)</li>
+    <li><strong>Routed (80% Haiku, 20% Sonnet):</strong> ~$22/month (Rs 1,826/month)</li>
+  </ul>
+
+  <h3 style="font-family:'Fraunces',serif;color:#1a1208">Scenario 3: Content Agency Generating 50 Blog Posts/Month</h3>
+  <p>Each post: 500 tokens input (brief + instructions) + 2,700 tokens output (900-word post). 50 calls per month.</p>
+  <ul>
+    <li><strong>Haiku:</strong> $0.56/month (Rs 46/month) -- but quality may require heavy editing</li>
+    <li><strong>Sonnet:</strong> $2.78/month (Rs 231/month) -- publication-ready quality</li>
+    <li><strong>Opus:</strong> $13.88/month (Rs 1,152/month) -- premium quality, rarely necessary for blog posts</li>
+  </ul>
+
+  <p>For more strategies on reducing Claude API costs, read our guide on <a href="/blog/how-to-use-claude-with-less-tokens-2026" style="color:#d4820a;text-decoration:none;font-weight:600;">how to use Claude with fewer tokens in 2026</a>. To build AI automations using Claude, see our <a href="/ai-agent-automation-services" style="color:#d4820a;text-decoration:none;font-weight:600;">AI agent automation services</a>.</p>
+
+  <h2 style="font-family:'Fraunces',serif;color:#1a1208">References and Further Reading</h2>
+  <ul>
+    <li><a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener" style="color:#d4820a;">Anthropic Claude API Pricing -- Official Page</a></li>
+    <li><a href="https://docs.anthropic.com/en/docs/about-claude/models/overview" target="_blank" rel="noopener" style="color:#d4820a;">Claude Model Overview -- Anthropic Documentation</a></li>
+    <li><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching" target="_blank" rel="noopener" style="color:#d4820a;">Prompt Caching Guide -- Anthropic Documentation</a></li>
+  </ul>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with Digital Marketing and AI?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Indian businesses grow with expert SEO, Google Ads, AI automation, and web development. Delhi NCR focus with global delivery.</p>
+      <div class="mdl-cta-services">
+        <span>SEO and Content Marketing</span>
+        <span>Google Ads and Meta Ads</span>
+        <span>AI Automation and n8n Workflows</span>
+        <span>Website Design and Development</span>
+        <span>Social Media Marketing</span>
+        <span>WhatsApp and CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. 30 minutes. Just results.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq" style="margin-top:60px;">
+    <h2 style="font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2rem);color:#1a1208;margin-bottom:8px;">Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Which Claude model uses the fewest tokens?</h3>
+      <p>Claude Haiku 3.5 is the most token-efficient model at $0.80 per million input tokens and $4.00 per million output tokens. It is 94% cheaper than Claude Opus 4 ($15/$75 per million tokens) and fast enough for real-time applications. It handles 80 to 90% of common tasks well -- FAQ responses, classification, data extraction, and short content generation.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is Claude Haiku good enough for production use?</h3>
+      <p>Yes, for the right tasks. Haiku excels at customer support FAQ answers, data extraction, classification, translation, email subject lines, and routing decisions. It falls short on complex reasoning, nuanced creative writing, and multi-step analysis. For production use, run A/B tests with Haiku and Sonnet on your actual queries to determine which performs adequately for each task type.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How much does Claude cost per 1,000 API calls?</h3>
+      <p>At an average of 400 tokens input and 200 tokens output per call: Haiku costs approximately $0.88 per 1,000 calls, Sonnet costs approximately $3.30 per 1,000 calls, and Opus costs approximately $16.50 per 1,000 calls. Actual cost varies significantly based on your prompt length and response length for each specific use case.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is model routing in Claude?</h3>
+      <p>Model routing automatically sends each query to the most cost-appropriate Claude model based on complexity. Simple tasks go to Haiku (cheapest, fastest), standard tasks to Sonnet (balanced quality and cost), and complex tasks to Opus (maximum capability). Implemented correctly, routing reduces total API bills by 60 to 80% compared to using Opus for all queries.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can I switch Claude models without changing my code?</h3>
+      <p>Yes. The only code change is the model parameter in your API request -- for example, replacing "claude-opus-4-5" with "claude-haiku-3-5". The API structure, authentication, parameters, and response format are identical across all Claude models. You can switch models on a per-call basis, making model routing straightforward to implement in any application.</p>
+    </div>
+  </section>
+
+</article>

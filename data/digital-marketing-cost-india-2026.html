@@ -1,0 +1,781 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --orange: #d4820a;
+    --brown-dark: #1a1208;
+    --cream: #faf6ee;
+    --body-text: #2a221a;
+    --muted: #72665a;
+    --accent-light: #fdf4e3;
+    --border: #e8ddd0;
+  }
+
+  body { background: var(--cream); color: var(--body-text); }
+
+  #mdl-progress {
+    position: fixed; top: 0; left: 0; height: 3px;
+    background: var(--orange); z-index: 9999; width: 0; transition: width .1s;
+  }
+
+  .mdl-breadcrumb {
+    max-width: 820px; margin: 28px auto 0; padding: 0 24px;
+    font-family: 'DM Mono', monospace; font-size: 12px;
+    color: var(--muted); letter-spacing: 0.5px;
+  }
+  .mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+
+  article.mdl-blog {
+    max-width: 820px; margin: 0 auto;
+    padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif;
+    font-size: 17px; line-height: 1.8; color: var(--body-text);
+  }
+
+  .mdl-hero { margin: 32px 0 48px; border-radius: 12px; overflow: hidden; position: relative; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero-caption {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    color: var(--muted); text-align: center; margin-top: 8px; letter-spacing: 0.4px;
+  }
+  .mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .mdl-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); background: rgba(212,130,10,0.1);
+    border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px;
+  }
+  .mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+
+  h1 {
+    font-family: 'Fraunces', serif; font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2;
+    color: var(--brown-dark); margin-bottom: 24px; letter-spacing: -0.5px;
+  }
+  h2 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--brown-dark);
+    margin: 52px 0 16px; line-height: 1.3;
+  }
+  h3 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem); color: var(--brown-dark);
+    margin: 32px 0 12px;
+  }
+
+  p { margin-bottom: 20px; }
+  ul, ol { margin: 0 0 20px 24px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--brown-dark); font-weight: 600; }
+  a { color: var(--orange); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .mdl-aeo-answer {
+    background: #fff8ee;
+    border-left: 4px solid var(--orange);
+    padding: 16px 20px; margin: 24px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 16px; line-height: 1.7; color: var(--body-text);
+  }
+
+  .mdl-toc {
+    background: var(--accent-light); border: 1px solid var(--border);
+    border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+  }
+  .mdl-toc-title {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--orange); margin-bottom: 14px;
+  }
+  .mdl-toc ol { margin: 0 0 0 16px; }
+  .mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+  .mdl-toc a { color: var(--body-text); }
+  .mdl-toc a:hover { color: var(--orange); }
+
+  .mdl-table-wrap { overflow-x: auto; margin: 24px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  thead { background: var(--brown-dark); color: #fff; }
+  th { padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.5px; }
+  td { padding: 11px 16px; border-bottom: 1px solid var(--border); }
+  tbody tr:nth-child(even) { background: var(--accent-light); }
+  tbody tr:hover { background: #fdf0d8; }
+
+  .mdl-callout {
+    background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+    border-radius: 8px; padding: 18px 22px; margin: 24px 0;
+  }
+  .mdl-callout-label {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--orange); margin-bottom: 8px; display: block;
+  }
+
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag {
+    font-family: 'DM Mono', monospace; font-size: 11px;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: #d4820a; display: block; margin-bottom: 16px;
+  }
+  .mdl-cta-inner h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    color: #faf6ee; margin-bottom: 16px;
+  }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span {
+    background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3);
+    color: #f5c97a; font-size: 13px; padding: 6px 14px;
+    border-radius: 4px; font-family: 'DM Mono', monospace;
+  }
+  .mdl-cta-btn {
+    display: inline-block; background: #d4820a; color: #fff !important;
+    font-weight: 700; padding: 14px 32px; border-radius: 6px;
+    text-decoration: none !important; font-size: 15px; margin-bottom: 14px;
+  }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+
+  .mdl-faq { max-width: 820px; margin: 60px auto 0; padding: 0 24px; }
+  .mdl-faq h2 { margin-top: 0; }
+  .mdl-faq-item {
+    border-bottom: 1px solid var(--border); padding: 24px 0;
+  }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 {
+    font-family: 'Fraunces', serif; font-size: 1.1rem;
+    color: var(--brown-dark); margin: 0 0 10px;
+  }
+  .mdl-faq-item p { margin: 0; font-size: 16px; color: var(--body-text); }
+
+  .mdl-refs { margin: 40px 0; }
+  .mdl-refs h2 { margin-top: 0; }
+  .mdl-refs ul { margin-left: 20px; }
+  .mdl-refs li { margin-bottom: 8px; font-size: 15px; }
+
+  @media (max-width: 640px) {
+    article.mdl-blog { padding: 0 16px 60px; }
+    .mdl-breadcrumb { padding: 0 16px; }
+    .mdl-faq { padding: 0 16px; }
+    th, td { padding: 9px 12px; }
+  }
+</style>
+
+<div id="mdl-progress"></div>
+<script>
+  (function() {
+    var bar = document.getElementById('mdl-progress');
+    if (!bar) return;
+    function update() {
+      var s = document.documentElement;
+      var pct = (s.scrollTop || document.body.scrollTop) / ((s.scrollHeight || document.body.scrollHeight) - s.clientHeight) * 100;
+      bar.style.width = Math.min(pct, 100) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-cost-india-2026#article",
+      "headline": "How Much Does Digital Marketing Cost in India 2026? Complete Pricing Guide",
+      "description": "Digital marketing cost in India 2026: SEO from Rs 8,000/mo, Google Ads Rs 15,000+, social media Rs 6,000+. Compare packages, hidden fees and ROI before you hire.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-03T08:00:00+00:00",
+      "dateModified": "2026-06-03T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-cost-india-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2100,
+      "timeRequired": "PT11M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing cost india", "digital marketing pricing india 2026", "SEO cost india", "google ads cost india", "social media marketing price", "digital marketing agency fees", "digital marketing budget india"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Digital Marketing Cost India 2026", "item": "https://www.mayankdigitallabs.in/blog/digital-marketing-cost-india-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does digital marketing cost per month in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital marketing in India costs between Rs 6,000 and Rs 3,00,000 per month depending on the services. A basic SEO plan starts at Rs 8,000/month, social media management at Rs 6,000/month, and a full-service package with SEO, ads, and social media typically runs Rs 40,000 to Rs 1,20,000/month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is digital marketing expensive in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital marketing in India is significantly cheaper than in the US or UK. A full-service agency retainer that costs $3,000/month in the US can be done for Rs 40,000 to Rs 80,000 in India. The cost depends on the agency's experience, your industry competition level, and the scope of services required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cost of SEO in India 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO in India costs Rs 8,000 to Rs 80,000 per month in 2026. Basic local SEO for a small business starts at Rs 8,000/month. Standard SEO for a growing business runs Rs 20,000 to Rs 40,000/month. Advanced SEO for competitive industries or e-commerce typically costs Rs 50,000 to Rs 1,50,000/month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I budget for Google Ads in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Google Ads in India, budget at least Rs 15,000 to Rs 30,000 per month in ad spend for meaningful results. Add 15 to 20 percent of ad spend for agency management fees. For competitive industries like real estate, education, or healthcare, budgets of Rs 50,000 to Rs 2,00,000/month are common."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a freelancer and a digital marketing agency in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A freelancer typically charges Rs 5,000 to Rs 25,000/month and handles one or two services. An agency charges Rs 20,000 to Rs 1,50,000/month and provides a full team covering SEO, ads, content, social media, and reporting. Agencies offer more consistency and accountability but cost more."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Digital Marketing Cost India 2026</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="digital marketing cost India 2026 - team reviewing marketing budget and pricing"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">Photo: Pexels / fauxels</p>
+  </div>
+
+  <div class="mdl-hero-meta">
+    <span class="mdl-tag">Digital Marketing</span>
+    <span class="mdl-date">June 3, 2026</span>
+    <span class="mdl-date">11 min read</span>
+  </div>
+
+  <h1>How Much Does Digital Marketing Cost in India 2026? Complete Pricing Guide</h1>
+
+  <p>
+    Digital marketing cost in India ranges from Rs 6,000 to Rs 3,00,000 per month depending on the services you need.
+    Whether you are a startup looking for basic SEO or an enterprise running Google Ads across multiple cities,
+    understanding actual pricing prevents you from overpaying or hiring the wrong agency.
+    This guide covers every service with real INR price ranges, what affects cost, and how to calculate ROI before signing any contract.
+  </p>
+
+  <div class="mdl-toc">
+    <div class="mdl-toc-title">Table of Contents</div>
+    <ol>
+      <li><a href="#what-is-included">What is included in digital marketing cost?</a></li>
+      <li><a href="#seo-pricing">SEO pricing in India 2026</a></li>
+      <li><a href="#google-ads-cost">Google Ads management cost</a></li>
+      <li><a href="#social-media-pricing">Social media marketing pricing</a></li>
+      <li><a href="#website-development-cost">Website development cost</a></li>
+      <li><a href="#email-marketing-pricing">Email marketing and automation pricing</a></li>
+      <li><a href="#agency-vs-freelancer">Agency vs freelancer vs in-house</a></li>
+      <li><a href="#what-affects-pricing">What affects digital marketing pricing?</a></li>
+      <li><a href="#red-flags">Red flags of cheap agencies in India</a></li>
+      <li><a href="#calculate-roi">How to calculate ROI before signing</a></li>
+    </ol>
+  </div>
+
+  <h2 id="what-is-included">What is Included in Digital Marketing Cost?</h2>
+
+  <div class="mdl-aeo-answer">
+    <p>
+      <strong>Digital marketing cost in India</strong> covers a combination of services including SEO, Google Ads, social media marketing, content creation, website development, email marketing, and analytics reporting.
+      Most businesses pay between Rs 6,000 and Rs 3,00,000 per month depending on the number of services and the agency's experience level.
+    </p>
+  </div>
+
+  <p>
+    When an agency quotes you a monthly retainer, it should cover a defined scope of work. Vague quotes like "full digital marketing for Rs 10,000/month" are a red flag.
+    A proper engagement breaks down into individual services, each with clear deliverables.
+  </p>
+
+  <p>Common services included in digital marketing packages in India:</p>
+  <ul>
+    <li><strong>SEO (Search Engine Optimisation):</strong> On-page, off-page, technical SEO, and content</li>
+    <li><strong>Google Ads (PPC):</strong> Campaign setup, bidding strategy, and ad management</li>
+    <li><strong>Social media marketing:</strong> Content creation and posting on Instagram, Facebook, LinkedIn</li>
+    <li><strong>Content writing:</strong> Blog posts, landing pages, and product descriptions</li>
+    <li><strong>Website design and development:</strong> Building and maintaining your website</li>
+    <li><strong>Email marketing:</strong> Campaigns, automation, and list management</li>
+    <li><strong>Analytics and reporting:</strong> Monthly performance reports and insights</li>
+  </ul>
+
+  <h2 id="seo-pricing">SEO Pricing in India 2026</h2>
+
+  <p>
+    SEO is the most common service Indian businesses invest in. Prices vary enormously based on competition in your industry, the number of keywords being targeted, and whether you need local SEO or national SEO.
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>SEO Tier</th>
+          <th>Monthly Cost (INR)</th>
+          <th>Best For</th>
+          <th>What is Included</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Basic Local SEO</strong></td>
+          <td>Rs 8,000 - Rs 15,000</td>
+          <td>Small businesses, local services</td>
+          <td>Google Business Profile, 5-10 keywords, monthly report</td>
+        </tr>
+        <tr>
+          <td><strong>Standard SEO</strong></td>
+          <td>Rs 20,000 - Rs 40,000</td>
+          <td>Growing businesses, service companies</td>
+          <td>20-50 keywords, technical audit, 4-8 blogs/month, link building</td>
+        </tr>
+        <tr>
+          <td><strong>Advanced SEO</strong></td>
+          <td>Rs 50,000 - Rs 1,50,000</td>
+          <td>E-commerce, competitive industries</td>
+          <td>100+ keywords, full content strategy, authority link building</td>
+        </tr>
+        <tr>
+          <td><strong>Enterprise SEO</strong></td>
+          <td>Rs 1,50,000+</td>
+          <td>Large brands, national campaigns</td>
+          <td>Dedicated team, PR-level link building, custom reporting</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-label">Important Note</span>
+    <p>SEO results take 3 to 6 months to show. Any agency promising "Page 1 in 30 days" for Rs 5,000/month is either running black-hat tactics or misleading you. Both will hurt your site long-term.</p>
+  </div>
+
+  <p>
+    At <a href="/services">Mayank Digital Labs</a>, our SEO packages start at Rs 12,000/month for local businesses in Delhi NCR and go up based on competitive keywords and content volume.
+    We focus on long-term organic growth, not quick-fix tactics that get penalised by Google updates.
+  </p>
+
+  <h2 id="google-ads-cost">Google Ads Management Cost in India</h2>
+
+  <p>
+    Google Ads pricing in India has two components: the ad spend you pay directly to Google, and the management fee you pay the agency.
+    Mixing these up is the biggest budgeting mistake most businesses make.
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Budget Level</th>
+          <th>Monthly Ad Spend</th>
+          <th>Agency Management Fee</th>
+          <th>Total Monthly Cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Starter</td>
+          <td>Rs 15,000 - Rs 30,000</td>
+          <td>Rs 5,000 - Rs 8,000</td>
+          <td>Rs 20,000 - Rs 38,000</td>
+        </tr>
+        <tr>
+          <td>Growth</td>
+          <td>Rs 30,000 - Rs 75,000</td>
+          <td>Rs 8,000 - Rs 15,000</td>
+          <td>Rs 38,000 - Rs 90,000</td>
+        </tr>
+        <tr>
+          <td>Scale</td>
+          <td>Rs 75,000 - Rs 2,00,000</td>
+          <td>Rs 15,000 - Rs 30,000</td>
+          <td>Rs 90,000 - Rs 2,30,000</td>
+        </tr>
+        <tr>
+          <td>Enterprise</td>
+          <td>Rs 2,00,000+</td>
+          <td>10-15% of ad spend</td>
+          <td>Rs 2,20,000+</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Management fees in India typically range from 15 to 25 percent of ad spend for smaller budgets, and drop to 10 to 15 percent at higher spends.
+    Some agencies charge a flat monthly fee instead. Both models are fine as long as the deliverables are clear.
+  </p>
+
+  <p>
+    Google Ads delivers leads within 24 to 48 hours of campaign launch. For businesses that need immediate results while SEO builds up, it is the fastest path to leads.
+    Read our comparison of <a href="/blog/seo-vs-google-ads-which-is-better-2026">SEO vs Google Ads</a> to understand which one you need first.
+  </p>
+
+  <h2 id="social-media-pricing">Social Media Marketing Pricing in India 2026</h2>
+
+  <p>
+    Social media marketing pricing varies based on the number of platforms, posting frequency, and whether the agency handles paid ads in addition to organic content.
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Package</th>
+          <th>Monthly Cost</th>
+          <th>Platforms</th>
+          <th>Posts Per Month</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Basic</td>
+          <td>Rs 6,000 - Rs 12,000</td>
+          <td>1-2 platforms</td>
+          <td>8-12 posts</td>
+        </tr>
+        <tr>
+          <td>Standard</td>
+          <td>Rs 15,000 - Rs 30,000</td>
+          <td>2-3 platforms</td>
+          <td>16-24 posts + stories</td>
+        </tr>
+        <tr>
+          <td>Premium</td>
+          <td>Rs 35,000 - Rs 70,000</td>
+          <td>3-4 platforms</td>
+          <td>30+ posts, reels, stories</td>
+        </tr>
+        <tr>
+          <td>Full Service</td>
+          <td>Rs 75,000 - Rs 1,50,000</td>
+          <td>All platforms + paid ads</td>
+          <td>Strategy + execution + reporting</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    For most Indian businesses, Instagram and Facebook are the highest ROI platforms.
+    LinkedIn matters for B2B companies. YouTube is powerful but requires separate video production budget.
+    A basic two-platform package starting at Rs 6,000/month is sufficient for small businesses just getting started.
+  </p>
+
+  <h2 id="website-development-cost">Website Development Cost in India 2026</h2>
+
+  <p>
+    Website cost is typically a one-time project fee, not a monthly retainer. Maintenance is billed separately.
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Website Type</th>
+          <th>One-Time Cost (INR)</th>
+          <th>Timeline</th>
+          <th>Maintenance/Month</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Simple business website (5-10 pages)</td>
+          <td>Rs 15,000 - Rs 40,000</td>
+          <td>1-2 weeks</td>
+          <td>Rs 2,000 - Rs 5,000</td>
+        </tr>
+        <tr>
+          <td>WordPress business site</td>
+          <td>Rs 30,000 - Rs 80,000</td>
+          <td>2-4 weeks</td>
+          <td>Rs 3,000 - Rs 8,000</td>
+        </tr>
+        <tr>
+          <td>E-commerce (Shopify/WooCommerce)</td>
+          <td>Rs 60,000 - Rs 2,00,000</td>
+          <td>4-8 weeks</td>
+          <td>Rs 5,000 - Rs 15,000</td>
+        </tr>
+        <tr>
+          <td>Custom Next.js / React</td>
+          <td>Rs 1,00,000 - Rs 5,00,000</td>
+          <td>8-16 weeks</td>
+          <td>Rs 10,000 - Rs 30,000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Always separate hosting, domain, and SSL costs from development fees. Hosting in India typically runs Rs 2,000 to Rs 10,000/year.
+    Premium hosting on AWS or Vercel costs more but delivers better performance for SEO.
+  </p>
+
+  <h2 id="email-marketing-pricing">Email Marketing and Automation Pricing</h2>
+
+  <p>
+    Email marketing is one of the highest-ROI channels with an average return of Rs 3,600 for every Rs 100 spent globally.
+    Pricing depends on list size, frequency, and automation complexity.
+  </p>
+
+  <ul>
+    <li><strong>Basic email campaigns:</strong> Rs 5,000 - Rs 12,000/month (up to 4 emails, up to 5,000 subscribers)</li>
+    <li><strong>Standard with automation:</strong> Rs 15,000 - Rs 30,000/month (drip sequences, segmentation)</li>
+    <li><strong>Advanced CRM + email:</strong> Rs 30,000 - Rs 80,000/month (Zoho CRM, HubSpot, full funnel)</li>
+    <li><strong>WhatsApp automation:</strong> Rs 8,000 - Rs 25,000/month (chatbot + broadcast sequences)</li>
+  </ul>
+
+  <p>
+    Tool costs like Mailchimp (Rs 800 to Rs 5,000/month) or Klaviyo are separate from agency fees.
+    Some agencies include tool costs in their package; always clarify this upfront.
+  </p>
+
+  <h2 id="agency-vs-freelancer">Full-Service Agency vs Freelancer vs In-House</h2>
+
+  <p>
+    This is the most important decision for your budget. Each model has different cost structures, risks, and outcomes.
+  </p>
+
+  <div class="mdl-table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Monthly Cost (INR)</th>
+          <th>Best For</th>
+          <th>Risk Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Freelancer</strong></td>
+          <td>Rs 5,000 - Rs 25,000</td>
+          <td>Startups, single-service needs</td>
+          <td>High (single point of failure)</td>
+        </tr>
+        <tr>
+          <td><strong>Boutique Agency</strong></td>
+          <td>Rs 20,000 - Rs 80,000</td>
+          <td>SMBs wanting full coverage</td>
+          <td>Medium</td>
+        </tr>
+        <tr>
+          <td><strong>Full-Service Agency</strong></td>
+          <td>Rs 80,000 - Rs 3,00,000</td>
+          <td>Growing brands, competitive industries</td>
+          <td>Low (team structure)</td>
+        </tr>
+        <tr>
+          <td><strong>In-House Team</strong></td>
+          <td>Rs 1,20,000 - Rs 5,00,000</td>
+          <td>Large enterprises</td>
+          <td>Low (direct control)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    For most businesses with a marketing budget under Rs 1,00,000/month, a boutique agency delivers the best value.
+    You get a team instead of one person, proper processes, and accountability.
+    Freelancers work well for specific one-off tasks like designing a logo or writing 10 blog posts.
+  </p>
+
+  <h2 id="what-affects-pricing">What Affects Digital Marketing Pricing?</h2>
+
+  <p>Four factors drive pricing variance more than anything else:</p>
+
+  <h3>1. Industry Competition</h3>
+  <p>
+    Real estate, healthcare, education, and fintech are highly competitive niches in India.
+    Ranking for "real estate agent Mumbai" requires far more SEO effort than "handmade pottery Jaipur."
+    Higher competition means more content, more links, more time, which means higher cost.
+  </p>
+
+  <h3>2. Your Goals and Timeline</h3>
+  <p>
+    Wanting 100 leads per month in 60 days requires aggressive paid campaigns.
+    Wanting steady organic traffic over 12 months requires patient SEO investment.
+    Faster results always cost more.
+  </p>
+
+  <h3>3. Geographic Targeting</h3>
+  <p>
+    Local campaigns targeting one city cost less than national campaigns.
+    A Delhi-only Google Ads campaign runs on Rs 15,000 to Rs 30,000/month.
+    A pan-India campaign covering 10 cities needs Rs 1,00,000 to Rs 5,00,000/month in ad spend alone.
+  </p>
+
+  <h3>4. Agency Location and Experience</h3>
+  <p>
+    Agencies in Mumbai and Gurugram charge 20 to 40 percent more than agencies in Tier 2 cities.
+    Experience matters: a 5-year agency with proven case studies justifies higher fees because their results are faster and more reliable.
+    A new agency offering rock-bottom prices is often learning on your budget.
+  </p>
+
+  <h2 id="red-flags">Red Flags of Cheap Agencies in India</h2>
+
+  <p>
+    Price alone should never be your selection criteria. Cheap digital marketing in India almost always means one of these problems:
+  </p>
+
+  <ul>
+    <li><strong>Guaranteed rankings:</strong> No one can guarantee Google rankings. Algorithm changes constantly.</li>
+    <li><strong>No case studies:</strong> Legitimate agencies show real client results with data.</li>
+    <li><strong>Unclear reporting:</strong> Monthly reports should show rankings, traffic, leads, and conversions, not just "activities completed."</li>
+    <li><strong>Lock-in contracts without exit clauses:</strong> Quality agencies offer 3-month trials, not 12-month lock-ins.</li>
+    <li><strong>One person doing everything:</strong> SEO, ads, social media, web, and content all require specialists, not a single generalist charging Rs 8,000/month.</li>
+    <li><strong>Buying fake followers or reviews:</strong> This violates platform terms and gets accounts banned.</li>
+    <li><strong>No Google Analytics or GSC access:</strong> If they refuse to share data access, they are hiding poor performance.</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <span class="mdl-callout-label">Quick Test</span>
+    <p>Before hiring any digital marketing agency in India, Google their own business name. Do they rank? Do they have reviews? Do they have a blog with recent content? If they cannot market themselves effectively, they cannot market you.</p>
+  </div>
+
+  <h2 id="calculate-roi">How to Calculate ROI Before Signing a Contract</h2>
+
+  <p>
+    Before committing to any digital marketing budget, run this simple ROI calculation:
+  </p>
+
+  <ol>
+    <li><strong>Estimate monthly visits:</strong> Ask the agency what traffic they expect to drive in 6 months</li>
+    <li><strong>Apply conversion rate:</strong> Average website conversion rate in India is 1 to 3 percent</li>
+    <li><strong>Calculate leads:</strong> 1,000 visits x 2% conversion = 20 leads/month</li>
+    <li><strong>Apply close rate:</strong> If your sales team closes 25% of leads, that is 5 customers/month</li>
+    <li><strong>Calculate revenue:</strong> 5 customers x average order value = monthly revenue from digital marketing</li>
+    <li><strong>Compare against cost:</strong> If revenue exceeds the marketing investment, the ROI is positive</li>
+  </ol>
+
+  <p>
+    Example for a B2B software company charging Rs 50,000/year per customer:
+    5 new customers/month = Rs 2,50,000/month revenue from a Rs 40,000/month marketing investment.
+    That is a 525% ROI, which is an excellent return.
+  </p>
+
+  <p>
+    Want to understand how paid and organic strategies compare in terms of ROI timeline?
+    Our guide on <a href="/blog/seo-vs-google-ads-which-is-better-2026">SEO vs Google Ads in 2026</a> breaks down the full cost comparison.
+    For businesses in Gurugram, also see <a href="/blog/choose-digital-marketing-agency-gurugram-2026">how to choose the right digital marketing agency in Gurugram</a>.
+  </p>
+
+  <p>
+    Visit our <a href="/services">services page</a> or <a href="/pricing">pricing page</a> for transparent packages with deliverables listed against every tier.
+  </p>
+
+  <section class="mdl-refs">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://ads.google.com/intl/en_in/home/how-it-works/" target="_blank" rel="noopener">Google Ads: How It Works - Official Google documentation</a></li>
+      <li><a href="https://moz.com/beginners-guide-to-seo" target="_blank" rel="noopener">Moz Beginner's Guide to SEO - Comprehensive SEO fundamentals</a></li>
+      <li><a href="https://searchengineland.com/guide/what-is-seo" target="_blank" rel="noopener">Search Engine Land: What is SEO - Industry reference</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with Digital Marketing Pricing?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help businesses across India grow with expert SEO, Google Ads, web development, and AI automation. Delhi NCR focus with global delivery.</p>
+      <div class="mdl-cta-services">
+        <span>SEO and Content Marketing</span>
+        <span>Google Ads and Meta Ads</span>
+        <span>AI Automation and n8n Workflows</span>
+        <span>Website Design and Development</span>
+        <span>Social Media Marketing</span>
+        <span>WhatsApp and CRM Automation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. 30 minutes. Just results.</p>
+    </div>
+  </section>
+
+</article>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>How much does digital marketing cost per month in India?</h3>
+    <p>Digital marketing in India costs between Rs 6,000 and Rs 3,00,000 per month depending on services. A basic SEO plan starts at Rs 8,000/month. Social media management starts at Rs 6,000/month. A full-service package with SEO, Google Ads, and social media typically runs Rs 40,000 to Rs 1,20,000/month.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>Is digital marketing expensive in India?</h3>
+    <p>Digital marketing in India is significantly cheaper than in the US or UK. A full-service agency retainer that costs $3,000/month in the US can be done for Rs 40,000 to Rs 80,000 in India. Cost depends on the agency's experience, your industry competition level, and the scope of services required.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What is the cost of SEO in India 2026?</h3>
+    <p>SEO in India costs Rs 8,000 to Rs 80,000 per month in 2026. Basic local SEO starts at Rs 8,000/month. Standard SEO for a growing business runs Rs 20,000 to Rs 40,000/month. Advanced SEO for competitive industries or e-commerce typically costs Rs 50,000 to Rs 1,50,000/month.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How much should I budget for Google Ads in India?</h3>
+    <p>Budget at least Rs 15,000 to Rs 30,000 per month in ad spend for meaningful results. Add 15 to 20 percent of ad spend for agency management fees. For competitive industries like real estate, education, or healthcare, budgets of Rs 50,000 to Rs 2,00,000/month are common.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What is the difference between a freelancer and a digital marketing agency in India?</h3>
+    <p>A freelancer typically charges Rs 5,000 to Rs 25,000/month and handles one or two services. An agency charges Rs 20,000 to Rs 1,50,000/month and provides a full team covering SEO, ads, content, social media, and reporting. Agencies offer more consistency and accountability but cost more.</p>
+  </div>
+</section>

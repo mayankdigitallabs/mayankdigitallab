@@ -1,0 +1,580 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+#mdl-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: #d4820a; z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+}
+.mdl-article {
+  max-width: 820px; margin: 0 auto; padding: 0 24px 60px;
+  font-family: 'Instrument Sans', sans-serif; color: #2a221a;
+  font-size: 17px; line-height: 1.75; background: #faf6ee;
+}
+.mdl-article h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #1a1208; line-height: 1.2; margin: 40px 0 20px;
+}
+.mdl-article h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #1a1208; margin: 48px 0 16px; line-height: 1.3;
+}
+.mdl-article h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: #1a1208; margin: 32px 0 12px;
+}
+.mdl-article p { margin: 0 0 18px; }
+.mdl-article ul, .mdl-article ol { margin: 0 0 20px 24px; padding: 0; }
+.mdl-article li { margin-bottom: 8px; }
+.mdl-article a { color: #d4820a; text-decoration: underline; text-underline-offset: 3px; }
+.mdl-article a:hover { color: #b86e08; }
+.mdl-article strong { color: #1a1208; }
+.mdl-article table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+.mdl-article th {
+  background: #1a1208; color: #faf6ee; padding: 12px 16px;
+  text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.5px;
+}
+.mdl-article td { padding: 10px 16px; border-bottom: 1px solid rgba(26,18,8,0.1); }
+.mdl-article tr:nth-child(even) td { background: rgba(212,130,10,0.05); }
+.mdl-hero-img { width: 100%; height: auto; border-radius: 8px; margin: 24px 0 8px; display: block; }
+.mdl-article figcaption {
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #72665a; text-align: center; margin-bottom: 32px;
+}
+.mdl-toc {
+  background: #fff8ee; border: 1px solid rgba(212,130,10,0.25);
+  border-radius: 8px; padding: 24px 28px; margin: 32px 0;
+}
+.mdl-toc h2 {
+  font-family: 'DM Mono', monospace; font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: #d4820a; margin: 0 0 14px !important;
+}
+.mdl-toc ol { margin: 0; padding-left: 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-toc a { color: #2a221a; text-decoration: none; }
+.mdl-toc a:hover { color: #d4820a; }
+.mdl-aeo-answer {
+  background: #fff8ee; border-left: 4px solid #d4820a;
+  padding: 16px 20px; margin: 24px 0;
+  border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a;
+}
+.mdl-callout {
+  background: rgba(212,130,10,0.08); border-left: 3px solid #d4820a;
+  padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; font-size: 15px;
+}
+.mdl-breadcrumb {
+  max-width: 820px; margin: 20px auto 0; padding: 0 24px;
+  font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px;
+}
+.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 0 auto; padding: 0 24px 60px; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 2rem); color: #1a1208; margin: 48px 0 24px; }
+.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+.mdl-faq-item p { margin: 0; font-size: 15px; line-height: 1.7; color: #2a221a; }
+</style>
+
+<div id="mdl-progress"></div>
+<script>
+(function() {
+  var bar = document.getElementById('mdl-progress');
+  if (!bar) return;
+  function update() {
+    var s = document.documentElement, b = document.body;
+    var st = s.scrollTop || b.scrollTop;
+    var sh = s.scrollHeight || b.scrollHeight;
+    var ch = s.clientHeight || b.clientHeight;
+    var pct = sh > ch ? (st / (sh - ch)) * 100 : 0;
+    bar.style.width = pct + '%';
+  }
+  document.addEventListener('scroll', update, { passive: true });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/what-to-expect-digital-marketing-agency-90-days#article",
+      "headline": "What to Expect from a Digital Marketing Agency in the First 90 Days",
+      "description": "What to expect from a digital marketing agency in the first 90 days: month-by-month milestones, key metrics to track and honest results timeline for India.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-03T08:00:00+00:00",
+      "dateModified": "2026-06-03T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/what-to-expect-digital-marketing-agency-90-days"
+      },
+      "inLanguage": "en",
+      "wordCount": 1950,
+      "timeRequired": "PT10M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency first 90 days", "what to expect from digital marketing agency", "digital marketing agency India", "agency onboarding", "digital marketing results timeline", "hiring digital marketing agency India 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Digital Marketing Agency First 90 Days", "item": "https://www.mayankdigitallabs.in/blog/what-to-expect-digital-marketing-agency-90-days" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I expect from a digital marketing agency in the first month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In month 1, a good agency will complete a full audit of your website, ad accounts, and social profiles. They will set up tracking (Google Analytics 4, GSC, pixel), define your target audience, and present a 90-day strategy. You should not expect leads or rankings yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to see results from a digital marketing agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paid ads (Google Ads, Meta Ads) can generate first leads within 2 to 4 weeks of going live. SEO takes 3 to 6 months for first rankings. Social media takes 60 to 90 days for consistent engagement. Most businesses see measurable combined results by the end of month 3."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a digital marketing agency promises results in 30 days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Be cautious. Paid ad results in 30 days are possible. SEO results in 30 days are not. An agency promising first-page Google rankings in 30 days is either misleading you or planning to use black-hat tactics that will hurt your site long-term."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What metrics should I track at the 90-day mark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Key 90-day metrics: organic impressions and clicks in GSC, cost per lead from paid campaigns, website conversion rate, keyword ranking positions, email or WhatsApp lead volume, and return on ad spend (ROAS) for ecommerce. These tell you whether the strategy is working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I provide to a new digital marketing agency at onboarding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Provide: Google Analytics 4 and Search Console access, Meta Business Manager access, brand guidelines and logo files, your top 5 competitors' URLs, any past campaign data, your ideal customer profile, and a clear budget and monthly spend limit per channel."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Digital Marketing Agency First 90 Days</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Digital marketing agency team reviewing 90-day strategy on laptop in office"
+      width="1200" height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>The first 90 days with a digital marketing agency are about building, not harvesting.</figcaption>
+  </figure>
+
+  <h1>What to Expect from a Digital Marketing Agency in the First 90 Days</h1>
+
+  <div class="mdl-meta-row" style="font-family:'DM Mono',monospace;font-size:12px;color:#72665a;margin-bottom:32px;display:flex;flex-wrap:wrap;gap:12px;">
+    <span>By Mayank Digital Labs</span>
+    <span>·</span>
+    <span>June 3, 2026</span>
+    <span>·</span>
+    <span>10 min read</span>
+    <span>·</span>
+    <span>Digital Marketing</span>
+  </div>
+
+  <p>
+    You have just signed with a <strong>digital marketing agency</strong>. The contract is done, the first invoice is paid. Now what? Most business owners do not know what realistic expectations look like in the first 90 days. They either expect too much too soon or do not know what questions to ask.
+  </p>
+
+  <p>
+    This guide gives you a month-by-month breakdown of what a responsible digital marketing agency should be doing, what you should be receiving, and what genuine red flags look like along the way.
+  </p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>TABLE OF CONTENTS</h2>
+    <ol>
+      <li><a href="#why-not-leads">Why the first 90 days are not about leads</a></li>
+      <li><a href="#days-1-30">Days 1 to 30: onboarding, audit, and strategy</a></li>
+      <li><a href="#days-31-60">Days 31 to 60: execution begins</a></li>
+      <li><a href="#days-61-90">Days 61 to 90: first data and early wins</a></li>
+      <li><a href="#metrics">Metrics to track at the end of 90 days</a></li>
+      <li><a href="#no-results">What if you see no results after 90 days?</a></li>
+      <li><a href="#honest-conversation">The honest conversation most agencies avoid</a></li>
+      <li><a href="#questions">Questions to ask at the 90-day review</a></li>
+      <li><a href="#red-flags">Red flags at day 30, 60, and 90</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="why-not-leads">Why the First 90 Days Are Not About Leads (and Why That Is Okay)</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>The first 90 days</strong> with a digital marketing agency follow a clear pattern: Days 1 to 30 focus on setup and audit. Days 31 to 60 shift to execution and initial data collection. Days 61 to 90 bring first measurable results and early optimisation. Leads come after the foundation is solid.</p>
+  </div>
+
+  <p>
+    Most businesses that leave agencies early do so because they expected leads in week 2. The confusion is understandable. You are paying money. You want results. But digital marketing channels have their own timelines that no agency can compress without cutting corners.
+  </p>
+
+  <p>
+    Think of the first 90 days as building the engine, not driving the car. An agency that skips audit and setup to generate quick-win leads is sacrificing your long-term performance for short-term optics.
+  </p>
+
+  <p>
+    Paid ads are the exception. A well-structured Google Ads or Meta Ads campaign can generate first inquiries within 2 to 3 weeks of going live. But even paid ads need setup time to find the right audiences and optimise bidding.
+  </p>
+
+  <h2 id="days-1-30">Days 1 to 30: Onboarding, Audit, and Strategy Phase</h2>
+
+  <p>
+    The first month is the most admin-heavy. Most of the work is invisible to you. Here is what a professional agency should be doing behind the scenes.
+  </p>
+
+  <h3>What the Agency Is Doing</h3>
+  <ul>
+    <li>Full website audit: technical health, page speed, broken links, Core Web Vitals</li>
+    <li>Google Analytics 4 and Google Search Console audit and clean setup</li>
+    <li>Meta Business Manager and ad account audit (or fresh setup)</li>
+    <li>Competitor analysis: who ranks for your keywords, who runs ads targeting your customers</li>
+    <li>Keyword research for SEO and paid campaigns</li>
+    <li>Brand messaging and tone of voice workshop</li>
+    <li>90-day strategy presentation with channel-by-channel plan</li>
+    <li>Google Business Profile audit and optimisation for local search</li>
+  </ul>
+
+  <h3>What You Should Provide</h3>
+  <ul>
+    <li>Access to all digital properties: GA4, GSC, Meta, Google Ads, website CMS</li>
+    <li>Brand guidelines, logo files, brand colours</li>
+    <li>List of top 5 direct competitors</li>
+    <li>Your ideal customer profile: age, location, income, pain points</li>
+    <li>Past campaign data (if any)</li>
+    <li>Monthly budget limits per channel</li>
+  </ul>
+
+  <h3>Realistic Expectations at Day 30</h3>
+  <ul>
+    <li>A detailed audit report delivered to you</li>
+    <li>A 90-day strategy document with timeline and KPIs</li>
+    <li>All tracking tools set up and verified</li>
+    <li>No significant traffic or lead changes yet. That is completely normal.</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>Red flag at day 30:</strong> If the agency has not shared an audit report and a written strategy by end of week 4, something is wrong. You should not be in the dark about what is being planned.
+  </div>
+
+  <h2 id="days-31-60">Days 31 to 60: Execution Begins</h2>
+
+  <p>
+    Month 2 is where the agency shifts from planning to doing. Campaigns go live. Content starts publishing. Technical fixes get implemented. This is when your investment starts turning into activity.
+  </p>
+
+  <h3>What Happens in Month 2</h3>
+  <ul>
+    <li><strong>SEO:</strong> On-page optimisations go live. First batch of blog posts published. Internal linking structure implemented. Technical fixes (sitemap, speed, crawl errors) deployed.</li>
+    <li><strong>Google Ads:</strong> Campaign structure set up, ad copy written, landing pages reviewed, bidding strategy configured. First campaigns go live in week 5 or 6.</li>
+    <li><strong>Meta Ads:</strong> Audiences built, creatives designed, pixel verified, campaign launched. A/B testing on ad creatives begins.</li>
+    <li><strong>Social Media:</strong> Content calendar approved and first 4 weeks of posts scheduled. Engagement monitoring begins.</li>
+  </ul>
+
+  <h3>What to Expect from Your Data</h3>
+  <p>
+    By end of month 2, your Google Search Console will begin showing impressions for new keywords being targeted. Paid ad campaigns will have first cost and conversion data. You will start seeing whether the initial audience targeting was accurate.
+  </p>
+
+  <p>
+    This is also when the agency should start sharing weekly reports. If they are not, ask for them. You are paying for transparency.
+  </p>
+
+  <h2 id="days-61-90">Days 61 to 90: First Data, Optimisation, and Early Wins</h2>
+
+  <p>
+    Month 3 is the first time you can make informed judgements about what is working. There is enough data to optimise. Paid campaigns have been running for 4 to 6 weeks. SEO content has been indexed.
+  </p>
+
+  <h3>Paid Ads Optimisation</h3>
+  <ul>
+    <li>Pausing underperforming ad sets and keywords</li>
+    <li>Scaling budget to campaigns showing positive ROAS</li>
+    <li>Refining audience targeting based on conversion data</li>
+    <li>Testing new ad creatives if initial ones underperformed</li>
+  </ul>
+
+  <h3>SEO Early Signals</h3>
+  <ul>
+    <li>Long-tail keywords starting to appear in GSC reports</li>
+    <li>Impressions growing week over week</li>
+    <li>First low-competition keywords may appear on page 2 or 3</li>
+    <li>Blog content from month 2 begins picking up traffic</li>
+  </ul>
+
+  <h3>Social Media and Content</h3>
+  <ul>
+    <li>Organic follower growth should be visible</li>
+    <li>Post engagement rates established as a baseline</li>
+    <li>Any viral or high-performing content identified and used as a template</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>Honest expectation:</strong> By day 90, you should see first paid leads and a clear upward SEO trend. You should not yet expect SEO to be your primary lead source. That happens in months 6 to 9.
+  </div>
+
+  <h2 id="metrics">Metrics to Track at the End of 90 Days</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Metric</th>
+        <th>Target (Day 90)</th>
+        <th>Red Flag</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>GSC Impressions</td>
+        <td>Growing month over month</td>
+        <td>Flat or declining from month 1 baseline</td>
+      </tr>
+      <tr>
+        <td>GSC Clicks</td>
+        <td>First organic clicks appearing</td>
+        <td>Zero clicks after 90 days of SEO work</td>
+      </tr>
+      <tr>
+        <td>Paid Ad Cost Per Lead</td>
+        <td>Below your target CPL</td>
+        <td>CPL higher than your product/service margin</td>
+      </tr>
+      <tr>
+        <td>Website Conversion Rate</td>
+        <td>2-4% for lead gen sites</td>
+        <td>Under 1% with no optimisation plan shared</td>
+      </tr>
+      <tr>
+        <td>Keywords Ranking</td>
+        <td>5-15 keywords in top 50 positions</td>
+        <td>Zero keyword movement after 3 months</td>
+      </tr>
+      <tr>
+        <td>Social Engagement Rate</td>
+        <td>Improving from week 1 baseline</td>
+        <td>Declining or no change despite content</td>
+      </tr>
+      <tr>
+        <td>Leads Generated</td>
+        <td>Paid: 10+ leads; SEO: 0-3 leads normal</td>
+        <td>Paid campaigns with zero leads in 60 days</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="no-results">What If You See No Results After 90 Days?</h2>
+
+  <p>
+    Zero results after 90 days is not automatically the agency's fault. But it does warrant an honest conversation. Here is how to diagnose the situation.
+  </p>
+
+  <h3>When to Be Patient</h3>
+  <ul>
+    <li>SEO for competitive industries often takes 6 to 12 months. Three months of slow progress is normal in high-competition niches.</li>
+    <li>A new website with no prior domain authority will be slower than an established site.</li>
+    <li>If your industry has very high CPLs (real estate, B2B SaaS), the paid learning curve takes longer.</li>
+  </ul>
+
+  <h3>When to Be Concerned</h3>
+  <ul>
+    <li>No tracking tools were set up and you cannot verify any data</li>
+    <li>Agency is not responding to your report requests</li>
+    <li>Paid ad campaigns have spent your budget with zero leads and no adjustment</li>
+    <li>No content has been published after 90 days of an SEO retainer</li>
+    <li>No written strategy or KPI document was ever shared</li>
+  </ul>
+
+  <h2 id="honest-conversation">The Honest Conversation Most Agencies Avoid</h2>
+
+  <p>
+    Most agencies win clients by showing their best case studies. They show the client who went from zero to 10x ROI in 3 months. They do not show the client in a competitive industry who took 9 months to break even.
+  </p>
+
+  <p>
+    The truth about digital marketing is this: results depend on your website quality, your offer, your competition, your budget, and market timing. An agency can optimise all of these factors. But it cannot control them entirely.
+  </p>
+
+  <p>
+    A good agency will tell you upfront what is realistic for your specific situation. It will not promise page 1 in 30 days. It will not guarantee a specific number of leads without knowing your conversion rate. And it will be transparent with data, even when the data is disappointing.
+  </p>
+
+  <p>
+    At <strong>Mayank Digital Labs</strong>, every new client gets a written strategy document by end of week 4, weekly reports from day 30, and honest conversations when campaigns need adjustment. Visit our <a href="/services">services page</a> to see how we structure client engagements.
+  </p>
+
+  <h2 id="questions">Questions to Ask Your Agency at the 90-Day Review</h2>
+
+  <p>
+    The 90-day review is the most important conversation you will have with your agency in the first year. Come prepared.
+  </p>
+
+  <ul>
+    <li>What were the 3 most important improvements made in the last 90 days?</li>
+    <li>Which channels are showing the best return so far?</li>
+    <li>What is the cost per lead from paid campaigns this month versus last month?</li>
+    <li>How many keywords are we now ranking for in the top 50 positions?</li>
+    <li>What was the biggest challenge and how was it addressed?</li>
+    <li>What is the strategy for months 4 through 6?</li>
+    <li>Are we on track for the KPIs agreed at onboarding?</li>
+  </ul>
+
+  <p>
+    If your agency cannot answer these questions with data, that is a problem. Results do not need to be spectacular at day 90. But the agency must be able to show clear progress and a clear path forward.
+  </p>
+
+  <h2 id="red-flags">Red Flags at Day 30, Day 60, and Day 90</h2>
+
+  <h3>Red Flags at Day 30</h3>
+  <ul>
+    <li>No audit report delivered</li>
+    <li>No written 90-day strategy document</li>
+    <li>Access credentials still not set up for all accounts</li>
+    <li>No dedicated point of contact assigned to your account</li>
+  </ul>
+
+  <h3>Red Flags at Day 60</h3>
+  <ul>
+    <li>Paid campaigns went live with zero A/B testing planned</li>
+    <li>No content published under an SEO retainer</li>
+    <li>No weekly reports shared despite the retainer including reporting</li>
+    <li>Agency cannot explain where your ad budget was spent</li>
+  </ul>
+
+  <h3>Red Flags at Day 90</h3>
+  <ul>
+    <li>No data to show for any channel at all</li>
+    <li>Paid campaigns have spent full budget with zero leads and no explanation</li>
+    <li>SEO impressions have not moved from baseline</li>
+    <li>Agency asking for more budget before explaining poor results from current budget</li>
+    <li>Pushback when you ask for raw data access to your own accounts</li>
+  </ul>
+
+  <div class="mdl-callout">
+    <strong>Your accounts are yours:</strong> You should always have direct owner-level access to your Google Analytics, Google Ads, Meta Business Manager, and Search Console. Never let an agency hold your accounts hostage.
+  </div>
+
+  <p>
+    For a deeper understanding of what good SEO strategy looks like, read our <a href="/blog/how-long-seo-takes-results-india-2026">honest guide to how long SEO takes in India</a>. And when you are ready to talk to an agency you can trust, <a href="/contact">contact us here</a>.
+  </p>
+
+  <h2>References and Further Reading</h2>
+  <ul>
+    <li><a href="https://support.google.com/analytics/answer/9304153" target="_blank" rel="noopener">Google Analytics 4: Getting Started Guide</a></li>
+    <li><a href="https://ads.google.com/intl/en_in/home/resources/" target="_blank" rel="noopener">Google Ads Resource Centre</a></li>
+    <li><a href="https://www.facebook.com/business/help" target="_blank" rel="noopener">Meta Business Help Centre</a></li>
+  </ul>
+
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Growing Your Business Online?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we help businesses across India grow with expert SEO, Google Ads, web development, and AI automation. Delhi NCR focus with global delivery.</p>
+    <div class="mdl-cta-services">
+      <span>SEO and Content Marketing</span>
+      <span>Google Ads and Meta Ads</span>
+      <span>AI Automation and n8n Workflows</span>
+      <span>Website Design and Development</span>
+      <span>Social Media Marketing</span>
+      <span>WhatsApp and CRM Automation</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+    <p class="mdl-cta-sub">No commitment. 30 minutes. Just results.</p>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="mdl-faq-item">
+    <h3>What should I expect from a digital marketing agency in the first month?</h3>
+    <p>In month 1, a good agency completes a full audit of your website, ad accounts, and social profiles. They set up tracking tools, define your target audience, and present a 90-day strategy. Do not expect leads or rankings yet. Foundation work is the priority.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>How long does it take to see results from a digital marketing agency?</h3>
+    <p>Paid ads (Google Ads, Meta) can generate first leads within 2 to 4 weeks of launch. SEO takes 3 to 6 months for first rankings. Social media takes 60 to 90 days for consistent engagement. Most businesses see measurable combined results by end of month 3.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What if a digital marketing agency promises results in 30 days?</h3>
+    <p>Be cautious. Paid ad results in 30 days are possible. SEO results in 30 days are not. Any agency promising first-page Google rankings in 30 days is either misleading you or using tactics that will damage your site long-term.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What metrics should I track at the 90-day mark?</h3>
+    <p>Track organic impressions and clicks in GSC, cost per lead from paid campaigns, website conversion rate, keyword ranking positions, and return on ad spend for ecommerce. These metrics show whether the strategy is working or needs adjustment.</p>
+  </div>
+
+  <div class="mdl-faq-item">
+    <h3>What should I provide to a new digital marketing agency at onboarding?</h3>
+    <p>Provide GA4 and Search Console access, Meta Business Manager access, brand guidelines, your top competitors' URLs, past campaign data, your ideal customer profile, and a clear monthly spend limit per channel.</p>
+  </div>
+</section>
