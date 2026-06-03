@@ -104,14 +104,7 @@ const contactLocalBusinessSchema = {
     latitude: "28.4595",
     longitude: "77.0266"
   },
-  hasMap: `https://maps.google.com/?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}`,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "40",
-    bestRating: "5",
-    worstRating: "1"
-  }
+  hasMap: `https://maps.google.com/?q=${encodeURIComponent(siteConfig.mapEmbedQuery)}`
 };
 
 const contactFaqSchema = {

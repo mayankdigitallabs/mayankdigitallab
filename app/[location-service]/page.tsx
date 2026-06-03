@@ -227,7 +227,6 @@ export default async function LocationServicePage(
           { "@type": "City", name: loc.city },
           { "@type": "AdministrativeArea", name: "Delhi NCR" },
         ],
-        aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "40", bestRating: "5" },
       },
       {
         "@type": "BreadcrumbList",
