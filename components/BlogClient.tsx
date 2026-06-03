@@ -277,6 +277,38 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-mathura-2026":
     "https://images.pexels.com/photos/3760200/pexels-photo-3760200.jpeg?auto=compress&cs=tinysrgb&w=800",
 
+  // ── UP Major Cities - Batch 2 ──
+  // Tourism, leather, hospitality: Agra digital marketing
+  "digital-marketing-agency-agra-2026":
+    "https://images.pexels.com/photos/3184322/pexels-photo-3184322.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Leather, FMCG, manufacturing: Kanpur digital marketing
+  "digital-marketing-agency-kanpur-2026":
+    "https://images.pexels.com/photos/3184323/pexels-photo-3184323.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sports goods, manufacturing: Meerut digital marketing
+  "digital-marketing-agency-meerut-2026":
+    "https://images.pexels.com/photos/3184324/pexels-photo-3184324.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Furniture, Zardozi embroidery: Bareilly digital marketing
+  "digital-marketing-agency-bareilly-2026":
+    "https://images.pexels.com/photos/3184326/pexels-photo-3184326.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Lock manufacturers, hardware: Aligarh digital marketing
+  "digital-marketing-agency-aligarh-2026":
+    "https://images.pexels.com/photos/3184327/pexels-photo-3184327.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Brass handicrafts, Pital Nagri: Moradabad digital marketing
+  "digital-marketing-agency-moradabad-2026":
+    "https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Wood carving, furniture exports: Saharanpur digital marketing
+  "digital-marketing-agency-saharanpur-2026":
+    "https://images.pexels.com/photos/3184329/pexels-photo-3184329.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Historical tourism, manufacturing: Jhansi digital marketing
+  "digital-marketing-agency-jhansi-2026":
+    "https://images.pexels.com/photos/3184330/pexels-photo-3184330.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sugar, steel, industrial: Muzaffarnagar digital marketing
+  "digital-marketing-agency-muzaffarnagar-2026":
+    "https://images.pexels.com/photos/3184331/pexels-photo-3184331.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // NCR manufacturing, real estate: Faridabad digital marketing
+  "digital-marketing-agency-faridabad-2026":
+    "https://images.pexels.com/photos/3184332/pexels-photo-3184332.jpeg?auto=compress&cs=tinysrgb&w=800",
+
   // ── Uttarakhand location pages ──
   // Mountain city business team: Dehradun digital marketing
   "digital-marketing-agency-dehradun-2026":
