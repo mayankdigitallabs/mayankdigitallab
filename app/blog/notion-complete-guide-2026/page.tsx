@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Notion AI Features & Updates 2026",
-  description: "Notion 2026 - new AI features, database automation, tabs, pricing changes, and top alternatives. Set up Notion fast and get the most from its new AI tools.",
+  title: "Notion Complete Guide 2026: Setup & AI",
+  description: "Notion 2026 complete guide: set up workspaces, master AI tools, automate databases, and pick the best plan. Includes top alternatives and pricing compared.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
   },
   openGraph: {
-    title: "Notion AI Features, Pricing & Updates 2026 - Full Guide",
-    description: "Notion 2026 - new AI features, database automation, tabs, pricing changes, and top alternatives. Set up Notion fast and get the most from its new AI tools.",
+    title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+    description: "Notion 2026 complete guide: set up workspaces, master AI tools, automate databases, and pick the best plan. Includes top alternatives and pricing compared.",
     url: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Notion AI Features, Pricing & Updates 2026 - Full Guide",
-    description: "Notion 2026 - new AI features, database automation, tabs, pricing changes, and top alternatives. Set up Notion fast and get the most from its new AI tools.",
+    title: "Notion Complete Guide 2026: Setup, AI & Alternatives",
+    description: "Notion 2026 complete guide: set up workspaces, master AI tools, automate databases, and pick the best plan. Includes top alternatives and pricing compared.",
     images: [
       "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
