@@ -123,14 +123,24 @@ export function HomeBannerSlider() {
                   <div style={{ height: 1, width: 44, background: "#d4820a" }} />
                 </div>
 
-                {/* Heading — last line orange */}
-                <h1 style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(2.6rem,6.5vw,6.8rem)", fontWeight: 500, lineHeight: 0.95, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
-                  {slide.titleLines.map((line, li) => (
-                    <span key={li} style={{ display: "block", color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8" }}>
-                      {line}
-                    </span>
-                  ))}
-                </h1>
+                {/* Heading — last line orange; only first slide uses h1 for SEO */}
+                {i === 0 ? (
+                  <h1 style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(2.6rem,6.5vw,6.8rem)", fontWeight: 500, lineHeight: 0.95, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
+                    {slide.titleLines.map((line, li) => (
+                      <span key={li} style={{ display: "block", color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8" }}>
+                        {line}
+                      </span>
+                    ))}
+                  </h1>
+                ) : (
+                  <p style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(2.6rem,6.5vw,6.8rem)", fontWeight: 500, lineHeight: 0.95, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
+                    {slide.titleLines.map((line, li) => (
+                      <span key={li} style={{ display: "block", color: li === slide.titleLines.length - 1 ? "#d4820a" : "#F5F1E8" }}>
+                        {line}
+                      </span>
+                    ))}
+                  </p>
+                )}
 
                 {/* Subtitle */}
                 <p style={{ fontFamily: "Inter,sans-serif", fontSize: 15, lineHeight: 1.72, color: "rgba(255,255,255,0.55)", maxWidth: 500, marginTop: 28 }}>

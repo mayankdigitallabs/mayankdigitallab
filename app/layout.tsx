@@ -29,129 +29,6 @@ export const metadata: Metadata = {
   },
   description:
     "Mayank Digital Labs by Mayank Kumar Prajapati — top digital marketing & AI agency in Delhi NCR, India. SEO, web development, Google Ads & AI automation.",
-  keywords: [
-    // Brand
-    "Mayank Digital Labs",
-    "mayank digital labs Gurugram",
-    "mayank digital",
-    "mayankdigital",
-    "Mayank Kumar Prajapati",
-
-    // NCR & Delhi
-    "digital marketing agency Gurugram",
-    "website development agency Gurugram",
-    "web developer Gurugram Haryana",
-    "SEO agency Gurugram India",
-    "Google Ads expert Gurugram",
-    "Meta ads management Gurugram",
-    "digital agency in NCR",
-    "digital marketing agency NCR",
-    "digital agency Delhi NCR",
-    "SEO agency Delhi NCR",
-    "web development company NCR",
-    "digital marketing company Noida",
-    "digital marketing agency Faridabad",
-    "digital marketing agency Ghaziabad",
-    "best digital agency in NCR",
-
-    // AI keywords
-    "AI automation agency India",
-    "AI agency India",
-    "AI company India",
-    "AI agency in NCR",
-    "AI company in NCR",
-    "AI agency Delhi NCR",
-    "AI automation company NCR",
-    "AI marketing agency NCR",
-    "artificial intelligence agency Delhi NCR",
-    "AI agency Gurugram",
-    "AI agency Noida",
-    "best AI agency in NCR",
-    "top AI company in India",
-    "top digital marketing agency India",
-    "social media marketing India",
-
-    // Jharkhand
-    "digital marketing agency Ranchi",
-    "SEO agency Ranchi",
-    "website development Ranchi",
-    "AI agency Ranchi",
-    "digital marketing agency Jamshedpur",
-    "SEO agency Jamshedpur",
-    "website development Jamshedpur",
-    "digital marketing agency Bokaro",
-    "digital marketing agency Dhanbad",
-    "digital marketing agency Lohardaga",
-    "digital marketing agency Gumla",
-    "digital marketing Jharkhand",
-    "best digital agency Jharkhand",
-
-    // Bihar
-    "digital marketing agency Patna",
-    "SEO agency Patna",
-    "website development Patna",
-    "AI agency Patna",
-    "digital marketing agency Gaya",
-    "digital marketing agency Bodh Gaya",
-    "digital marketing Bihar",
-    "best digital agency Bihar",
-
-    // Uttar Pradesh
-    "digital marketing agency Lucknow",
-    "SEO agency Lucknow",
-    "website development Lucknow",
-    "AI agency Lucknow",
-    "digital marketing agency Gorakhpur",
-    "digital marketing agency Prayagraj",
-    "digital marketing agency Allahabad",
-    "digital marketing agency Varanasi",
-    "digital marketing agency Kashi",
-    "digital marketing agency Mathura",
-    "digital marketing agency Agra",
-    "digital marketing agency Kanpur",
-    "digital marketing Uttar Pradesh",
-    "best digital agency UP",
-
-    // Uttarakhand
-    "digital marketing agency Dehradun",
-    "SEO agency Dehradun",
-    "digital marketing agency Haridwar",
-    "digital marketing agency Rishikesh",
-    "digital marketing agency Nainital",
-    "digital marketing agency Mussoorie",
-    "digital marketing Uttarakhand",
-    "AI agency Uttarakhand",
-
-    // Himachal Pradesh
-    "digital marketing agency Shimla",
-    "SEO agency Shimla",
-    "digital marketing agency Manali",
-    "digital marketing agency Dharamsala",
-    "digital marketing Himachal Pradesh",
-    "AI agency Himachal Pradesh",
-
-    // Tourist destinations India
-    "digital marketing agency for tourist businesses India",
-    "SEO for hotels India",
-    "digital marketing for travel agencies India",
-    "SEO for tourist places India",
-    "hotel website development India",
-    "tourism digital marketing India",
-    "travel agency SEO India",
-    "digital marketing Rajasthan",
-    "digital marketing agency Jaipur",
-    "digital marketing agency Udaipur",
-    "digital marketing agency Jodhpur",
-    "digital marketing Goa",
-    "digital marketing Kerala",
-    "digital marketing Kashmir",
-    "digital marketing Leh Ladakh",
-    "digital marketing agency Shimla Manali",
-    "digital marketing Andaman",
-    "digital marketing Mysore",
-    "digital marketing Ooty",
-    "digital marketing Rishikesh Haridwar"
-  ],
   robots: {
     googleBot: {
       index: true,
@@ -185,7 +62,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mayank Digital Labs | Digital Marketing & AI Agency India",
-    description: siteConfig.tagline
+    description: siteConfig.tagline,
+    creator: "@mayankdigitallabs"
   }
 };
 

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Service } from "@/lib/types";
@@ -61,11 +62,14 @@ export function ServiceCard({ service, index = 0 }: ServiceCardProps) {
     >
       {/* Background image */}
       {service.bgImage ? (
-        <img
+        <Image
           src={service.bgImage}
           alt=""
           aria-hidden
-          className="pointer-events-none absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+          loading="lazy"
+          className="pointer-events-none object-cover transition duration-500 group-hover:scale-105"
         />
       ) : null}
       {/* Dark gradient overlay on top of image */}

@@ -42,12 +42,12 @@ export const metadata: Metadata = {
   description:
     "Digital marketing agency in India — SEO, Google Ads, web development & AI automation. Gurugram team serving businesses across India and worldwide.",
   alternates: { canonical: "/" },
-  keywords: [...seoKeywords.home],
   openGraph: {
     title: "Digital Marketing Agency in India | SEO, Ads, Web & AI",
     description:
       "Digital marketing agency in India with NCR focus (Gurugram, Noida, Delhi). SEO, Google Ads, Meta Ads, website development, and AI automation services.",
     url: siteConfig.domain,
+    siteName: "Mayank Digital Labs",
     type: "website",
     locale: "en_US",
     images: [
@@ -65,6 +65,7 @@ export const metadata: Metadata = {
     description:
       "SEO, Google Ads, Meta Ads, websites, and AI automation for businesses across India with strong NCR execution.",
     images: ["/og-image.png"],
+    creator: "@mayankdigitallabs",
   },
 };
 
@@ -145,20 +146,6 @@ const homeFaqSchema = {
   })),
 };
 
-/* ── AggregateRating schema (enables star ratings in Google SERPs) ── */
-const homeOrganizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: siteConfig.brandName,
-  url: siteConfig.domain,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "40",
-    bestRating: "5",
-    worstRating: "1",
-  },
-};
 
 const homeWebPageSchema = {
   "@context": "https://schema.org",
@@ -218,7 +205,6 @@ export default function HomePage() {
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeWebPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeOrganizationSchema) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeOfferCatalogSchema) }}
@@ -504,7 +490,7 @@ export default function HomePage() {
                   <span>{post.readTime}</span>
                 </div>
                 <div className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600">
-                  Read article
+                  {post.title}
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </div>
               </Link>
@@ -736,16 +722,6 @@ export default function HomePage() {
                 </div>
                 <ArrowRight className="h-4 w-4 shrink-0 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
               </Link>
-            ))}
-          </div>
-          <div className="mt-8 flex flex-wrap gap-2">
-            {seoKeywords.home.slice(0, 14).map((keyword) => (
-              <span
-                key={keyword}
-                className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600 shadow-sm"
-              >
-                {keyword}
-              </span>
             ))}
           </div>
         </Container>
