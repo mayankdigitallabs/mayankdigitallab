@@ -964,7 +964,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "n8n-mcp-guide-2026",
     title: "n8n MCP Server: Connect Claude to n8n - 2026 Guide",
-    description: "n8n MCP server guide 2026: connect Claude to n8n, generate workflows faster, and automate tasks with practical setup steps and security best practices.",
+    description: "n8n MCP server 2026: connect Claude AI to your n8n workflows in 5 steps. Auto-generate nodes, debug faster, and build smarter automation with AI assist.",
     date: "2026-04-11",
     category: "AI & Automation",
     readTime: "8 min read",
