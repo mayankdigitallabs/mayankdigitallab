@@ -21,7 +21,7 @@ const highlights = [
   { icon: "💳", label: "Payment", value: "50% advance, balance on delivery" },
   { icon: "✏️", label: "Revisions", value: "2 rounds included per phase" },
   { icon: "📅", label: "Notice period", value: "30 days to cancel retainer" },
-  { icon: "⚖️", label: "Governing law", value: "Delhi courts, India" },
+  { icon: "⚖️", label: "Governing law", value: "Gurugram courts, India" },
 ];
 
 const sections = [
@@ -112,7 +112,7 @@ const sections = [
     num: "10",
     heading: "Governing Law",
     body: [
-      "These terms are governed by the laws of India. Any dispute shall be subject to the exclusive jurisdiction of the courts in Delhi, India.",
+      "These terms are governed by the laws of India. Any dispute shall be subject to the exclusive jurisdiction of the courts in Gurugram, Haryana, India.",
       "If any provision of these terms is found unenforceable, the remaining provisions continue in full force.",
     ],
   },
