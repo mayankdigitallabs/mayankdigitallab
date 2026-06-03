@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/web-design-agency-ghaziabad-2026",
   },
   openGraph: {
-    title: "Web Design Agency in Ghaziabad 2026 — Complete Hiring Guide",
+    title: "Web Design Agency in Ghaziabad 2026 - Complete Hiring Guide",
     description: "Find the best web design agency in Ghaziabad. Services, costs, and tips for hiring right in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/web-design-agency-ghaziabad-2026",
     siteName: "Mayank Digital Lab",
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Web design agency Ghaziabad — website mockup on desktop monitor",
+        alt: "Web design agency Ghaziabad - website mockup on desktop monitor",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Design Agency Ghaziabad 2026 — Complete Hiring Guide",
+    title: "Web Design Agency Ghaziabad 2026 - Complete Hiring Guide",
     description: "Find the best web design agency in Ghaziabad. Services and costs for 2026.",
     images: ["https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },

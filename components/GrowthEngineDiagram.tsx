@@ -1,4 +1,4 @@
-import { Zap } from "lucide-react";
+﻿import { Zap } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 // ── Fixed-pixel canvas (no scaling surprises) ─────────────────
@@ -15,7 +15,7 @@ const DM: Pt = { x: 850, y: 182 };   // Digital Marketing
 const GD: Pt = { x: 280, y: 390 };   // Graphic Design
 const AU: Pt = { x: 850, y: 390 };   // Automation
 
-// WD children — 150 px spacing, symmetric around WD.x=280
+// WD children - 150 px spacing, symmetric around WD.x=280
 const wdLeaves: LabelPt[] = [
   { x: 55,  y: 52, label: "Website & AMC" },
   { x: 205, y: 52, label: "Custom Web Apps" },
@@ -23,7 +23,7 @@ const wdLeaves: LabelPt[] = [
   { x: 505, y: 52, label: "Speed & SEO Opt." },
 ];  // centre = (55+505)/2 = 280 ✓
 
-// DM children — 100 px spacing, symmetric around DM.x=850
+// DM children - 100 px spacing, symmetric around DM.x=850
 const dmLeaves: LabelPt[] = [
   { x: 650, y: 52, label: "SEO" },
   { x: 750, y: 52, label: "Google Ads" },
@@ -32,7 +32,7 @@ const dmLeaves: LabelPt[] = [
   { x: 1050, y: 52, label: "Analytics" },
 ];  // centre = (650+1050)/2 = 850 ✓
 
-// GD children — same x spread as WD
+// GD children - same x spread as WD
 const gdLeaves: LabelPt[] = [
   { x: 55,  y: 518, label: "Video Reel Editing" },
   { x: 205, y: 518, label: "Brand Identity Kit" },
@@ -40,7 +40,7 @@ const gdLeaves: LabelPt[] = [
   { x: 505, y: 518, label: "Brochure & Print" },
 ];
 
-// AU children — 2-column × 3-row grid (270 px between columns), symmetric around AU.x=850
+// AU children - 2-column × 3-row grid (270 px between columns), symmetric around AU.x=850
 const AU_L = 715;
 const AU_R = 985;
 const auLeaves: LabelPt[] = [

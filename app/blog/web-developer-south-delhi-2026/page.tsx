@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -9,8 +9,8 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
   },
   openGraph: {
-    title: "Web Developer South Delhi 2026 — Hiring Guide",
-    description: "Complete guide to hiring a web developer in South Delhi — skills, pricing, red flags, and top recommendations for 2026.",
+    title: "Web Developer South Delhi 2026 - Hiring Guide",
+    description: "Complete guide to hiring a web developer in South Delhi - skills, pricing, red flags, and top recommendations for 2026.",
     url: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Web developer South Delhi — developer coding on laptop",
+        alt: "Web developer South Delhi - developer coding on laptop",
       },
     ],
   },

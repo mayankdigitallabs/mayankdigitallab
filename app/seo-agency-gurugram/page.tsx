@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2, TrendingUp, Search, FileText, Link2, BarChart3 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -12,7 +12,7 @@ import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/u
 export const metadata: Metadata = {
   title: "SEO Agency Gurugram: Rank #1 on Google",
   description:
-    "Top SEO agency in Gurugram — full-service technical SEO, local SEO, content marketing & link building. Get on Google page 1. Mayank Digital Labs. Free audit.",
+    "Top SEO agency in Gurugram - full-service technical SEO, local SEO, content marketing & link building. Get on Google page 1. Mayank Digital Labs. Free audit.",
   keywords: [
     "seo agency gurugram",
     "seo company gurgaon",

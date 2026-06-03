@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
@@ -197,7 +197,7 @@ export default function AboutPage() {
             and grow.
           </>
         }
-        subtitle="Mayank Digital Labs is founded by Mayank Kumar Prajapati — a web developer and SEO strategist with 7+ years of personal hands-on experience, now serving clients formally as an agency."
+        subtitle="Mayank Digital Labs is founded by Mayank Kumar Prajapati - a web developer and SEO strategist with 7+ years of personal hands-on experience, now serving clients formally as an agency."
         right={
           <BannerStatsRight stats={[
             { value: "40+", label: "Happy Clients Worldwide" },
@@ -274,7 +274,7 @@ export default function AboutPage() {
                     Mayank Kumar Prajapati brings 7+ years of personal hands-on experience in SEO,
                     performance marketing, website development with Next.js and React, and AI automation
                     with n8n and LLMs. He started building digital systems for local businesses in Delhi NCR
-                    in 2019 and has since grown to serving startups and brands across India, the USA, and the UK —
+                    in 2019 and has since grown to serving startups and brands across India, the USA, and the UK -
                     formalising this work as Mayank Digital Labs.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2">

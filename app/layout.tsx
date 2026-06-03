@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s | Mayank Digital Labs"
   },
   description:
-    "Mayank Digital Labs by Mayank Kumar Prajapati — top digital marketing & AI agency in Delhi NCR, India. SEO, web development, Google Ads & AI automation.",
+    "Mayank Digital Labs by Mayank Kumar Prajapati - top digital marketing & AI agency in Delhi NCR, India. SEO, web development, Google Ads & AI automation.",
   robots: {
     googleBot: {
       index: true,

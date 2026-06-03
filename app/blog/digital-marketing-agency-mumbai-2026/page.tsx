@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Mumbai 2026",
   description:
-    "SEO & Google Ads for Mumbai's fintech, D2C brands & retail — rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
+    "SEO & Google Ads for Mumbai's fintech, D2C brands & retail - rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency in Mumbai 2026",
     description:
-      "SEO & Google Ads for Mumbai's fintech, D2C brands & retail — rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
+      "SEO & Google Ads for Mumbai's fintech, D2C brands & retail - rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/3184294/pexels-photo-3184294.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency mumbai — professional team working on SEO and digital campaigns",
+        alt: "digital marketing agency mumbai - professional team working on SEO and digital campaigns",
       },
     ],
   },

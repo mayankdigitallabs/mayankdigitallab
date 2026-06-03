@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Vibe Coding AI Development Guide 2026",
-  description: "Vibe coding lets you build real software in plain English — no coding needed. Learn how it works, the best AI tools, and who should start using it 2026.",
+  description: "Vibe coding lets you build real software in plain English - no coding needed. Learn how it works, the best AI tools, and who should start using it 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",
   },

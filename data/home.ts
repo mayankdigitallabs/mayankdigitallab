@@ -1,4 +1,4 @@
-export interface BannerSlideRight {
+﻿export interface BannerSlideRight {
   icon: string;
   label: string;
   value: string;
@@ -65,7 +65,7 @@ export const bannerSlides: BannerSlide[] = [
     id: "crm",
     label: "AI Chatbot",
     titleLines: ["Never miss a lead", "with AI chatbot", "& CRM sync."],
-    subtitle: "Automate lead qualification, CRM updates, and follow-ups across web, WhatsApp, and email — 24/7 without adding headcount.",
+    subtitle: "Automate lead qualification, CRM updates, and follow-ups across web, WhatsApp, and email - 24/7 without adding headcount.",
     href: "/ai-chatbot-crm-automation",
     image: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Team collaborating on CRM and customer communication workflows",
@@ -79,7 +79,7 @@ export const bannerSlides: BannerSlide[] = [
     id: "seo",
     label: "SEO Services",
     titleLines: ["Content that ranks", "and compounds", "over time."],
-    subtitle: "End-to-end SEO covering technical fixes, on-page optimization, content planning, and authority building — results in 90 days.",
+    subtitle: "End-to-end SEO covering technical fixes, on-page optimization, content planning, and authority building - results in 90 days.",
     href: "/services#seo-services",
     image: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "SEO analytics dashboard showing organic traffic and keyword rankings",
@@ -93,7 +93,7 @@ export const bannerSlides: BannerSlide[] = [
     id: "ads",
     label: "Performance Ads",
     titleLines: ["ROI-driven ads", "on Google & Meta", "that scale."],
-    subtitle: "Performance marketing campaigns optimised for lower CPA, stronger ROAS, and predictable lead flow — with transparent weekly reporting.",
+    subtitle: "Performance marketing campaigns optimised for lower CPA, stronger ROAS, and predictable lead flow - with transparent weekly reporting.",
     href: "/services#performance-ads",
     image: "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "Paid advertising campaign analytics dashboard on laptop screen",
@@ -135,7 +135,7 @@ export const bannerSlides: BannerSlide[] = [
     id: "uiux",
     label: "UI/UX Design",
     titleLines: ["User journeys", "engineered to", "convert visitors."],
-    subtitle: "User-centred wireframes and interface design for websites, products, and conversion funnels — cleaner journeys, lower friction.",
+    subtitle: "User-centred wireframes and interface design for websites, products, and conversion funnels - cleaner journeys, lower friction.",
     href: "/ui-ux-design-services",
     image: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1920",
     imageAlt: "UI/UX design wireframes and product interface mockups on desk",

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/3182810/pexels-photo-3182810.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Micro-SaaS built by AI solo developer 2026 — developer at laptop",
+        alt: "Micro-SaaS built by AI solo developer 2026 - developer at laptop",
       },
     ],
   },

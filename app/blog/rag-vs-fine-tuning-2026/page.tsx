@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "RAG vs Fine-Tuning 2026",
   description:
-    "RAG vs fine-tuning 2026 — when to use retrieval augmented generation vs model training, cost and accuracy compared, Python examples, and when each wins.",
+    "RAG vs fine-tuning 2026 - when to use retrieval augmented generation vs model training, cost and accuracy compared, Python examples, and when each wins.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/rag-vs-fine-tuning-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "RAG vs Fine-Tuning 2026: Which AI Approach Wins?",
     description:
-      "RAG vs fine-tuning 2026 — when to use retrieval augmented generation vs model training, cost and accuracy compared, Python examples, and when each wins.",
+      "RAG vs fine-tuning 2026 - when to use retrieval augmented generation vs model training, cost and accuracy compared, Python examples, and when each wins.",
     url: "https://www.mayankdigitallabs.in/blog/rag-vs-fine-tuning-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/6153354/pexels-photo-6153354.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "rag vs fine-tuning — researcher with documents and data for AI retrieval augmented generation",
+        alt: "rag vs fine-tuning - researcher with documents and data for AI retrieval augmented generation",
       },
     ],
   },

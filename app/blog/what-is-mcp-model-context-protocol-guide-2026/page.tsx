@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "What is MCP Model Context Protocol — Claude connecting to real tools and APIs diagram",
+          alt: "What is MCP Model Context Protocol - Claude connecting to real tools and APIs diagram",
         },
       ],
     },

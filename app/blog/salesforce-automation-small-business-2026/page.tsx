@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Salesforce Automation for Small Business 2026",
-    description: "Salesforce automation for small business — real costs, features & honest verdict for 2026.",
+    description: "Salesforce automation for small business - real costs, features & honest verdict for 2026.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-automation-small-business-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

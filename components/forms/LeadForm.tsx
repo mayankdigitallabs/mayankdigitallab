@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { FormEvent, useMemo, useState, useRef } from "react";
 import mixpanel from "mixpanel-browser";
@@ -81,7 +81,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
         }),
       });
     } catch {
-      // Network error — submission still logged server-side
+      // Network error - submission still logged server-side
     }
     mixpanel.track('lead_form_submitted', {
       services_selected: selectedServices,

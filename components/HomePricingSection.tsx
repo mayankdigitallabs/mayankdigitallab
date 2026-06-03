@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -49,7 +49,7 @@ export function HomePricingSection() {
         <div className="mt-10 h-8 w-full bg-gradient-to-b from-[#0a122a] to-slate-50" />
       </div>
 
-      {/* Cards — price hidden, "See Plan" links to pricing page */}
+      {/* Cards - price hidden, "See Plan" links to pricing page */}
       <div className="bg-slate-50 pb-20 pt-4">
         <Container>
           <div className="mb-8 text-center">

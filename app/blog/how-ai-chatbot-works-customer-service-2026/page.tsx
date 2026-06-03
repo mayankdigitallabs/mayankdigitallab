@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "How Does an AI Chatbot Work for Customer Service? (2026)",
     description:
-      "Simple guide to how AI chatbots handle customer service — no tech knowledge needed.",
+      "Simple guide to how AI chatbots handle customer service - no tech knowledge needed.",
     images: [
       "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

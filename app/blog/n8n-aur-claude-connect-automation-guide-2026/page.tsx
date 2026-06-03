@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "n8n aur Claude connect automation guide — workflow automation with AI on developer screen",
+          alt: "n8n aur Claude connect automation guide - workflow automation with AI on developer screen",
         },
       ],
     },

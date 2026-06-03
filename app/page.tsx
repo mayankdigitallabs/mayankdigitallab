@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -39,7 +39,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in India | SEO, Google Ads, Web & AI",
   description:
-    "Digital marketing agency in India — SEO, Google Ads, web development & AI automation. Gurugram team serving businesses across India and worldwide.",
+    "Digital marketing agency in India - SEO, Google Ads, web development & AI automation. Gurugram team serving businesses across India and worldwide.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Digital Marketing Agency in India | SEO, Ads, Web & AI",

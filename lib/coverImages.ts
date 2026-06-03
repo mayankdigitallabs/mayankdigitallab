@@ -1,4 +1,4 @@
-/* Shared cover image registry — used by BlogClient and BlogPostLayout.
+﻿/* Shared cover image registry - used by BlogClient and BlogPostLayout.
    Every published blog slug must have an entry here.
    Never reuse the same Pexels photo ID across two slugs. */
 

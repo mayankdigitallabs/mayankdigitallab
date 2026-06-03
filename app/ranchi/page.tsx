@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Ranchi — Mayank Digital Labs",
+  title: "Digital Marketing Agency in Ranchi - Mayank Digital Labs",
   description:
     "Best digital marketing agency in Ranchi. SEO, Google Ads, website design & AI automation for Ranchi businesses. Free consultation available. Call now!",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/ranchi",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Ranchi — Mayank Digital Labs",
+    title: "Digital Marketing Agency in Ranchi - Mayank Digital Labs",
     description:
       "Best digital marketing agency in Ranchi. SEO, Google Ads, website design & AI automation for Ranchi businesses. Free consultation available.",
     url: "https://www.mayankdigitallabs.in/ranchi",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Ranchi — Mayank Digital Labs",
+    title: "Digital Marketing Agency in Ranchi - Mayank Digital Labs",
     description:
       "SEO, website design & AI automation for Ranchi businesses. Free consultation!",
     images: [

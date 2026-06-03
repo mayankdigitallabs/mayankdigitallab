@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services in Lohardaga — Mayank Digital Labs",
+  title: "Digital Marketing Services in Lohardaga - Mayank Digital Labs",
   description:
     "Digital marketing agency serving Lohardaga businesses. SEO, Google Ads, website design & WhatsApp automation. Grow your Lohardaga business online. Free consultation!",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/lohardaga",
   },
   openGraph: {
-    title: "Digital Marketing Services in Lohardaga — Mayank Digital Labs",
+    title: "Digital Marketing Services in Lohardaga - Mayank Digital Labs",
     description:
       "Digital marketing agency serving Lohardaga businesses. SEO, Google Ads, website design & WhatsApp automation. Free consultation!",
     url: "https://www.mayankdigitallabs.in/lohardaga",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Services in Lohardaga — Mayank Digital Labs",
+    title: "Digital Marketing Services in Lohardaga - Mayank Digital Labs",
     description:
       "SEO, website & WhatsApp automation for Lohardaga businesses. Free consultation!",
     images: [

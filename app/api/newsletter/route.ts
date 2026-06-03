@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { transporter } from "@/lib/mailer";
 
 const TO = process.env.GMAIL_USER ?? "";
@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
           </div>
           <div style="padding:32px;background:#fff;font-size:14px">
             <table style="width:100%;border-collapse:collapse">
-              <tr><td style="padding:8px 0;color:#64748b;width:80px">Name</td><td style="padding:8px 0;color:#1e293b;font-weight:600">${name || "—"}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b;width:80px">Name</td><td style="padding:8px 0;color:#1e293b;font-weight:600">${name || "-"}</td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Email</td><td style="padding:8px 0"><a href="mailto:${email}" style="color:#d4820a">${email}</a></td></tr>
             </table>
           </div>

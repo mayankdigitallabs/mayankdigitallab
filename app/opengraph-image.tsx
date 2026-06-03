@@ -1,7 +1,7 @@
-import { ImageResponse } from "next/og";
+﻿import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Mayank Digital Labs — Website Development, SEO & AI Automation Agency in Gurugram, India";
+export const alt = "Mayank Digital Labs - Website Development, SEO & AI Automation Agency in Gurugram, India";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

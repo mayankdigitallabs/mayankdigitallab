@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Claude Mythos AI Security Guide 2026",
   description:
-    "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
+    "Claude Mythos: Anthropic's most powerful AI - it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "What is Claude Mythos? AI Security Alert 2026",
     description:
-      "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
+      "Claude Mythos: Anthropic's most powerful AI - it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "What is Claude Mythos? AI Security Alert 2026",
     description:
-      "Claude Mythos: Anthropic's most powerful AI — it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
+      "Claude Mythos: Anthropic's most powerful AI - it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     images: [
       "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

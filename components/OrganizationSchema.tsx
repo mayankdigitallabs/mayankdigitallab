@@ -1,4 +1,4 @@
-// components/OrganizationSchema.tsx
+﻿// components/OrganizationSchema.tsx
 // Add this to your root layout.tsx inside <head> via Next.js Script
 
 import Script from "next/script";
@@ -43,7 +43,7 @@ const orgSchema = {
       "@id": "https://mayankdigitallabs.in/#website",
       name: "Mayank Digital Lab",
       url: "https://mayankdigitallabs.in",
-      description: "AI automation and digital marketing agency — Noida, India",
+      description: "AI automation and digital marketing agency - Noida, India",
       inLanguage: "en",
       publisher: {
         "@id": "https://mayankdigitallabs.in/#organization",

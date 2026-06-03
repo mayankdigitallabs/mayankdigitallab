@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ClaudeTokenEstimator } from "./ClaudeTokenEstimator";
 
 export const metadata: Metadata = {
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
       "https://www.mayankdigitallabs.in/tools/claude-token-estimator",
   },
   openGraph: {
-    title: "Claude Token Estimator — Free Tool",
+    title: "Claude Token Estimator - Free Tool",
     description:
       "Estimate tokens and API cost for Claude Haiku, Sonnet, and Opus instantly.",
     url: "https://www.mayankdigitallabs.in/tools/claude-token-estimator",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Claude Token Estimator — Free Tool",
+    title: "Claude Token Estimator - Free Tool",
     description:
       "Estimate tokens and API cost for Claude Haiku, Sonnet, and Opus instantly.",
   },

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -169,7 +169,7 @@ export default function TermsPage() {
         <Container className="max-w-5xl">
           <div className="flex flex-col gap-6 lg:flex-row lg:gap-10">
 
-            {/* Sticky TOC — desktop */}
+            {/* Sticky TOC - desktop */}
             <aside className="hidden lg:block lg:w-56 shrink-0">
               <div className="sticky top-24 rounded-2xl border border-amber-100 bg-white p-5 shadow-sm">
                 <p className="text-[10px] font-mono uppercase tracking-widest text-slate-400 mb-4">Contents</p>

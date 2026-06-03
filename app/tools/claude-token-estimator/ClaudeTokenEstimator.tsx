@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, useMemo, useCallback } from "react";
 
@@ -466,7 +466,7 @@ export function ClaudeTokenEstimator() {
           <StatCard label="Lines" value={stats.lines} />
           <StatCard
             label="Est. Tokens"
-            value={stats.tokens === 0 ? "—" : stats.tokens}
+            value={stats.tokens === 0 ? "-" : stats.tokens}
           />
         </div>
 
@@ -583,7 +583,7 @@ export function ClaudeTokenEstimator() {
             }}
           >
             Mayank Digital Lab helps businesses integrate AI into their
-            workflows — from prompt engineering to full n8n and Claude
+            workflows - from prompt engineering to full n8n and Claude
             automation pipelines.
           </p>
           <a

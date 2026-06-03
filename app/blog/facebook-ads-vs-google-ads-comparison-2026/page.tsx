@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Facebook Ads vs Google Ads: Complete Comparison Guide 2026",
     description:
-      "Which is better — Facebook Ads or Google Ads? Full comparison guide for businesses in 2026.",
+      "Which is better - Facebook Ads or Google Ads? Full comparison guide for businesses in 2026.",
     images: [
       "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

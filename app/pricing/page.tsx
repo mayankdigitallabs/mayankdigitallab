@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { pricingSections } from "@/data/pricing";
@@ -81,7 +81,7 @@ export default function PricingPage() {
               ["Do the prices include GST?", "No. All listed prices are exclusive of GST. 18% GST is added at invoice."],
               ["Can I switch plans mid-month?", "Yes. You can upgrade at any time. The difference is prorated. Downgrades take effect from the next billing cycle."],
               ["Is there a minimum contract period?", "SEO and social media plans have no minimum contract. Website projects are one-time payments."],
-              ["Do you offer discounts for annual payment?", "Yes — pay 10 months upfront and get 2 months free on SEO and social media plans."],
+              ["Do you offer discounts for annual payment?", "Yes - pay 10 months upfront and get 2 months free on SEO and social media plans."],
               ["What payment methods do you accept?", "UPI, bank transfer, Razorpay (cards, net banking, wallets). GST invoice provided on every payment."],
             ].map(([q, a]) => (
               <div key={q}>

@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Marketing Automation SMBs 2026",
   description:
-    "AI marketing automation for small business 2026 — which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
+    "AI marketing automation for small business 2026 - which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/ai-marketing-automation-small-business-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI Marketing Automation for Small Business: Guide 2026",
     description:
-      "AI marketing automation for small business 2026 — which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
+      "AI marketing automation for small business 2026 - which marketing tasks to automate, top 6 tools with USD pricing, setup steps, save 15+ hours a week.",
     url: "https://www.mayankdigitallabs.in/blog/ai-marketing-automation-small-business-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "ai marketing automation small business — team reviewing automated marketing workflow on laptop",
+        alt: "ai marketing automation small business - team reviewing automated marketing workflow on laptop",
       },
     ],
   },

@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { Phone, Mail, MessageCircle } from "lucide-react";
 
 interface PageBannerProps {
@@ -39,7 +39,7 @@ export function PageBanner({
       />
       <div style={{ position: "absolute", inset: 0, background: "rgba(8,8,8,0.62)" }} />
 
-      {/* Full-bleed grid — no max-width container */}
+      {/* Full-bleed grid - no max-width container */}
       <div
         style={{
           position: "relative",

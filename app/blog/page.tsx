@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { siteConfig } from "@/data/site";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { getAllBlogPosts } from "@/data/blogs";
@@ -73,27 +73,44 @@ export default function BlogPage() {
 
       <BlogClient initialBlogPosts={blogPosts} />
 
-      <section className="bg-mist-100 py-14">
+      <section style={{ background: "#1a1208" }} className="py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <h2 className="font-heading text-2xl font-semibold text-ink-900 sm:text-3xl">
+          <p className="text-[11px] font-mono uppercase tracking-widest mb-4" style={{ color: "#d4820a" }}>
+            About This Blog
+          </p>
+          <h2 className="font-heading text-2xl font-semibold sm:text-3xl mb-4" style={{ color: "#faf6ee" }}>
             What you will find in this blog
           </h2>
-          <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+
+          {/* Category chips */}
+          <div className="flex flex-wrap gap-2 mb-8">
+            {["SEO & Content", "Google & Meta Ads", "AI & Automation", "Website Development", "CRM & Zoho"].map((tag) => (
+              <span
+                key={tag}
+                className="text-xs font-mono px-3 py-1 rounded-full"
+                style={{ background: "rgba(212,130,10,0.15)", border: "1px solid rgba(212,130,10,0.35)", color: "#f5c97a" }}
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <p className="text-sm leading-relaxed sm:text-base" style={{ color: "#b5a89a" }}>
             Mayank Digital Labs publishes expert content across five core areas. Our SEO guides cover
             on-page optimisation, technical audits, local SEO for Indian cities, and keyword research
             strategies that drive qualified traffic. Our Google Ads and Meta Ads articles break down
             campaign structures, bidding strategies, and ROI tracking for small and mid-size businesses.
           </p>
-          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-            Our AI and automation section covers tools like Claude, ChatGPT, n8n, and Make — with
+          <p className="mt-3 text-sm leading-relaxed sm:text-base" style={{ color: "#b5a89a" }}>
+            Our AI and automation section covers tools like Claude, ChatGPT, n8n, and Make - with
             step-by-step workflows you can deploy without a developer. We also publish deep dives into
             MCP integrations, CRM automation with Zoho and Salesforce, and WhatsApp chatbot setups for
             Indian businesses. Website development guides focus on Next.js, WordPress, Shopify, and
             performance optimisation.
           </p>
-          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+          <p className="mt-3 text-sm leading-relaxed sm:text-base" style={{ color: "#b5a89a" }}>
             Whether you are a founder running your first Google Ads campaign, a developer exploring AI
-            tools, or a marketer trying to rank on the first page of Google — you will find practical,
+            tools, or a marketer trying to rank on the first page of Google - you will find practical,
             no-fluff content here that you can act on today.
           </p>
         </div>

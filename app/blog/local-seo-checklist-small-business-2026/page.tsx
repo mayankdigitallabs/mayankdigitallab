@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Local SEO Checklist Small Business 2026",
-  description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors — free guide.",
+  description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors - free guide.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/local-seo-checklist-small-business-2026",
   },
   openGraph: {
     title: "Local SEO Checklist: 25 Steps to Rank on Google Maps 2026",
-    description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors — free guide.",
+    description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors - free guide.",
     url: "https://www.mayankdigitallabs.in/blog/local-seo-checklist-small-business-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "local seo checklist small business — business owner checking google maps ranking",
+        alt: "local seo checklist small business - business owner checking google maps ranking",
       },
     ],
   },

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "n8n vs Zapier for Small Business 2026",
-    description: "n8n vs Zapier compared — pricing, features & which saves small businesses more money in 2026.",
+    description: "n8n vs Zapier compared - pricing, features & which saves small businesses more money in 2026.",
     images: ["https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

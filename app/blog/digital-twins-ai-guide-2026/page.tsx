@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3862131/pexels-photo-3862131.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "digital twin AI 2026 — virtual replica of city and factory on screen" }],
+    images: [{ url: "https://images.pexels.com/photos/3862131/pexels-photo-3862131.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "digital twin AI 2026 - virtual replica of city and factory on screen" }],
   },
   twitter: {
     card: "summary_large_image",

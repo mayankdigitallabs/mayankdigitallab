@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "How to use Claude Console — developer working with AI dashboard on screen",
+        alt: "How to use Claude Console - developer working with AI dashboard on screen",
       },
     ],
   },

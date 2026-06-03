@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -12,7 +12,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Website Development Company in Delhi NCR",
   description:
-    "Website development company in Delhi NCR. We build high-conversion sites, landing pages & web funnels. Mayank Digital Labs — fast delivery, SEO-ready.",
+    "Website development company in Delhi NCR. We build high-conversion sites, landing pages & web funnels. Mayank Digital Labs - fast delivery, SEO-ready.",
   keywords: [
     "website development company delhi ncr",
     "website design company delhi",

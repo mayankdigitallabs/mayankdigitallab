@@ -1,4 +1,4 @@
-import { Testimonial } from "@/lib/types";
+﻿import { Testimonial } from "@/lib/types";
 
 export const testimonials: Testimonial[] = [
   {
@@ -7,7 +7,7 @@ export const testimonials: Testimonial[] = [
     company: "Nouriva Wellness",
     result: "+220% organic traffic in 90 days",
     quote:
-      "In 3 months our blog went from zero to ranking on page 1 for 12 wellness keywords. Inquiries jumped from 2–3 per week to 15+. They didn't just redesign our funnel — the numbers actually moved.",
+      "In 3 months our blog went from zero to ranking on page 1 for 12 wellness keywords. Inquiries jumped from 2–3 per week to 15+. They didn't just redesign our funnel - the numbers actually moved.",
     rating: 5
   },
   {
@@ -16,7 +16,7 @@ export const testimonials: Testimonial[] = [
     company: "Zen Estates",
     result: "CPL dropped from ₹4,200 → ₹2,050",
     quote:
-      "Cost per qualified lead halved within 6 weeks of their Meta campaigns going live. The weekly reporting means I know exactly where every rupee goes — no guesswork, no surprises.",
+      "Cost per qualified lead halved within 6 weeks of their Meta campaigns going live. The weekly reporting means I know exactly where every rupee goes - no guesswork, no surprises.",
     rating: 5
   },
   {
@@ -52,7 +52,7 @@ export const testimonials: Testimonial[] = [
     company: "SparkLearn",
     result: "+68% lead quality, same ad spend",
     quote:
-      "They aligned our website, SEO, and ads into one system. Lead quality jumped 68% without increasing our media budget — we stopped paying for traffic that never converted.",
+      "They aligned our website, SEO, and ads into one system. Lead quality jumped 68% without increasing our media budget - we stopped paying for traffic that never converted.",
     rating: 5
   }
 ];

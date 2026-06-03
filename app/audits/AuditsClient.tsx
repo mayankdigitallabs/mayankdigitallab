@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Script from "next/script";
 import { useState } from "react";
@@ -26,14 +26,14 @@ const services: Service[] = [
   {
     id: "strategy-call",
     name: "Strategy Call",
-    tagline: "Clarity on your next move — in 30 minutes",
+    tagline: "Clarity on your next move - in 30 minutes",
     price: 499,
     deliverable: "Call booked within 24 hours",
     badge: "Most Popular",
     includes: [
       "30-minute 1:1 call with Mayank",
       "Marketing plan tailored to your business",
-      "Honest assessment — no fluff",
+      "Honest assessment - no fluff",
       "Recording sent to you after the call",
       "₹499 fully adjusted if you hire us",
     ],
@@ -46,11 +46,11 @@ const services: Service[] = [
     deliverable: "PDF report in 48 hours",
     includes: [
       "Full on-page SEO analysis",
-      "Technical errors — crawlability, indexing, speed",
+      "Technical errors - crawlability, indexing, speed",
       "Keyword gap vs. your top 2 competitors",
       "Meta title & description review (all pages)",
       "30+ point checklist with priority fixes",
-      "PDF report — actionable, not generic",
+      "PDF report - actionable, not generic",
     ],
   },
   {
@@ -65,7 +65,7 @@ const services: Service[] = [
       "Audience targeting gaps identified",
       "Ad copy effectiveness check",
       "Bidding strategy review",
-      "Priority fix list — ranked by impact",
+      "Priority fix list - ranked by impact",
     ],
   },
 ];
@@ -277,7 +277,7 @@ export function AuditsClient() {
             },
             {
               q: "Can I get a refund?",
-              a: "If we haven't started the audit or scheduled the call, yes — full refund, no questions. Once work has started, refunds are not available. Email us at mayankdigitallab@gmail.com.",
+              a: "If we haven't started the audit or scheduled the call, yes - full refund, no questions. Once work has started, refunds are not available. Email us at mayankdigitallab@gmail.com.",
             },
             {
               q: "What if I want a custom scope beyond these?",
@@ -285,7 +285,7 @@ export function AuditsClient() {
             },
             {
               q: "Is the ₹499 for the Strategy Call refundable?",
-              a: "It's not refunded — it's adjusted against your project cost if you hire us. If you don't hire us, it's ₹499 for 30 minutes of focused, honest advice. Most people find it worth it.",
+              a: "It's not refunded - it's adjusted against your project cost if you hire us. If you don't hire us, it's ₹499 for 30 minutes of focused, honest advice. Most people find it worth it.",
             },
           ].map(({ q, a }) => (
             <div key={q} className="border-b border-slate-100 pb-6">

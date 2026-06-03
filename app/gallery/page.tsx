@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -51,12 +51,12 @@ export default function GalleryPage() {
           <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
             Our creative work spans website design, social media visuals, Google and Meta ad creatives,
             branding systems, and UI/UX mockups for client campaigns. Every piece is built with a
-            performance goal in mind — not just aesthetics.
+            performance goal in mind - not just aesthetics.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
             Website projects include landing pages, multi-page business sites, and full e-commerce
             builds using Next.js, WordPress, and Shopify. Social media creatives are optimised for
-            each platform — square for Instagram, horizontal for Facebook, and vertical for Reels and
+            each platform - square for Instagram, horizontal for Facebook, and vertical for Reels and
             Stories. Ad visuals follow platform-specific guidelines for Google Display and Meta feed.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">

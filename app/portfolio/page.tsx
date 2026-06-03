@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ProjectCard } from "@/components/ProjectCard";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { Container } from "@/components/ui/Container";
@@ -9,7 +9,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Portfolio | Digital Marketing Results",
   description:
-    "Browse Mayank Digital Labs portfolio — real results for e-commerce, coaching, real estate & local businesses. SEO, Google Ads & web with measurable growth.",
+    "Browse Mayank Digital Labs portfolio - real results for e-commerce, coaching, real estate & local businesses. SEO, Google Ads & web with measurable growth.",
   alternates: {
     canonical: "/portfolio"
   },

@@ -1,4 +1,4 @@
-// lib/faq-schemas.ts
+﻿// lib/faq-schemas.ts
 // FAQ JSON-LD schemas for all blog pages
 // Import and inject via <Script> in each page.tsx
 
@@ -12,7 +12,7 @@ export const faqSchemas: Record<string, object> = {
         name: "What is MCP (Model Context Protocol)?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "MCP (Model Context Protocol) is an open standard by Anthropic that lets AI models like Claude connect to external tools, databases, and APIs in a structured way — enabling AI agents to take real actions, not just generate text.",
+          text: "MCP (Model Context Protocol) is an open standard by Anthropic that lets AI models like Claude connect to external tools, databases, and APIs in a structured way - enabling AI agents to take real actions, not just generate text.",
         },
       },
       {
@@ -44,7 +44,7 @@ export const faqSchemas: Record<string, object> = {
         name: "What is the difference between MCP and a regular API?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "A regular API requires custom code for every integration. MCP provides one universal standard — so an AI can connect to any MCP-compatible tool without writing custom integration code for each one.",
+          text: "A regular API requires custom code for every integration. MCP provides one universal standard - so an AI can connect to any MCP-compatible tool without writing custom integration code for each one.",
         },
       },
     ],
@@ -67,7 +67,7 @@ export const faqSchemas: Record<string, object> = {
         name: "Is n8n better than Zapier in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "For technical users running high-volume automations, n8n is better — it's free to self-host and more flexible. For beginners with simple workflows, Zapier is easier to start with.",
+          text: "For technical users running high-volume automations, n8n is better - it's free to self-host and more flexible. For beginners with simple workflows, Zapier is easier to start with.",
         },
       },
       {
@@ -83,7 +83,7 @@ export const faqSchemas: Record<string, object> = {
         name: "Which automation tool is best for beginners?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Zapier is the easiest automation tool for beginners — no coding required, thousands of pre-built integrations, and a very intuitive interface. Make is a good middle ground — more powerful than Zapier but easier than n8n.",
+          text: "Zapier is the easiest automation tool for beginners - no coding required, thousands of pre-built integrations, and a very intuitive interface. Make is a good middle ground - more powerful than Zapier but easier than n8n.",
         },
       },
       {
@@ -130,7 +130,7 @@ export const faqSchemas: Record<string, object> = {
         name: "Is technical SEO still important in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Technical SEO — including page speed, mobile-friendliness, structured data, and canonical tags — is still critical. Without it, even great content may not get indexed or ranked properly by Google.",
+          text: "Yes. Technical SEO - including page speed, mobile-friendliness, structured data, and canonical tags - is still critical. Without it, even great content may not get indexed or ranked properly by Google.",
         },
       },
       {
@@ -138,7 +138,7 @@ export const faqSchemas: Record<string, object> = {
         name: "What is the difference between on-page and off-page SEO?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "On-page SEO is everything on your website — content, title tags, meta descriptions, internal links. Off-page SEO is everything outside your site — mainly backlinks from other websites that signal trust and authority to Google.",
+          text: "On-page SEO is everything on your website - content, title tags, meta descriptions, internal links. Off-page SEO is everything outside your site - mainly backlinks from other websites that signal trust and authority to Google.",
         },
       },
     ],
@@ -153,7 +153,7 @@ export const faqSchemas: Record<string, object> = {
         name: "What is an AI dealer intelligence system?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "An AI dealer intelligence system is software that uses AI to help B2B sales teams analyse dealer performance, predict sales trends, automate reports, and prioritise leads — without manual data crunching.",
+          text: "An AI dealer intelligence system is software that uses AI to help B2B sales teams analyse dealer performance, predict sales trends, automate reports, and prioritise leads - without manual data crunching.",
         },
       },
       {
@@ -177,7 +177,7 @@ export const faqSchemas: Record<string, object> = {
         name: "Which industries use AI dealer intelligence systems?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "AI dealer intelligence is most common in automotive, FMCG, manufacturing, pharmaceutical distribution, and electronics — any industry with a large network of regional dealers generating high volumes of sales data.",
+          text: "AI dealer intelligence is most common in automotive, FMCG, manufacturing, pharmaceutical distribution, and electronics - any industry with a large network of regional dealers generating high volumes of sales data.",
         },
       },
     ],

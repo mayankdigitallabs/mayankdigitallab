@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "Claude se code likhwao — AI generating code on developer screen step by step",
+          alt: "Claude se code likhwao - AI generating code on developer screen step by step",
         },
       ],
     },

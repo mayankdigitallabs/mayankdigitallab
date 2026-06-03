@@ -1,5 +1,5 @@
-/**
- * Location Landing Pages — Data
+﻿/**
+ * Location Landing Pages - Data
  * 50 pages: 10 Delhi NCR locations × 5 services
  * Used by: app/[location-service]/page.tsx
  */
@@ -109,7 +109,7 @@ export const locations: LocationData[] = [
     localRef1: "Central Market shopping district", localRef2: "South Ex commercial corridor", localRef3: "Ring Road trade zone",
     businessProfile: "garment traders, wholesalers, restaurants, and local service businesses",
     marketContext: "one of Delhi's most iconic and highest-footfall commercial markets, now rapidly going digital",
-    competitionNote: "Lajpat Nagar's mix of wholesale and retail trade is shifting to hybrid online-offline models — and early movers are winning"
+    competitionNote: "Lajpat Nagar's mix of wholesale and retail trade is shifting to hybrid online-offline models - and early movers are winning"
   },
 ];
 
@@ -178,10 +178,10 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
 
 function buildMetaDesc(loc: LocationData, svc: ServiceData): string {
   const map: Record<string, string> = {
-    'seo-agency':          `Top SEO agency in ${loc.city} — rank on Google with local SEO, technical SEO & content strategy. Mayank Digital Labs gets you real leads. Free audit.`,
-    'web-developer':       `Web developer in ${loc.city} — fast, mobile-first websites for local businesses. WooCommerce, Shopify & custom builds. Mayank Digital Labs. Free quote.`,
+    'seo-agency':          `Top SEO agency in ${loc.city} - rank on Google with local SEO, technical SEO & content strategy. Mayank Digital Labs gets you real leads. Free audit.`,
+    'web-developer':       `Web developer in ${loc.city} - fast, mobile-first websites for local businesses. WooCommerce, Shopify & custom builds. Mayank Digital Labs. Free quote.`,
     'digital-marketing':   `Digital marketing agency in ${loc.city} for SEO, Google Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
-    'google-ads':          `Google Ads agency in ${loc.city} — PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
+    'google-ads':          `Google Ads agency in ${loc.city} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
     'social-media-agency': `Social media agency in ${loc.city} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
   };
   return map[svc.slug] ?? `Professional ${svc.name} in ${loc.city}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;

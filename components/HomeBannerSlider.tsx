@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -83,7 +83,7 @@ export function HomeBannerSlider() {
       {/* Inter font */}
       <style dangerouslySetInnerHTML={{ __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');` }} />
 
-      {/* Background images — crossfade */}
+      {/* Background images - crossfade */}
       {bannerSlides.map((slide, i) => (
         <Image
           key={slide.id} src={slide.image} alt={slide.imageAlt}
@@ -102,7 +102,7 @@ export function HomeBannerSlider() {
         {/* ── LEFT ── */}
         <div className="flex flex-col justify-between" style={{ minHeight: 700, paddingTop: 72, paddingBottom: 56, paddingLeft: 64, paddingRight: 32 }}>
 
-          {/* Slides area — explicit height so absolute children are visible */}
+          {/* Slides area - explicit height so absolute children are visible */}
           <div className="relative flex-1" style={{ minHeight: 480 }}>
             {bannerSlides.map((slide, i) => (
               <div
@@ -123,7 +123,7 @@ export function HomeBannerSlider() {
                   <div style={{ height: 1, width: 44, background: "#d4820a" }} />
                 </div>
 
-                {/* Heading — last line orange; only first slide uses h1 for SEO */}
+                {/* Heading - last line orange; only first slide uses h1 for SEO */}
                 {i === 0 ? (
                   <h1 style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(2.6rem,6.5vw,6.8rem)", fontWeight: 500, lineHeight: 0.95, letterSpacing: "-0.03em", color: "#F5F1E8", margin: 0 }}>
                     {slide.titleLines.map((line, li) => (

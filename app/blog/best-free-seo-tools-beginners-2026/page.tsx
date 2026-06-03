@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "7 Best Free SEO Tools Beginners 2026",
   description:
-    "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic — no paid subscription needed.",
+    "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic - no paid subscription needed.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-free-seo-tools-beginners-2026",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title:
       "7 Best Free SEO Tools for Beginners in 2026 (No Credit Card Needed)",
     description:
-      "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic — no paid subscription needed.",
+      "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic - no paid subscription needed.",
     url: "https://www.mayankdigitallabs.in/blog/best-free-seo-tools-beginners-2026",
     siteName: "Mayank Digital Lab",
     type: "article",

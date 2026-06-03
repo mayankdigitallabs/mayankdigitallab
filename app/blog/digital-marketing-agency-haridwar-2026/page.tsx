@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/8171698/pexels-photo-8171698.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital Marketing Agency Haridwar — pilgrims at Har Ki Pauri Ganga ghats",
+        alt: "Digital Marketing Agency Haridwar - pilgrims at Har Ki Pauri Ganga ghats",
       },
     ],
   },

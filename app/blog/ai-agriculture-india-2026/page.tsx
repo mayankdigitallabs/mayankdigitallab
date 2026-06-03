@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI in Indian Agriculture 2026",
-  description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts — all on a basic smartphone.",
+  description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts - all on a basic smartphone.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-agriculture-india-2026" },
   openGraph: {
     title: "AI in Indian Agriculture: WhatsApp Bots 2026",
-    description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts — all on a basic smartphone.",
+    description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts - all on a basic smartphone.",
     url: "https://www.mayankdigitallabs.in/blog/ai-agriculture-india-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI in Indian Agriculture: WhatsApp Bots 2026",
-    description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts — all on a basic smartphone.",
+    description: "AI is transforming Indian farming via WhatsApp bots in Hindi, Tamil & Telugu. Crop disease alerts, MSP prices, weather forecasts - all on a basic smartphone.",
     images: ["https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

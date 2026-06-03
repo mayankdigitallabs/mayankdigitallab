@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+﻿import { NextRequest, NextResponse } from "next/server";
 import { transporter } from "@/lib/mailer";
 
 const TO = process.env.GMAIL_USER ?? "";
@@ -39,9 +39,9 @@ export async function POST(req: NextRequest) {
               <tr><td style="padding:8px 0;color:#64748b">Business</td><td style="padding:8px 0;color:#1e293b;font-weight:600">${businessName}</td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Email</td><td style="padding:8px 0"><a href="mailto:${email}" style="color:#d4820a">${email}</a></td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Phone</td><td style="padding:8px 0;color:#1e293b"><a href="tel:${phone}" style="color:#d4820a">${phone}</a></td></tr>
-              <tr><td style="padding:8px 0;color:#64748b">Website</td><td style="padding:8px 0;color:#1e293b">${website || "—"}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Website</td><td style="padding:8px 0;color:#1e293b">${website || "-"}</td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Budget</td><td style="padding:8px 0;color:#1e293b">${budget}</td></tr>
-              <tr><td style="padding:8px 0;color:#64748b">Services</td><td style="padding:8px 0;color:#1e293b">${Array.isArray(services) ? services.join(", ") : services || "—"}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Services</td><td style="padding:8px 0;color:#1e293b">${Array.isArray(services) ? services.join(", ") : services || "-"}</td></tr>
             </table>
             ${message ? `
             <div style="margin-top:20px;padding:16px;background:#f8fafc;border-radius:8px;border-left:3px solid #d4820a">

@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Dubbing Hollywood Actors 2026",
-  description: "How AI dubbing works in Hollywood — studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
+  description: "How AI dubbing works in Hollywood - studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ai-dubbing-hollywood-voice-2026",
   },
   openGraph: {
     title: "AI Dubbing Hollywood & Bollywood Actors 2026",
-    description: "How AI dubbing works in Hollywood — studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
+    description: "How AI dubbing works in Hollywood - studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
     url: "https://www.mayankdigitallabs.in/blog/ai-dubbing-hollywood-voice-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Dubbing Hollywood & Bollywood Actors 2026",
-    description: "How AI dubbing works in Hollywood — studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
+    description: "How AI dubbing works in Hollywood - studios clone actor voices for 40 languages, SAG-AFTRA consent rules, Netflix use cases, and what it means for actors.",
     images: ["https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
@@ -10,7 +10,7 @@ export async function generateStaticParams() {
   return locationPages.map(p => ({ "location-service": p.slug }));
 }
 
-// No dynamic fallback — unknown slugs → 404
+// No dynamic fallback - unknown slugs → 404
 export const dynamicParams = false;
 
 // ─── Per-page metadata ────────────────────────────────────────────────────────
@@ -68,14 +68,14 @@ const serviceFeatures: Record<string, Array<{ title: string; desc: string }>> = 
     { title: "On-Page Optimisation",  desc: "Optimise every page title, meta, heading, and content cluster." },
     { title: "Local SEO",             desc: "Dominate 'near me' searches and Google Maps with local citations." },
     { title: "Content Strategy",      desc: "Build topical authority with high-value blog posts and landing pages." },
-    { title: "Link Building",         desc: "Earn high-DA backlinks with white-hat outreach — no black-hat shortcuts." },
+    { title: "Link Building",         desc: "Earn high-DA backlinks with white-hat outreach - no black-hat shortcuts." },
   ],
   "web-developer": [
     { title: "Business Websites",     desc: "Clean, fast sites that build trust and generate enquiries from day one." },
     { title: "E-Commerce Stores",     desc: "WooCommerce and Shopify stores optimised for Indian payment gateways." },
     { title: "Landing Pages",         desc: "High-converting pages built for your Google Ads and Meta campaigns." },
     { title: "Website Redesigns",     desc: "Modernise your existing site without losing any current SEO equity." },
-    { title: "SEO-Ready Architecture",desc: "Every site is structured for Google from launch — fast, clean, and crawlable." },
+    { title: "SEO-Ready Architecture",desc: "Every site is structured for Google from launch - fast, clean, and crawlable." },
     { title: "Maintenance & Support", desc: "Ongoing hosting, security updates, and post-launch technical support." },
   ],
   "digital-marketing": [
@@ -84,7 +84,7 @@ const serviceFeatures: Record<string, Array<{ title: string; desc: string }>> = 
     { title: "Meta Ads",              desc: "Precision-targeted Facebook and Instagram campaigns with proven creative." },
     { title: "Social Media",          desc: "Consistent, brand-building content across Instagram, Facebook, LinkedIn." },
     { title: "Email Marketing",       desc: "Automated sequences that nurture leads and drive repeat purchases." },
-    { title: "Analytics & Reporting", desc: "Monthly reports tied to business metrics — not just impressions." },
+    { title: "Analytics & Reporting", desc: "Monthly reports tied to business metrics - not just impressions." },
   ],
   "google-ads": [
     { title: "Keyword Strategy",      desc: "Target high-intent searches and exclude terms that waste your budget." },
@@ -118,7 +118,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
   const paragraphs: Record<string, React.ReactNode> = {
     "seo-agency": (
       <>
-        <p>{cityName} is {marketContext}. {competitionNote}. If your site is not on page one of Google, you lose sales to rivals every day. We do <strong>SEO for {cityName} businesses</strong> that want real results — more traffic, more leads, month after month.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}. If your site is not on page one of Google, you lose sales to rivals every day. We do <strong>SEO for {cityName} businesses</strong> that want real results - more traffic, more leads, month after month.</p>
         <p>Local SEO works well for businesses in {localRef1} and {localRef2}. We set up your Google Business Profile, add your site to local lists, and target the exact search terms your buyers use. When someone types your service plus {cityName} or "near me", we put you at the top. We know your market and how to beat your rivals.</p>
         <p>Every month you get a clear report. It shows which search terms went up, how much traffic grew, and how many leads came in. No jargon. No hidden work. Just real SEO results for your {cityName} business.</p>
       </>
@@ -134,7 +134,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
       <>
         <p>{cityName} is {marketContext}. {competitionNote}. Random posts and one-off ads do not grow a business. You need a clear plan that puts your brand in front of the right people every week. We are a full-service <strong>digital marketing agency in {cityName}</strong> that builds these plans for {businessProfile}.</p>
         <p>We do not use a set template. We look at your current results, study your rivals in {cityName}, and find where your best growth is. A shop near {localRef1} needs a very different plan from a B2B firm in {localRef2}. We build around your goals, your market, and your budget.</p>
-        <p>You get weekly updates, monthly reports, and direct access to your account manager. We track real business results — not just likes and views. Businesses across {localRef3} and beyond have grown with us for years.</p>
+        <p>You get weekly updates, monthly reports, and direct access to your account manager. We track real business results - not just likes and views. Businesses across {localRef3} and beyond have grown with us for years.</p>
       </>
     ),
     "google-ads": (
@@ -148,7 +148,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
       <>
         <p>A strong social media presence builds more than followers. It builds trust. {businessProfile} in {cityName} who post on Instagram, Facebook, and LinkedIn every week get more leads. From {localRef1} to {localRef2}, brands that show up daily win buyers before rivals do. We are a <strong>social media agency in {cityName}</strong> that makes content, runs paid ads, and builds real revenue from social media.</p>
         <p>We do not post generic content. We study what works for {businessProfile} in {cityName}. We use local topics and content styles that connect with your buyers. {competitionNote}. Posting on social every week is one of the best ways to win trust before your rivals do.</p>
-        <p>Every client gets one account manager, a monthly content plan for sign-off before posting, and a report tied to real results. New brand near {localRef3} building from scratch, or old brand with a stale feed — we build the social plan that fits your goals and budget.</p>
+        <p>Every client gets one account manager, a monthly content plan for sign-off before posting, and a report tied to real results. New brand near {localRef3} building from scratch, or old brand with a stale feed - we build the social plan that fits your goals and budget.</p>
       </>
     ),
   };
@@ -365,17 +365,17 @@ export default async function LocationServicePage(
               {
                 step: "01",
                 title: "Free Strategy Call",
-                desc: `We start with a 30-minute call to understand your goals, your rivals in ${loc.city}, and what growth looks like for your business. No sales pitch — just a clear picture of what is achievable.`,
+                desc: `We start with a 30-minute call to understand your goals, your rivals in ${loc.city}, and what growth looks like for your business. No sales pitch - just a clear picture of what is achievable.`,
               },
               {
                 step: "02",
                 title: "Custom Plan Built for Your Market",
-                desc: `We build a plan around your business — not a template. Your market in ${loc.city} is different from Mumbai or Bangalore. We use local data to find the fastest path to results.`,
+                desc: `We build a plan around your business - not a template. Your market in ${loc.city} is different from Mumbai or Bangalore. We use local data to find the fastest path to results.`,
               },
               {
                 step: "03",
                 title: "Execution with Weekly Updates",
-                desc: `We get to work and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box — you always know where things stand.`,
+                desc: `We get to work and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box - you always know where things stand.`,
               },
               {
                 step: "04",
@@ -398,7 +398,7 @@ export default async function LocationServicePage(
             Free {svc.name} Consultation in {loc.city}
           </h2>
           <p className="text-brand-100 mb-6">
-            Talk to our {svc.shortName} expert today. No sales pitch — just a clear strategy for your business.
+            Talk to our {svc.shortName} expert today. No sales pitch - just a clear strategy for your business.
           </p>
           <a href={waLink}
             className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-3.5 text-sm font-bold text-brand-700 shadow-lg transition hover:bg-brand-50"

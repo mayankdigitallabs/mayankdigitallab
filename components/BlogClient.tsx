@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
@@ -228,7 +228,7 @@ const coverImages: Record<string, string> = {
   // Developer at laptop setting up AI discovery file: LLM.txt website guide
   "llm-txt-website-guide-2026":
     "https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer deploying website on Vercel — free hosting no expiry SSL
+  // Developer deploying website on Vercel - free hosting no expiry SSL
   "vercel-free-hosting-why-developers-switch-2026":
     "https://images.pexels.com/photos/1181316/pexels-photo-1181316.jpeg?auto=compress&cs=tinysrgb&w=800",
 
@@ -308,34 +308,34 @@ const coverImages: Record<string, string> = {
   // Sales team reviewing AI-generated lead pipeline on screen
   "ai-lead-generation-tools-2026":
     "https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Headset with AI voice waveform on screen — AI voice agents
+  // Headset with AI voice waveform on screen - AI voice agents
   "ai-voice-agents-customer-support-2026":
     "https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Laptop writing blog content with AI — content services vs DIY
+  // Laptop writing blog content with AI - content services vs DIY
   "ai-content-writing-services-vs-diy-tools-2026":
     "https://images.pexels.com/photos/4974915/pexels-photo-4974915.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // SEO ranking dashboard with keyword data — AI SEO tools
+  // SEO ranking dashboard with keyword data - AI SEO tools
   "best-ai-seo-tools-2026":
     "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Laptop screen with AI email composer — AI email writing tools
+  // Laptop screen with AI email composer - AI email writing tools
   "ai-email-writing-tools-2026":
     "https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Smartphone showing WhatsApp chatbot conversation — AI WhatsApp chatbot
+  // Smartphone showing WhatsApp chatbot conversation - AI WhatsApp chatbot
   "ai-whatsapp-chatbot-setup-2026":
     "https://images.pexels.com/photos/4498152/pexels-photo-4498152.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Customer service agent with headset at laptop — AI customer service tools
+  // Customer service agent with headset at laptop - AI customer service tools
   "ai-customer-service-tools-2026":
     "https://images.pexels.com/photos/5439155/pexels-photo-5439155.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Sales team reviewing AI-powered pipeline forecasts — sales automation
+  // Sales team reviewing AI-powered pipeline forecasts - sales automation
   "ai-sales-automation-tools-2026":
     "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Laptop and calculator on desk — AI cost small business
+  // Laptop and calculator on desk - AI cost small business
   "ai-cost-small-business-2026":
     "https://images.pexels.com/photos/4386431/pexels-photo-4386431.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Laptop screen showing Claude AI with custom skill instructions
   "claude-skills-feature-guide-2026":
     "https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer building custom AI agent at multiple screens — Claude Agent SDK
+  // Developer building custom AI agent at multiple screens - Claude Agent SDK
   "claude-agent-sdk-guide-2026":
     "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Laptop screen showing Claude AI with memory list visible
@@ -344,25 +344,25 @@ const coverImages: Record<string, string> = {
   // Terminal showing automated commands triggered by Claude Code events
   "claude-code-hooks-guide-2026":
     "https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer at laptop reviewing token cost savings — prompt caching Claude API
+  // Developer at laptop reviewing token cost savings - prompt caching Claude API
   "prompt-caching-claude-api-2026":
     "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Server racks processing large volumes of async AI requests — Claude Batch API
+  // Server racks processing large volumes of async AI requests - Claude Batch API
   "claude-batch-api-guide-2026":
     "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Futuristic robot representing autonomous AI agent — AI agents vs chatbots
+  // Futuristic robot representing autonomous AI agent - AI agents vs chatbots
   "ai-agents-vs-chatbots-2026":
     "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Researcher with documents and AI data — RAG vs fine-tuning
+  // Researcher with documents and AI data - RAG vs fine-tuning
   "rag-vs-fine-tuning-2026":
     "https://images.pexels.com/photos/6153354/pexels-photo-6153354.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer coding on multiple screens — open source AI models Llama Mistral DeepSeek
+  // Developer coding on multiple screens - open source AI models Llama Mistral DeepSeek
   "open-source-ai-models-llama-mistral-deepseek-2026":
     "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI system with glowing nodes processing multiple data types — multimodal AI
+  // AI system with glowing nodes processing multiple data types - multimodal AI
   "multimodal-ai-guide-2026":
     "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer on multiple screens using Google AI products — Google AI 2026 guide
+  // Developer on multiple screens using Google AI products - Google AI 2026 guide
   "google-ai-complete-guide-2026":
     "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=800",
   // ── India metro city pages ──
@@ -386,37 +386,37 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184318/pexels-photo-3184318.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-amritsar-2026":
     "https://images.pexels.com/photos/3184321/pexels-photo-3184321.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // AI technology abstract — Google I/O 2026 AI launches
+  // AI technology abstract - Google I/O 2026 AI launches
   "google-io-2026-ai-launches-gemini":
     "https://images.pexels.com/photos/8386450/pexels-photo-8386450.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Robot arm / autonomous AI worker — AI agents explained
+  // Robot arm / autonomous AI worker - AI agents explained
   "ai-agents-explained-2026":
     "https://images.pexels.com/photos/9786234/pexels-photo-9786234.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Person describing app on laptop — vibe coding no code AI
+  // Person describing app on laptop - vibe coding no code AI
   "vibe-coding-no-code-ai-apps-2026":
     "https://images.pexels.com/photos/5473258/pexels-photo-5473258.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Person sleeping with wearable device — AI sleep analysis
+  // Person sleeping with wearable device - AI sleep analysis
   "ai-sleep-analysis-wearables-2026":
     "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Abstract data generation / AI training data — synthetic data
+  // Abstract data generation / AI training data - synthetic data
   "synthetic-data-ai-training-2026":
     "https://images.pexels.com/photos/8438956/pexels-photo-8438956.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Call center headset / voice waveform — AI voice cloning
+  // Call center headset / voice waveform - AI voice cloning
   "ai-voice-cloning-customer-service-2026":
     "https://images.pexels.com/photos/7679822/pexels-photo-7679822.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Hacker / dark cyber security — prompt injection attacks
+  // Hacker / dark cyber security - prompt injection attacks
   "prompt-injection-attacks-guide-2026":
     "https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Indian farmer with smartphone in field — AI agriculture India
+  // Indian farmer with smartphone in field - AI agriculture India
   "ai-agriculture-india-2026":
     "https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // City/factory digital blueprint — digital twins AI
+  // City/factory digital blueprint - digital twins AI
   "digital-twins-ai-guide-2026":
     "https://images.pexels.com/photos/3862131/pexels-photo-3862131.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Brain / memory concept — AI memory ChatGPT Claude
+  // Brain / memory concept - AI memory ChatGPT Claude
   "ai-memory-chatgpt-claude-2026":
     "https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Smartphone chip close-up — multimodal AI on device
+  // Smartphone chip close-up - multimodal AI on device
   "multimodal-ai-on-device-2026":
     "https://images.pexels.com/photos/9649205/pexels-photo-9649205.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-hallucinations-why-ai-lies-2026":
@@ -611,43 +611,43 @@ const coverImages: Record<string, string> = {
   // AI urban planning smart cities - city skyline
   "ai-urban-planning-smart-cities-india-2026":
     "https://images.pexels.com/photos/374074/pexels-photo-374074.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Coins and calculator on desk — digital marketing cost India
+  // Coins and calculator on desk - digital marketing cost India
   "digital-marketing-cost-india-2026":
     "https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Business team reviewing agency proposal — choose digital marketing agency Gurugram
+  // Business team reviewing agency proposal - choose digital marketing agency Gurugram
   "choose-digital-marketing-agency-gurugram-2026":
     "https://images.pexels.com/photos/5799538/pexels-photo-5799538.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Search bar and ads comparison on screen — SEO vs Google Ads
+  // Search bar and ads comparison on screen - SEO vs Google Ads
   "seo-vs-google-ads-which-is-better-2026":
     "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Upward growth chart — how long SEO takes results India
+  // Upward growth chart - how long SEO takes results India
   "how-long-seo-takes-results-india-2026":
     "https://images.pexels.com/photos/735911/pexels-photo-735911.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Client and agency team in first meeting — what to expect 90 days
+  // Client and agency team in first meeting - what to expect 90 days
   "what-to-expect-digital-marketing-agency-90-days":
     "https://images.pexels.com/photos/1587014/pexels-photo-1587014.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Google and Meta ads platforms on laptop — Google Ads vs Meta Ads India
+  // Google and Meta ads platforms on laptop - Google Ads vs Meta Ads India
   "google-ads-vs-meta-ads-india-2026":
     "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Small business owner using AI tools on phone — AI automation SMB India
+  // Small business owner using AI tools on phone - AI automation SMB India
   "ai-automation-small-business-india-2026":
     "https://images.pexels.com/photos/8386429/pexels-photo-8386429.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Shopify store dashboard with AI integration — Shopify Claude AI connector
+  // Shopify store dashboard with AI integration - Shopify Claude AI connector
   "shopify-claude-ai-connector-2026":
     "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Three AI model boxes on screen — which Claude model uses fewer tokens
+  // Three AI model boxes on screen - which Claude model uses fewer tokens
   "which-claude-model-uses-less-tokens-2026":
     "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Team working on outsourcing strategy — outsource digital marketing India
+  // Team working on outsourcing strategy - outsource digital marketing India
   "outsource-digital-marketing-india-2026":
     "https://images.pexels.com/photos/7414148/pexels-photo-7414148.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer working on website redesign — cost guide India
+  // Developer working on website redesign - cost guide India
   "website-redesign-cost-india-2026":
     "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Analytics dashboard on laptop — Google Ads budget guide India
+  // Analytics dashboard on laptop - Google Ads budget guide India
   "google-ads-budget-guide-india-2026":
     "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Business team in meeting — B2B lead generation India
+  // Business team in meeting - B2B lead generation India
   "b2b-lead-generation-india-2026":
     "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
@@ -701,7 +701,7 @@ function CategoryBadge({
         if (onClick) {
           e.preventDefault();
           e.stopPropagation();
-          onClick(label);
+          onClick(label.startsWith("AI &") ? "AI" : label);
         }
       }}
       onMouseEnter={(e) => {
@@ -1080,16 +1080,22 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const [searchTerm, setSearchTerm] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
-  const categories = useMemo(
-    () => ["All", ...Array.from(new Set(initialBlogPosts.map((p) => p.category))).sort()],
-    [initialBlogPosts]
-  );
+  const categories = useMemo(() => {
+    const normalized = initialBlogPosts.map((p) =>
+      p.category.startsWith("AI &") ? "AI" : p.category
+    );
+    return ["All", ...Array.from(new Set(normalized)).sort()];
+  }, [initialBlogPosts]);
 
   const filteredPosts = useMemo(() => {
     let posts =
       activeCategory === "All"
         ? initialBlogPosts
-        : initialBlogPosts.filter((p) => p.category === activeCategory);
+        : initialBlogPosts.filter((p) =>
+            activeCategory === "AI"
+              ? p.category === "AI" || p.category.startsWith("AI &")
+              : p.category === activeCategory
+          );
     if (searchTerm.trim()) {
       const q = searchTerm.toLowerCase();
       posts = posts.filter(
@@ -1141,7 +1147,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
 
   return (
     <div style={{ background: C.cream, minHeight: "100vh", fontFamily: fontSans }}>
-      {/* DM Mono for meta labels — Sora/Manrope loaded by root layout */}
+      {/* DM Mono for meta labels - Sora/Manrope loaded by root layout */}
       <style
         dangerouslySetInnerHTML={{
           __html: `@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');`,
@@ -1394,7 +1400,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
               Filters
             </p>
 
-            {/* Category pills — vertical stacked */}
+            {/* Category pills - vertical stacked */}
             <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
               {categories.map((cat) => {
                 const isActive = activeCategory === cat;

@@ -146,7 +146,7 @@ export default function ContactPage() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-brand-600">Skip the wait</p>
             <p className="mt-1 text-lg font-semibold text-ink-900">
-              Book a call or chat on WhatsApp — whichever is quicker for you.
+              Book a call or chat on WhatsApp - whichever is quicker for you.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">

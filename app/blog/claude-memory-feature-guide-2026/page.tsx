@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Claude Memory Feature 2026",
   description:
-    "Claude Memory feature 2026 — how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
+    "Claude Memory feature 2026 - how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/claude-memory-feature-guide-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Claude Memory 2026: Persistent Context Guide",
     description:
-      "Claude Memory feature 2026 — how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
+      "Claude Memory feature 2026 - how persistent memory works, how to use it well, privacy controls, and how it differs from ChatGPT Memory. Beginner guide.",
     url: "https://www.mayankdigitallabs.in/blog/claude-memory-feature-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://images.pexels.com/photos/8438932/pexels-photo-8438932.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "claude memory feature — laptop screen showing Claude AI with memory list visible",
+        alt: "claude memory feature - laptop screen showing Claude AI with memory list visible",
       },
     ],
   },

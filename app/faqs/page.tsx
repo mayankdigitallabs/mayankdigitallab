@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -8,7 +8,7 @@ import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/u
 
 export const metadata: Metadata = {
   title: "FAQs | Digital Marketing & SEO",
-  description: "Common questions answered: SEO, Google Ads, web development, AI automation, pricing, timelines, and delivery. Mayank Digital Labs — ask us anything.",
+  description: "Common questions answered: SEO, Google Ads, web development, AI automation, pricing, timelines, and delivery. Mayank Digital Labs - ask us anything.",
   alternates: {
     canonical: "/faqs"
   },
