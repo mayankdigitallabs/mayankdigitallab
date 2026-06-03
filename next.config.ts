@@ -28,7 +28,7 @@ const nextConfig: NextConfig = {
               "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.gstatic.com *.mayankdigitallabs.in",
               "connect-src 'self' *.google-analytics.com *.amplitude.com *.mixpanel.com *.vercel-insights.com wa.me",
               "media-src 'self'",
-              "frame-src 'none'",
+              "frame-src https://maps.google.com https://www.google.com",
               "object-src 'none'"
             ].join("; ")
           }
