@@ -149,8 +149,9 @@ const founderPersonSchema = {
     "Digital Growth Strategy for Startups and SMEs"
   ],
   sameAs: [
-    "https://linkedin.com/company/mayankdigitallabs",
-    "https://instagram.com/mayankdigitallabs"
+    "https://www.linkedin.com/company/mayankdigital-lab-6847b6401/",
+    "https://www.instagram.com/mayankdigitallabs/",
+    "https://www.facebook.com/mayankdigitallabs"
   ]
 };
 

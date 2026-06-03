@@ -20,9 +20,9 @@ export const siteConfig = {
   workingHoursDisplay: "Mon \u2013 Sat: 10:00 AM \u2013 7:00 PM IST",
   workingHoursSchema: { opens: "10:00", closes: "19:00" },
   socialLinks: [
-    { label: "Instagram", href: "https://instagram.com/mayankdigitallabs" },
-    { label: "LinkedIn", href: "https://linkedin.com/company/mayankdigitallabs" },
-    { label: "Facebook", href: "https://facebook.com/mayankdigitallabs" },
+    { label: "Instagram", href: "https://www.instagram.com/mayankdigitallabs/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" },
+    { label: "Facebook", href: "https://www.facebook.com/mayankdigitallabs" },
     { label: "YouTube", href: "https://youtube.com/@mayankdigitallabs" }
   ],
   trustPoints: ["No spam", "Response within 24 hours", "100% confidential strategy call"]

@@ -33,7 +33,9 @@ const orgSchema = {
         "WhatsApp Automation",
       ],
       sameAs: [
-        "https://linkedin.com/company/mayank-digital-lab",
+        "https://www.linkedin.com/company/mayankdigital-lab-6847b6401/",
+        "https://www.instagram.com/mayankdigitallabs/",
+        "https://www.facebook.com/mayankdigitallabs",
         "https://twitter.com/mayankdiglab",
         "https://github.com/mayankdigitallab",
       ],
