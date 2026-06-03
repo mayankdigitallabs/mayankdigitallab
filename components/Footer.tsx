@@ -34,13 +34,15 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-semibold text-white">Services</h3>
             <ul className="mt-3 space-y-2 text-sm">
-              {services.map((service) => (
-                <li key={service.slug}>
-                  <Link className="text-slate-300 transition hover:text-brand-200" href={`/services#${service.slug}`}>
-                    {service.title}
-                  </Link>
-                </li>
-              ))}
+              {services
+                .filter(s => !["branding-creatives", "graphic-design", "ui-ux-design"].includes(s.slug))
+                .map((service) => (
+                  <li key={service.slug}>
+                    <Link className="text-slate-300 transition hover:text-brand-200" href={`/services#${service.slug}`}>
+                      {service.title}
+                    </Link>
+                  </li>
+                ))}
             </ul>
           </div>
 

@@ -141,6 +141,16 @@ const faqs: FAQItem[] = [
     question: "Is Greater Noida a good market for performance marketing?",
     answer:
       "Yes. Greater Noida's rapid infrastructure development and growing professional population make it a strong market for performance marketing. Both B2C categories like real estate, education, and healthcare, and B2B tech services respond well to targeted Google and Meta campaigns. Competition is lower than central Delhi and Gurugram, meaning cost per lead is often significantly lower."
+  },
+  {
+    question: "What does digital marketing cost for a Greater Noida business?",
+    answer:
+      "SEO starts from Rs 9,999 per month. Google Ads management starts from Rs 9,999 per month (ad spend is separate). Meta Ads management starts from Rs 9,999 per month. Website development starts from Rs 24,999 per project. AI automation starts from Rs 17,999 per month. We share a detailed custom quote on the free strategy call after reviewing your market and goals."
+  },
+  {
+    question: "Do you serve startups and tech companies in Knowledge Park and Omega zones?",
+    answer:
+      "Yes. We work with tech companies, startups, and professional service firms across Knowledge Park I, II, III, and IV, as well as businesses in Omega, Alpha, and Gamma zones. Greater Noida's startup ecosystem is growing quickly: early investment in SEO and paid ads now builds a significant organic lead advantage before the market becomes as competitive as central Noida or Gurugram."
   }
 ];
 
@@ -342,7 +352,7 @@ export default function DigitalMarketingGreaterNoidaPage() {
                 href={service.href}
                 className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-md"
               >
-                <h2 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h2>
+                <h3 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{service.description}</p>
                 <p className="mt-3 text-xs font-semibold text-brand-600">Learn more →</p>
               </Link>
@@ -451,6 +461,68 @@ export default function DigitalMarketingGreaterNoidaPage() {
                 <p className="mt-1 text-sm font-semibold text-ink-900">{item.label}</p>
                 <p className="mt-2 text-xs text-slate-500 leading-relaxed">{item.detail}</p>
               </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* Pricing Transparency */}
+      <section className="bg-white py-16 sm:py-20">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Transparent Pricing"
+            title="What does digital marketing cost in Greater Noida?"
+            description="Published starting prices in INR and USD: no hidden fees, no lock-in contracts."
+          />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { service: "SEO", from: "Rs 9,999", usd: "USD 120", note: "per month", detail: "Keyword research, on-page optimisation, technical fixes, and monthly reporting." },
+              { service: "Google Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Campaign setup, ad copy testing, bid optimisation, and weekly reports. Ad spend is separate." },
+              { service: "Meta Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Facebook and Instagram campaigns with creatives, audience targeting, and A/B testing." },
+              { service: "Website", from: "Rs 24,999", usd: "USD 300", note: "per project", detail: "Mobile-first design, Core Web Vitals optimisation, lead forms, and on-page SEO setup." },
+              { service: "Social Media", from: "Rs 7,999", usd: "USD 95", note: "per month", detail: "Content calendar, reels strategy, captions, hashtags, and monthly performance call." },
+              { service: "AI Automation", from: "Rs 17,999", usd: "USD 220", note: "per month", detail: "WhatsApp bots, CRM automation, lead follow-up workflows, and performance monitoring." },
+            ].map((item) => (
+              <div key={item.service} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">{item.service}</p>
+                <p className="mt-2 text-2xl font-bold text-ink-900">From {item.from}</p>
+                <p className="text-xs text-slate-500">{item.usd} &middot; {item.note}</p>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-slate-500 max-w-2xl">
+            All prices shown are starting points. Final pricing depends on scope, market competition, and campaign goals.{" "}
+            <Link href="/pricing" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">See full pricing plans</Link>{" "}
+            or{" "}
+            <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">book a free strategy call</Link>{" "}
+            for a custom quote.
+          </p>
+        </Container>
+      </section>
+
+      {/* Blog links */}
+      <section className="py-12 sm:py-14">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Learn More"
+            title="Free guides for Greater Noida business owners"
+            description="Practical guides on digital marketing, AI automation, and SEO: written for Indian businesses."
+          />
+          <div className="grid gap-3 sm:grid-cols-2">
+            {[
+              { label: "AI Automation for Small Businesses in India 2026", href: "/blog/ai-automation-small-business-india-2026" },
+              { label: "Google Ads vs Meta Ads for Indian Businesses 2026", href: "/blog/google-ads-vs-meta-ads-india-2026" },
+              { label: "What to Expect from a Digital Marketing Agency: First 90 Days", href: "/blog/what-to-expect-digital-marketing-agency-90-days" },
+              { label: "SEO vs Google Ads: Which Is Better for Your Business?", href: "/blog/seo-vs-google-ads-which-is-better-2026" }
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:text-brand-700"
+              >
+                {item.label} →
+              </Link>
             ))}
           </div>
         </Container>

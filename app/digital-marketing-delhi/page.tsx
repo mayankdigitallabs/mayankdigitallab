@@ -141,6 +141,16 @@ const faqs: FAQItem[] = [
     question: "Can you manage both website and digital marketing for a Delhi business?",
     answer:
       "Yes. We handle website design and development, SEO, Google Ads, Meta Ads, social media, and AI automation: all under one team. This keeps strategy and execution tightly aligned without coordination gaps between vendors."
+  },
+  {
+    question: "What does digital marketing cost for a Delhi business?",
+    answer:
+      "SEO starts from Rs 9,999 per month. Google Ads management starts from Rs 9,999 per month (ad spend is separate). Meta Ads management starts from Rs 9,999 per month. Website development starts from Rs 24,999 per project. AI automation starts from Rs 17,999 per month. We share a detailed quote on the free strategy call after reviewing your market, goals, and competition."
+  },
+  {
+    question: "Can you help a small business in East, North, or West Delhi with a limited budget?",
+    answer:
+      "Yes. We have starter packages designed for small businesses: typically starting with one paid channel (Google Ads or Meta Ads) and local SEO, then scaling as results come in. Delhi's outer areas like Rohini, Dwarka, and Uttam Nagar have lower keyword competition than central Delhi: meaning lower cost per lead for businesses that start early."
   }
 ];
 
@@ -335,7 +345,7 @@ export default function DigitalMarketingDelhiPage() {
                 href={service.href}
                 className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-md"
               >
-                <h2 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h2>
+                <h3 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{service.description}</p>
                 <p className="mt-3 text-xs font-semibold text-brand-600">Learn more →</p>
               </Link>
@@ -466,6 +476,68 @@ export default function DigitalMarketingDelhiPage() {
                 <p className="mt-1 text-sm font-semibold text-ink-900">{item.label}</p>
                 <p className="mt-2 text-xs text-slate-500 leading-relaxed">{item.detail}</p>
               </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* Pricing Transparency */}
+      <section className="py-16 sm:py-20">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Transparent Pricing"
+            title="What does digital marketing cost in Delhi?"
+            description="Published starting prices in INR and USD: no hidden fees, no lock-in contracts."
+          />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { service: "SEO", from: "Rs 9,999", usd: "USD 120", note: "per month", detail: "Keyword research, on-page optimisation, technical fixes, and monthly reporting." },
+              { service: "Google Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Campaign setup, ad copy testing, bid optimisation, and weekly reports. Ad spend is separate." },
+              { service: "Meta Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Facebook and Instagram campaigns with creatives, audience targeting, and A/B testing." },
+              { service: "Website", from: "Rs 24,999", usd: "USD 300", note: "per project", detail: "Mobile-first design, Core Web Vitals optimisation, lead forms, and on-page SEO setup." },
+              { service: "Social Media", from: "Rs 7,999", usd: "USD 95", note: "per month", detail: "Content calendar, reels strategy, captions, hashtags, and monthly performance call." },
+              { service: "AI Automation", from: "Rs 17,999", usd: "USD 220", note: "per month", detail: "WhatsApp bots, CRM automation, lead follow-up workflows, and performance monitoring." },
+            ].map((item) => (
+              <div key={item.service} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">{item.service}</p>
+                <p className="mt-2 text-2xl font-bold text-ink-900">From {item.from}</p>
+                <p className="text-xs text-slate-500">{item.usd} &middot; {item.note}</p>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-slate-500 max-w-2xl">
+            All prices shown are starting points. Final pricing depends on scope, market competition, and campaign goals.{" "}
+            <Link href="/pricing" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">See full pricing plans</Link>{" "}
+            or{" "}
+            <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">book a free strategy call</Link>{" "}
+            for a custom quote.
+          </p>
+        </Container>
+      </section>
+
+      {/* Blog links */}
+      <section className="bg-white py-12 sm:py-14">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Learn More"
+            title="Free guides for Delhi business owners"
+            description="Practical guides on digital marketing, SEO, and AI automation: written for Indian businesses."
+          />
+          <div className="grid gap-3 sm:grid-cols-2">
+            {[
+              { label: "How to Choose a Digital Marketing Agency in 2026", href: "/blog/choose-digital-marketing-agency-gurugram-2026" },
+              { label: "SEO vs Google Ads: Which Is Better for Your Business?", href: "/blog/seo-vs-google-ads-which-is-better-2026" },
+              { label: "How Much Does Digital Marketing Cost in India 2026?", href: "/blog/digital-marketing-cost-india-2026" },
+              { label: "How Long Does SEO Take to Show Results in India?", href: "/blog/how-long-seo-takes-results-india-2026" }
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:text-brand-700"
+              >
+                {item.label} →
+              </Link>
             ))}
           </div>
         </Container>

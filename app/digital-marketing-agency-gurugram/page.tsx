@@ -129,7 +129,7 @@ const faqs: FAQItem[] = [
   {
     question: "Which channels are best for Gurugram businesses?",
     answer:
-      "Most brands in Gurugram benefit from a mix of local SEO, Google Search Ads, remarketing, and high-conversion landing pages."
+      "Most brands in Gurugram benefit from a mix of local SEO, Google Search Ads, remarketing, and high-conversion landing pages. Real estate and coaching brands also see strong results from Meta Ads. The right mix depends on your product, sales cycle, and target audience."
   },
   {
     question: "How soon can we start campaigns?",
@@ -140,6 +140,16 @@ const faqs: FAQItem[] = [
     question: "Can you handle both website and marketing?",
     answer:
       "Yes. We manage website design/development, SEO, ads, social media, and automation so strategy and execution stay aligned."
+  },
+  {
+    question: "What does digital marketing cost for a Gurugram business?",
+    answer:
+      "SEO starts from Rs 9,999 per month. Google Ads management starts from Rs 9,999 per month (ad spend is separate, typically Rs 15,000 to Rs 40,000+ depending on category). Meta Ads management starts from Rs 9,999 per month. Website development starts from Rs 24,999 per project. AI automation starts from Rs 17,999 per month. We share full pricing on the strategy call after reviewing your market and goals."
+  },
+  {
+    question: "Do you serve businesses in Cyber City, Golf Course Road, and DLF Phases?",
+    answer:
+      "Yes. We have worked with businesses across Cyber City, Golf Course Road, DLF Phase 1 to 5, Sector 29, MG Road, and Sohna Road. Gurugram's commercial hubs each have distinct audiences: corporate decision-makers in Cyber City, premium retail and F&B in MG Road, and mixed residential-commercial along Sohna Road. We build campaigns specific to your location and customer profile."
   }
 ];
 
@@ -200,11 +210,22 @@ const localBusinessSchema = {
   }
 };
 
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.domain}/` },
+    { "@type": "ListItem", position: 2, name: "Services", item: `${siteConfig.domain}/services` },
+    { "@type": "ListItem", position: 3, name: "Digital Marketing Agency in Gurugram", item: `${siteConfig.domain}/digital-marketing-agency-gurugram` }
+  ]
+};
+
 export default function DigitalMarketingAgencyGurugramPage() {
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
         image="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1400&q=80"
@@ -214,6 +235,43 @@ export default function DigitalMarketingAgencyGurugramPage() {
         subtitle="SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation for businesses in Gurugram and across India."
         right={<BannerContactRight />}
       />
+
+      {/* Why Gurugram Context */}
+      <section className="py-16 sm:py-20">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Gurugram Digital Market"
+            title="Why Gurugram businesses need strong digital marketing"
+            description="India's Millennium City is also its most competitive commercial ecosystem. Customers here research everything online before making a purchase or booking."
+          />
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h3 className="text-base font-semibold text-ink-900">Cyber City and IT corridor competition</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                Gurugram's Cyber City and DLF Cybercity host hundreds of MNCs and IT firms. Every B2B vendor, SaaS product, and professional service competing in this corridor needs SEO authority and targeted LinkedIn presence to reach decision-makers who research online before shortlisting vendors.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h3 className="text-base font-semibold text-ink-900">High purchasing power, high expectations</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                Gurugram's residential population across Golf Course Road, Sohna Road, and DLF Phases has above-average purchasing power and high digital literacy. Buyers in this market compare multiple options online and expect fast, professional responses: making Google Ads and conversion-optimised landing pages essential for lead generation.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h3 className="text-base font-semibold text-ink-900">Real estate and coaching demand</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                Gurugram is one of India's most active real estate markets. New residential launches on Dwarka Expressway and Southern Peripheral Road compete intensely for digital leads. Coaching brands targeting the large student population near Sector 14 and Palam Vihar also depend on Meta Ads and SEO for student acquisition.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h3 className="text-base font-semibold text-ink-900">F&B and retail growth along MG Road</h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                The MG Road and Sector 29 corridors see intense competition across restaurants, retail, and entertainment. Businesses without strong Google Maps rankings, active Instagram presence, and review management consistently lose footfall to better-marketed competitors: even when the product quality is comparable.
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
 
       {/* Why Us */}
       <section className="py-16 sm:py-20">
@@ -272,7 +330,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
                 href={service.href}
                 className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-md"
               >
-                <h2 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h2>
+                <h3 className="text-lg font-semibold text-ink-900 group-hover:text-brand-700">{service.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">{service.description}</p>
                 <p className="mt-3 text-xs font-semibold text-brand-600">Learn more →</p>
               </Link>
@@ -381,6 +439,41 @@ export default function DigitalMarketingAgencyGurugramPage() {
               </tbody>
             </table>
           </div>
+        </Container>
+      </section>
+
+      {/* Pricing Transparency */}
+      <section className="bg-white py-16 sm:py-20">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Transparent Pricing"
+            title="What does digital marketing cost in Gurugram?"
+            description="Published starting prices in INR and USD: no hidden fees, no lock-in contracts."
+          />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { service: "SEO", from: "Rs 9,999", usd: "USD 120", note: "per month", detail: "Keyword research, on-page optimisation, technical fixes, and monthly reporting." },
+              { service: "Google Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Campaign setup, ad copy testing, bid optimisation, and weekly reports. Ad spend is separate." },
+              { service: "Meta Ads", from: "Rs 9,999", usd: "USD 120", note: "management/month", detail: "Facebook and Instagram campaigns with creatives, audience targeting, and A/B testing." },
+              { service: "Website", from: "Rs 24,999", usd: "USD 300", note: "per project", detail: "Mobile-first design, Core Web Vitals optimisation, lead forms, and on-page SEO setup." },
+              { service: "Social Media", from: "Rs 7,999", usd: "USD 95", note: "per month", detail: "Content calendar, reels strategy, captions, hashtags, and monthly performance call." },
+              { service: "AI Automation", from: "Rs 17,999", usd: "USD 220", note: "per month", detail: "WhatsApp bots, CRM automation, lead follow-up workflows, and performance monitoring." },
+            ].map((item) => (
+              <div key={item.service} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">{item.service}</p>
+                <p className="mt-2 text-2xl font-bold text-ink-900">From {item.from}</p>
+                <p className="text-xs text-slate-500">{item.usd} &middot; {item.note}</p>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.detail}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-slate-500 max-w-2xl">
+            All prices shown are starting points. Final pricing depends on scope, market competition, and campaign goals.{" "}
+            <Link href="/pricing" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">See full pricing plans</Link>{" "}
+            or{" "}
+            <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">book a free strategy call</Link>{" "}
+            for a custom quote.
+          </p>
         </Container>
       </section>
 

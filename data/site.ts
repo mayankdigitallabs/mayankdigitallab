@@ -60,11 +60,8 @@ export const pricingNavItems: NavItem[] = [
 ];
 
 export const footerResources = [
-  { label: "AI Agent Automation Services", href: "/ai-agent-automation-services" },
-  { label: "AI Chatbot + CRM Automation", href: "/ai-chatbot-crm-automation" },
-  { label: "AI Lead Follow-Up Automation", href: "/ai-lead-qualification-follow-up-automation" },
-  { label: "Graphic Design Services", href: "/graphic-design-services" },
-  { label: "UI/UX Design Services", href: "/ui-ux-design-services" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Portfolio", href: "/portfolio" },
   { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
   { label: "FAQs", href: "/faqs" },
