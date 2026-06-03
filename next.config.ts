@@ -68,6 +68,12 @@ const nextConfig: NextConfig = {
         destination: "https://www.mayankdigitallabs.in/:path*",
         permanent: true
       },
+      // Slug alias: missing -vs- before gemini → correct slug
+      {
+        source: "/blog/claude-vs-chatgpt-gemini-comparison-2026",
+        destination: "/blog/claude-vs-chatgpt-vs-gemini-comparison-2026",
+        permanent: true
+      },
       // Removed off-ICP blogs → blog index
       {
         source: "/blog/ai-neet-jee-preparation-top-rankers-2026",
@@ -76,6 +82,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/blog/ai-tax-evasion-detection-india-2026",
+        destination: "/blog",
+        permanent: true
+      },
+      // Off-topic blog (healthcare niche on digital marketing site) → blog index
+      {
+        source: "/blog/ai-nurse-assistant-documentation-2026",
         destination: "/blog",
         permanent: true
       }

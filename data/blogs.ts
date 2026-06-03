@@ -450,7 +450,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min read",
     keywords: ["AI nurse assistant", "AI clinical documentation", "AI nursing documentation", "ambient AI healthcare", "AI reduce nurse burnout"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-infection-control-hospital-acquired-2026",
