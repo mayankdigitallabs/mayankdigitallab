@@ -2967,6 +2967,47 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
+  // ── NEW: buyer-intent batch ──────────────────────────────────────────────
+  {
+    slug: "outsource-digital-marketing-india-2026",
+    title: "Should You Outsource Digital Marketing in India? 2026 Guide",
+    description: "Find out if outsourcing digital marketing in India is right for your business in 2026. Compare agency costs, freelancer pricing, and in-house team expenses.",
+    date: "2026-06-03",
+    category: "Digital Marketing",
+    readTime: "8 min read",
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "website-redesign-cost-india-2026",
+    title: "Website Redesign Cost in India 2026: What to Budget",
+    description: "Website redesign cost in India 2026: small business from Rs 15,000, ecommerce from Rs 25,000. Full breakdown by agency tier, scope, and hidden add-ons.",
+    date: "2026-06-10",
+    category: "Web Development",
+    readTime: "9 min read",
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "google-ads-budget-guide-india-2026",
+    title: "Google Ads Budget Guide for India 2026: How Much to Spend",
+    description: "Google Ads budget guide India 2026: minimum Rs 15,000/month, CPC by industry, budget formula, 5 mistakes to avoid. Spend smarter, not more.",
+    date: "2026-06-17",
+    category: "Google Ads",
+    readTime: "9 min read",
+    featured: false,
+    published: true,
+  },
+  {
+    slug: "b2b-lead-generation-india-2026",
+    title: "B2B Lead Generation India 2026: Strategies That Actually Work",
+    description: "B2B lead generation India 2026: 7 strategies including LinkedIn outreach, Google Ads, WhatsApp automation and AI lead qualification. Costs and CPL included.",
+    date: "2026-06-24",
+    category: "B2B Marketing",
+    readTime: "10 min read",
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

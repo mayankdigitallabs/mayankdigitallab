@@ -1,0 +1,397 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Instrument+Sans:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee;
+  --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0;
+}
+body { background: var(--cream); color: var(--body-text); }
+#mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--orange); z-index: 9999; width: 0; transition: width .1s; }
+.mdl-breadcrumb { max-width: 820px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 48px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+.mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+.mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); background: rgba(212,130,10,0.1); border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px; }
+.mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 24px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-toc { background: var(--accent-light); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 32px 0 40px; }
+.mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+.mdl-toc ol { margin: 0 0 0 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+th { background: var(--brown-dark); color: var(--cream); padding: 10px 14px; text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+tr:nth-child(even) td { background: var(--accent-light); }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+</style>
+
+<div id="mdl-progress"></div>
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Website Redesign Cost in India 2026: What to Budget",
+    "image": "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "author": {
+      "@type": "Organization",
+      "name": "Mayank Digital Labs"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Mayank Digital Labs",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.mayankdigitallabs.in/logo.png"
+      }
+    },
+    "datePublished": "2026-06-10T08:00:00+05:30",
+    "dateModified": "2026-06-10T08:00:00+05:30",
+    "wordCount": 1450,
+    "articleSection": "Web Development",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.mayankdigitallabs.in/blog/website-redesign-cost-india-2026"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.mayankdigitallabs.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://www.mayankdigitallabs.in/blog"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Website Redesign Cost India 2026",
+        "item": "https://www.mayankdigitallabs.in/blog/website-redesign-cost-india-2026"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does a website redesign cost in India in 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A website redesign in India costs between Rs 15,000 and Rs 12 lakh depending on complexity. A small business site redesign by a freelancer starts at Rs 15,000-30,000, while a premium agency handling a Next.js corporate site can charge Rs 3-12 lakh."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does a website redesign take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A basic 5-10 page redesign typically takes 3-5 weeks. A full corporate or eCommerce redesign with custom development runs 8-16 weeks. Rush timelines under 6 weeks usually add 20-40% to the project cost."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I redesign my website or build a new one?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If your current site's structure, platform, or codebase is limiting growth, a rebuild often makes more sense than a redesign. Redesigns work well when the underlying CMS and content are solid but the visual design, speed, or UX needs an overhaul."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is WordPress or Next.js better for a redesign in 2026?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "WordPress suits teams who need frequent content updates without developer help. Next.js is better for performance-critical sites, custom web apps, or businesses where Core Web Vitals and page speed are a priority. Next.js redesigns cost more upfront but deliver faster load times and better SEO performance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does a website redesign improve SEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A redesign can improve SEO significantly if done correctly - with proper 301 redirects, updated schema markup, faster load speeds, and mobile-first layouts. Done carelessly, it can tank existing rankings. Always ensure your agency includes SEO setup as part of the redesign scope."
+        }
+      }
+    ]
+  }
+]
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true">/</span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true">/</span>
+  <span>Website Redesign Cost India 2026</span>
+</nav>
+
+<article class="mdl-blog">
+
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Developer working on website redesign - laptop with code editor open"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">Photo via Pexels</p>
+  </div>
+
+  <div class="mdl-hero-meta">
+    <span class="mdl-tag">Web Development</span>
+    <span class="mdl-date">June 10, 2026 &middot; 9 min read</span>
+  </div>
+
+  <h1>Website Redesign Cost in India 2026: What to Budget</h1>
+
+  <p>Your website is three years old. Customers are bouncing within seconds, your competitors just launched slick new sites, and you're losing leads to businesses that simply look more credible online. A redesign is overdue - but what will it actually cost, and what should you expect for your money?</p>
+
+  <p>This guide breaks down website redesign pricing across freelancers, mid-tier agencies, and premium studios in India for 2026. You'll learn what's included in a proper redesign, which factors drive costs up, and how to evaluate proposals so you don't overpay or get burned by a cheap quote that leaves you with half a website.</p>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#what-is-redesign">What Is a Website Redesign?</a></li>
+      <li><a href="#cost-table">Website Redesign Cost in India 2026 - Price Table</a></li>
+      <li><a href="#whats-included">What's Actually Included in a Redesign?</a></li>
+      <li><a href="#cost-factors">6 Factors That Raise the Cost of a Redesign</a></li>
+      <li><a href="#signs-you-need-redesign">Signs You Need a Redesign (Not Just a Theme Change)</a></li>
+      <li><a href="#evaluate-proposals">How to Evaluate Redesign Proposals</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is-redesign">What Is a Website Redesign?</h2>
+
+  <div class="mdl-aeo-answer">
+    <strong>Quick answer:</strong> A website redesign means replacing your site's visual design, information architecture, and sometimes its underlying technology stack. It is more than swapping a theme or updating some images - it involves rethinking how the site looks, how pages connect, and how visitors move toward a conversion. It is distinct from a minor content update (changing text or adding a blog post) and also different from building an entirely new site with no relation to the existing one.
+  </div>
+
+  <p>A redesign starts from what you already have. Your existing URLs, content, and domain authority are preserved and improved, not discarded. The agency or freelancer you hire will audit the current site first, identify what is working and what is not, and then rebuild the front end - and sometimes the back end - around a clearer goal: more leads, more sales, or better brand perception.</p>
+
+  <p>Common triggers for a redesign include a rebrand, a platform migration (from an old custom CMS to WordPress or Next.js), a drop in organic traffic, or simply a site that no longer reflects where the business is today.</p>
+
+  <h2 id="cost-table">Website Redesign Cost in India 2026 - Price Table</h2>
+
+  <p>Prices vary significantly based on who you hire and how complex the project is. The table below shows 2026 market rates across three provider tiers. All figures are in INR; USD equivalent is roughly 1/84.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Website Type</th>
+        <th>Freelancer</th>
+        <th>Mid Agency</th>
+        <th>Premium Agency</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Small business (5-10 pages)</td>
+        <td>Rs 15,000-30,000</td>
+        <td>Rs 30,000-60,000</td>
+        <td>Rs 60,000-1.5L</td>
+      </tr>
+      <tr>
+        <td>eCommerce (Shopify/WooCommerce)</td>
+        <td>Rs 25,000-50,000</td>
+        <td>Rs 50,000-1.2L</td>
+        <td>Rs 1.2L-4L</td>
+      </tr>
+      <tr>
+        <td>Corporate site (20+ pages)</td>
+        <td>Rs 40,000-80,000</td>
+        <td>Rs 80,000-2L</td>
+        <td>Rs 2L-8L</td>
+      </tr>
+      <tr>
+        <td>Next.js / custom development</td>
+        <td>Rs 50,000-1L</td>
+        <td>Rs 1L-3L</td>
+        <td>Rs 3L-12L</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Freelancer tier:</strong> Best for straightforward projects with existing content ready to migrate. Expect less process, fewer revisions, and limited post-launch support.</p>
+  <p><strong>Mid agency tier:</strong> Structured process with a project manager, designer, and developer. Usually includes 2-3 revision rounds and 30 days of post-launch fixes.</p>
+  <p><strong>Premium agency tier:</strong> Full discovery, UX research, custom design systems, performance optimization, and ongoing support. Suitable for companies where the website directly drives revenue at scale.</p>
+
+  <h2 id="whats-included">What's Actually Included in a Redesign?</h2>
+
+  <p>A well-scoped redesign covers six phases. Knowing what each phase should deliver helps you spot gaps in any proposal.</p>
+
+  <h3>Discovery and Audit</h3>
+  <p>The agency reviews your current analytics, page speed scores, heatmaps if available, and competitor sites. This shapes the redesign strategy and sets a baseline to measure success against.</p>
+
+  <h3>Wireframes and Information Architecture</h3>
+  <p>Before any visual design begins, the site structure is mapped out. Which pages exist, how they link to each other, and where the primary CTAs sit. This prevents expensive design revisions later.</p>
+
+  <h3>Design Mockups</h3>
+  <p>High-fidelity Figma or Adobe XD mockups of key pages - homepage, services page, contact page. You review and approve these before any code is written.</p>
+
+  <h3>Development</h3>
+  <p>The approved designs are built in your chosen platform - WordPress, Shopify, or a custom Next.js stack. This phase includes responsive layouts for mobile and tablet.</p>
+
+  <h3>Content Migration and Testing</h3>
+  <p>Existing content moves to the new structure. 301 redirects are set up for changed URLs. The site is tested across browsers, screen sizes, and for broken links before launch.</p>
+
+  <h3>Launch</h3>
+  <p>Domain pointing, SSL setup, sitemap submission to Google Search Console, and a final check on Core Web Vitals before going live.</p>
+
+  <p><strong>What's usually not included:</strong> copywriting for new pages, professional photography, SEO content writing, logo redesign, and ongoing monthly maintenance. These are common add-ons that can add Rs 15,000-80,000 to the total budget if you need them.</p>
+
+  <h2 id="cost-factors">6 Factors That Raise the Cost of a Redesign</h2>
+
+  <ol>
+    <li><strong>Custom animations and interactions:</strong> Scroll-triggered animations, parallax effects, and micro-interactions require additional design and front-end development time. A site with these can cost 30-50% more than a static design.</li>
+    <li><strong>eCommerce with payment gateway integration:</strong> Connecting Razorpay, PayU, or Stripe, setting up product catalogs, cart logic, and order flows adds significant complexity. Budget for an extra Rs 20,000-60,000 over a standard site.</li>
+    <li><strong>Third-party integrations:</strong> CRM connections (Zoho, HubSpot), WhatsApp chat, ERP systems, or booking engines each require API work. Every integration adds development hours.</li>
+    <li><strong>Multilingual or multi-currency support:</strong> An additional language doubles the content migration effort and requires careful URL structure planning to avoid SEO issues.</li>
+    <li><strong>Platform migration:</strong> Moving from an old custom CMS to WordPress, or from WordPress to Next.js, is more expensive than redesigning within the same platform. Data export, content restructuring, and retraining your team all add cost.</li>
+    <li><strong>Rush timelines:</strong> Compressing a 10-week project into 5 weeks typically adds 20-40% to the quote. Agencies need to pull additional resources or reschedule other client work to meet aggressive deadlines.</li>
+  </ol>
+
+  <h2 id="signs-you-need-redesign">Signs You Need a Redesign (Not Just a Theme Change)</h2>
+
+  <p>Swapping a WordPress theme is cheaper and faster, but it doesn't fix structural problems. Here are the signs that point to a full redesign:</p>
+
+  <ul>
+    <li><strong>Page speed below 50 on Google PageSpeed Insights:</strong> A theme change won't fix bloated code, unoptimized images, or a poorly chosen hosting setup. A redesign with performance as a core requirement will.</li>
+    <li><strong>Mobile bounce rate above 70%:</strong> If mobile visitors are leaving almost immediately, the layout, text size, or navigation is broken on small screens - not something a cosmetic update fixes.</li>
+    <li><strong>Zero leads from the website in 3 months:</strong> When the site generates no contact form submissions, calls, or enquiries, the problem is usually structural - wrong CTAs, missing trust signals, or confusing navigation.</li>
+    <li><strong>Your CMS is too hard for your team to update:</strong> If publishing a blog post takes 30 minutes of troubleshooting, the platform needs replacing, not patching.</li>
+    <li><strong>Your brand has evolved but the site hasn't:</strong> A site that still looks like it was built in 2018 signals to potential clients that your business isn't current - even if your services are excellent.</li>
+  </ul>
+
+  <p>For context on how redesign investments compare to other digital spend, see the breakdown in our <a href="/blog/digital-marketing-cost-india-2026">digital marketing cost guide for India 2026</a>.</p>
+
+  <h2 id="evaluate-proposals">How to Evaluate Redesign Proposals</h2>
+
+  <p>Most business owners compare quotes by total price alone. That's a mistake. Here's what to look at instead:</p>
+
+  <h3>Ask for an Itemized Scope</h3>
+  <p>A quote that says "website redesign - Rs 80,000" tells you nothing. Ask for a breakdown by phase: discovery, design, development, content migration, testing. This lets you compare proposals fairly and cut scope if the budget is tight.</p>
+
+  <h3>Confirm SEO Setup Is Included</h3>
+  <p>Many agencies hand over a beautiful redesign that tanks your Google rankings because no one set up 301 redirects for changed URLs, added schema markup, or submitted the new sitemap. Ask explicitly: is SEO technical setup part of the scope?</p>
+
+  <h3>Clarify the Post-Launch Support Window</h3>
+  <p>A standard clause is 30 days of bug fixes after launch at no extra charge. Some agencies offer 60-90 days. Know what happens after that window closes and what hourly or retainer rates apply.</p>
+
+  <h3>Request References from Similar Clients</h3>
+  <p>Ask for 2-3 references from clients in a similar industry or with a similar site type. A freelancer who has redesigned 10 restaurant sites will handle a restaurant redesign better than one who mostly works on SaaS products.</p>
+
+  <h3>Review Core Web Vitals on Their Portfolio Sites</h3>
+  <p>Run a quick Google PageSpeed Insights check on 2-3 sites they've built. If those sites score below 70 on mobile, the same will likely be true for yours. Performance on delivered work is the most honest signal of what you'll get.</p>
+
+  <div class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">Web Development - Delhi NCR</span>
+      <h2>Planning a Website Redesign in Delhi NCR?</h2>
+      <p>Mayank Digital Labs builds fast, SEO-ready websites for businesses across India. Next.js, WordPress, Shopify - we handle the full redesign from audit to launch.</p>
+      <div class="mdl-cta-services">
+        <span>Website Redesign</span>
+        <span>SEO-Optimized Code</span>
+        <span>Mobile-First Design</span>
+        <span>Speed Optimization</span>
+        <span>CMS Integration</span>
+        <span>Launch Support</span>
+      </div>
+      <a href="/website-development-company-delhi-ncr" class="mdl-cta-btn">Get a Free Website Audit</a>
+      <p class="mdl-cta-sub">Free 30-min audit. No commitment.</p>
+    </div>
+  </div>
+
+  <div class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>How much does a website redesign cost in India in 2026?</h3>
+      <p>A website redesign in India costs between Rs 15,000 and Rs 12 lakh depending on complexity. A small business site redesign by a freelancer starts at Rs 15,000-30,000, while a premium agency handling a Next.js corporate site can charge Rs 3-12 lakh. Most mid-market business sites fall in the Rs 40,000-1.5 lakh range.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does a website redesign take?</h3>
+      <p>A basic 5-10 page redesign typically takes 3-5 weeks. A full corporate or eCommerce redesign with custom development runs 8-16 weeks. Rush timelines under 6 weeks usually add 20-40% to the project cost, since agencies need to reallocate resources to meet tight deadlines.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Should I redesign my website or build a new one?</h3>
+      <p>If your current site's structure, platform, or codebase is limiting growth, a rebuild often makes more sense than a redesign. Redesigns work well when the underlying CMS and content are solid but the visual design, speed, or UX needs an overhaul. If you're switching platforms entirely - say, from a custom PHP site to Next.js - that's effectively a rebuild regardless of what you call it.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Is WordPress or Next.js better for a redesign in 2026?</h3>
+      <p>WordPress suits teams who need frequent content updates without developer help. Next.js is better for performance-critical sites, custom web apps, or businesses where Core Web Vitals and page speed are a priority. Next.js redesigns cost more upfront but deliver faster load times and better SEO performance long-term. For most small-to-mid businesses in India, WordPress remains the practical choice.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Does a website redesign improve SEO?</h3>
+      <p>A redesign can improve SEO significantly if done correctly - with proper 301 redirects, updated schema markup, faster load speeds, and mobile-first layouts. Done carelessly, it can damage existing rankings. Always ensure your agency includes technical SEO setup as part of the redesign scope, not as an optional add-on. Ask specifically about redirect mapping and Google Search Console resubmission.</p>
+    </div>
+  </div>
+
+  <p style="font-size:13px; color: var(--muted); margin-top: 48px;">
+    Sources: <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">Google PageSpeed Insights</a>;
+    Semrush Web Vitals Report 2025;
+    <a href="https://w3techs.com/technologies/overview/content_management" target="_blank" rel="noopener">W3Techs CMS Usage Statistics</a>.
+  </p>
+
+</article>
+
+<script>
+(function () {
+  var bar = document.getElementById('mdl-progress');
+  if (!bar) return;
+  function update() {
+    var s = document.documentElement;
+    var scrolled = s.scrollTop || document.body.scrollTop;
+    var total = s.scrollHeight - s.clientHeight;
+    bar.style.width = total > 0 ? (scrolled / total * 100) + '%' : '0';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>

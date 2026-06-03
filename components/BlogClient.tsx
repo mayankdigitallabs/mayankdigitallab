@@ -638,6 +638,18 @@ const coverImages: Record<string, string> = {
   // Three AI model boxes on screen — which Claude model uses fewer tokens
   "which-claude-model-uses-less-tokens-2026":
     "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team working on outsourcing strategy — outsource digital marketing India
+  "outsource-digital-marketing-india-2026":
+    "https://images.pexels.com/photos/7414148/pexels-photo-7414148.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer working on website redesign — cost guide India
+  "website-redesign-cost-india-2026":
+    "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Analytics dashboard on laptop — Google Ads budget guide India
+  "google-ads-budget-guide-india-2026":
+    "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Business team in meeting — B2B lead generation India
+  "b2b-lead-generation-india-2026":
+    "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

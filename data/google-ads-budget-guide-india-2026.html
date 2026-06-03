@@ -1,0 +1,568 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee;
+  --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0;
+}
+body { background: var(--cream); color: var(--body-text); }
+#mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--orange); z-index: 9999; width: 0; transition: width .1s; }
+.mdl-breadcrumb { max-width: 820px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 820px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 48px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+.mdl-hero-meta { display: flex; gap: 20px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+.mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); background: rgba(212,130,10,0.1); border: 1px solid var(--border); padding: 4px 10px; border-radius: 3px; }
+.mdl-date { font-size: 13px; color: var(--muted); font-family: 'DM Mono', monospace; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 24px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-toc { background: var(--accent-light); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 32px 0 40px; }
+.mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+.mdl-toc ol { margin: 0 0 0 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+th { background: var(--brown-dark); color: var(--cream); padding: 10px 14px; text-align: left; font-family: 'DM Mono', monospace; font-size: 13px; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+tr:nth-child(even) td { background: var(--accent-light); }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-faq { max-width: 820px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+.mdl-references { margin: 48px 0 0; padding-top: 32px; border-top: 1px solid var(--border); }
+.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.3rem; margin-bottom: 16px; }
+.mdl-references ul { margin: 0 0 0 20px; }
+.mdl-references li { margin-bottom: 8px; font-size: 15px; }
+</style>
+
+<div id="mdl-progress"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/google-ads-budget-guide-india-2026#article",
+      "headline": "Google Ads Budget Guide for India 2026: How Much to Spend",
+      "description": "Plan your Google Ads budget for India in 2026. See minimum spends per industry, average CPCs, and a formula to calculate your exact monthly ad budget.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "url": "https://www.mayankdigitallabs.in"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-17T08:00:00+05:30",
+      "dateModified": "2026-06-17T08:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/google-ads-budget-guide-india-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 1520,
+      "timeRequired": "PT9M",
+      "articleSection": "Google Ads",
+      "keywords": ["Google Ads budget India", "Google Ads cost India 2026", "minimum Google Ads budget India", "cost per click India", "Google Ads management fee India", "how much to spend on Google Ads", "Google Ads CPC India", "Google Ads budget calculator"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Google Ads Budget Guide India 2026", "item": "https://www.mayankdigitallabs.in/blog/google-ads-budget-guide-india-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much should I spend on Google Ads in India per month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most Indian businesses, a realistic starting budget is Rs 15,000 to Rs 30,000 per month for search campaigns. Below Rs 15,000 per month, Google's algorithm lacks sufficient data to optimise bids, which raises your cost per lead. Local service businesses can start at Rs 9,000 to Rs 15,000 per month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good cost per click for Google Ads in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Average CPC in India ranges from Rs 10 to Rs 120 depending on the industry. Low-competition sectors like restaurants see Rs 10 to Rs 25 per click. High-competition sectors like legal services and real estate see Rs 60 to Rs 120 per click. These rates are significantly lower than US or UK CPCs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run Google Ads with a Rs 10,000 monthly budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can run ads, but results will be limited. At Rs 10,000 per month (Rs 333 per day), Google's smart bidding algorithms do not have enough conversion data to optimise effectively. You will spend more per lead than someone with a Rs 20,000 to Rs 30,000 budget. Consider starting at Rs 15,000 minimum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take for Google Ads to show results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Ads shows traffic immediately after launch. However, the algorithm takes 2 to 4 weeks to learn your audience and optimise bids. Expect week one to two to be less efficient. By week four you should have stable cost per lead data. Run campaigns for at least 30 days before judging performance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I manage Google Ads myself or hire an agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you spend under Rs 20,000 per month, managing yourself or using a freelancer is cost-effective. Above Rs 30,000 per month, an agency typically pays for itself through lower cost per lead. Agencies bring negative keyword lists, tested ad copy, and conversion tracking setup that inexperienced accounts miss."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Google Ads Budget Guide India 2026</span>
+</nav>
+
+<article class="mdl-blog" lang="en">
+
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Google Ads budget guide India - analytics dashboard showing ad spend on laptop"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">Photo: Pexels / Google Ads analytics dashboard</p>
+  </div>
+
+  <div class="mdl-hero-meta">
+    <span class="mdl-tag">Google Ads</span>
+    <span class="mdl-date">June 17, 2026</span>
+    <span class="mdl-date">9 min read</span>
+  </div>
+
+  <h1>Google Ads Budget Guide for India 2026: How Much to Spend</h1>
+
+  <p>
+    Google Ads can drive paying customers to your business within hours. But the most common question
+    Indian business owners ask before launching is: <strong>how much should I actually spend?</strong>
+    Spend too little and the algorithm never learns. Spend too much without tracking and you burn
+    through budget with nothing to show. This guide covers minimum budgets by campaign type,
+    average CPCs by industry in India, a simple formula to calculate your exact monthly spend,
+    and the five most expensive mistakes to avoid in 2026.
+  </p>
+
+  <nav class="mdl-toc" aria-label="Table of contents">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#what-is-budget">What Is a Google Ads Budget?</a></li>
+      <li><a href="#minimum-budget">Minimum Google Ads Budget in India 2026</a></li>
+      <li><a href="#calculate-budget">How to Calculate the Right Budget for Your Business</a></li>
+      <li><a href="#cpc-by-industry">Average CPC by Industry in India 2026</a></li>
+      <li><a href="#budget-mistakes">5 Google Ads Budget Mistakes That Waste Money in India</a></li>
+      <li><a href="#scale-budget">How to Scale Budget Without Wasting Money</a></li>
+      <li><a href="#management-fee">Google Ads Management Fee vs Self-Managed</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is-budget">What Is a Google Ads Budget?</h2>
+
+  <!-- AEO ANSWER BLOCK -->
+  <div class="mdl-aeo-answer">
+    <p><strong>A Google Ads budget</strong> is the maximum amount you allow Google to spend on your campaigns per day or per month. Google uses this limit to control how often your ads appear and which bidding strategy it can apply. Setting the right budget is the single biggest factor in whether your campaigns generate profitable leads or burn cash.</p>
+  </div>
+
+  <p>
+    Google Ads has two layers of budget control. The <strong>daily budget</strong> is set at the campaign level
+    and tells Google how much to spend per day. The <strong>monthly budget</strong> is simply your daily
+    budget multiplied by 30.4 (the average number of days in a month). Google may spend up to 2x your
+    daily budget on high-traffic days, but it will not exceed your monthly total.
+  </p>
+
+  <p>
+    A common trap: Google's setup wizard suggests a "recommended budget" that is usually far higher
+    than you need to start. For most Indian small businesses, a <strong>smart starting budget</strong>
+    is one that generates at least 30 to 50 clicks per day, giving the algorithm enough data to
+    learn your audience within two to four weeks.
+  </p>
+
+  <h2 id="minimum-budget">Minimum Google Ads Budget in India 2026</h2>
+
+  <p>
+    These are practical minimums. Below them, Google's smart bidding algorithm does not collect
+    enough conversion data to optimise effectively, which raises your cost per lead.
+  </p>
+
+  <ul>
+    <li><strong>Search campaigns - B2B services:</strong> Rs 500 to Rs 1,000/day (Rs 15,000 to Rs 30,000/month)</li>
+    <li><strong>Search campaigns - local services and retail:</strong> Rs 300 to Rs 500/day (Rs 9,000 to Rs 15,000/month)</li>
+    <li><strong>Display and remarketing:</strong> Rs 200 to Rs 500/day</li>
+    <li><strong>YouTube ads:</strong> Rs 300 to Rs 800/day</li>
+    <li><strong>Shopping campaigns (eCommerce):</strong> Rs 500 to Rs 1,500/day</li>
+  </ul>
+
+  <p>
+    Running below these minimums does not mean zero results. It means the algorithm stays in
+    "learning mode" indefinitely, your Quality Score develops slowly, and your actual cost per
+    conversion stays high. Starting at the minimum is almost always more profitable than
+    starting smaller and gradually topping up.
+  </p>
+
+  <h2 id="calculate-budget">How to Calculate the Right Budget for Your Business</h2>
+
+  <p>
+    Stop guessing and use this formula. It works for any service business in India:
+  </p>
+
+  <p>
+    <strong>Monthly budget = Target leads per month x Average CPC x (1 / Landing page conversion rate)</strong>
+  </p>
+
+  <h3>Example: A Gurugram law firm</h3>
+
+  <ul>
+    <li>Target: 10 new enquiries per month</li>
+    <li>CPC for "corporate lawyer Gurugram": Rs 80</li>
+    <li>Landing page conversion rate: 3% (3 out of 100 visitors fill the form)</li>
+    <li>Calculation: 10 x 80 x (1 / 0.03) = <strong>Rs 26,667/month</strong></li>
+  </ul>
+
+  <p>
+    If you do not know your landing page conversion rate yet, use 2% to 3% as a conservative
+    estimate for service businesses. For eCommerce, use 1% to 2%. Refine the number after your
+    first 30 days of live data.
+  </p>
+
+  <p>
+    Two variables you can control to lower the budget: improve your landing page conversion rate
+    (better headline, faster load time, clearer CTA), or reduce CPC through better Quality Score
+    (more relevant ad copy, tighter keyword grouping). See our guide on
+    <a href="/blog/seo-vs-google-ads-which-is-better-2026">SEO vs Google Ads: which is better in 2026</a>
+    for a comparison of long-term cost structures.
+  </p>
+
+  <h2 id="cpc-by-industry">Average CPC by Industry in India 2026</h2>
+
+  <p>
+    These figures are based on real campaign data across Indian advertisers in 2025 and
+    early 2026. CPCs vary by city, match type, and Quality Score, but these ranges give you
+    a reliable planning baseline.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Industry</th>
+        <th>Avg CPC (INR)</th>
+        <th>Avg CPC (USD)</th>
+        <th>Competition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Legal / CA services</td>
+        <td>Rs 60-120</td>
+        <td>$0.70-1.40</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Real estate</td>
+        <td>Rs 40-90</td>
+        <td>$0.50-1.10</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Education / coaching</td>
+        <td>Rs 25-60</td>
+        <td>$0.30-0.70</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <td>Healthcare / clinics</td>
+        <td>Rs 30-70</td>
+        <td>$0.35-0.85</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <td>IT services / SaaS</td>
+        <td>Rs 50-100</td>
+        <td>$0.60-1.20</td>
+        <td>High</td>
+      </tr>
+      <tr>
+        <td>Restaurant / food</td>
+        <td>Rs 10-25</td>
+        <td>$0.12-0.30</td>
+        <td>Low</td>
+      </tr>
+      <tr>
+        <td>Retail / fashion</td>
+        <td>Rs 15-35</td>
+        <td>$0.18-0.42</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <td>Home services</td>
+        <td>Rs 20-45</td>
+        <td>$0.24-0.54</td>
+        <td>Medium</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Indian CPCs are 60% to 80% lower than equivalent keywords in the US or UK. This makes
+    Google Ads significantly more cost-effective for Indian businesses targeting local customers,
+    especially compared to running campaigns against global competition.
+  </p>
+
+  <h2 id="budget-mistakes">5 Google Ads Budget Mistakes That Waste Money in India</h2>
+
+  <h3>1. Setting budget too low to collect data</h3>
+  <p>
+    Below Rs 15,000 per month, smart bidding strategies like Target CPA and Maximise Conversions
+    operate in permanent learning mode. You pay higher CPCs without the algorithm improving.
+    Start at the minimum for your campaign type.
+  </p>
+
+  <h3>2. Running all campaign types simultaneously on a small budget</h3>
+  <p>
+    Search, Display, YouTube, and Shopping compete for the same budget. A Rs 20,000 per month budget
+    split four ways gives each campaign Rs 165 per day. That is not enough for any of them to work.
+    Pick one campaign type, run it well, then expand.
+  </p>
+
+  <h3>3. No negative keywords</h3>
+  <p>
+    Without a negative keyword list, broad and phrase match keywords trigger irrelevant searches.
+    Studies consistently show 20% to 40% of ad spend goes to non-converting traffic in accounts
+    that skip this step. Add negatives before your first rupee is spent.
+  </p>
+
+  <h3>4. Bidding on broad competitor brand terms</h3>
+  <p>
+    Targeting a competitor's brand name with broad match pulls in unrelated traffic from that
+    brand's product searches. You pay for clicks from people looking for something entirely
+    different. Use exact or phrase match if you do target competitor terms, and track conversion
+    rates carefully.
+  </p>
+
+  <h3>5. No conversion tracking</h3>
+  <p>
+    This is the most expensive mistake. Without conversion tracking, Google cannot identify which
+    clicks become leads. Its algorithm optimises for clicks, not customers. Set up Google Ads
+    conversion tracking for form fills, calls, and purchases before your campaign goes live.
+    No exceptions.
+  </p>
+
+  <h2 id="scale-budget">How to Scale Budget Without Wasting Money</h2>
+
+  <p>
+    Once your campaign is profitable, scaling incorrectly resets the algorithm and raises your
+    cost per lead. Follow this sequence:
+  </p>
+
+  <ol>
+    <li>Start with one campaign, one ad group, and 10 to 15 tightly related keywords.</li>
+    <li>Run for 30 days. Record your cost per lead (CPL).</li>
+    <li>If CPL is at or below your target, increase the daily budget by 20%.</li>
+    <li>Wait 7 to 10 days for the algorithm to re-stabilise before increasing again.</li>
+    <li>Never increase budget by more than 30% in a single change. Larger jumps trigger a full algorithm reset, which typically raises CPL for 7 to 14 days.</li>
+    <li>When your primary campaign is stable, add a second campaign for a different service or audience, not a higher budget on the same campaign.</li>
+  </ol>
+
+  <p>
+    For more on comparing paid and organic strategies, read our article on
+    <a href="/blog/facebook-ads-vs-google-ads-comparison-2026">Facebook Ads vs Google Ads: which drives better ROI</a>.
+  </p>
+
+  <h2 id="management-fee">Google Ads Management Fee vs Self-Managed</h2>
+
+  <p>
+    The right choice depends on your budget size and how much time you can invest in learning
+    Google Ads. Here is a realistic breakdown:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Setup</th>
+        <th>Monthly Cost</th>
+        <th>Best For</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Self-managed</td>
+        <td>Only ad spend</td>
+        <td>Experienced marketers with 5+ hrs/week</td>
+      </tr>
+      <tr>
+        <td>Freelancer managed</td>
+        <td>Ad spend + Rs 5,000-12,000</td>
+        <td>Small budgets (Rs 10,000-25,000/month ad spend)</td>
+      </tr>
+      <tr>
+        <td>Agency managed</td>
+        <td>Ad spend + Rs 12,000-35,000</td>
+        <td>Rs 30,000+ ad spend where CPL optimisation matters</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    A well-run agency account typically reduces cost per lead by 25% to 40% compared to a
+    first-time self-managed account. On a Rs 40,000/month ad budget, a 30% CPL improvement
+    saves Rs 12,000 per month in wasted spend, which often exceeds the management fee.
+    The key is working with an agency that sets up conversion tracking from day one and reports
+    on CPL, not just clicks and impressions.
+  </p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Running Google Ads in Gurugram or Delhi NCR?</h2>
+      <p>
+        Mayank Digital Labs manages Google Ads for businesses across Delhi NCR. We set up
+        conversion tracking from day one, write tested ad copy, and manage your budget to
+        maximise CPL. No guesswork, no wasted spend.
+      </p>
+      <div class="mdl-cta-services">
+        <span>Search Campaigns</span>
+        <span>Conversion Tracking</span>
+        <span>Negative Keyword Lists</span>
+        <span>Ad Copywriting</span>
+        <span>Bid Strategy Optimisation</span>
+        <span>Monthly Reporting</span>
+      </div>
+      <a href="/google-ads-agency-gurugram" class="mdl-cta-btn">Get a Free Ads Audit</a>
+      <p class="mdl-cta-sub">Free audit of your current campaigns. No commitment.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>How much should I spend on Google Ads in India per month?</h3>
+      <p>
+        For most Indian businesses, a realistic starting budget is Rs 15,000 to Rs 30,000 per
+        month for search campaigns. Below Rs 15,000 per month, Google's algorithm lacks enough
+        conversion data to optimise bids, raising your cost per lead. Local service businesses
+        (restaurants, clinics, salons) can start at Rs 9,000 to Rs 15,000 per month and still
+        see meaningful traffic.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is a good cost per click for Google Ads in India?</h3>
+      <p>
+        Average CPC in India ranges from Rs 10 to Rs 120 depending on the industry. Restaurants
+        and food businesses see Rs 10 to Rs 25 per click. Legal and real estate businesses pay
+        Rs 60 to Rs 120 per click. These rates are 60% to 80% lower than equivalent keywords
+        in the US or UK, making Google Ads very cost-competitive for India-focused businesses.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can I run Google Ads with a Rs 10,000 monthly budget?</h3>
+      <p>
+        You can run ads, but results will be limited. At Rs 10,000 per month (roughly Rs 333
+        per day), Google's smart bidding algorithm does not accumulate enough conversion data
+        to optimise effectively. You will typically pay more per lead than an account with a
+        Rs 20,000 to Rs 30,000 monthly budget. If Rs 10,000 is your ceiling, focus on one very
+        narrow keyword group and use manual CPC bidding.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does it take for Google Ads to show results?</h3>
+      <p>
+        Ads appear in search results within hours of launch. However, the algorithm needs 2 to 4
+        weeks to exit learning mode and stabilise your cost per lead. Expect the first two weeks
+        to be less efficient. Run campaigns for at least 30 days before judging performance or
+        making major budget changes.
+      </p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Should I manage Google Ads myself or hire an agency?</h3>
+      <p>
+        If your monthly ad spend is below Rs 20,000, managing yourself or using a freelancer is
+        often more cost-effective. Above Rs 30,000 per month, an agency typically reduces cost
+        per lead enough to pay for itself. Agencies bring tested ad copy, negative keyword lists,
+        conversion tracking setup, and bid strategy experience that most first-time accounts lack.
+      </p>
+    </div>
+  </section>
+
+  <section class="mdl-references">
+    <h2>References and Further Reading</h2>
+    <ul>
+      <li><a href="https://support.google.com/google-ads/answer/6385083" target="_blank" rel="noopener">Google Ads Help Center - About average daily budgets</a></li>
+      <li><a href="https://www.wordstream.com/blog/ws/google-ads-industry-benchmarks" target="_blank" rel="noopener">WordStream - Google Ads Industry Benchmarks 2025</a></li>
+      <li><a href="https://searchengineland.com/" target="_blank" rel="noopener">Search Engine Land - CPC trends and Google Ads updates 2025</a></li>
+    </ul>
+  </section>
+
+</article>
+
+<script>
+(function() {
+  var bar = document.getElementById('mdl-progress');
+  if (!bar) return;
+  function update() {
+    var s = document.documentElement;
+    var scrolled = s.scrollTop || document.body.scrollTop;
+    var total = s.scrollHeight - s.clientHeight;
+    bar.style.width = total > 0 ? (scrolled / total * 100) + '%' : '0';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>
