@@ -330,6 +330,8 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184341/pexels-photo-3184341.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-pali-2026":
     "https://images.pexels.com/photos/3184342/pexels-photo-3184342.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ai-automation-agency-gurugram-2026":
+    "https://images.pexels.com/photos/3184343/pexels-photo-3184343.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Uttarakhand location pages ──
   // Mountain city business team: Dehradun digital marketing
