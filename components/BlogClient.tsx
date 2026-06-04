@@ -309,6 +309,28 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-faridabad-2026":
     "https://images.pexels.com/photos/3184332/pexels-photo-3184332.jpeg?auto=compress&cs=tinysrgb&w=800",
 
+  // ── Rajasthan city pages (Batch 3) ──
+  "digital-marketing-agency-jodhpur-2026":
+    "https://images.pexels.com/photos/3184333/pexels-photo-3184333.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-kota-2026":
+    "https://images.pexels.com/photos/3184334/pexels-photo-3184334.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bikaner-2026":
+    "https://images.pexels.com/photos/3184335/pexels-photo-3184335.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-ajmer-2026":
+    "https://images.pexels.com/photos/3184336/pexels-photo-3184336.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-udaipur-2026":
+    "https://images.pexels.com/photos/3184337/pexels-photo-3184337.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bhilwara-2026":
+    "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-alwar-2026":
+    "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-sikar-2026":
+    "https://images.pexels.com/photos/3184340/pexels-photo-3184340.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bharatpur-2026":
+    "https://images.pexels.com/photos/3184341/pexels-photo-3184341.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-pali-2026":
+    "https://images.pexels.com/photos/3184342/pexels-photo-3184342.jpeg?auto=compress&cs=tinysrgb&w=800",
+
   // ── Uttarakhand location pages ──
   // Mountain city business team: Dehradun digital marketing
   "digital-marketing-agency-dehradun-2026":
