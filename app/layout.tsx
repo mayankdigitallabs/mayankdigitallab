@@ -176,13 +176,8 @@ const siteSchema = {
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "UI/UX Design Services", url: `${siteConfig.domain}/ui-ux-design-services` } }
         ]
       },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.9",
-        reviewCount: "40",
-        bestRating: "5",
-        worstRating: "1"
-      },
+      // Add aggregateRating here once you have
+      // real verified reviews on Google and Clutch
       ...(validSocialLinks.length > 0 ? { sameAs: validSocialLinks } : {})
     },
     {
