@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import { Suspense } from "react";
 import { siteConfig } from "@/data/site";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { getAllBlogPosts } from "@/data/blogs";
@@ -71,7 +72,9 @@ export default function BlogPage() {
         }
       />
 
-      <BlogClient initialBlogPosts={blogPosts} />
+      <Suspense fallback={null}>
+        <BlogClient initialBlogPosts={blogPosts} />
+      </Suspense>
 
       <section style={{ background: "#1a1208" }} className="py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">

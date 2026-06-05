@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
-import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
 import { aiAutomationNavItems, navItems, pricingNavItems, siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/BrandLogo";
@@ -11,12 +11,16 @@ import { PrimaryLink } from "@/components/ui/PrimaryLink";
 
 export function Header() {
   const pathname = usePathname();
+  const router = useRouter();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isDesktopPricingOpen, setIsDesktopPricingOpen] = useState(false);
   const [isDesktopAIOpen, setIsDesktopAIOpen] = useState(false);
   const [isMobilePricingOpen, setIsMobilePricingOpen] = useState(false);
   const [isMobileAIOpen, setIsMobileAIOpen] = useState(false);
   const [hasScrolled, setHasScrolled] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   const isLinkActive = (href: string) => {
     const path = href.split("?")[0] ?? href;
@@ -48,7 +52,20 @@ export function Header() {
     setIsDesktopAIOpen(false);
     setIsMobilePricingOpen(false);
     setIsMobileAIOpen(false);
+    setIsSearchOpen(false);
+    setSearchQuery("");
   }, [pathname]);
+
+  useEffect(() => {
+    if (isSearchOpen) searchInputRef.current?.focus();
+  }, [isSearchOpen]);
+
+  function handleSearchSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    const q = searchQuery.trim();
+    if (q) router.push(`/blog?q=${encodeURIComponent(q)}`);
+    else router.push("/blog");
+  }
 
   return (
     <header
@@ -206,6 +223,34 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
+
+          {isSearchOpen ? (
+            <form onSubmit={handleSearchSubmit} className="flex items-center gap-1">
+              <input
+                ref={searchInputRef}
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search blogs..."
+                className="w-44 rounded-lg border border-slate-600 bg-slate-800/80 px-3 py-1.5 text-sm text-slate-100 placeholder-slate-400 outline-none focus:border-brand-400"
+              />
+              <button type="submit" aria-label="Submit search" className="text-slate-300 hover:text-white">
+                <Search size={16} />
+              </button>
+              <button type="button" onClick={() => { setIsSearchOpen(false); setSearchQuery(""); }} aria-label="Close search" className="text-slate-400 hover:text-white">
+                <X size={16} />
+              </button>
+            </form>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setIsSearchOpen(true)}
+              aria-label="Search blogs"
+              className="text-slate-300 transition hover:text-white"
+            >
+              <Search size={18} />
+            </button>
+          )}
         </nav>
 
         <div className="hidden items-center gap-3 xl:flex">
@@ -344,6 +389,16 @@ export function Header() {
                 </Link>
                 ))}
             </nav>
+            <form onSubmit={handleSearchSubmit} className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/60 px-4 py-3">
+              <Search size={15} className="shrink-0 text-slate-400" />
+              <input
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search blogs..."
+                className="flex-1 bg-transparent text-sm text-slate-100 placeholder-slate-400 outline-none"
+              />
+            </form>
             <PrimaryLink href="/contact" className="mt-4 w-full">
               Get Free Growth Plan
             </PrimaryLink>

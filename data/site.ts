@@ -62,6 +62,8 @@ export const pricingNavItems: NavItem[] = [
 export const footerResources = [
   { label: "Pricing", href: "/pricing" },
   { label: "Portfolio", href: "/portfolio" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Testimonials", href: "/testimonials" },
   { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
   { label: "FAQs", href: "/faqs" },

@@ -3,6 +3,7 @@
 import { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useSearchParams } from "next/navigation";
 import { siteConfig } from "@/data/site";
 import { type BlogPost } from "@/data/blogs";
 
@@ -1132,9 +1133,15 @@ function NewsletterBanner() {
 const PAGE_SIZE = 12;
 
 export function BlogClient({ initialBlogPosts }: BlogClientProps) {
+  const searchParams = useSearchParams();
   const [activeCategory, setActiveCategory] = useState("All");
-  const [searchTerm, setSearchTerm] = useState("");
+  const [searchTerm, setSearchTerm] = useState(() => searchParams.get("q") ?? "");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    const q = searchParams.get("q") ?? "";
+    setSearchTerm(q);
+  }, [searchParams]);
 
   const categories = useMemo(() => {
     const normalized = initialBlogPosts.map((p) =>
