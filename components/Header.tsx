@@ -10,7 +10,30 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { getAllBlogPosts } from "@/data/blogs";
 
-const TRENDING = ["SEO", "AI Automation", "Google Ads", "n8n Workflows", "Website Cost"];
+const TRENDING = ["SEO", "AI Automation", "Google Ads", "n8n Workflows", "Website Cost", "Zoho CRM"];
+
+const SERVICE_CARDS = [
+  {
+    title: "Website Development",
+    desc: "Next.js, WordPress & Shopify sites that rank and convert",
+    href: "/pricing?category=website-packages",
+  },
+  {
+    title: "SEO",
+    desc: "Rank on Google and drive qualified organic traffic",
+    href: "/pricing?category=seo-retainers",
+  },
+  {
+    title: "Google & Meta Ads",
+    desc: "Paid campaigns optimised for leads and ROAS",
+    href: "/pricing?category=ads-management",
+  },
+  {
+    title: "AI Automation",
+    desc: "n8n workflows, WhatsApp bots & CRM automation",
+    href: "/pricing?category=ai-agent-automation",
+  },
+];
 
 const allPosts = getAllBlogPosts();
 
@@ -485,23 +508,48 @@ export function Header() {
                 </div>
               )}
 
-              {/* Trending chips — shown when input is empty */}
+              {/* Trending chips + service cards — shown when input is empty */}
               {!searchQuery && (
-                <div className="mt-10 flex flex-wrap items-center gap-3">
-                  <span className="font-mono text-[11px] uppercase tracking-widest text-slate-500">
-                    Trending:
-                  </span>
-                  {TRENDING.map((term) => (
-                    <button
-                      key={term}
-                      type="button"
-                      onClick={() => handleTrendingClick(term)}
-                      className="rounded-full border border-slate-600 px-4 py-1.5 text-sm text-slate-300 transition hover:border-slate-400 hover:text-white"
-                    >
-                      {term}
-                    </button>
-                  ))}
-                </div>
+                <>
+                  <div className="mt-10 flex flex-wrap items-center gap-3">
+                    <span className="font-mono text-[11px] uppercase tracking-widest text-slate-500">
+                      Trending:
+                    </span>
+                    {TRENDING.map((term) => (
+                      <button
+                        key={term}
+                        type="button"
+                        onClick={() => handleTrendingClick(term)}
+                        className="rounded-full border border-slate-600 px-4 py-1.5 text-sm text-slate-300 transition hover:border-slate-400 hover:text-white"
+                      >
+                        {term}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    {SERVICE_CARDS.map((card) => (
+                      <Link
+                        key={card.title}
+                        href={card.href}
+                        onClick={closeSearch}
+                        className="group flex flex-col justify-between rounded-xl p-4 transition"
+                        style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}
+                      >
+                        <div>
+                          <p className="text-sm font-semibold text-slate-100">{card.title}</p>
+                          <p className="mt-1 text-xs leading-relaxed text-slate-500">{card.desc}</p>
+                        </div>
+                        <span
+                          className="mt-4 inline-block self-start rounded-full px-3 py-1 text-xs font-medium transition group-hover:opacity-90"
+                          style={{ background: "rgba(212,130,10,0.15)", border: "1px solid rgba(212,130,10,0.3)", color: "#f5c97a" }}
+                        >
+                          See Pricing
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                </>
               )}
             </div>
           </div>
