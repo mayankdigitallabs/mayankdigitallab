@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Gurugram Business SEO Guide 2026",
-  description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats top competitors, and grows your revenue fast.",
+  description: "Top 5 reasons your Gurugram business needs SEO in 2026. Local SEO drives real customers, beats top competitors, and grows your revenue fast - start now.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",
   },
   openGraph: {
     title: "Gurugram Business SEO Guide 2026: Top 5 Reasons",
-    description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats top competitors, and grows your revenue fast.",
+    description: "Top 5 reasons your Gurugram business needs SEO in 2026. Local SEO drives real customers, beats top competitors, and grows your revenue fast - start now.",
     url: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Gurugram Business SEO Guide 2026: Top 5 Reasons",
-    description: "Top 5 reasons your Gurugram business needs SEO in 2026. Learn how local SEO drives real customers, beats top competitors, and grows your revenue fast.",
+    description: "Top 5 reasons your Gurugram business needs SEO in 2026. Local SEO drives real customers, beats top competitors, and grows your revenue fast - start now.",
     images: ["https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

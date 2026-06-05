@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Save Claude Tokens: Prompt Tips 2026",
-  description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, up to 60% fewer tokens - without losing quality.",
+  description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, and up to 60% fewer tokens without losing quality.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-with-less-tokens-2026",
   },
   openGraph: {
     title: "Use Claude with 60% Fewer Tokens: Complete Guide 2026",
-    description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, up to 60% fewer tokens - without losing quality.",
+    description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, and up to 60% fewer tokens without losing quality.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-with-less-tokens-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Use Claude with 60% Fewer Tokens: Complete Guide 2026",
-    description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, up to 60% fewer tokens - without losing quality.",
+    description: "Cut Claude API costs in 2026 with 12 proven token-saving prompt patterns. Shorter prompts, better output, and up to 60% fewer tokens without losing quality.",
     images: ["https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

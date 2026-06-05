@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
-    description: "Vibe coding lets you build real software using plain English. No programming experience needed. Learn the best AI coding tools and how to get started in 2026.",
+    description: "Vibe coding lets you build real software in plain English - no coding needed. Learn how it works, the best AI tools, and who should start using it 2026.",
     url: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
-    description: "Build real apps using plain English: no coding needed. Complete vibe coding guide with best tools for 2026.",
+    description: "Vibe coding lets you build real software in plain English - no coding needed. Learn how it works, the best AI tools, and who should start using it 2026.",
     images: ["https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

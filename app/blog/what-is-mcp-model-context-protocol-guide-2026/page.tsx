@@ -16,7 +16,7 @@ export function generateMetadata(): Metadata {
     robots: { index: true, follow: true },
     openGraph: {
       type: "article",
-      title: post.title,
+      title: "What is MCP (Model Context Protocol)? 2026 Guide",
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
       siteName: "Mayank Digital Lab",
@@ -32,7 +32,7 @@ export function generateMetadata(): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
+      title: "What is MCP (Model Context Protocol)? 2026 Guide",
       description: post.description,
       images: [
         "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200",

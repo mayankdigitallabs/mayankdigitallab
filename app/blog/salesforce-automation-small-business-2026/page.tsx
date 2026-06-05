@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Salesforce Automation for SMBs 2026",
-  description: "Salesforce automation for small business explained in 2026. Learn what it does, real costs, top features & if it beats cheaper CRM alternatives today.",
+  description: "Salesforce automation for small business in 2026: what it does, real costs, top features, and whether it beats cheaper CRM alternatives. Honest review here.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/salesforce-automation-small-business-2026",
   },
   openGraph: {
     title: "Salesforce Automation for Small Business 2026",
-    description: "Salesforce automation for small business - real costs, features & honest verdict for 2026.",
+    description: "Salesforce automation for small business in 2026: what it does, real costs, top features, and whether it beats cheaper CRM alternatives. Honest review here.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-automation-small-business-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Salesforce Automation for Small Business 2026",
-    description: "Is Salesforce automation worth it for small business in 2026? Real costs, features & alternatives.",
+    description: "Salesforce automation for small business in 2026: what it does, real costs, top features, and whether it beats cheaper CRM alternatives. Honest review here.",
     images: ["https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

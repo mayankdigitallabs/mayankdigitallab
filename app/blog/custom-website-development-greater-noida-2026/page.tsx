@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Custom Website Dev Greater Noida 2026",
-  description: "Custom website development in Greater Noida explained - what it means, why it beats templates, real costs, and how to hire the right developer in 2026.",
+  description: "Custom website development in Greater Noida: what it means, why it beats templates, real costs, and how to hire the right developer for your project in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/custom-website-development-greater-noida-2026",
   },
   openGraph: {
-    title: "Custom Website Dev in Greater Noida 2026 - Guide",
-    description: "Custom website development in Greater Noida explained - why it beats templates, real costs, and how to hire the right developer in 2026.",
+    title: "Custom Website Dev Greater Noida 2026 - Guide",
+    description: "Custom website development in Greater Noida: what it means, why it beats templates, real costs, and how to hire the right developer for your project in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/custom-website-development-greater-noida-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Website Development Greater Noida 2026",
-    description: "Custom website development in Greater Noida explained - why it beats templates, real costs, and how to hire the right developer in 2026.",
+    title: "Custom Website Dev Greater Noida 2026 - Guide",
+    description: "Custom website development in Greater Noida: what it means, why it beats templates, real costs, and how to hire the right developer for your project in 2026.",
     images: ["https://images.pexels.com/photos/3861959/pexels-photo-3861959.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

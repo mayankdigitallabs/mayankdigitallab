@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Website Cost Delhi NCR 2026",
-  description: "What does a website cost in Delhi NCR in 2026? Full price breakdown - basic sites, e-commerce, custom apps. Know exactly what to budget before hiring.",
+  description: "What does a website cost in Delhi NCR in 2026? Full price breakdown for basic sites, e-commerce, and custom apps. Know exactly what to budget before hiring.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
   },
   openGraph: {
     title: "Website Cost in Delhi NCR 2026 - Complete Price Breakdown",
-    description: "How much does a website cost in Delhi NCR? Full price guide for basic sites, e-commerce, and custom apps - know before you hire.",
+    description: "What does a website cost in Delhi NCR in 2026? Full price breakdown for basic sites, e-commerce, and custom apps. Know exactly what to budget before hiring.",
     url: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Website Cost Delhi NCR 2026 - Complete Price Breakdown",
-    description: "How much does a website cost in Delhi NCR? Full price guide for 2026.",
+    description: "What does a website cost in Delhi NCR in 2026? Full price breakdown for basic sites, e-commerce, and custom apps. Know exactly what to budget before hiring.",
     images: ["https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

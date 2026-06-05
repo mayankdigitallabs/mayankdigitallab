@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Web Developer South Delhi 2026 - Hiring Guide",
-    description: "Complete guide to hiring a web developer in South Delhi - skills, pricing, red flags, and top recommendations for 2026.",
+    description: "Web developer in South Delhi: this 2026 guide covers pricing, tech stacks, red flags, and how to hire the right developer for your project fast and smart.",
     url: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Web Developer in South Delhi 2026",
-    description: "Complete guide to hiring a web developer in South Delhi for 2026.",
+    description: "Web developer in South Delhi: this 2026 guide covers pricing, tech stacks, red flags, and how to hire the right developer for your project fast and smart.",
     images: ["https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

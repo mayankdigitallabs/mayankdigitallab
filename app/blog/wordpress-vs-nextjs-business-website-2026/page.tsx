@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "WordPress vs Next.js for Business 2026",
-  description: "WordPress vs Next.js for business websites 2026 - compare speed, SEO, cost, and ease of use to pick the best platform for your project. Honest guide.",
+  description: "WordPress vs Next.js for business websites 2026: compare speed, SEO, cost, and ease of use to pick the best platform for your project. Honest guide here.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/wordpress-vs-nextjs-business-website-2026",
   },
   openGraph: {
     title: "WordPress vs Next.js for Business Websites 2026",
-    description: "WordPress vs Next.js for business websites 2026 - compare speed, SEO, cost, and ease of use to pick the best platform for your project. Honest guide.",
+    description: "WordPress vs Next.js for business websites 2026: compare speed, SEO, cost, and ease of use to pick the best platform for your project. Honest guide here.",
     url: "https://www.mayankdigitallabs.in/blog/wordpress-vs-nextjs-business-website-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "WordPress vs Next.js: Which is Better for Business Website 2026?",
-    description: "Speed, SEO, cost, and ease of use - full comparison to help you pick the right platform.",
+    title: "WordPress vs Next.js for Business Websites 2026",
+    description: "WordPress vs Next.js for business websites 2026: compare speed, SEO, cost, and ease of use to pick the best platform for your project. Honest guide here.",
     images: ["https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

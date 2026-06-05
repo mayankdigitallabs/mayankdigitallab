@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Zoho CRM Automation Small Business 2026",
-  description: "Learn how Zoho CRM automation helps small businesses save time, follow up faster, and close more deals in 2026. Step-by-step guide with real examples.",
+  description: "Zoho CRM automation for small business 2026: set up workflows, auto-follow-ups, and save 10 plus hours per week. Step-by-step guide for absolute beginners.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
   },
   openGraph: {
     title: "Zoho CRM Automation for Small Business 2026",
-    description: "How to set up Zoho CRM automation for your small business in 2026. Save 10+ hours/week with workflows, triggers, and AI tools - explained simply.",
+    description: "Zoho CRM automation for small business 2026: set up workflows, auto-follow-ups, and save 10 plus hours per week. Step-by-step guide for absolute beginners.",
     url: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
     siteName: "Mayank Digital Lab",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Zoho CRM Automation for Small Business 2026",
-    description: "Set up Zoho CRM automation for your small business. Save hours every week with workflows and triggers - beginner guide 2026.",
+    description: "Zoho CRM automation for small business 2026: set up workflows, auto-follow-ups, and save 10 plus hours per week. Step-by-step guide for absolute beginners.",
     images: ["https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

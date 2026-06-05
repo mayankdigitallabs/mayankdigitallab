@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "How to Use Claude Console 2026",
-  description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare it to Claude Chat, and see which uses fewer tokens.",
+  description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare to Claude Chat, and see which option uses fewer tokens.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-console-guide-2026",
   },
   openGraph: {
     title: "How to Use Claude Console: Step-by-Step Guide 2026",
-    description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare it to Claude Chat, and see which uses fewer tokens.",
+    description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare to Claude Chat, and see which option uses fewer tokens.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-use-claude-console-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "How to Use Claude Console: Step-by-Step Guide 2026",
-    description: "Learn how to use Claude Console step by step. Discover tasks, compare it to Claude Chat, and see which uses more tokens.",
+    description: "Learn how to use Claude Console step by step in 2026. Discover what tasks you can automate, compare to Claude Chat, and see which option uses fewer tokens.",
     images: ["https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "What Is AI Automation for Small Business 2026",
-    description: "Learn what AI automation is, which tasks to automate, and how to start saving 10+ hours/week.",
+    description: "AI automation for small business explained: learn which tasks to automate, the best free tools, and how to start saving 10+ hours every single week in 2026.",
     images: ["https://images.pexels.com/photos/8386423/pexels-photo-8386423.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
