@@ -281,34 +281,34 @@ const coverImages: Record<string, string> = {
   // ── UP Major Cities - Batch 2 ──
   // Tourism, leather, hospitality: Agra digital marketing
   "digital-marketing-agency-agra-2026":
-    "https://images.pexels.com/photos/3184322/pexels-photo-3184322.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184354/pexels-photo-3184354.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Leather, FMCG, manufacturing: Kanpur digital marketing
   "digital-marketing-agency-kanpur-2026":
-    "https://images.pexels.com/photos/3184323/pexels-photo-3184323.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184355/pexels-photo-3184355.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Sports goods, manufacturing: Meerut digital marketing
   "digital-marketing-agency-meerut-2026":
-    "https://images.pexels.com/photos/3184324/pexels-photo-3184324.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184356/pexels-photo-3184356.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Furniture, Zardozi embroidery: Bareilly digital marketing
   "digital-marketing-agency-bareilly-2026":
-    "https://images.pexels.com/photos/3184326/pexels-photo-3184326.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Lock manufacturers, hardware: Aligarh digital marketing
   "digital-marketing-agency-aligarh-2026":
-    "https://images.pexels.com/photos/3184327/pexels-photo-3184327.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184358/pexels-photo-3184358.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Brass handicrafts, Pital Nagri: Moradabad digital marketing
   "digital-marketing-agency-moradabad-2026":
-    "https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184359/pexels-photo-3184359.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Wood carving, furniture exports: Saharanpur digital marketing
   "digital-marketing-agency-saharanpur-2026":
-    "https://images.pexels.com/photos/3184329/pexels-photo-3184329.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Historical tourism, manufacturing: Jhansi digital marketing
   "digital-marketing-agency-jhansi-2026":
-    "https://images.pexels.com/photos/3184330/pexels-photo-3184330.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184361/pexels-photo-3184361.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Sugar, steel, industrial: Muzaffarnagar digital marketing
   "digital-marketing-agency-muzaffarnagar-2026":
-    "https://images.pexels.com/photos/3184331/pexels-photo-3184331.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184362/pexels-photo-3184362.jpeg?auto=compress&cs=tinysrgb&w=800",
   // NCR manufacturing, real estate: Faridabad digital marketing
   "digital-marketing-agency-faridabad-2026":
-    "https://images.pexels.com/photos/3184332/pexels-photo-3184332.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184363/pexels-photo-3184363.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Rajasthan city pages (Batch 3) ──
   "digital-marketing-agency-jodhpur-2026":
