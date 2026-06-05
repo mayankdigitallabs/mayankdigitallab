@@ -1013,6 +1013,13 @@ Every blog MUST have its own unique Pexels photo ID. Two blogs can NEVER share t
 | digital-marketing-agency-prayagraj-2026 | 30218192 | Kumbh Mela Triveni Sangam |
 | digital-marketing-agency-varanasi-2026 | 16747080 | Boats on Ganges Varanasi |
 | digital-marketing-agency-mathura-2026 | 31626024 | Krishna Janmasthan Temple Mathura |
+| digital-marketing-agency-ranchi-2026 | 17777847 | Waterfall in Ranchi Jharkhand |
+| digital-marketing-agency-jamshedpur-2026 | 35335711 | Tata Steel Zoological Park Jamshedpur |
+| digital-marketing-agency-bokaro-2026 | 18852965 | Festival celebration Bokaro Steel City |
+| digital-marketing-agency-lohardaga-2026 | 14382827 | Tribal woman Saraikela village Jharkhand |
+| digital-marketing-agency-gumla-2026 | 37562521 | Riverbank nature scene Jharkhand |
+| digital-marketing-agency-gaya-2026 | 7461936 | Golden Buddha sculpture Gaya Bihar |
+| digital-marketing-agency-gorakhpur-2026 | 36980725 | Holi Festival celebration Gorakhpur UP |
 | digital-marketing-agency-bhopal-2026 | 3184374 | Business team Bhopal MP |
 | digital-marketing-agency-indore-2026 | 3184375 | Business team Indore MP |
 | digital-marketing-agency-jabalpur-2026 | 3184376 | Business team Jabalpur MP |

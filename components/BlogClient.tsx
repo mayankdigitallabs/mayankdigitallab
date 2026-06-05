@@ -234,37 +234,37 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/1181316/pexels-photo-1181316.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Jharkhand location pages ──
-  // Business team planning digital strategy: Ranchi digital marketing
+  // Waterfall cascading over rocks in Ranchi, Jharkhand
   "digital-marketing-agency-ranchi-2026":
-    "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Professional meeting in office: Jamshedpur digital marketing
+    "https://images.pexels.com/photos/17777847/pexels-photo-17777847.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Tata Steel Zoological Park sculpture, Jamshedpur
   "digital-marketing-agency-jamshedpur-2026":
-    "https://images.pexels.com/photos/3182773/pexels-photo-3182773.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Entrepreneur with laptop and plans: Bokaro digital marketing
+    "https://images.pexels.com/photos/35335711/pexels-photo-35335711.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Traditional festival celebration at Bokaro Steel City, Jharkhand
   "digital-marketing-agency-bokaro-2026":
-    "https://images.pexels.com/photos/3182730/pexels-photo-3182730.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Small business owner working online: Lohardaga digital marketing
+    "https://images.pexels.com/photos/18852965/pexels-photo-18852965.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Tribal woman in traditional attire, Saraikela village, Jharkhand
   "digital-marketing-agency-lohardaga-2026":
-    "https://images.pexels.com/photos/3182748/pexels-photo-3182748.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Local entrepreneur with phone and laptop: Gumla digital marketing
+    "https://images.pexels.com/photos/14382827/pexels-photo-14382827.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Man relaxing on riverbank in Jharkhand — Gumla forest region
   "digital-marketing-agency-gumla-2026":
-    "https://images.pexels.com/photos/3760093/pexels-photo-3760093.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/37562521/pexels-photo-37562521.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Bihar location pages ──
   // Marketing team reviewing analytics: Patna digital marketing
   "digital-marketing-agency-patna-2026":
     "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Business growth chart on screen: Gaya digital marketing
+  // Golden Buddha sculpture in Gaya, Bihar
   "digital-marketing-agency-gaya-2026":
-    "https://images.pexels.com/photos/1181517/pexels-photo-1181517.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/7461936/pexels-photo-7461936.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Hotel reception and booking: Bodh Gaya tourism digital marketing
   "digital-marketing-agency-bodh-gaya-2026":
     "https://images.pexels.com/photos/3760072/pexels-photo-3760072.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Uttar Pradesh location pages ──
-  // Digital strategy planning: Gorakhpur digital marketing
+  // Holi Festival celebration in Gorakhpur, Uttar Pradesh
   "digital-marketing-agency-gorakhpur-2026":
-    "https://images.pexels.com/photos/3182795/pexels-photo-3182795.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/36980725/pexels-photo-36980725.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Tech office team meeting: Lucknow digital marketing
   "digital-marketing-agency-lucknow-2026":
     "https://images.pexels.com/photos/1181401/pexels-photo-1181401.jpeg?auto=compress&cs=tinysrgb&w=800",
