@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { getAllBlogPosts } from "@/data/blogs";
+import { siteSearchIndex } from "@/data/siteSearchIndex";
 
 const TRENDING = ["SEO", "AI Automation", "Google Ads", "n8n Workflows", "Website Cost", "Zoho CRM"];
 
@@ -48,7 +49,7 @@ export function Header() {
   const [hasScrolled, setHasScrolled] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
-  const [suggestions, setSuggestions] = useState<{ slug: string; title: string }[]>([]);
+  const [suggestions, setSuggestions] = useState<{ title: string; type: string; href: string }[]>([]);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   const isLinkActive = (href: string) => {
@@ -102,16 +103,23 @@ export function Header() {
     setSearchQuery(val);
     if (val.trim().length >= 2) {
       const q = val.toLowerCase();
-      const matches = allPosts
+      const siteMatches = siteSearchIndex
+        .filter(item =>
+          item.title.toLowerCase().includes(q) ||
+          item.keywords.some(k => k.toLowerCase().includes(q))
+        )
+        .slice(0, 3)
+        .map(item => ({ title: item.title, type: item.type, href: item.href }));
+      const blogMatches = allPosts
         .filter(p =>
           p.title.toLowerCase().includes(q) ||
           p.description.toLowerCase().includes(q) ||
           p.category.toLowerCase().includes(q) ||
           (p.keywords ?? []).some(k => k.toLowerCase().includes(q))
         )
-        .slice(0, 6)
-        .map(p => ({ slug: p.slug, title: p.title }));
-      setSuggestions(matches);
+        .slice(0, 4)
+        .map(p => ({ title: p.title, type: "Blog", href: `/blog/${p.slug}` }));
+      setSuggestions([...siteMatches, ...blogMatches].slice(0, 7));
     } else {
       setSuggestions([]);
     }
@@ -499,15 +507,21 @@ export function Header() {
               {/* Live suggestions */}
               {suggestions.length > 0 && (
                 <div className="mt-3 grid">
-                  {suggestions.map((post) => (
+                  {suggestions.map((item) => (
                     <Link
-                      key={post.slug}
-                      href={`/blog/${post.slug}`}
+                      key={item.href}
+                      href={item.href}
                       onClick={closeSearch}
                       className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm text-slate-300 transition hover:bg-white/5 hover:text-white"
                     >
                       <Search size={13} className="shrink-0 opacity-40" />
-                      <span>{post.title}</span>
+                      <span className="flex-1">{item.title}</span>
+                      <span
+                        className="shrink-0 rounded-full px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider"
+                        style={{ background: "rgba(212,130,10,0.12)", color: "#d4820a" }}
+                      >
+                        {item.type}
+                      </span>
                     </Link>
                   ))}
                 </div>
