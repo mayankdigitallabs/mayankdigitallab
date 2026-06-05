@@ -8,6 +8,11 @@ import { aiAutomationNavItems, navItems, pricingNavItems, siteConfig } from "@/d
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
+import { getAllBlogPosts } from "@/data/blogs";
+
+const TRENDING = ["SEO", "AI Automation", "Google Ads", "n8n Workflows", "Website Cost"];
+
+const allPosts = getAllBlogPosts();
 
 export function Header() {
   const pathname = usePathname();
@@ -20,6 +25,7 @@ export function Header() {
   const [hasScrolled, setHasScrolled] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [suggestions, setSuggestions] = useState<{ slug: string; title: string }[]>([]);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   const isLinkActive = (href: string) => {
@@ -52,359 +58,455 @@ export function Header() {
     setIsDesktopAIOpen(false);
     setIsMobilePricingOpen(false);
     setIsMobileAIOpen(false);
-    setIsSearchOpen(false);
-    setSearchQuery("");
+    closeSearch();
   }, [pathname]);
 
   useEffect(() => {
     if (isSearchOpen) searchInputRef.current?.focus();
   }, [isSearchOpen]);
 
+  useEffect(() => {
+    if (isSearchOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => { document.body.style.overflow = ""; };
+  }, [isSearchOpen]);
+
+  function handleSearchChange(e: React.ChangeEvent<HTMLInputElement>) {
+    const val = e.target.value;
+    setSearchQuery(val);
+    if (val.trim().length >= 2) {
+      const q = val.toLowerCase();
+      const matches = allPosts
+        .filter(p => p.title.toLowerCase().includes(q))
+        .slice(0, 6)
+        .map(p => ({ slug: p.slug, title: p.title }));
+      setSuggestions(matches);
+    } else {
+      setSuggestions([]);
+    }
+  }
+
   function handleSearchSubmit(e: React.FormEvent) {
     e.preventDefault();
     const q = searchQuery.trim();
+    closeSearch();
     if (q) router.push(`/blog?q=${encodeURIComponent(q)}`);
     else router.push("/blog");
   }
 
+  function handleTrendingClick(term: string) {
+    closeSearch();
+    router.push(`/blog?q=${encodeURIComponent(term)}`);
+  }
+
+  function closeSearch() {
+    setIsSearchOpen(false);
+    setSearchQuery("");
+    setSuggestions([]);
+  }
+
   return (
-    <header
-      className={cn(
-        "sticky top-0 z-50 transition-all",
-        hasScrolled
-          ? "border-b border-slate-700/80 bg-ink-900/95 backdrop-blur-md"
-          : "bg-ink-900/80 backdrop-blur-sm"
-      )}
-    >
-      <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" aria-label={`${siteConfig.shortBrand} home`} className="shrink-0">
-          <BrandLogo />
-        </Link>
+    <>
+      <header
+        className={cn(
+          "sticky top-0 z-50 transition-all",
+          hasScrolled
+            ? "border-b border-slate-700/80 bg-ink-900/95 backdrop-blur-md"
+            : "bg-ink-900/80 backdrop-blur-sm"
+        )}
+      >
+        <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+          <Link href="/" aria-label={`${siteConfig.shortBrand} home`} className="shrink-0">
+            <BrandLogo />
+          </Link>
 
-        <nav className="hidden items-center gap-4 lg:flex">
-          {navItems.filter((item) => item.href === "/" || item.href === "/services").map((item) => (
-            <Link
-              key={item.label}
-              href={item.href}
-              className={cn(
-                "text-sm font-medium transition",
-                isLinkActive(item.href) ? "text-white" : "text-slate-300 hover:text-white"
-              )}
-            >
-              {item.label}
-            </Link>
-          ))}
-
-          <div
-            className={cn("relative", isDesktopPricingOpen && "z-50")}
-            onMouseEnter={() => setIsDesktopPricingOpen(true)}
-            onMouseLeave={() => setIsDesktopPricingOpen(false)}
-            onBlur={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
-                setIsDesktopPricingOpen(false);
-              }
-            }}
-          >
-            <button
-              type="button"
-              onClick={() => setIsDesktopPricingOpen((prev) => !prev)}
-              className={cn(
-                "inline-flex items-center gap-1.5 text-sm font-medium transition",
-                isPricingDropdownActive || isDesktopPricingOpen ? "text-white" : "text-slate-300 hover:text-white"
-              )}
-              aria-haspopup="menu"
-              aria-expanded={isDesktopPricingOpen}
-              aria-label="Open Pricing menu"
-            >
-              Pricing
-              <ChevronDown className={cn("h-4 w-4 transition", isDesktopPricingOpen && "rotate-180")} />
-            </button>
-
-            <div
-              className={cn(
-                "absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-2 transition",
-                isDesktopPricingOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
-              )}
-            >
-              <div role="menu" className="rounded-2xl border border-slate-700 bg-ink-900/95 p-2 shadow-xl backdrop-blur-md">
-                <p className="px-2 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.11em] text-slate-400">
-                  Pricing Categories
-                </p>
-                <div className="grid gap-1">
-                  {pricingNavItems.map((item) => (
-                    <Link
-                      key={item.label}
-                      href={item.href}
-                      role="menuitem"
-                      onClick={() => setIsDesktopPricingOpen(false)}
-                      className={cn(
-                        "rounded-xl px-3 py-2.5 text-sm transition",
-                        isLinkActive(item.href)
-                          ? "bg-slate-800 text-white"
-                          : "text-slate-300 hover:bg-slate-800/80 hover:text-white"
-                      )}
-                    >
-                      {item.label}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            className={cn("relative", isDesktopAIOpen && "z-50")}
-            onMouseEnter={() => setIsDesktopAIOpen(true)}
-            onMouseLeave={() => setIsDesktopAIOpen(false)}
-            onBlur={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
-                setIsDesktopAIOpen(false);
-              }
-            }}
-          >
-            <button
-              type="button"
-              onClick={() => setIsDesktopAIOpen((prev) => !prev)}
-              className={cn(
-                "inline-flex items-center gap-1.5 text-sm font-medium transition",
-                isAIDropdownActive || isDesktopAIOpen ? "text-white" : "text-slate-300 hover:text-white"
-              )}
-              aria-haspopup="menu"
-              aria-expanded={isDesktopAIOpen}
-              aria-label="Open AI Automation menu"
-            >
-              AI Automation
-              <ChevronDown className={cn("h-4 w-4 transition", isDesktopAIOpen && "rotate-180")} />
-            </button>
-
-            <div
-              className={cn(
-                "absolute left-1/2 top-full z-50 w-72 -translate-x-1/2 pt-2 transition",
-                isDesktopAIOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
-              )}
-            >
-              <div role="menu" className="rounded-2xl border border-slate-700 bg-ink-900/95 p-2 shadow-xl backdrop-blur-md">
-                <p className="px-2 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.11em] text-slate-400">
-                  AI Solutions
-                </p>
-                <div className="grid gap-1">
-                  {aiAutomationNavItems.map((item) => (
-                    <Link
-                      key={item.label}
-                      href={item.href}
-                      role="menuitem"
-                      onClick={() => setIsDesktopAIOpen(false)}
-                      className={cn(
-                        "rounded-xl px-3 py-2.5 text-sm transition",
-                        isLinkActive(item.href)
-                          ? "bg-slate-800 text-white"
-                          : "text-slate-300 hover:bg-slate-800/80 hover:text-white"
-                      )}
-                    >
-                      {item.label}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {navItems
-            .filter((item) => item.href !== "/" && item.href !== "/services" && item.href !== "/pricing")
-            .map((item) => (
-            <Link
-              key={item.label}
-              href={item.href}
-              className={cn(
-                "text-sm font-medium transition",
-                isLinkActive(item.href) ? "text-white" : "text-slate-300 hover:text-white"
-              )}
+          <nav className="hidden items-center gap-4 lg:flex">
+            {navItems.filter((item) => item.href === "/" || item.href === "/services").map((item) => (
+              <Link
+                key={item.label}
+                href={item.href}
+                className={cn(
+                  "text-sm font-medium transition",
+                  isLinkActive(item.href) ? "text-white" : "text-slate-300 hover:text-white"
+                )}
               >
                 {item.label}
               </Link>
             ))}
 
-          {isSearchOpen ? (
-            <form onSubmit={handleSearchSubmit} className="flex items-center gap-1">
-              <input
-                ref={searchInputRef}
-                type="search"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search blogs..."
-                className="w-44 rounded-lg border border-slate-600 bg-slate-800/80 px-3 py-1.5 text-sm text-slate-100 placeholder-slate-400 outline-none focus:border-brand-400"
-              />
-              <button type="submit" aria-label="Submit search" className="text-slate-300 hover:text-white">
-                <Search size={16} />
+            <div
+              className={cn("relative", isDesktopPricingOpen && "z-50")}
+              onMouseEnter={() => setIsDesktopPricingOpen(true)}
+              onMouseLeave={() => setIsDesktopPricingOpen(false)}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+                  setIsDesktopPricingOpen(false);
+                }
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => setIsDesktopPricingOpen((prev) => !prev)}
+                className={cn(
+                  "inline-flex items-center gap-1.5 text-sm font-medium transition",
+                  isPricingDropdownActive || isDesktopPricingOpen ? "text-white" : "text-slate-300 hover:text-white"
+                )}
+                aria-haspopup="menu"
+                aria-expanded={isDesktopPricingOpen}
+                aria-label="Open Pricing menu"
+              >
+                Pricing
+                <ChevronDown className={cn("h-4 w-4 transition", isDesktopPricingOpen && "rotate-180")} />
               </button>
-              <button type="button" onClick={() => { setIsSearchOpen(false); setSearchQuery(""); }} aria-label="Close search" className="text-slate-400 hover:text-white">
-                <X size={16} />
+
+              <div
+                className={cn(
+                  "absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-2 transition",
+                  isDesktopPricingOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
+                )}
+              >
+                <div role="menu" className="rounded-2xl border border-slate-700 bg-ink-900/95 p-2 shadow-xl backdrop-blur-md">
+                  <p className="px-2 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.11em] text-slate-400">
+                    Pricing Categories
+                  </p>
+                  <div className="grid gap-1">
+                    {pricingNavItems.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setIsDesktopPricingOpen(false)}
+                        className={cn(
+                          "rounded-xl px-3 py-2.5 text-sm transition",
+                          isLinkActive(item.href)
+                            ? "bg-slate-800 text-white"
+                            : "text-slate-300 hover:bg-slate-800/80 hover:text-white"
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              className={cn("relative", isDesktopAIOpen && "z-50")}
+              onMouseEnter={() => setIsDesktopAIOpen(true)}
+              onMouseLeave={() => setIsDesktopAIOpen(false)}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+                  setIsDesktopAIOpen(false);
+                }
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => setIsDesktopAIOpen((prev) => !prev)}
+                className={cn(
+                  "inline-flex items-center gap-1.5 text-sm font-medium transition",
+                  isAIDropdownActive || isDesktopAIOpen ? "text-white" : "text-slate-300 hover:text-white"
+                )}
+                aria-haspopup="menu"
+                aria-expanded={isDesktopAIOpen}
+                aria-label="Open AI Automation menu"
+              >
+                AI Automation
+                <ChevronDown className={cn("h-4 w-4 transition", isDesktopAIOpen && "rotate-180")} />
               </button>
-            </form>
-          ) : (
+
+              <div
+                className={cn(
+                  "absolute left-1/2 top-full z-50 w-72 -translate-x-1/2 pt-2 transition",
+                  isDesktopAIOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
+                )}
+              >
+                <div role="menu" className="rounded-2xl border border-slate-700 bg-ink-900/95 p-2 shadow-xl backdrop-blur-md">
+                  <p className="px-2 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.11em] text-slate-400">
+                    AI Solutions
+                  </p>
+                  <div className="grid gap-1">
+                    {aiAutomationNavItems.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setIsDesktopAIOpen(false)}
+                        className={cn(
+                          "rounded-xl px-3 py-2.5 text-sm transition",
+                          isLinkActive(item.href)
+                            ? "bg-slate-800 text-white"
+                            : "text-slate-300 hover:bg-slate-800/80 hover:text-white"
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {navItems
+              .filter((item) => item.href !== "/" && item.href !== "/services" && item.href !== "/pricing")
+              .map((item) => (
+              <Link
+                key={item.label}
+                href={item.href}
+                className={cn(
+                  "text-sm font-medium transition",
+                  isLinkActive(item.href) ? "text-white" : "text-slate-300 hover:text-white"
+                )}
+              >
+                {item.label}
+              </Link>
+            ))}
+
             <button
               type="button"
               onClick={() => setIsSearchOpen(true)}
-              aria-label="Search blogs"
+              aria-label="Open search"
               className="text-slate-300 transition hover:text-white"
             >
               <Search size={18} />
             </button>
-          )}
-        </nav>
+          </nav>
 
-        <div className="hidden items-center gap-3 xl:flex">
-          <PrimaryLink href="/contact">Get Free Growth Plan</PrimaryLink>
-        </div>
+          <div className="hidden items-center gap-3 xl:flex">
+            <PrimaryLink href="/contact">Get Free Growth Plan</PrimaryLink>
+          </div>
 
-        <button
-          type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-600 text-slate-100 lg:hidden"
-          onClick={() => setIsMenuOpen((prev) => !prev)}
-          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
-        >
-          {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
-      </div>
-
-      {isMenuOpen ? (
-        <div className="lg:hidden">
-          <div className="border-t border-slate-700 bg-ink-900 px-4 pb-6 pt-4 sm:px-6">
-            <nav className="grid gap-2">
-              {navItems.filter((item) => item.href === "/" || item.href === "/services").map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  onClick={() => setIsMenuOpen(false)}
-                  className={cn(
-                    "rounded-xl px-4 py-3 text-sm font-medium transition",
-                    isLinkActive(item.href)
-                      ? "bg-slate-800 text-white"
-                      : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                  )}
-                >
-                  {item.label}
-                </Link>
-              ))}
-
-              <div className="rounded-xl border border-slate-700/80 bg-slate-900/60">
-                <button
-                  type="button"
-                  onClick={() => setIsMobilePricingOpen((prev) => !prev)}
-                  className={cn(
-                    "flex w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition",
-                    isPricingDropdownActive || isMobilePricingOpen
-                      ? "bg-slate-800 text-white"
-                      : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                  )}
-                  aria-expanded={isMobilePricingOpen}
-                  aria-label="Toggle Pricing links"
-                >
-                  <span>Pricing</span>
-                  <ChevronDown className={cn("h-4 w-4 transition", isMobilePricingOpen && "rotate-180")} />
-                </button>
-                <div className={cn("grid transition-all", isMobilePricingOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
-                  <div className="overflow-hidden">
-                    <div className="grid gap-1 px-2 pb-2">
-                      {pricingNavItems.map((item) => (
-                        <Link
-                          key={item.label}
-                          href={item.href}
-                          onClick={() => {
-                            setIsMenuOpen(false);
-                            setIsMobilePricingOpen(false);
-                          }}
-                          className={cn(
-                            "rounded-lg px-3 py-2 text-sm transition",
-                            isLinkActive(item.href)
-                              ? "bg-slate-800 text-white"
-                              : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                          )}
-                        >
-                          {item.label}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="rounded-xl border border-slate-700/80 bg-slate-900/60">
-                <button
-                  type="button"
-                  onClick={() => setIsMobileAIOpen((prev) => !prev)}
-                  className={cn(
-                    "flex w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition",
-                    isAIDropdownActive || isMobileAIOpen
-                      ? "bg-slate-800 text-white"
-                      : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                  )}
-                  aria-expanded={isMobileAIOpen}
-                  aria-label="Toggle AI Automation links"
-                >
-                  <span>AI Automation</span>
-                  <ChevronDown className={cn("h-4 w-4 transition", isMobileAIOpen && "rotate-180")} />
-                </button>
-                <div className={cn("grid transition-all", isMobileAIOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
-                  <div className="overflow-hidden">
-                    <div className="grid gap-1 px-2 pb-2">
-                      {aiAutomationNavItems.map((item) => (
-                        <Link
-                          key={item.label}
-                          href={item.href}
-                          onClick={() => {
-                            setIsMenuOpen(false);
-                            setIsMobileAIOpen(false);
-                          }}
-                          className={cn(
-                            "rounded-lg px-3 py-2 text-sm transition",
-                            isLinkActive(item.href)
-                              ? "bg-slate-800 text-white"
-                              : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                          )}
-                        >
-                          {item.label}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {navItems
-                .filter((item) => item.href !== "/" && item.href !== "/services" && item.href !== "/pricing")
-                .map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  onClick={() => setIsMenuOpen(false)}
-                  className={cn(
-                    "rounded-xl px-4 py-3 text-sm font-medium transition",
-                    isLinkActive(item.href)
-                      ? "bg-slate-800 text-white"
-                      : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
-                  )}
-                >
-                  {item.label}
-                </Link>
-                ))}
-            </nav>
-            <form onSubmit={handleSearchSubmit} className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/60 px-4 py-3">
-              <Search size={15} className="shrink-0 text-slate-400" />
-              <input
-                type="search"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search blogs..."
-                className="flex-1 bg-transparent text-sm text-slate-100 placeholder-slate-400 outline-none"
-              />
-            </form>
-            <PrimaryLink href="/contact" className="mt-4 w-full">
-              Get Free Growth Plan
-            </PrimaryLink>
+          <div className="flex items-center gap-2 lg:hidden">
+            <button
+              type="button"
+              onClick={() => setIsSearchOpen(true)}
+              aria-label="Open search"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-300 hover:text-white"
+            >
+              <Search size={20} />
+            </button>
+            <button
+              type="button"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-600 text-slate-100"
+              onClick={() => setIsMenuOpen((prev) => !prev)}
+              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            >
+              {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
           </div>
         </div>
-      ) : null}
-    </header>
+
+        {isMenuOpen ? (
+          <div className="lg:hidden">
+            <div className="border-t border-slate-700 bg-ink-900 px-4 pb-6 pt-4 sm:px-6">
+              <nav className="grid gap-2">
+                {navItems.filter((item) => item.href === "/" || item.href === "/services").map((item) => (
+                  <Link
+                    key={item.label}
+                    href={item.href}
+                    onClick={() => setIsMenuOpen(false)}
+                    className={cn(
+                      "rounded-xl px-4 py-3 text-sm font-medium transition",
+                      isLinkActive(item.href)
+                        ? "bg-slate-800 text-white"
+                        : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+
+                <div className="rounded-xl border border-slate-700/80 bg-slate-900/60">
+                  <button
+                    type="button"
+                    onClick={() => setIsMobilePricingOpen((prev) => !prev)}
+                    className={cn(
+                      "flex w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition",
+                      isPricingDropdownActive || isMobilePricingOpen
+                        ? "bg-slate-800 text-white"
+                        : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                    )}
+                    aria-expanded={isMobilePricingOpen}
+                    aria-label="Toggle Pricing links"
+                  >
+                    <span>Pricing</span>
+                    <ChevronDown className={cn("h-4 w-4 transition", isMobilePricingOpen && "rotate-180")} />
+                  </button>
+                  <div className={cn("grid transition-all", isMobilePricingOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
+                    <div className="overflow-hidden">
+                      <div className="grid gap-1 px-2 pb-2">
+                        {pricingNavItems.map((item) => (
+                          <Link
+                            key={item.label}
+                            href={item.href}
+                            onClick={() => {
+                              setIsMenuOpen(false);
+                              setIsMobilePricingOpen(false);
+                            }}
+                            className={cn(
+                              "rounded-lg px-3 py-2 text-sm transition",
+                              isLinkActive(item.href)
+                                ? "bg-slate-800 text-white"
+                                : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                            )}
+                          >
+                            {item.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-slate-700/80 bg-slate-900/60">
+                  <button
+                    type="button"
+                    onClick={() => setIsMobileAIOpen((prev) => !prev)}
+                    className={cn(
+                      "flex w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition",
+                      isAIDropdownActive || isMobileAIOpen
+                        ? "bg-slate-800 text-white"
+                        : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                    )}
+                    aria-expanded={isMobileAIOpen}
+                    aria-label="Toggle AI Automation links"
+                  >
+                    <span>AI Automation</span>
+                    <ChevronDown className={cn("h-4 w-4 transition", isMobileAIOpen && "rotate-180")} />
+                  </button>
+                  <div className={cn("grid transition-all", isMobileAIOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
+                    <div className="overflow-hidden">
+                      <div className="grid gap-1 px-2 pb-2">
+                        {aiAutomationNavItems.map((item) => (
+                          <Link
+                            key={item.label}
+                            href={item.href}
+                            onClick={() => {
+                              setIsMenuOpen(false);
+                              setIsMobileAIOpen(false);
+                            }}
+                            className={cn(
+                              "rounded-lg px-3 py-2 text-sm transition",
+                              isLinkActive(item.href)
+                                ? "bg-slate-800 text-white"
+                                : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                            )}
+                          >
+                            {item.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {navItems
+                  .filter((item) => item.href !== "/" && item.href !== "/services" && item.href !== "/pricing")
+                  .map((item) => (
+                  <Link
+                    key={item.label}
+                    href={item.href}
+                    onClick={() => setIsMenuOpen(false)}
+                    className={cn(
+                      "rounded-xl px-4 py-3 text-sm font-medium transition",
+                      isLinkActive(item.href)
+                        ? "bg-slate-800 text-white"
+                        : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </nav>
+              <PrimaryLink href="/contact" className="mt-4 w-full">
+                Get Free Growth Plan
+              </PrimaryLink>
+            </div>
+          </div>
+        ) : null}
+      </header>
+
+      {/* Full-screen search overlay */}
+      {isSearchOpen && (
+        <div
+          className="fixed inset-0 z-[200] flex flex-col"
+          style={{ background: "rgba(8,5,1,0.94)", backdropFilter: "blur(14px)" }}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site search"
+        >
+          <button
+            type="button"
+            onClick={closeSearch}
+            aria-label="Close search"
+            className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 text-slate-400 transition hover:border-slate-500 hover:text-white sm:right-8 sm:top-8"
+          >
+            <X size={20} />
+          </button>
+
+          <div className="flex-1 overflow-y-auto px-5 pt-20 sm:px-10 sm:pt-28">
+            <div className="mx-auto w-full max-w-3xl">
+              <p className="mb-7 font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: "#d4820a" }}>
+                Search Mayank Digital Labs
+              </p>
+
+              <form onSubmit={handleSearchSubmit}>
+                <input
+                  ref={searchInputRef}
+                  type="search"
+                  value={searchQuery}
+                  onChange={handleSearchChange}
+                  placeholder="Try 'SEO', 'AI automation', 'Google Ads'..."
+                  className="w-full bg-transparent pb-5 text-2xl font-light text-slate-100 placeholder-slate-600 outline-none sm:text-4xl"
+                  style={{ borderBottom: "1px solid rgba(212,130,10,0.35)" }}
+                  autoComplete="off"
+                  spellCheck={false}
+                />
+              </form>
+
+              {/* Live suggestions */}
+              {suggestions.length > 0 && (
+                <div className="mt-3 grid">
+                  {suggestions.map((post) => (
+                    <Link
+                      key={post.slug}
+                      href={`/blog/${post.slug}`}
+                      onClick={closeSearch}
+                      className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm text-slate-300 transition hover:bg-white/5 hover:text-white"
+                    >
+                      <Search size={13} className="shrink-0 opacity-40" />
+                      <span>{post.title}</span>
+                    </Link>
+                  ))}
+                </div>
+              )}
+
+              {/* Trending chips — shown when input is empty */}
+              {!searchQuery && (
+                <div className="mt-10 flex flex-wrap items-center gap-3">
+                  <span className="font-mono text-[11px] uppercase tracking-widest text-slate-500">
+                    Trending:
+                  </span>
+                  {TRENDING.map((term) => (
+                    <button
+                      key={term}
+                      type="button"
+                      onClick={() => handleTrendingClick(term)}
+                      className="rounded-full border border-slate-600 px-4 py-1.5 text-sm text-slate-300 transition hover:border-slate-400 hover:text-white"
+                    >
+                      {term}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+    </>
   );
 }
