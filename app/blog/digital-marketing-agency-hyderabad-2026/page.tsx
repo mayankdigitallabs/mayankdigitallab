@@ -1,39 +1,39 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency Hyderabad 2026",
+  title: "Digital Marketing Hyderabad 2026",
   description:
-    "SEO & Google Ads for Hyderabad's HITEC City startups, pharma firms & real estate. Rank higher, attract quality leads, and scale your business online in 2026.",
+    "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-hyderabad-2026",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Hyderabad 2026",
+    title: "Digital Marketing Agency Hyderabad 2026 - IT & Pharma",
     description:
-      "SEO & Google Ads for Hyderabad's HITEC City startups, pharma firms & real estate. Rank higher, attract quality leads, and scale your business online in 2026.",
+      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-hyderabad-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184303/pexels-photo-3184303.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency hyderabad - IT team growing HITEC City businesses with SEO and digital ads",
+        alt: "digital marketing agency Hyderabad — HITEC City IT park pharma corridor",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Hyderabad 2026",
+    title: "Digital Marketing Agency Hyderabad 2026 - IT & Pharma",
     description:
-      "Top digital marketing agency in Hyderabad for SEO, Google Ads & AI automation. Mayank Digital Labs.",
+      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184303/pexels-photo-3184303.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

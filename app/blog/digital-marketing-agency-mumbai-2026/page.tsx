@@ -1,39 +1,39 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Mumbai 2026",
   description:
-    "SEO & Google Ads for Mumbai's fintech, D2C brands & retail - rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
+    "Digital marketing agency in Mumbai for FMCG, D2C brands, real estate, and fintech. SEO, Meta Ads, and Google Ads to grow your Mumbai business in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Mumbai 2026",
+    title: "Digital Marketing Agency Mumbai 2026 - FMCG & D2C",
     description:
-      "SEO & Google Ads for Mumbai's fintech, D2C brands & retail - rank above competitors, get real leads, and scale your business online. Free strategy call 2026.",
+      "Digital marketing agency in Mumbai for FMCG, D2C brands, real estate, and fintech. SEO, Meta Ads, and Google Ads to grow your Mumbai business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-mumbai-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184294/pexels-photo-3184294.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3052363/pexels-photo-3052363.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency mumbai - professional team working on SEO and digital campaigns",
+        alt: "digital marketing agency Mumbai — FMCG and D2C brands city campaign",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Mumbai 2026",
+    title: "Digital Marketing Agency Mumbai 2026 - FMCG & D2C",
     description:
-      "Top digital marketing agency in Mumbai for SEO, Google Ads & AI automation. Mayank Digital Labs.",
+      "Digital marketing agency in Mumbai for FMCG, D2C brands, real estate, and fintech. SEO, Meta Ads, and Google Ads to grow your Mumbai business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184294/pexels-photo-3184294.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3052363/pexels-photo-3052363.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

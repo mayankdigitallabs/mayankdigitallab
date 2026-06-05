@@ -1,39 +1,39 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Jaipur 2026",
   description:
-    "SEO & Google Ads for Jaipur's hotels, jewelry brands, and textile exporters. Rank #1 in the Pink City, attract tourists and buyers, and grow online fast 2026.",
+    "Digital marketing agency in Jaipur for tourism businesses, gem and jewelry exporters, and handicraft sellers. SEO and Google Ads for Pink City business growth in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-jaipur-2026",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Jaipur 2026",
+    title: "Digital Marketing Agency Jaipur 2026 - Pink City Tourism",
     description:
-      "SEO & Google Ads for Jaipur's hotels, jewelry brands, and textile exporters. Rank #1 in the Pink City, attract tourists and buyers, and grow online fast 2026.",
+      "Digital marketing agency in Jaipur for tourism businesses, gem and jewelry exporters, and handicraft sellers. SEO and Google Ads for Pink City business growth in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-jaipur-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184312/pexels-photo-3184312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3581369/pexels-photo-3581369.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency jaipur - Pink City tourism and jewellery business growing with digital marketing",
+        alt: "digital marketing agency Jaipur — Pink City palace hotel tourism destination",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Jaipur 2026",
+    title: "Digital Marketing Agency Jaipur 2026 - Pink City Tourism",
     description:
-      "Top digital marketing agency in Jaipur for SEO, Google Ads & AI automation. Mayank Digital Labs.",
+      "Digital marketing agency in Jaipur for tourism businesses, gem and jewelry exporters, and handicraft sellers. SEO and Google Ads for Pink City business growth in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184312/pexels-photo-3184312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3581369/pexels-photo-3581369.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

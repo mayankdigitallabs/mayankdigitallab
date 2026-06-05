@@ -1,53 +1,59 @@
-﻿<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
-#mdl-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: #d4820a; z-index: 9999; transition: width 0.1s linear; }
-.mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
-.mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
-.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
-article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
-.mdl-hero { width: 100%; border-radius: 12px; margin-bottom: 32px; display: block; }
-figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; margin-top: 8px; text-align: center; }
-h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); color: #1a1208; line-height: 1.2; margin-bottom: 16px; }
-h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
-h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
-p { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 18px; }
-ul, ol { padding-left: 22px; margin-bottom: 18px; }
-li { font-size: 16px; line-height: 1.75; color: #2a221a; margin-bottom: 6px; }
-a { color: #d4820a; text-decoration: none; }
-a:hover { text-decoration: underline; }
-strong { color: #1a1208; }
-.mdl-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
-.mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; background: rgba(212,130,10,0.12); color: #d4820a; border: 1px solid rgba(212,130,10,0.3); padding: 4px 10px; border-radius: 4px; }
-.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; }
-.mdl-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
-.mdl-service-card { background: #fff; border: 1px solid rgba(212,130,10,0.2); border-radius: 8px; padding: 20px; }
-.mdl-service-card h3 { font-size: 1rem; margin: 0 0 8px; color: #1a1208; }
-.mdl-service-card p { font-size: 14px; margin: 0; color: #72665a; }
-.mdl-results { background: #1a1208; color: #faf6ee; padding: 32px 28px; border-radius: 12px; margin: 32px 0; }
-.mdl-results h2 { color: #faf6ee; margin-top: 0; }
-.mdl-results ul { color: #b5a89a; }
-.mdl-results li { color: #b5a89a; }
-.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
-.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
-.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
-.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
-.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
-.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
-.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
-.mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
-.mdl-cta-btn:hover { background: #b86e08; }
-.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
-.mdl-faq { margin: 60px 0; }
-.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
-.mdl-faq-item { border-bottom: 1px solid rgba(26,18,8,0.1); padding: 20px 0; }
-.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
-.mdl-faq-item p { font-size: 15px; color: #2a221a; margin: 0; }
-.mdl-references { margin: 40px 0; }
-.mdl-references h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 14px; }
-.mdl-references ul { padding-left: 20px; }
-.mdl-references li { font-size: 14px; margin-bottom: 8px; }
-@media (max-width: 600px) { article { padding: 24px 16px 60px; } }
+﻿<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; color: #1a1208; margin-bottom: 24px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 16px; }
+  .mdl-article ul { padding-left: 20px; margin-bottom: 16px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; text-decoration: none; }
+  .mdl-article a:hover { text-decoration: underline; }
+  .mdl-hero { margin: 32px 0; border-radius: 8px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; padding: 8px 0; }
+  .mdl-toc { background: #fff8ee; border: 1px solid #e8d8b0; border-radius: 6px; padding: 20px 24px; margin: 32px 0; }
+  .mdl-toc h2 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin: 0 0 12px; }
+  .mdl-toc ol { padding-left: 18px; margin: 0; }
+  .mdl-toc li { font-size: 14px; line-height: 1.8; color: #2a221a; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-services-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  .mdl-services-table th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-services-table td { padding: 12px 16px; border-bottom: 1px solid #e8d8b0; color: #2a221a; vertical-align: top; }
+  .mdl-services-table tr:nth-child(even) td { background: #fff8ee; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 0 48px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8d8b0; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; color: #2a221a; margin: 0; }
+  .mdl-refs { max-width: 820px; margin: 0 auto; padding: 0 0 48px; }
+  .mdl-refs h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 16px; }
+  .mdl-refs ul { padding-left: 20px; }
+  .mdl-refs li { font-size: 14px; line-height: 1.8; color: #72665a; margin-bottom: 6px; }
+  .mdl-refs a { color: #d4820a; }
 </style>
 
 <script type="application/ld+json">
@@ -56,47 +62,60 @@ strong { color: #1a1208; }
   "@graph": [
     {
       "@type": "Article",
-      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-ahmedabad-2026#article",
-      "headline": "Digital Marketing Agency in Ahmedabad - SEO, Ads & AI Automation (2026)",
-      "description": "Digital marketing agency in Ahmedabad - SEO, Google Ads, web design & AI automation. Mayank Digital Labs helps Ahmedabad businesses grow online in 2026.",
-      "datePublished": "2026-05-24T08:00:00+00:00",
-      "dateModified": "2026-05-24T08:00:00+00:00",
+      "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-ahmedabad-2026#article",
+      "headline": "Digital Marketing Agency in Ahmedabad for Diamond Traders, Textile Exporters and Pharma",
+      "description": "Digital marketing agency in Ahmedabad for diamond traders, textile exporters, and pharma companies. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
       "author": { "@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in" },
-      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in" },
-      "mainEntityOfPage": "https://www.mayankdigitallabs.in/digital-marketing-agency-ahmedabad-2026"
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" }
+      },
+      "datePublished": "2026-06-05T08:00:00+00:00",
+      "dateModified": "2026-06-05T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-ahmedabad-2026" },
+      "inLanguage": "en",
+      "wordCount": 700,
+      "timeRequired": "PT4M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency Ahmedabad", "Ahmedabad SEO services", "diamond business marketing Ahmedabad", "textile exporter SEO", "Gujarati business digital marketing"]
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-ahmedabad-2026#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in" },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
         { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Digital Marketing Agency in Ahmedabad 2026", "item": "https://www.mayankdigitallabs.in/digital-marketing-agency-ahmedabad-2026" }
+        { "@type": "ListItem", "position": 3, "name": "Ahmedabad Digital Marketing 2026", "item": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-ahmedabad-2026" }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://www.mayankdigitallabs.in/digital-marketing-agency-ahmedabad-2026#faq",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Which digital marketing agency in Ahmedabad is best for textiles and D2C brands?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Mayank Digital Labs serves Ahmedabad's textile exporters, chemical companies, D2C brands and diamond traders with targeted SEO, Google Shopping and paid media campaigns." }
+          "name": "How much does digital marketing cost in Ahmedabad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Digital marketing in Ahmedabad is cost-effective, ranging from Rs 14,000 to Rs 80,000 per month. Gujarati business owners are ROI-focused, so performance-based packages work best. Diamond and textile exporters building international B2B pipelines typically invest Rs 30,000 to Rs 60,000/month in SEO and export-targeted Google Ads." }
         },
         {
           "@type": "Question",
-          "name": "How much does digital marketing cost for an Ahmedabad business?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Monthly retainers at Mayank Digital Labs start from ₹15,000. Ahmedabad's business-friendly culture is matched with transparent, ROI-first pricing and no hidden fees." }
+          "name": "Which industries in Ahmedabad benefit most from digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Diamond trading (90% of world's cut and polished diamonds), textile and apparel exporters (India's largest textile market), pharma companies (Zydus Cadila, Torrent Pharma), chemicals, and D2C e-commerce brands run by Gujarati entrepreneurs benefit most from targeted B2B digital marketing." }
         },
         {
           "@type": "Question",
-          "name": "Do you help Ahmedabad D2C brands with Google and Meta Ads?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. We run complete D2C performance marketing campaigns including Google Shopping, Meta Ads and conversion rate optimisation for Ahmedabad's growing direct-to-consumer brands." }
+          "name": "How long does SEO take to show results in Ahmedabad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "SEO in Ahmedabad shows results in 2 to 4 months for most industries. Export-focused B2B keywords have lower competition than Mumbai or Delhi, so rankings improve faster. Diamond and textile export keywords with international buyer intent typically rank in 3 to 5 months with quality content." }
         },
         {
           "@type": "Question",
-          "name": "Can you help an Ahmedabad textile exporter grow internationally through digital marketing?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We build international SEO strategies and B2B content marketing for Ahmedabad textile and chemical exporters targeting buyers in Europe, the US and the Middle East." }
+          "name": "Why hire a digital marketing agency in Ahmedabad instead of doing it in-house?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ahmedabad's business community is highly trade-oriented, but digital marketing for export businesses requires English-language SEO and international buyer intent targeting. An agency with export B2B experience builds international pipelines that a local in-house team cannot replicate without significant time and cost investment." }
         }
       ]
     }
@@ -104,153 +123,131 @@ strong { color: #1a1208; }
 }
 </script>
 
-<div id="mdl-progress" aria-hidden="true"></div>
+<div id="mdl-progress" class="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
 
 <nav class="mdl-breadcrumb" aria-label="Breadcrumb">
-  <a href="https://www.mayankdigitallabs.in">Home</a>
-  <span aria-hidden="true">›</span>
-  <a href="https://www.mayankdigitallabs.in/blog">Blog</a>
-  <span aria-hidden="true">›</span>
-  <span>Digital Marketing Agency in Ahmedabad 2026</span>
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Ahmedabad Digital Marketing 2026</span>
 </nav>
 
-<article>
-  <div class="mdl-meta">
-    <span class="mdl-tag">Digital Marketing</span>
-    <span class="mdl-tag">Ahmedabad</span>
-    <span class="mdl-tag">2026</span>
-  </div>
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">Digital Marketing · Ahmedabad</span>
+  <h1>Digital Marketing Agency in Ahmedabad for Diamond Traders, Textile Exporters and Pharma</h1>
 
-  <h1>Digital Marketing Agency in Ahmedabad - SEO, Ads &amp; AI Automation (2026)</h1>
-
-  <figure>
+  <figure class="mdl-hero">
     <img
-      class="mdl-hero"
-      src="https://images.pexels.com/photos/3184318/pexels-photo-3184318.jpeg?auto=compress&cs=tinysrgb&w=800"
-      alt="Business team working on digital marketing strategy in Ahmedabad"
+      src="https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="digital marketing agency Ahmedabad, business district and textile trade hub"
       width="1200"
       height="630"
       loading="eager"
-    >
-    <figcaption>Photo by Pexels - Ahmedabad's business-driven economy spanning textiles, chemicals and D2C brands</figcaption>
+    />
+    <figcaption>Ahmedabad: Gujarat's commercial capital, home to 90% of the world's cut and polished diamond trade and India's largest textile market</figcaption>
   </figure>
 
-  <div class="mdl-aeo-answer" role="note">
-    <strong>Quick answer:</strong> Mayank Digital Labs is a performance-driven digital marketing agency serving Ahmedabad's textile exporters, chemical companies, diamond traders and fast-growing D2C brands. We deliver SEO, Google Ads, web design and AI automation to help Ahmedabad businesses grow online and build lasting brand authority in 2026.
+  <nav class="mdl-toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#what-is">What does a digital marketing agency in Ahmedabad do?</a></li>
+      <li><a href="#services">Core services for Ahmedabad businesses</a></li>
+      <li><a href="#industries">Ahmedabad's key industries</a></li>
+      <li><a href="#why-us">Why choose Mayank Digital Labs?</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is">What does a digital marketing agency in Ahmedabad do?</h2>
+  <div class="mdl-aeo-answer">
+    <p><strong>A digital marketing agency in Ahmedabad</strong> helps diamond traders, textile exporters, pharma companies, and D2C brands build international buyer pipelines through B2B SEO, Google Ads, and export-focused content marketing. Ahmedabad's ROI-driven Gujarati business culture demands measurable results, not vanity metrics.</p>
   </div>
+  <p>Ahmedabad is a global trade city dressed in local clothes. The Surat-Ahmedabad diamond corridor processes 90% of the world's polished diamonds. Textile manufacturers in Narol, Vatva, and Rakhial supply fabric to brands across India and beyond. Yet many of these businesses have minimal digital presence, creating massive SEO opportunities for early movers.</p>
+  <p>The city's pharma companies, led by Zydus Cadila and Torrent Pharmaceuticals, are among India's largest. D2C brands founded by Gujarati entrepreneurs are scaling nationally through Meesho, Amazon, and their own websites. All of these businesses need performance marketing that can demonstrate clear return on every rupee invested.</p>
 
-  <p>Ahmedabad is one of India's most entrepreneurially vibrant cities - a place where multi-generational textile empires coexist with venture-backed D2C startups, where diamond traders operate global networks and where Gujarat's business-friendly environment has made the city a magnet for domestic and international investment during Vibrant Gujarat summits.</p>
+  <h2 id="services">Core services for Ahmedabad businesses</h2>
+  <table class="mdl-services-table">
+    <thead><tr><th>Service</th><th>What it does for Ahmedabad businesses</th><th>Best for</th></tr></thead>
+    <tbody>
+      <tr><td>Export B2B SEO</td><td>Ranks diamond and textile export websites for international buyer searches in English</td><td>Diamond traders, fabric exporters, pharma exporters</td></tr>
+      <tr><td>Google Ads</td><td>Drives qualified B2B inquiries from domestic and international procurement buyers</td><td>Chemical companies, textile mills, pharma manufacturers</td></tr>
+      <tr><td>D2C E-commerce Marketing</td><td>Meta Shopping and Google Shopping campaigns for Gujarati D2C brands scaling nationally</td><td>Fashion, home goods, food and FMCG brands</td></tr>
+      <tr><td>Content Marketing</td><td>Technical and export-focused content for pharma and chemical industry authority building</td><td>Zydus-tier pharma, API manufacturers, chemical companies</td></tr>
+    </tbody>
+  </table>
 
-  <p><strong>Mayank Digital Labs</strong> is built for Ahmedabad's ambition. Whether you're a textile exporter reaching European buyers, a D2C brand targeting pan-India consumers or a chemical company building its B2B digital presence, we bring the digital marketing expertise to match Gujarat's commercial energy.</p>
+  <h2 id="industries">Ahmedabad's key industries and digital marketing needs</h2>
+  <h3>Diamond and Jewelry Trade</h3>
+  <p>Ahmedabad and Surat together control the global polished diamond market. Diamond traders dealing with international buyers in Antwerp, Dubai, and New York need English-language B2B websites with strong Google rankings for queries like "certified polished diamonds wholesale India" or "loose diamonds bulk supplier Ahmedabad." An optimized landing page with trust signals like GIA certifications and export credentials can generate buyer inquiries year-round.</p>
 
-  <h2>Our Digital Marketing Services in Ahmedabad</h2>
+  <h3>Textile and Apparel Exports</h3>
+  <p>The Ahmedabad textile market is one of India's oldest and largest. Fabric mills and garment manufacturers supply both domestic fast-fashion brands and international retailers. Export-focused content marketing in English, combined with Google Ads targeting "fabric manufacturer India" or "garment supplier Gujarat," can generate qualified international inquiries at very low cost compared to trade fair participation.</p>
 
-  <div class="mdl-services">
-    <div class="mdl-service-card">
-      <h3>Search Engine Optimisation</h3>
-      <p>International and domestic SEO for Ahmedabad's textile exporters, chemical companies, D2C brands and diamond traders - ranking where it matters most.</p>
-    </div>
-    <div class="mdl-service-card">
-      <h3>Google Ads &amp; PPC</h3>
-      <p>Google Shopping, Search and Display campaigns for Ahmedabad's D2C brands, B2B exporters and retail businesses targeting local and global buyers.</p>
-    </div>
-    <div class="mdl-service-card">
-      <h3>Web Design &amp; Development</h3>
-      <p>Conversion-first websites that reflect the confidence and scale of Ahmedabad's business community - built to impress buyers and generate qualified leads.</p>
-    </div>
-    <div class="mdl-service-card">
-      <h3>AI Automation</h3>
-      <p>Automate export enquiry workflows, D2C abandoned cart sequences and B2B lead nurturing for Ahmedabad businesses scaling across India and globally.</p>
-    </div>
-    <div class="mdl-service-card">
-      <h3>Social Media Marketing</h3>
-      <p>Instagram and YouTube for Ahmedabad's D2C and lifestyle brands; LinkedIn for B2B export-oriented businesses reaching international procurement teams.</p>
-    </div>
-    <div class="mdl-service-card">
-      <h3>Content &amp; AEO Strategy</h3>
-      <p>B2B and B2C content that positions Ahmedabad brands as authoritative suppliers and category leaders in textiles, chemicals and consumer goods.</p>
-    </div>
-  </div>
+  <h3>Pharmaceutical and Chemicals</h3>
+  <p>Zydus Cadila, Torrent Pharmaceuticals, and hundreds of API manufacturers are based in or near Ahmedabad. Pharma companies need compliance-aware digital marketing: content that passes regulatory scrutiny while ranking for international tender and procurement searches. Google Ads for API and bulk drug export keywords have very high B2B conversion value despite modest search volumes.</p>
 
-  <h2>Why Ahmedabad Businesses Choose Mayank Digital Labs</h2>
-
-  <p>Ahmedabad's entrepreneurs expect value, speed and results - and they hold their vendors accountable. At Mayank Digital Labs, we operate with that same Gujarati business ethic: every rupee of marketing spend must deliver a measurable return.</p>
-
+  <h2 id="why-us">Why Ahmedabad businesses choose Mayank Digital Labs</h2>
   <ul>
-    <li><strong>Textile &amp; export marketing:</strong> International B2B content, SEO and digital presence for Ahmedabad's globally competitive export sector.</li>
-    <li><strong>D2C performance marketing:</strong> Full-funnel Google and Meta campaigns for Ahmedabad's fast-growing direct-to-consumer brands.</li>
-    <li><strong>Diamond &amp; luxury trade:</strong> High-trust content marketing and targeted digital campaigns for Ahmedabad's diamond and precious goods traders.</li>
-    <li><strong>Transparent ROI reporting:</strong> Weekly dashboards showing enquiries, conversions and cost per acquisition - not just campaign statistics.</li>
+    <li>Export B2B SEO with English-language content that attracts international buyers from Antwerp to New York</li>
+    <li>ROI-first reporting that matches Ahmedabad's Gujarati business philosophy: every rupee tracked</li>
+    <li>D2C performance marketing for Ahmedabad-based brands scaling nationally through e-commerce</li>
+    <li>Pharma compliance-aware content that builds authority without regulatory risk</li>
   </ul>
+  <p>Read our <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> or see how we work with businesses in nearby <a href="/blog/digital-marketing-agency-mumbai-2026">Mumbai</a>.</p>
 
-  <div class="mdl-results">
-    <h2>Results &amp; ROI We Deliver</h2>
-    <ul>
-      <li>3.8× increase in international B2B enquiries for Ahmedabad textile exporters within 5 months</li>
-      <li>D2C brands achieving 5× revenue growth through Google Shopping and Meta Ads</li>
-      <li>Top-5 global Google rankings for Ahmedabad export category keywords</li>
-      <li>Chemical companies doubling qualified B2B pipeline within 4 months of engagement</li>
-      <li>90% client retention rate across Ahmedabad portfolio</li>
-    </ul>
-  </div>
-
-  <section class="mdl-faq">
-    <h2>Frequently Asked Questions</h2>
-
-    <div class="mdl-faq-item">
-      <h3>Which digital marketing agency in Ahmedabad is best for textiles and D2C brands?</h3>
-      <p>Mayank Digital Labs serves Ahmedabad's textile exporters, chemical companies, D2C brands and diamond traders with targeted SEO, Google Shopping and paid media campaigns.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>How much does digital marketing cost for an Ahmedabad business?</h3>
-      <p>Monthly retainers at Mayank Digital Labs start from ₹15,000. Ahmedabad's business-friendly culture is matched with transparent, ROI-first pricing and no hidden fees.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>Do you help Ahmedabad D2C brands with Google and Meta Ads?</h3>
-      <p>Yes. We run complete D2C performance marketing campaigns including Google Shopping, Meta Ads and conversion rate optimisation for Ahmedabad's growing direct-to-consumer brands.</p>
-    </div>
-
-    <div class="mdl-faq-item">
-      <h3>Can you help an Ahmedabad textile exporter grow internationally through digital marketing?</h3>
-      <p>Absolutely. We build international SEO strategies and B2B content marketing for Ahmedabad textile and chemical exporters targeting buyers in Europe, the US and the Middle East.</p>
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Grow Your Ahmedabad Business with Digital Marketing</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Ahmedabad diamond traders, textile exporters, and pharma companies build international B2B pipelines and scale domestically with SEO, Google Ads, and AI automation. We build systems that get results.</p>
+      <div class="mdl-cta-services">
+        <span>SEO & Content Marketing</span>
+        <span>Google Ads & Meta Ads</span>
+        <span>AI Automation & n8n</span>
+        <span>Website Design & Dev</span>
+        <span>WhatsApp & CRM Automation</span>
+        <span>Zoho CRM Setup</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
     </div>
   </section>
 
-  <div class="mdl-references">
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How much does digital marketing cost in Ahmedabad?</h3>
+      <p>Digital marketing in Ahmedabad is cost-effective, ranging from Rs 14,000 to Rs 80,000 per month. Diamond and textile exporters building international B2B pipelines typically invest Rs 30,000 to Rs 60,000/month in SEO and export-targeted Google Ads. Gujarati business owners demand measurable ROI, so performance-based packages work best.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which industries in Ahmedabad benefit most from digital marketing?</h3>
+      <p>Diamond trading (90% of world's cut and polished diamonds), textile and apparel exporters (India's largest textile market), pharma companies (Zydus Cadila, Torrent Pharma), chemicals, and D2C e-commerce brands run by Gujarati entrepreneurs benefit most from targeted B2B digital marketing.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does SEO take to show results in Ahmedabad?</h3>
+      <p>SEO in Ahmedabad shows results in 2 to 4 months for most industries. Export-focused B2B keywords have lower competition than Mumbai or Delhi, so rankings improve faster. Diamond and textile export keywords with international buyer intent typically rank in 3 to 5 months with quality content.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Why hire a digital marketing agency in Ahmedabad instead of doing it in-house?</h3>
+      <p>Ahmedabad's business community is highly trade-oriented, but digital marketing for export businesses requires English-language SEO and international buyer intent targeting. An agency with export B2B experience builds international pipelines that a local in-house team cannot replicate without significant time and cost investment.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
     <h2>References</h2>
     <ul>
-      <li><a href="https://www.ibef.org/states/gujarat" target="_blank" rel="noopener">IBEF - Gujarat Economy &amp; Business Overview</a></li>
-      <li><a href="https://www.vibrantgujarat.com" target="_blank" rel="noopener">Vibrant Gujarat - Investment &amp; Industry Summit</a></li>
-      <li><a href="https://www.gjepc.org" target="_blank" rel="noopener">GJEPC - Gems &amp; Jewellery Export Report 2026</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Ahmedabad" target="_blank" rel="noopener">Wikipedia: Ahmedabad, city overview and diamond/textile industry</a></li>
+      <li><a href="https://www.google.com/intl/en_in/ads/" target="_blank" rel="noopener">Google Ads, performance advertising platform</a></li>
+      <li><a href="https://moz.com/learn/seo/what-is-seo" target="_blank" rel="noopener">Moz, What is SEO?</a></li>
     </ul>
   </div>
 </article>
-
-<section class="mdl-company-cta">
-  <div class="mdl-cta-inner">
-    <span class="mdl-cta-tag">Ready to grow in Ahmedabad?</span>
-    <h2>Let's Scale Your Ahmedabad Business Online</h2>
-    <p>From GIDC industrial estates to SG Road D2C brands - we help Ahmedabad's most ambitious businesses build digital dominance and grow real revenue.</p>
-    <div class="mdl-cta-services">
-      <span>SEO</span>
-      <span>Google Ads</span>
-      <span>Web Design</span>
-      <span>AI Automation</span>
-      <span>Social Media</span>
-      <span>Content Strategy</span>
-    </div>
-    <a href="mailto:mayankdigitallab@gmail.com" class="mdl-cta-btn">Get Your Free Audit</a>
-    <p class="mdl-cta-sub">Email us at mayankdigitallab@gmail.com · <a href="https://www.mayankdigitallabs.in" style="color:#d4820a;">mayankdigitallabs.in</a></p>
-  </div>
-</section>
-
-<script>
-  const bar = document.getElementById('mdl-progress');
-  window.addEventListener('scroll', () => {
-    const h = document.documentElement;
-    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-    if (bar) bar.style.width = pct + '%';
-  });
-</script>

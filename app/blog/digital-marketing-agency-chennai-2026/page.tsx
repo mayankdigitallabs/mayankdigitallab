@@ -1,39 +1,39 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Chennai 2026",
   description:
-    "SEO & Google Ads for Chennai's auto, IT firms, and port-based exporters. Rank #1 in Tamil Nadu's commercial capital and grow your brand faster online 2026.",
+    "Digital marketing agency in Chennai for automotive, IT/BPO, and export businesses. B2B SEO and Google Ads to generate qualified leads for Chennai industries in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chennai-2026",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Chennai 2026",
+    title: "Digital Marketing Agency Chennai 2026 - Auto & IT",
     description:
-      "SEO & Google Ads for Chennai's auto, IT firms, and port-based exporters. Rank #1 in Tamil Nadu's commercial capital and grow your brand faster online 2026.",
+      "Digital marketing agency in Chennai for automotive, IT/BPO, and export businesses. B2B SEO and Google Ads to generate qualified leads for Chennai industries in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chennai-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3476860/pexels-photo-3476860.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency chennai - team growing automotive and IT businesses with digital marketing",
+        alt: "digital marketing agency Chennai — automotive and IT corridor South India",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Chennai 2026",
+    title: "Digital Marketing Agency Chennai 2026 - Auto & IT",
     description:
-      "Top digital marketing agency in Chennai for SEO, Google Ads & AI automation. Mayank Digital Labs.",
+      "Digital marketing agency in Chennai for automotive, IT/BPO, and export businesses. B2B SEO and Google Ads to generate qualified leads for Chennai industries in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3476860/pexels-photo-3476860.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

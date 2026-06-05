@@ -1,39 +1,39 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Chandigarh 2026",
   description:
-    "SEO & Google Ads for Chandigarh's real estate, IT, and healthcare firms across the Tricity. Rank higher, generate leads, and grow your business online 2026.",
+    "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chandigarh-2026",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Chandigarh 2026",
+    title: "Digital Marketing Agency Chandigarh 2026 - IT & Education",
     description:
-      "SEO & Google Ads for Chandigarh's real estate, IT, and healthcare firms across the Tricity. Rank higher, generate leads, and grow your business online 2026.",
+      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chandigarh-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184315/pexels-photo-3184315.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/4386338/pexels-photo-4386338.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency chandigarh - Tricity business team growing with SEO and digital ads",
+        alt: "digital marketing agency Chandigarh — Rajiv Gandhi IT Park technology hub",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Chandigarh 2026",
+    title: "Digital Marketing Agency Chandigarh 2026 - IT & Education",
     description:
-      "Top digital marketing agency in Chandigarh for SEO, Google Ads & AI automation. Mayank Digital Labs.",
+      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184315/pexels-photo-3184315.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/4386338/pexels-photo-4386338.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
