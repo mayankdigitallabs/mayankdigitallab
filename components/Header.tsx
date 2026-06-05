@@ -108,7 +108,7 @@ export function Header() {
           item.title.toLowerCase().includes(q) ||
           item.keywords.some(k => k.toLowerCase().includes(q))
         )
-        .slice(0, 3)
+        .slice(0, 5)
         .map(item => ({ title: item.title, type: item.type, href: item.href }));
       const blogMatches = allPosts
         .filter(p =>
@@ -117,9 +117,9 @@ export function Header() {
           p.category.toLowerCase().includes(q) ||
           (p.keywords ?? []).some(k => k.toLowerCase().includes(q))
         )
-        .slice(0, 4)
+        .slice(0, 10)
         .map(p => ({ title: p.title, type: "Blog", href: `/blog/${p.slug}` }));
-      setSuggestions([...siteMatches, ...blogMatches].slice(0, 7));
+      setSuggestions([...siteMatches, ...blogMatches].slice(0, 12));
     } else {
       setSuggestions([]);
     }
@@ -524,6 +524,15 @@ export function Header() {
                       </span>
                     </Link>
                   ))}
+                  <Link
+                    href={`/blog?q=${encodeURIComponent(searchQuery.trim())}`}
+                    onClick={closeSearch}
+                    className="mt-1 flex items-center gap-2 rounded-lg px-3 py-2.5 text-xs transition hover:bg-white/5"
+                    style={{ color: "#d4820a" }}
+                  >
+                    <Search size={12} className="shrink-0" />
+                    See all results for &ldquo;{searchQuery.trim()}&rdquo;
+                  </Link>
                 </div>
               )}
 
