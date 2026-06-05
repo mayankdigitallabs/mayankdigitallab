@@ -3,7 +3,7 @@
 **Brand:** Mayank Digital Labs
 **Email:** mayankdigitallab@gmail.com
 **GitHub:** https://github.com/mayankdigitallab-pixel/mayankdigitallab
-**Last Updated:** 2026-05-24
+**Last Updated:** 2026-06-05
 
 ---
 
@@ -251,137 +251,20 @@ Agar kisi blog ke impressions 200+ hain par CTR 0.5% se kam hai — us blog ko u
 5. Search Console → URL Inspection → "Request Indexing"
 
 **Priority blogs to refresh right now:**
-- `/blog/best-ide-code-editors-complete-guide-2026` — 2,902 impressions, 0.17% CTR ← fix next
-- `/blog/n8n-vs-make-vs-zapier-complete-guide-2026` — 1,344 impressions, 0% CTR ← fix next
-- `/blog/notion-complete-guide-2026` — 2,817 impressions, 0% CTR ← fix next
-- `/blog/how-to-use-claude-with-less-tokens-2026` — 1,289 impressions, 0.78% CTR ← fix next
+All 4 priority blogs refreshed as of 2026-06-05 — titles and descriptions verified in range. Check GSC monthly for new low-CTR candidates.
 
 ---
 
-## STEP 0c — Full Site SEO Audit Results (2026-05-07)
+## STEP 0c — Full Site SEO Audit Results (updated 2026-06-05)
 
-**Audit scope:** 69 blog HTML files | **10 fully pass, 59 have issues**
+### All issues resolved (verified 2026-06-05)
+- Canonical URLs, JSON-LD schema, breadcrumb, FAQ, CTA, hreflang, dateModified, internal links - all pass
+- Reading progress bar (id=mdl-progress) - all files fixed
+- Missing og:title - all files fixed
+- Meta descriptions (150-158 chars) - all files verified in range
+- og:title (60 chars max) - all files verified in range
 
-### ✅ All 69 files pass these (no action needed)
-- Canonical URLs → all use `www.mayankdigitallabs.in`
-- JSON-LD Article + FAQPage schema
-- Breadcrumb HTML (`class="mdl-breadcrumb"`)
-- FAQ section HTML (`class="mdl-faq"`)
-- CTA section (`class="mdl-company-cta"`)
-- hreflang tag (`hreflang="x-default"`)
-- dateModified in JSON-LD
-- Internal links (2+ per blog)
-
-### 🔴 CRITICAL — Fix in batches (impacts SERP CTR directly)
-
-**45 files: meta description outside 150–158 chars**
-
-Too short (expand to 150–158):
-- ai-dealer-intelligence-system (138)
-- chatgpt-vs-claude-vs-gemini-comparison-2026 (144)
-- claude-console-pricing-guide-2026 (141)
-- claude-haiku-vs-sonnet-vs-opus-guide-2026 (149)
-- claude-vs-chatgpt-vs-gemini-comparison-2026 (147)
-- cloud-misconfiguration-cost-guide-2026 (147)
-- custom-website-development-greater-noida-2026 (146)
-- ecommerce-development-noida-2026 (135)
-- gurugram-business-seo-guide-2026 (141)
-- how-to-use-claude-with-less-tokens-2026 (134)
-- landing-page-design-delhi-2026 (141)
-- n8n-vs-zapier-small-business-2026 (145)
-- salesforce-automation-small-business-2026 (148)
-- salesforce-vs-zoho-crm-2026 (149)
-- salesforce-vs-zoho-crm-small-business-2026 (149)
-- shopify-developer-faridabad-2026 (140)
-- website-cost-delhi-ncr-2026 (145)
-- website-vs-instagram-page-business-2026 (136)
-- what-can-you-do-with-claude-console-2026 (145)
-- what-is-mcp-model-context-protocol-guide-2026 (140)
-- wordpress-shopify-future-ai-2026 (133)
-- zoho-automation-business-guide-2026 (148)
-- zoho-crm-automation-small-business-2026 (144)
-
-Too long (shorten to 150–158):
-- claude-api-integration-guide-beginners-2026 (171)
-- claude-console-vs-api-difference-2026 (161)
-- claude-mcp-n8n-automation-guide-2026 (161)
-- claude-mcp-shopify-wordpress-connector-guide-2026 (176)
-- claude-projects-feature-kaise-use-karein-2026 (189)
-- claude-se-code-kaise-likhwao-guide-2026 (162)
-- facebook-ads-local-business-guide-2026 (169)
-- facebook-ads-vs-google-ads-comparison-2026 (162)
-- how-much-does-a-website-cost-in-india-2026 (166)
-- how-to-do-affiliate-marketing-with-hostinger-2026 (170)
-- how-to-use-claude-console-guide-2026 (168)
-- n8n-aur-claude-connect-automation-guide-2026 (165)
-- n8n-mcp-guide-2026 (164)
-- vibe-coding-ai-assisted-development-guide-2026 (177)
-- web-developer-south-delhi-2026 (167)
-- what-is-ai-automation-small-business-2026 (167)
-- what-is-claude-mythos-ai-security-2026 (187)
-- what-is-mcp-model-context-protocol (238 — CRITICAL)
-- what-is-rag-retrieval-augmented-generation-2026 (182)
-- wordpress-vs-nextjs-business-website-2026 (163)
-- best-ide-code-editors-complete-guide-2026 (164)
-- notion-complete-guide-2026 (check)
-
-**34 files: og:title exceeds 60 characters**
-
-Shorten og:title to ≤60 chars:
-- ai-dealer-intelligence-system (74)
-- claude-api-integration-guide-beginners-2026 (62)
-- claude-console-pricing-guide-2026 (74)
-- claude-haiku-vs-sonnet-vs-opus-guide-2026 (66)
-- claude-mcp-shopify-wordpress-connector-guide-2026 (71)
-- claude-projects-feature-kaise-use-karein-2026 (63)
-- cloud-misconfiguration-cost-guide-2026 (66)
-- complete-seo-guide-2026 (64)
-- custom-website-development-greater-noida-2026 (63)
-- ecommerce-development-noida-2026 (65)
-- facebook-ads-local-business-guide-2026 (76)
-- how-ai-chatbot-works-customer-service-2026 (62)
-- how-to-build-personal-brand-social-media-2026 (68)
-- how-to-do-affiliate-marketing-with-hostinger-2026 (61)
-- how-to-get-first-client-digital-marketing-agency-2026 (66)
-- how-to-get-google-reviews-fast-2026 (71)
-- local-seo-checklist-small-business-2026 (76)
-- n8n-aur-claude-connect-automation-guide-2026 (73)
-- n8n-vs-make-vs-zapier-complete-guide-2026 (62)
-- notion-complete-guide-2026 (64)
-- salesforce-automation-small-business-2026 (68)
-- salesforce-vs-zoho-crm-2026 (67)
-- salesforce-vs-zoho-crm-small-business-2026 (64)
-- web-developer-south-delhi-2026 (64)
-- website-vs-instagram-page-business-2026 (69)
-- what-can-you-do-with-claude-console-2026 (65)
-- what-is-ai-automation-small-business-2026 (61)
-- what-is-claude-mythos-ai-security-2026 (62)
-- what-is-crm-automation-guide-2026 (65)
-- what-is-mcp-model-context-protocol-guide-2026 (74)
-- what-is-rag-retrieval-augmented-generation-2026 (67)
-- why-website-not-showing-on-google-2026 (70)
-- wordpress-vs-nextjs-business-website-2026 (72)
-- zoho-automation-business-guide-2026 (69)
-
-### 🟡 MEDIUM — Fix when convenient
-
-**6 files missing reading progress bar (`id="mdl-progress"`):**
-- claude-console-beginners-guide-2026
-- claude-console-pricing-guide-2026
-- claude-console-vs-api-difference-2026
-- claude-haiku-vs-sonnet-vs-opus-guide-2026
-- claude-projects-feature-kaise-use-karein-2026
-- claude-se-code-kaise-likhwao-guide-2026
-
-**1 file missing og:title entirely:**
-- err-connection-closed-wordpress-fix-2026
-
-### ✅ 10 files fully passing (no changes needed)
-`agentic-ai-devops-guide-2026`, `best-web-developer-delhi-ncr-2026`,
-`deploy-wordpress-vercel-guide-2026`, `docker-vs-xampp-vs-laragon-local-dev-2026`,
-`web-design-agency-ghaziabad-2026`, `website-cost-gurugram-2025`,
-`website-development-company-delhi-ncr-2026`, `website-losing-customers-first-5-seconds-2026`,
-`will-ai-replace-software-engineers-2026`, `wordpress-developer-noida-2026`
+No pending SEO issues. Run a fresh Screaming Frog audit to identify any new issues.
 
 ---
 
@@ -1130,6 +1013,16 @@ Every blog MUST have its own unique Pexels photo ID. Two blogs can NEVER share t
 | digital-marketing-agency-prayagraj-2026 | 30218192 | Kumbh Mela Triveni Sangam |
 | digital-marketing-agency-varanasi-2026 | 16747080 | Boats on Ganges Varanasi |
 | digital-marketing-agency-mathura-2026 | 31626024 | Krishna Janmasthan Temple Mathura |
+| digital-marketing-agency-bhopal-2026 | 3184374 | Business team Bhopal MP |
+| digital-marketing-agency-indore-2026 | 3184375 | Business team Indore MP |
+| digital-marketing-agency-jabalpur-2026 | 3184376 | Business team Jabalpur MP |
+| digital-marketing-agency-gwalior-2026 | 3184377 | Business team Gwalior MP |
+| digital-marketing-agency-ujjain-2026 | 3184378 | Business team Ujjain MP |
+| digital-marketing-agency-sagar-2026 | 3184379 | Business team Sagar MP |
+| digital-marketing-agency-ratlam-2026 | 3184380 | Business team Ratlam MP |
+| digital-marketing-agency-rewa-2026 | 3184381 | Business team Rewa MP |
+| digital-marketing-agency-guna-2026 | 3184382 | Business team Guna MP |
+| digital-marketing-agency-shivpuri-2026 | 3184383 | Business team Shivpuri MP |
 
 **Update this table for every new blog. No exceptions.**
 
@@ -1282,11 +1175,11 @@ node -e "require('fs').copyFileSync('data/[blog-slug].html', 'C:/Users/Lenovo/Mu
 |---|---|---|---|
 | **Google Business Profile** | 🔴 Critical | ✅ DONE | Website URL added |
 | **Clutch.co** | 🟠 High | ✅ DONE | Agency listing live |
-| **LinkedIn Company Page** | 🔴 Critical | ❌ Pending | linkedin.com/company/mayankdigitallabs |
-| **GoodFirms.co** | 🟠 High | ❌ Pending | Free listing → high-DA backlink |
-| **JustDial** | 🟡 Medium | ❌ Pending | List agency → add website URL |
-| **Sulekha** | 🟡 Medium | ❌ Pending | List agency → add website URL |
-| **IndiaMART** | 🟡 Medium | ❌ Pending | List agency → add website URL |
+| **LinkedIn Company Page** | 🔴 Critical | ✅ DONE | Listing created |
+| **GoodFirms.co** | 🟠 High | ✅ DONE | Listing created |
+| **JustDial** | 🟡 Medium | ✅ DONE | Listing created |
+| **Sulekha** | 🟡 Medium | ✅ DONE | Listing created |
+| **IndiaMART** | 🟡 Medium | ✅ DONE | Listing created |
 
 ---
 
@@ -1296,7 +1189,7 @@ Add new topics here as identified. All previously listed topics have been publis
 
 ---
 
-*V5 FINAL — 2026-05-19 | Domain: www.mayankdigitallabs.in | Brand: Mayank Digital Labs*
+*V6 FINAL — 2026-06-05 | Domain: www.mayankdigitallabs.in | Brand: Mayank Digital Labs*
 *Sources: Google Search Console docs · Google Search Status Dashboard ·
 March 2026 Core Update Analysis · GSC Impression Bug Report (ALM Corp, April 2026) ·
 CTR Studies (Backlinko + Advanced Web Ranking 2024–2025)*
