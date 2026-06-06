@@ -1,0 +1,253 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; color: #1a1208; margin-bottom: 24px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 16px; }
+  .mdl-article ul { padding-left: 20px; margin-bottom: 16px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; text-decoration: none; }
+  .mdl-article a:hover { text-decoration: underline; }
+  .mdl-hero { margin: 32px 0; border-radius: 8px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; padding: 8px 0; }
+  .mdl-toc { background: #fff8ee; border: 1px solid #e8d8b0; border-radius: 6px; padding: 20px 24px; margin: 32px 0; }
+  .mdl-toc h2 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin: 0 0 12px; }
+  .mdl-toc ol { padding-left: 18px; margin: 0; }
+  .mdl-toc li { font-size: 14px; line-height: 1.8; color: #2a221a; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-services-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  .mdl-services-table th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-services-table td { padding: 12px 16px; border-bottom: 1px solid #e8d8b0; color: #2a221a; vertical-align: top; }
+  .mdl-services-table tr:nth-child(even) td { background: #fff8ee; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 0 48px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8d8b0; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; color: #2a221a; margin: 0; }
+  .mdl-refs { max-width: 820px; margin: 0 auto; padding: 0 0 48px; }
+  .mdl-refs h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 16px; }
+  .mdl-refs ul { padding-left: 20px; }
+  .mdl-refs li { font-size: 14px; line-height: 1.8; color: #72665a; margin-bottom: 6px; }
+  .mdl-refs a { color: #d4820a; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-morbi-2026#article",
+      "headline": "Digital Marketing Agency in Morbi for Ceramic Tile Exporters, Clock Manufacturers and Industrial Businesses",
+      "description": "Digital marketing agency in Morbi for ceramic tile exporters and clock manufacturers. SEO and Google Ads to grow your Morbi business in Gujarat in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3184402/pexels-photo-3184402.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": { "@type": "Organization", "name": "Mayank Digital Labs", "url": "https://www.mayankdigitallabs.in" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" }
+      },
+      "datePublished": "2026-06-06T08:00:00+00:00",
+      "dateModified": "2026-06-06T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-morbi-2026" },
+      "inLanguage": "en",
+      "wordCount": 715,
+      "timeRequired": "PT4M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency Morbi", "Morbi SEO services", "ceramic tiles export marketing", "Morbi tile industry digital marketing", "clock manufacturer marketing Gujarat"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Morbi Digital Marketing 2026", "item": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-morbi-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does digital marketing cost in Morbi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Digital marketing in Morbi ranges from Rs 12,000 to Rs 65,000 per month. Ceramic tile exporters targeting international buyers typically invest Rs 25,000 to Rs 55,000 per month in export B2B SEO and Google Ads. Clock manufacturers building D2C or wholesale channels invest Rs 15,000 to Rs 35,000 per month." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which industries in Morbi benefit most from digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ceramic and vitrified tile manufacturers and exporters (80% of India's tile production), wall clock and watch manufacturers, sanitary ware producers, and industrial goods suppliers benefit most from digital marketing in Morbi. Export-focused B2B SEO has the highest ROI for tile companies." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can Morbi tile exporters use digital marketing to find international buyers?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Morbi tile exporters can use English-language B2B SEO targeting queries like 'ceramic tile supplier India' or 'vitrified tile manufacturer Gujarat,' combined with Google Ads and product showcase landing pages. ISO certifications and export credentials on the website significantly increase international buyer conversion rates." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is digital marketing worth it for a Morbi tile manufacturer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Most Morbi tile businesses rely on trade fairs, broker networks, and IndiaMart listings. A dedicated SEO and Google Ads strategy generates direct international buyer enquiries at lower cost than trade fair participation, with measurable ROI and year-round lead flow." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress" class="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Morbi Digital Marketing 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">Digital Marketing · Morbi</span>
+  <h1>Digital Marketing Agency in Morbi for Ceramic Tile Exporters, Clock Manufacturers and Industrial Businesses</h1>
+
+  <figure class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3184402/pexels-photo-3184402.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="digital marketing agency Morbi Gujarat, ceramic tiles and industrial export hub"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Morbi: India's ceramic tiles capital producing 80% of the country's tiles, and the hub of India's clock and wall clock manufacturing industry</figcaption>
+  </figure>
+
+  <nav class="mdl-toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#what-is">What does a digital marketing agency in Morbi do?</a></li>
+      <li><a href="#services">Core services for Morbi businesses</a></li>
+      <li><a href="#industries">Morbi's key industries</a></li>
+      <li><a href="#why-us">Why choose Mayank Digital Labs?</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is">What does a digital marketing agency in Morbi do?</h2>
+  <div class="mdl-aeo-answer">
+    <p><strong>A digital marketing agency in Morbi</strong> helps ceramic tile manufacturers, clock makers, sanitary ware producers, and industrial exporters reach international buyers through export B2B SEO, product landing pages, and Google Ads. Morbi produces 80% of India's ceramic tiles, but most manufacturers lack the digital infrastructure to attract direct international buyers.</p>
+  </div>
+  <p>Morbi is one of India's most remarkable industrial clusters. The city and surrounding region produce approximately 80% of India's ceramic, vitrified, and porcelain tiles, with exports reaching markets across the Middle East, Africa, Europe, and the Americas. It is also the centre of India's wall clock manufacturing industry, producing millions of timepieces annually.</p>
+  <p>Yet despite this industrial scale, most Morbi businesses have minimal digital presence. They rely on broker networks, trade fairs like Acetech and Coverings, and platforms like IndiaMart. A well-executed digital marketing strategy can supplement these channels with consistent inbound buyer enquiries at significantly lower cost per lead.</p>
+
+  <h2 id="services">Core services for Morbi businesses</h2>
+  <table class="mdl-services-table">
+    <thead><tr><th>Service</th><th>What it does for Morbi businesses</th><th>Best for</th></tr></thead>
+    <tbody>
+      <tr><td>Export B2B SEO</td><td>Ranks tile manufacturer websites for international buyer queries in English, Arabic, and Spanish</td><td>Ceramic tile manufacturers, sanitary ware exporters</td></tr>
+      <tr><td>Google Ads</td><td>Drives direct buyer enquiries from international construction and renovation procurement searches</td><td>Vitrified tile companies, floor tile exporters</td></tr>
+      <tr><td>Product Showcase Websites</td><td>Builds high-converting product pages with ISO credentials, export references, and tile catalogues</td><td>Mid-size and large tile manufacturers</td></tr>
+      <tr><td>D2C and Wholesale Marketing</td><td>Social media and performance campaigns for clock and timepiece brands targeting retail channels</td><td>Wall clock manufacturers, decorative goods exporters</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="industries">Morbi's key industries and digital marketing needs</h2>
+  <h3>Ceramic and Vitrified Tile Manufacturing</h3>
+  <p>Morbi's tile industry is a global-scale operation. Hundreds of manufacturers produce everything from basic floor tiles to large-format vitrified slabs competing with Italian and Spanish products on price and quality. International buyers in the UAE, Saudi Arabia, Kenya, and the UK search Google for "ceramic tile supplier India" and "vitrified tile manufacturer Gujarat." A manufacturer ranking for these keywords generates direct buyer enquiries without broker intermediaries.</p>
+
+  <h3>Clock and Watch Manufacturing</h3>
+  <p>Morbi is responsible for a significant share of India's wall clock production. Manufacturers here supply domestic retailers and export to African and Middle Eastern markets. Digital marketing for clock businesses combines D2C e-commerce campaigns on Amazon and Flipkart with B2B wholesale SEO targeting bulk buyers. Social media product showcasing on Instagram and YouTube drives brand awareness for decorative and designer clock ranges.</p>
+
+  <h3>Sanitary Ware and Building Materials</h3>
+  <p>Beyond tiles, Morbi's industrial ecosystem includes sanitary ware, bathroom fittings, and building material manufacturers. These businesses benefit from the same export B2B SEO strategy as tile companies, with product landing pages in English targeting international construction industry buyers and project procurement managers.</p>
+
+  <h2 id="why-us">Why Morbi businesses choose Mayank Digital Labs</h2>
+  <ul>
+    <li>Export B2B SEO for tile manufacturers targeting international buyers in the Gulf, Africa, and Europe</li>
+    <li>Product showcase landing pages with ISO credentials and export references that convert buyers</li>
+    <li>Google Ads campaigns timed to international construction industry buying cycles</li>
+    <li>D2C and wholesale marketing for clock manufacturers building multi-channel distribution</li>
+  </ul>
+  <p>Read our <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> or see how we help businesses in nearby <a href="/blog/digital-marketing-agency-ahmedabad-2026">Ahmedabad</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Grow Your Morbi Business with Digital Marketing</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Morbi ceramic tile exporters, clock manufacturers, and industrial businesses build direct international buyer pipelines through export SEO, product landing pages, and Google Ads. We build systems that get results.</p>
+      <div class="mdl-cta-services">
+        <span>SEO & Content Marketing</span>
+        <span>Google Ads & Meta Ads</span>
+        <span>AI Automation & n8n</span>
+        <span>Website Design & Dev</span>
+        <span>WhatsApp & CRM Automation</span>
+        <span>Zoho CRM Setup</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How much does digital marketing cost in Morbi?</h3>
+      <p>Digital marketing in Morbi ranges from Rs 12,000 to Rs 65,000 per month. Ceramic tile exporters targeting international buyers typically invest Rs 25,000 to Rs 55,000 per month in export B2B SEO and Google Ads. Clock manufacturers building D2C or wholesale channels invest Rs 15,000 to Rs 35,000 per month.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which industries in Morbi benefit most from digital marketing?</h3>
+      <p>Ceramic and vitrified tile manufacturers and exporters (80% of India's tile production), wall clock and watch manufacturers, sanitary ware producers, and industrial goods suppliers benefit most from digital marketing in Morbi. Export-focused B2B SEO has the highest ROI for tile companies.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How can Morbi tile exporters use digital marketing to find international buyers?</h3>
+      <p>Morbi tile exporters can use English-language B2B SEO targeting queries like "ceramic tile supplier India" or "vitrified tile manufacturer Gujarat," combined with Google Ads and product showcase landing pages. ISO certifications and export credentials on the website significantly increase international buyer conversion rates.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is digital marketing worth it for a Morbi tile manufacturer?</h3>
+      <p>Yes. Most Morbi tile businesses rely on trade fairs, broker networks, and IndiaMart listings. A dedicated SEO and Google Ads strategy generates direct international buyer enquiries at lower cost than trade fair participation, with measurable ROI and year-round lead flow.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Morbi" target="_blank" rel="noopener">Wikipedia: Morbi, India's ceramic tiles and clock manufacturing capital</a></li>
+      <li><a href="https://www.google.com/intl/en_in/ads/" target="_blank" rel="noopener">Google Ads, performance advertising platform</a></li>
+      <li><a href="https://moz.com/learn/seo/what-is-seo" target="_blank" rel="noopener">Moz, What is SEO?</a></li>
+    </ul>
+  </div>
+</article>
