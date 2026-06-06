@@ -354,6 +354,28 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-bharuch-2026":
     "https://images.pexels.com/photos/3184403/pexels-photo-3184403.jpeg?auto=compress&cs=tinysrgb&w=800",
 
+  // ── Tamil Nadu city pages (Batch 9) ──
+  "digital-marketing-agency-coimbatore-2026":
+    "https://images.pexels.com/photos/3184414/pexels-photo-3184414.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-madurai-2026":
+    "https://images.pexels.com/photos/3184415/pexels-photo-3184415.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-salem-2026":
+    "https://images.pexels.com/photos/3184416/pexels-photo-3184416.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-trichy-2026":
+    "https://images.pexels.com/photos/3184417/pexels-photo-3184417.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-tirunelveli-2026":
+    "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-tiruppur-2026":
+    "https://images.pexels.com/photos/3184419/pexels-photo-3184419.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-erode-2026":
+    "https://images.pexels.com/photos/3184420/pexels-photo-3184420.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-vellore-2026":
+    "https://images.pexels.com/photos/3184421/pexels-photo-3184421.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-thanjavur-2026":
+    "https://images.pexels.com/photos/3184422/pexels-photo-3184422.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-hosur-2026":
+    "https://images.pexels.com/photos/3184423/pexels-photo-3184423.jpeg?auto=compress&cs=tinysrgb&w=800",
+
   // ── Karnataka city pages (Batch 8) ──
   "digital-marketing-agency-mysore-2026":
     "https://images.pexels.com/photos/3184404/pexels-photo-3184404.jpeg?auto=compress&cs=tinysrgb&w=800",

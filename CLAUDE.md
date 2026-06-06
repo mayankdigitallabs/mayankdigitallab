@@ -1030,6 +1030,16 @@ Every blog MUST have its own unique Pexels photo ID. Two blogs can NEVER share t
 | digital-marketing-agency-anand-2026 | 3184401 | Business team Anand Gujarat |
 | digital-marketing-agency-morbi-2026 | 3184402 | Business team Morbi Gujarat |
 | digital-marketing-agency-bharuch-2026 | 3184403 | Business team Bharuch Gujarat |
+| digital-marketing-agency-coimbatore-2026 | 3184414 | Business team Coimbatore Tamil Nadu |
+| digital-marketing-agency-madurai-2026 | 3184415 | Business team Madurai Tamil Nadu |
+| digital-marketing-agency-salem-2026 | 3184416 | Business team Salem Tamil Nadu |
+| digital-marketing-agency-trichy-2026 | 3184417 | Business team Trichy Tamil Nadu |
+| digital-marketing-agency-tirunelveli-2026 | 3184418 | Business team Tirunelveli Tamil Nadu |
+| digital-marketing-agency-tiruppur-2026 | 3184419 | Business team Tiruppur Tamil Nadu |
+| digital-marketing-agency-erode-2026 | 3184420 | Business team Erode Tamil Nadu |
+| digital-marketing-agency-vellore-2026 | 3184421 | Business team Vellore Tamil Nadu |
+| digital-marketing-agency-thanjavur-2026 | 3184422 | Business team Thanjavur Tamil Nadu |
+| digital-marketing-agency-hosur-2026 | 3184423 | Business team Hosur Tamil Nadu |
 | digital-marketing-agency-mysore-2026 | 3184404 | Business team Mysore Karnataka |
 | digital-marketing-agency-hubli-2026 | 3184405 | Business team Hubli Karnataka |
 | digital-marketing-agency-dharwad-2026 | 3184406 | Business team Dharwad Karnataka |
