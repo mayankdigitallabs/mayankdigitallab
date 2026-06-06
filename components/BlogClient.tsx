@@ -332,6 +332,28 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-pali-2026":
     "https://images.pexels.com/photos/3184373/pexels-photo-3184373.jpeg?auto=compress&cs=tinysrgb&w=800",
 
+  // ── Maharashtra city pages (Batch 6) ──
+  "digital-marketing-agency-nagpur-2026":
+    "https://images.pexels.com/photos/3184384/pexels-photo-3184384.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-nashik-2026":
+    "https://images.pexels.com/photos/3184385/pexels-photo-3184385.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-aurangabad-2026":
+    "https://images.pexels.com/photos/3184386/pexels-photo-3184386.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-solapur-2026":
+    "https://images.pexels.com/photos/3184387/pexels-photo-3184387.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-amravati-2026":
+    "https://images.pexels.com/photos/3184388/pexels-photo-3184388.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-kolhapur-2026":
+    "https://images.pexels.com/photos/3184389/pexels-photo-3184389.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-akola-2026":
+    "https://images.pexels.com/photos/3184390/pexels-photo-3184390.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-dhule-2026":
+    "https://images.pexels.com/photos/3184391/pexels-photo-3184391.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-jalgaon-2026":
+    "https://images.pexels.com/photos/3184392/pexels-photo-3184392.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-navi-mumbai-2026":
+    "https://images.pexels.com/photos/3184393/pexels-photo-3184393.jpeg?auto=compress&cs=tinysrgb&w=800",
+
   // ── Madhya Pradesh city pages (Batch 5) ──
   "digital-marketing-agency-bhopal-2026":
     "https://images.pexels.com/photos/3184374/pexels-photo-3184374.jpeg?auto=compress&cs=tinysrgb&w=800",
