@@ -235,8 +235,8 @@ export default function DigitalMarketingDelhiPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.unsplash.com/photo-1597149305028-d37e0c5d6d5d?auto=format&fit=crop&w=1400&q=80"
-        imageAlt="Digital marketing agency in Delhi - Mayank Digital Labs"
+        image="https://images.pexels.com/photos/7167789/pexels-photo-7167789.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="New Delhi aerial city buildings skyline - Digital marketing agency in Delhi"
         label="DELHI · DELHI NCR"
         heading={
           <>

@@ -235,8 +235,8 @@ export default function DigitalMarketingFaridabadPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1400&q=80"
-        imageAlt="Digital marketing agency in Faridabad - Mayank Digital Labs"
+        image="https://images.pexels.com/photos/18287957/pexels-photo-18287957.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="Faridabad urban city buildings - Digital marketing agency in Faridabad"
         label="FARIDABAD · DELHI NCR"
         heading={
           <>

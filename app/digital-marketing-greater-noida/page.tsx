@@ -242,8 +242,8 @@ export default function DigitalMarketingGreaterNoidaPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1400&q=80"
-        imageAlt="Digital marketing agency in Greater Noida - Mayank Digital Labs"
+        image="https://images.pexels.com/photos/30407482/pexels-photo-30407482.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="Greater Noida high-rise buildings - Digital marketing agency in Greater Noida"
         label="GREATER NOIDA · DELHI NCR"
         heading={
           <>
