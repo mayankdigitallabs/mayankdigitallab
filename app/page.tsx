@@ -621,11 +621,17 @@ export default function HomePage() {
                 desc: "Wasted spend analysis, quality score review, targeting gaps. Google or Meta. PDF in 48 hours.",
                 tag: null,
               },
-            ].map((item) => (
+            ].map((item, i) => (
               <Link
                 key={item.name}
                 href="/audits"
-                className="group relative flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition hover:border-brand-400 hover:shadow-md"
+                className={`group relative flex flex-col rounded-2xl border border-slate-200 p-7 shadow-sm transition hover:border-brand-400 hover:shadow-md ${
+                  i === 0
+                    ? "bg-gradient-to-br from-orange-50 via-amber-50/60 to-white"
+                    : i === 1
+                    ? "bg-gradient-to-br from-sky-50 via-blue-50/60 to-white"
+                    : "bg-gradient-to-br from-violet-50 via-purple-50/60 to-white"
+                }`}
               >
                 {item.tag && (
                   <span className="mb-3 inline-block self-start rounded-full bg-brand-600 px-3 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-white">

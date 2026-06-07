@@ -4249,6 +4249,17 @@ export const blogPosts: BlogPost[] = [
     published: true,
     showInListing: false,
   },
+  {
+    slug: "digital-marketing-for-clinics-india",
+    title: "Digital Marketing for Clinics in India: 2026 Strategy Guide",
+    description: "Digital marketing for clinics in India helps doctors attract more patients online. Use Google My Business, SEO, and Meta Ads to grow your clinic in 2026.",
+    date: "2026-06-07",
+    category: "Digital Marketing",
+    readTime: "8 min read",
+    keywords: ["digital marketing for clinics India", "healthcare digital marketing India", "SEO for doctors India", "Google My Business for clinics", "social media for clinics India"],
+    featured: false,
+    published: true,
+  },
 ];
 
 export const getAllBlogPosts = () => {

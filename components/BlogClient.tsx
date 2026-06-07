@@ -840,6 +840,9 @@ const coverImages: Record<string, string> = {
   // Business team in meeting - B2B lead generation India
   "b2b-lead-generation-india-2026":
     "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Doctor using laptop - digital marketing for clinics India
+  "digital-marketing-for-clinics-india":
+    "https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
