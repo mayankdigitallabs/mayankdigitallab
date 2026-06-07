@@ -228,8 +228,8 @@ export default function DigitalMarketingAgencyGurugramPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.pexels.com/photos/35426261/pexels-photo-35426261.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
-        imageAlt="Gurugram modern glass skyscrapers - Digital marketing agency in Gurugram"
+        image="https://images.pexels.com/photos/10958529/pexels-photo-10958529.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="DLF Square building Gurugram Cyber City - Digital marketing agency in Gurugram"
         label="GURUGRAM · DELHI NCR"
         heading={<>Digital marketing<br />that drives<br /><span style={{ color: "#d4820a" }}>results.</span></>}
         subtitle="SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation for businesses in Gurugram and across India."

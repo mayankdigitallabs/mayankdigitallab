@@ -235,8 +235,8 @@ export default function DigitalMarketingDelhiPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.pexels.com/photos/7167789/pexels-photo-7167789.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
-        imageAlt="New Delhi aerial city buildings skyline - Digital marketing agency in Delhi"
+        image="https://images.pexels.com/photos/33434785/pexels-photo-33434785.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="India Gate New Delhi at sunset - Digital marketing agency in Delhi"
         label="DELHI · DELHI NCR"
         heading={
           <>

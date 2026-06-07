@@ -235,8 +235,8 @@ export default function DigitalMarketingFaridabadPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <PageBanner
-        image="https://images.pexels.com/photos/18287957/pexels-photo-18287957.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
-        imageAlt="Faridabad urban city buildings - Digital marketing agency in Faridabad"
+        image="https://images.pexels.com/photos/17391302/pexels-photo-17391302.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
+        imageAlt="Modern commercial office buildings India - Digital marketing agency in Faridabad"
         label="FARIDABAD · DELHI NCR"
         heading={
           <>
