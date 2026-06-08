@@ -1308,6 +1308,53 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const [searchTerm, setSearchTerm] = useState(() => searchParams.get("q") ?? "");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
+  // Sidebar quick-contact form
+  const [sidebarForm, setSidebarForm] = useState({ firstName: "", lastName: "", phone: "", message: "" });
+  const [sidebarStatus, setSidebarStatus] = useState<"idle" | "loading" | "ok" | "err">("idle");
+
+  // Sidebar newsletter
+  const [sidebarNLEmail, setSidebarNLEmail] = useState("");
+  const [sidebarNLStatus, setSidebarNLStatus] = useState<"idle" | "loading" | "ok" | "err">("idle");
+
+  async function handleSidebarSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    setSidebarStatus("loading");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fullName: `${sidebarForm.firstName} ${sidebarForm.lastName}`.trim() || "Blog Visitor",
+          businessName: "Quick Contact (Blog Sidebar)",
+          email: "blog-form@noreply.com",
+          phone: sidebarForm.phone,
+          budget: "To be discussed",
+          message: sidebarForm.message,
+        }),
+      });
+      setSidebarStatus(res.ok ? "ok" : "err");
+      if (res.ok) setSidebarForm({ firstName: "", lastName: "", phone: "", message: "" });
+    } catch {
+      setSidebarStatus("err");
+    }
+  }
+
+  async function handleSidebarNewsletter(e: React.FormEvent) {
+    e.preventDefault();
+    setSidebarNLStatus("loading");
+    try {
+      const res = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: sidebarNLEmail }),
+      });
+      setSidebarNLStatus(res.ok ? "ok" : "err");
+      if (res.ok) setSidebarNLEmail("");
+    } catch {
+      setSidebarNLStatus("err");
+    }
+  }
+
   useEffect(() => {
     const q = searchParams.get("q") ?? "";
     setSearchTerm(q);
@@ -1581,104 +1628,255 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
             <NewsletterBanner />
           </div>
 
-          {/* ── RIGHT SIDEBAR: Filters ── */}
-          <div
-            style={{
-              width: 260,
-              flexShrink: 0,
-              position: "sticky",
-              top: 20,
-              background: C.cardBg,
-              borderRadius: 14,
-              border: `1px solid ${C.border}`,
-              padding: "20px 18px 24px",
-              boxShadow: "0 2px 12px rgba(26,18,8,0.06)",
-            }}
-            className="hidden lg:block"
-          >
-            {/* Search */}
-            <input
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-              placeholder="Search..."
-              style={{
-                padding: "9px 16px",
-                borderRadius: 999,
-                border: `1.5px solid ${C.border}`,
-                background: C.cream,
-                fontSize: 13,
-                color: C.body,
-                outline: "none",
-                fontFamily: fontSans,
-                width: "100%",
-                marginBottom: 20,
-                transition: "border-color 0.15s",
-                boxSizing: "border-box",
-              }}
-              onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
-              onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
-            />
+          {/* ── RIGHT SIDEBAR COLUMN ── */}
+          <div style={{ width: 260, flexShrink: 0, display: "flex", flexDirection: "column", gap: 16 }} className="hidden lg:block">
 
-            {/* Filters label */}
-            <p
+            {/* ── STICKY: Search + Filters ── */}
+            <div
               style={{
-                fontFamily: fontMono,
-                fontSize: 10,
-                color: C.muted,
-                letterSpacing: "0.14em",
-                textTransform: "uppercase",
-                margin: "0 0 12px",
+                position: "sticky",
+                top: 88,
+                background: C.cardBg,
+                borderRadius: 14,
+                border: `1px solid ${C.border}`,
+                padding: "20px 18px 24px",
+                boxShadow: "0 2px 12px rgba(26,18,8,0.06)",
+                zIndex: 10,
               }}
             >
-              Filters
-            </p>
+              {/* Search */}
+              <input
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                placeholder="Search..."
+                style={{
+                  padding: "9px 16px",
+                  borderRadius: 999,
+                  border: `1.5px solid ${C.border}`,
+                  background: C.cream,
+                  fontSize: 13,
+                  color: C.body,
+                  outline: "none",
+                  fontFamily: fontSans,
+                  width: "100%",
+                  marginBottom: 20,
+                  transition: "border-color 0.15s",
+                  boxSizing: "border-box",
+                }}
+                onFocus={(e) => { (e.target as HTMLInputElement).style.borderColor = C.orange; }}
+                onBlur={(e) => { (e.target as HTMLInputElement).style.borderColor = C.border; }}
+              />
 
-            {/* Category pills - vertical stacked */}
-            <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-              {categories.map((cat) => {
-                const isActive = activeCategory === cat;
-                return (
+              {/* Filters label */}
+              <p style={{ fontFamily: fontMono, fontSize: 10, color: C.muted, letterSpacing: "0.14em", textTransform: "uppercase", margin: "0 0 12px" }}>
+                Filters
+              </p>
+
+              {/* Category pills */}
+              <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
+                {categories.map((cat) => {
+                  const isActive = activeCategory === cat;
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => setActiveCategory(cat)}
+                      style={{
+                        padding: "7px 14px",
+                        borderRadius: 999,
+                        border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
+                        background: isActive ? C.orange : "transparent",
+                        color: isActive ? "#fff" : C.muted,
+                        fontSize: 12,
+                        fontWeight: 600,
+                        fontFamily: fontSans,
+                        cursor: "pointer",
+                        transition: "all 0.15s",
+                        textAlign: "left",
+                        lineHeight: 1.3,
+                      }}
+                      onMouseEnter={(e) => {
+                        if (!isActive) {
+                          const btn = e.currentTarget;
+                          btn.style.background = C.orange;
+                          btn.style.borderColor = C.orange;
+                          btn.style.color = "#fff";
+                        }
+                      }}
+                      onMouseLeave={(e) => {
+                        if (!isActive) {
+                          const btn = e.currentTarget;
+                          btn.style.background = "transparent";
+                          btn.style.borderColor = C.border;
+                          btn.style.color = C.muted;
+                        }
+                      }}
+                    >
+                      {cat}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* ── CONTACT FORM ── */}
+            <div
+              style={{
+                background: C.cardBg,
+                borderRadius: 14,
+                border: `1px solid ${C.border}`,
+                padding: "20px 18px 24px",
+                boxShadow: "0 2px 12px rgba(26,18,8,0.06)",
+              }}
+            >
+              <p style={{ fontFamily: fontMono, fontSize: 10, color: C.muted, letterSpacing: "0.14em", textTransform: "uppercase", margin: "0 0 6px" }}>
+                Quick Contact
+              </p>
+              <p style={{ fontFamily: fontSerif, fontSize: 16, fontWeight: 700, color: C.dark, margin: "0 0 16px", lineHeight: 1.3 }}>
+                Get a free consultation
+              </p>
+
+              {sidebarStatus === "ok" ? (
+                <p style={{ fontSize: 13, color: "#16a34a", fontFamily: fontSans, fontWeight: 600, textAlign: "center", padding: "20px 0" }}>
+                  Message sent! We will contact you shortly.
+                </p>
+              ) : (
+                <form onSubmit={handleSidebarSubmit} style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <div style={{ display: "flex", gap: 8 }}>
+                    <input
+                      required
+                      placeholder="First Name"
+                      value={sidebarForm.firstName}
+                      onChange={(e) => setSidebarForm(f => ({ ...f, firstName: e.target.value }))}
+                      style={{ flex: 1, minWidth: 0, padding: "8px 10px", borderRadius: 8, border: `1.5px solid ${C.border}`, background: C.cream, fontSize: 12, fontFamily: fontSans, color: C.body, outline: "none", boxSizing: "border-box" }}
+                      onFocus={(e) => { e.target.style.borderColor = C.orange; }}
+                      onBlur={(e) => { e.target.style.borderColor = C.border; }}
+                    />
+                    <input
+                      required
+                      placeholder="Last Name"
+                      value={sidebarForm.lastName}
+                      onChange={(e) => setSidebarForm(f => ({ ...f, lastName: e.target.value }))}
+                      style={{ flex: 1, minWidth: 0, padding: "8px 10px", borderRadius: 8, border: `1.5px solid ${C.border}`, background: C.cream, fontSize: 12, fontFamily: fontSans, color: C.body, outline: "none", boxSizing: "border-box" }}
+                      onFocus={(e) => { e.target.style.borderColor = C.orange; }}
+                      onBlur={(e) => { e.target.style.borderColor = C.border; }}
+                    />
+                  </div>
+                  <input
+                    required
+                    type="tel"
+                    placeholder="Phone Number"
+                    value={sidebarForm.phone}
+                    onChange={(e) => setSidebarForm(f => ({ ...f, phone: e.target.value }))}
+                    style={{ padding: "8px 12px", borderRadius: 8, border: `1.5px solid ${C.border}`, background: C.cream, fontSize: 12, fontFamily: fontSans, color: C.body, outline: "none", boxSizing: "border-box", width: "100%" }}
+                    onFocus={(e) => { e.target.style.borderColor = C.orange; }}
+                    onBlur={(e) => { e.target.style.borderColor = C.border; }}
+                  />
+                  <textarea
+                    required
+                    placeholder="Your message..."
+                    rows={4}
+                    value={sidebarForm.message}
+                    onChange={(e) => setSidebarForm(f => ({ ...f, message: e.target.value }))}
+                    style={{ padding: "8px 12px", borderRadius: 8, border: `1.5px solid ${C.border}`, background: C.cream, fontSize: 12, fontFamily: fontSans, color: C.body, outline: "none", resize: "vertical", boxSizing: "border-box", width: "100%" }}
+                    onFocus={(e) => { e.target.style.borderColor = C.orange; }}
+                    onBlur={(e) => { e.target.style.borderColor = C.border; }}
+                  />
+                  {sidebarStatus === "err" && (
+                    <p style={{ fontSize: 11, color: "#dc2626", fontFamily: fontSans }}>Something went wrong. Please try again.</p>
+                  )}
                   <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setActiveCategory(cat)}
+                    type="submit"
+                    disabled={sidebarStatus === "loading"}
                     style={{
-                      padding: "7px 14px",
+                      padding: "10px 16px",
                       borderRadius: 999,
-                      border: isActive ? `1.5px solid ${C.orange}` : `1.5px solid ${C.border}`,
-                      background: isActive ? C.orange : "transparent",
-                      color: isActive ? "#fff" : C.muted,
-                      fontSize: 12,
-                      fontWeight: 600,
+                      border: "none",
+                      background: sidebarStatus === "loading" ? C.muted : C.orange,
+                      color: "#fff",
+                      fontSize: 13,
+                      fontWeight: 700,
                       fontFamily: fontSans,
-                      cursor: "pointer",
-                      transition: "all 0.15s",
-                      textAlign: "left",
-                      lineHeight: 1.3,
-                    }}
-                    onMouseEnter={(e) => {
-                      if (!isActive) {
-                        const btn = e.currentTarget;
-                        btn.style.background = C.orange;
-                        btn.style.borderColor = C.orange;
-                        btn.style.color = "#fff";
-                      }
-                    }}
-                    onMouseLeave={(e) => {
-                      if (!isActive) {
-                        const btn = e.currentTarget;
-                        btn.style.background = "transparent";
-                        btn.style.borderColor = C.border;
-                        btn.style.color = C.muted;
-                      }
+                      cursor: sidebarStatus === "loading" ? "not-allowed" : "pointer",
+                      transition: "background 0.15s",
                     }}
                   >
-                    {cat}
+                    {sidebarStatus === "loading" ? "Sending..." : "Send Message"}
                   </button>
-                );
-              })}
+                </form>
+              )}
             </div>
-          </div>
+
+            {/* ── NEWSLETTER ── */}
+            <div
+              style={{
+                background: C.dark,
+                borderRadius: 14,
+                padding: "20px 18px 24px",
+              }}
+            >
+              <p style={{ fontFamily: fontMono, fontSize: 10, color: C.orange, letterSpacing: "0.18em", textTransform: "uppercase", margin: "0 0 6px" }}>
+                Newsletter
+              </p>
+              <p style={{ fontFamily: fontSerif, fontSize: 15, fontWeight: 700, color: C.cream, margin: "0 0 6px", lineHeight: 1.3 }}>
+                Weekly growth tips
+              </p>
+              <p style={{ fontFamily: fontSans, fontSize: 12, color: C.muted, margin: "0 0 14px", lineHeight: 1.5 }}>
+                SEO, ads, and AI strategies delivered every week.
+              </p>
+
+              {sidebarNLStatus === "ok" ? (
+                <p style={{ fontSize: 13, color: C.orange, fontFamily: fontSans, fontWeight: 600, textAlign: "center", padding: "8px 0" }}>
+                  Subscribed!
+                </p>
+              ) : (
+                <form onSubmit={handleSidebarNewsletter} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                  <input
+                    required
+                    type="email"
+                    placeholder="your@email.com"
+                    value={sidebarNLEmail}
+                    onChange={(e) => setSidebarNLEmail(e.target.value)}
+                    style={{
+                      padding: "9px 12px",
+                      borderRadius: 8,
+                      border: "1.5px solid rgba(255,255,255,0.12)",
+                      background: "rgba(255,255,255,0.06)",
+                      fontSize: 12,
+                      fontFamily: fontSans,
+                      color: C.cream,
+                      outline: "none",
+                      boxSizing: "border-box",
+                      width: "100%",
+                    }}
+                    onFocus={(e) => { e.target.style.borderColor = C.orange; }}
+                    onBlur={(e) => { e.target.style.borderColor = "rgba(255,255,255,0.12)"; }}
+                  />
+                  {sidebarNLStatus === "err" && (
+                    <p style={{ fontSize: 11, color: "#f87171", fontFamily: fontSans }}>Failed. Try again.</p>
+                  )}
+                  <button
+                    type="submit"
+                    disabled={sidebarNLStatus === "loading"}
+                    style={{
+                      padding: "10px 16px",
+                      borderRadius: 999,
+                      border: "none",
+                      background: C.orange,
+                      color: "#fff",
+                      fontSize: 13,
+                      fontWeight: 700,
+                      fontFamily: fontSans,
+                      cursor: sidebarNLStatus === "loading" ? "not-allowed" : "pointer",
+                    }}
+                  >
+                    {sidebarNLStatus === "loading" ? "Subscribing..." : "Subscribe"}
+                  </button>
+                </form>
+              )}
+            </div>
+
+          </div>{/* end right column */}
 
         </div>{/* end flex row */}
 
