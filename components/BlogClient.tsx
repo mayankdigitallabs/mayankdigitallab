@@ -1511,8 +1511,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                 }}
               />
               {/* Category pills */}
-              <div style={{ overflowX: "auto", paddingBottom: 4 }}>
-              <div style={{ display: "flex", gap: 8, width: "max-content" }}>
+              <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                 {categories.map((cat) => {
                   const isActive = activeCategory === cat;
                   return (
@@ -1537,7 +1536,6 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                     </button>
                   );
                 })}
-              </div>
               </div>
             </div>
 
