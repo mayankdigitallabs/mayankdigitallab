@@ -831,9 +831,9 @@ const coverImages: Record<string, string> = {
   // Team working on outsourcing strategy - outsource digital marketing India
   "outsource-digital-marketing-india-2026":
     "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Developer working on website redesign - cost guide India
+  // Laptop showing website design - cost guide India
   "website-redesign-cost-india-2026":
-    "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Analytics dashboard on laptop - Google Ads budget guide India
   "google-ads-budget-guide-india-2026":
     "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
