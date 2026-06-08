@@ -1589,7 +1589,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                   </div>
 
                   {hasMore && (
-                    <div style={{ textAlign: "center", marginTop: 40 }}>
+                    <div style={{ display: "flex", justifyContent: "center", marginTop: 40 }}>
                       <button
                         type="button"
                         onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
@@ -1879,11 +1879,14 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
         <p
           style={{
             textAlign: "center",
+            width: "100%",
+            display: "block",
             fontFamily: fontMono,
             fontSize: 11,
             color: C.muted,
             letterSpacing: "0.1em",
             opacity: 0.7,
+            marginTop: 32,
           }}
         >
           {initialBlogPosts.length} article{initialBlogPosts.length !== 1 ? "s" : ""} published &mdash; new posts added regularly
