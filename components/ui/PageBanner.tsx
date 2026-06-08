@@ -26,7 +26,7 @@ export function PageBanner({
     <section style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
       <style
         dangerouslySetInnerHTML={{
-          __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');`,
+          __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');.pb-left{padding:36px 20px;}.pb-grid-right{grid-template-columns:1fr;}@media(min-width:1024px){.pb-left{padding:72px 56px 72px 64px;}.pb-grid-right{grid-template-columns:1fr 1px 400px;}}`,
         }}
       />
       <Image
@@ -41,17 +41,18 @@ export function PageBanner({
 
       {/* Full-bleed grid - no max-width container */}
       <div
+        className={right ? "pb-grid-right" : undefined}
         style={{
           position: "relative",
           zIndex: 1,
           minHeight: 640,
           display: "grid",
-          gridTemplateColumns: right ? "1fr 1px 400px" : "1fr",
+          gridTemplateColumns: right ? undefined : "1fr",
           alignItems: "center",
         }}
       >
         {/* ── Left ── */}
-        <div style={{ padding: "72px 56px 72px 64px" }}>
+        <div className="pb-left">
           {label && (
             <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 28 }}>
               <span style={{ fontFamily: "'Inter',sans-serif", fontSize: 11, fontWeight: 600, letterSpacing: "0.22em", textTransform: "uppercase", color: "#d4820a" }}>

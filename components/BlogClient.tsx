@@ -1236,7 +1236,7 @@ function NewsletterBanner() {
           Our newsletter covers the latest posts and news in AI, SEO &amp; automation.
         </p>
       </div>
-      <div style={{ flex: "0 0 auto", flexWrap: "wrap" }}>
+      <div style={{ flex: "1 1 auto" }}>
         {status === "success" ? (
           <p style={{ color: "#86efac", fontSize: 13, fontFamily: fontSans, margin: 0 }}>
             ✅ You&apos;re subscribed! Check your inbox soon.
@@ -1307,6 +1307,14 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [searchTerm, setSearchTerm] = useState(() => searchParams.get("q") ?? "");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const check = () => setIsDesktop(window.innerWidth >= 1024);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
 
   // Sidebar quick-contact form
   const [sidebarForm, setSidebarForm] = useState({ firstName: "", lastName: "", phone: "", message: "" });
@@ -1627,7 +1635,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
           </div>
 
           {/* ── RIGHT SIDEBAR COLUMN ── */}
-          <div style={{ width: 260, flexShrink: 0, display: "flex", flexDirection: "column", gap: 16 }} className="hidden lg:block">
+          {isDesktop && <div style={{ width: 260, flexShrink: 0, display: "flex", flexDirection: "column", gap: 16 }}>
 
             {/* Search + Filters */}
             <div
@@ -1871,7 +1879,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
               )}
             </div>
 
-          </div>{/* end right column */}
+          </div>}{/* end right column */}
 
         </div>{/* end flex row */}
 
