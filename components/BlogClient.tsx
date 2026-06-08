@@ -1624,8 +1624,6 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
               ) : null}
             </div>
 
-            {/* Newsletter: shown below grid */}
-            <NewsletterBanner />
           </div>
 
           {/* ── RIGHT SIDEBAR COLUMN ── */}
@@ -1890,6 +1888,9 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
         >
           {initialBlogPosts.length} article{initialBlogPosts.length !== 1 ? "s" : ""} published &mdash; new posts added regularly
         </p>
+
+        {/* Newsletter: full-width below everything */}
+        <NewsletterBanner />
       </div>
     </div>
   );
