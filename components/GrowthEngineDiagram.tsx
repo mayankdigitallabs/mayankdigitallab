@@ -92,15 +92,13 @@ export function GrowthEngineDiagram() {
 
       <Container className="relative">
         {/* Heading */}
-        <div className="mb-10 text-center">
+        <div className="mb-10">
           <p className="mb-2 inline-flex items-center gap-2 rounded-full border border-brand-300/40 bg-brand-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
             How It All Connects
           </p>
-          <h2 className="font-heading text-3xl font-bold text-white sm:text-4xl">
+          <h2 className="font-heading text-5xl font-bold text-white sm:text-6xl">
             Your complete growth stack,{" "}
-            <span className="bg-gradient-to-r from-brand-300 to-cyan-400 bg-clip-text text-transparent">
-              one connected system
-            </span>
+            <span style={{ color: "#d4820a" }}>one connected system</span>
           </h2>
         </div>
 

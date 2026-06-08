@@ -17,18 +17,18 @@ export function HomePricingSection() {
       <div className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-[#0d1633] to-[#0a122a] pb-0 pt-16">
         <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl" />
         <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
-        <Container className="relative text-center">
+        <Container className="relative">
           <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
             Transparent Pricing
           </p>
-          <h2 className="font-heading text-4xl font-bold leading-tight text-white sm:text-5xl">
-            Pricing Plans
+          <h2 className="font-heading text-5xl font-bold leading-tight text-white sm:text-6xl">
+            Pricing <span style={{ color: "#d4820a" }}>Plans</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-400">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-400">
             Clear scope, no hidden fees, no lock-ins. Pick the category that matches your growth stage.
           </p>
 
-          <div className="mt-10 flex flex-wrap justify-center gap-2 pb-px">
+          <div className="mt-10 flex flex-wrap gap-2 pb-px">
             {pricingSections.map((section) => (
               <button
                 key={section.id}

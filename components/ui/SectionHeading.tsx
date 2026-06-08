@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 type SectionHeadingProps = {
   eyebrow?: string;
-  title: string;
+  title: ReactNode;
   description?: string;
   align?: "left" | "center";
   action?: ReactNode;
@@ -38,7 +38,7 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "font-heading text-4xl font-bold leading-tight sm:text-5xl",
+          "font-heading text-5xl font-bold leading-tight sm:text-6xl",
           dark ? "text-white" : "text-ink-900"
         )}
       >

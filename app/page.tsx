@@ -245,8 +245,8 @@ export default function HomePage() {
             <p className="mb-3 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
               Real Results
             </p>
-            <h2 className="font-heading text-4xl font-bold text-white sm:text-5xl">
-              Numbers that <span className="text-brand-400">actually move the business</span>
+            <h2 className="font-heading text-5xl font-bold text-white sm:text-6xl">
+              Numbers that <span style={{ color: "#d4820a" }}>actually move the business</span>
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
               Average outcomes across clients in SEO, paid ads, and conversion optimization.
@@ -315,7 +315,7 @@ export default function HomePage() {
         <Container className="relative">
           <SectionHeading
             eyebrow="Why Mayank Digital Labs"
-            title="Built for results, not vanity metrics"
+            title={<>Built for results, <span style={{ color: "#d4820a" }}>not vanity metrics</span></>}
             description="Every engagement is designed to move business outcomes: quality leads, stronger conversion rates, and profitable growth."
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
@@ -362,7 +362,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Services"
-            title="Full-stack digital growth services"
+            title={<>Full-stack digital <span style={{ color: "#d4820a" }}>growth services</span></>}
             description="Choose individual services or combine them into one growth engine tailored to your business goals."
             dark
           />
@@ -452,7 +452,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Featured Projects"
-            title="Campaigns and websites that generated measurable growth"
+            title={<>Campaigns and websites that <span style={{ color: "#d4820a" }}>generated measurable growth</span></>}
             description="A snapshot of projects across real estate, e-commerce, coaching, and local service businesses."
             action={
               <Link
@@ -479,7 +479,7 @@ export default function HomePage() {
         <Container className="relative">
           <SectionHeading
             eyebrow="From the Blog"
-            title="Latest insights on SEO, AI & marketing"
+            title={<>Latest insights on <span style={{ color: "#d4820a" }}>SEO, AI & marketing</span></>}
             description="Practical guides, tool reviews, and playbooks from our team: updated every week."
             dark
             action={
@@ -536,7 +536,7 @@ export default function HomePage() {
         <Container className="relative">
           <SectionHeading
             eyebrow="Testimonials"
-            title="Trusted by founders and growth teams"
+            title={<>Trusted by founders <span style={{ color: "#d4820a" }}>and growth teams</span></>}
             description="Real feedback from clients who scaled leads, conversions, and revenue with Mayank Digital Labs."
             dark
           />
@@ -552,7 +552,7 @@ export default function HomePage() {
           <div>
             <SectionHeading
               eyebrow="Book Consultation"
-              title="Get your free growth plan"
+              title={<>Get your free <span style={{ color: "#d4820a" }}>growth plan</span></>}
               description="Tell us your business goals and current challenges. We will send a practical growth roadmap with channel priorities."
             />
             <LeadForm />
@@ -607,7 +607,7 @@ export default function HomePage() {
         <Container className="relative space-y-6">
           <SectionHeading
             eyebrow="Newsletter"
-            title="Growth tips delivered every week"
+            title={<>Growth tips <span style={{ color: "#d4820a" }}>delivered every week</span></>}
             description="Join founders and marketers receiving practical SEO insights, ad strategy updates, and conversion optimization playbooks."
             dark
           />
@@ -622,7 +622,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Fixed-Price Services"
-            title="Get a clear answer. Pay a fixed price."
+            title={<>Get a clear answer. <span style={{ color: "#d4820a" }}>Pay a fixed price.</span></>}
             description="No retainers, no vague quotes. Pick a service, pay online, get a concrete deliverable."
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-3">
@@ -681,7 +681,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="FAQ"
-            title="Questions before getting started?"
+            title={<>Questions before <span style={{ color: "#d4820a" }}>getting started?</span></>}
             description="Quick answers about timelines, pricing, contracts, and communication."
           />
           <FAQAccordion items={homeFaqs} />
@@ -696,7 +696,7 @@ export default function HomePage() {
         <Container className="relative">
           <SectionHeading
             eyebrow="Delhi NCR Coverage"
-            title="Digital marketing agency across Delhi NCR"
+            title={<>Digital marketing agency <span style={{ color: "#d4820a" }}>across Delhi NCR</span></>}
             description="Based in Gurugram, we serve growing businesses across Delhi NCR with SEO, Google Ads, web development, and AI automation. Local knowledge, measurable results."
             dark
           />
@@ -729,7 +729,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Explore More"
-            title="Discover our core growth paths"
+            title={<>Discover our core <span style={{ color: "#d4820a" }}>growth paths</span></>}
             description="Quick links to commercial pages, pricing guides, and location-specific services."
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
