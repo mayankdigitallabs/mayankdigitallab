@@ -1631,17 +1631,14 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
           {/* ── RIGHT SIDEBAR COLUMN ── */}
           <div style={{ width: 260, flexShrink: 0, display: "flex", flexDirection: "column", gap: 16 }} className="hidden lg:block">
 
-            {/* ── STICKY: Search + Filters ── */}
+            {/* Search + Filters */}
             <div
               style={{
-                position: "sticky",
-                top: 88,
                 background: C.cardBg,
                 borderRadius: 14,
                 border: `1px solid ${C.border}`,
                 padding: "20px 18px 24px",
                 boxShadow: "0 2px 12px rgba(26,18,8,0.06)",
-                zIndex: 10,
               }}
             >
               {/* Search */}
