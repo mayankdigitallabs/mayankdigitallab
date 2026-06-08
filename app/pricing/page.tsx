@@ -50,43 +50,80 @@ export default function PricingPage() {
         <PricingClient sections={pricingSections} />
       </Suspense>
 
-      <section className="bg-mist-100 py-14">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <h2 className="font-heading text-2xl font-semibold text-ink-900 sm:text-3xl">
-            How our pricing works
+      {/* ── HOW PRICING WORKS ── */}
+      <section className="bg-[#060d1f] py-20 sm:py-24">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          {/* Eyebrow */}
+          <div className="mb-5 flex items-center gap-3.5">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: "#d4820a" }}>
+              How It Works
+            </span>
+            <div className="h-px w-11" style={{ background: "#d4820a" }} />
+          </div>
+          <h2 className="mb-12 font-heading text-4xl font-bold text-white sm:text-5xl">
+            Pricing that&apos;s <span style={{ color: "#d4820a" }}>clear from day one</span>
           </h2>
-          <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-            All prices are fixed and agreed upfront. You know exactly what is included before you
-            sign. There are no surprise invoices, no retainer extensions without your approval, and
-            no percentage-of-ad-spend markups hidden in the fine print. GST is charged extra at
-            18% on all plans.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-            SEO packages are billed monthly and can be paused or cancelled with 30 days notice.
-            Website development projects are billed in two instalments: 50% to start and 50% on
-            delivery. Google Ads management fees are separate from your ad spend budget, which goes
-            directly to Google.
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-            Every engagement starts with a free 30-minute strategy call where we assess your goals,
-            current traffic, and competitive landscape before recommending a plan. Custom packages
-            are available for businesses with specific requirements outside the listed tiers.
-          </p>
 
-          <h2 className="mt-10 font-heading text-xl font-semibold text-ink-900">
-            Frequently asked pricing questions
+          {/* 3 info cards */}
+          <div className="grid gap-6 sm:grid-cols-3">
+            {[
+              {
+                num: "01",
+                title: "Fixed scope upfront",
+                body: "All prices are agreed before you sign. No surprise invoices, no retainer extensions without approval, no ad-spend percentage markups. GST is charged extra at 18% on all plans.",
+              },
+              {
+                num: "02",
+                title: "Flexible billing terms",
+                body: "SEO plans are billed monthly and can be paused or cancelled with 30 days notice. Website projects are split 50/50. Google Ads management fees are separate from your ad budget.",
+              },
+              {
+                num: "03",
+                title: "Starts with a free call",
+                body: "Every engagement begins with a free 30-minute strategy call. We assess your goals, traffic, and competitors before recommending a plan. Custom packages available on request.",
+              },
+            ].map(({ num, title, body }) => (
+              <div
+                key={num}
+                className="rounded-2xl border border-white/[0.07] bg-gradient-to-br from-[#0d1633] to-[#090e1e] p-7"
+              >
+                <span className="mb-4 block font-heading text-5xl font-bold text-white/[0.06]">{num}</span>
+                <h3 className="mb-3 font-heading text-lg font-bold text-white">{title}</h3>
+                <p className="text-sm leading-relaxed text-slate-400">{body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── PRICING FAQ ── */}
+      <section className="bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6">
+          {/* Eyebrow */}
+          <div className="mb-5 flex items-center gap-3.5">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: "#d4820a" }}>
+              Pricing FAQ
+            </span>
+            <div className="h-px w-11" style={{ background: "#d4820a" }} />
+          </div>
+          <h2 className="mb-10 font-heading text-4xl font-bold text-ink-900 sm:text-5xl">
+            Common questions <span style={{ color: "#d4820a" }}>answered</span>
           </h2>
-          <div className="mt-4 space-y-5">
+
+          <div className="space-y-4">
             {[
               ["Do the prices include GST?", "No. All listed prices are exclusive of GST. 18% GST is added at invoice."],
               ["Can I switch plans mid-month?", "Yes. You can upgrade at any time. The difference is prorated. Downgrades take effect from the next billing cycle."],
               ["Is there a minimum contract period?", "SEO and social media plans have no minimum contract. Website projects are one-time payments."],
-              ["Do you offer discounts for annual payment?", "Yes - pay 10 months upfront and get 2 months free on SEO and social media plans."],
+              ["Do you offer discounts for annual payment?", "Yes, pay 10 months upfront and get 2 months free on SEO and social media plans."],
               ["What payment methods do you accept?", "UPI, bank transfer, Razorpay (cards, net banking, wallets). GST invoice provided on every payment."],
             ].map(([q, a]) => (
-              <div key={q}>
-                <p className="font-semibold text-ink-900 text-sm sm:text-base">{q}</p>
-                <p className="mt-1 text-sm text-slate-600">{a}</p>
+              <div
+                key={q}
+                className="rounded-2xl border border-slate-200 bg-slate-50 px-6 py-5"
+              >
+                <p className="font-heading text-base font-bold text-ink-900 sm:text-lg">{q}</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">{a}</p>
               </div>
             ))}
           </div>
