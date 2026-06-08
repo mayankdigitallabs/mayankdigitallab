@@ -241,7 +241,7 @@ export default function HomePage() {
         <Container className="relative">
 
           {/* Header */}
-          <div className="mx-auto mb-12 max-w-3xl text-center">
+          <div className="mb-12 max-w-3xl">
             <p className="mb-3 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
               Real Results
             </p>
@@ -317,7 +317,6 @@ export default function HomePage() {
             eyebrow="Why Mayank Digital Labs"
             title="Built for results, not vanity metrics"
             description="Every engagement is designed to move business outcomes: quality leads, stronger conversion rates, and profitable growth."
-            align="center"
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
             {highlightCards.map((item, index) => {
@@ -365,7 +364,6 @@ export default function HomePage() {
             eyebrow="Services"
             title="Full-stack digital growth services"
             description="Choose individual services or combine them into one growth engine tailored to your business goals."
-            align="center"
             dark
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -700,7 +698,6 @@ export default function HomePage() {
             eyebrow="Delhi NCR Coverage"
             title="Digital marketing agency across Delhi NCR"
             description="Based in Gurugram, we serve growing businesses across Delhi NCR with SEO, Google Ads, web development, and AI automation. Local knowledge, measurable results."
-            align="center"
             dark
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
