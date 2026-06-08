@@ -242,9 +242,12 @@ export default function HomePage() {
 
           {/* Header */}
           <div className="mb-12 max-w-3xl">
-            <p className="mb-3 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
-              Real Results
-            </p>
+            <div className="mb-4 flex items-center gap-3.5">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: "#d4820a" }}>
+                Real Results
+              </span>
+              <div className="h-px w-11" style={{ background: "#d4820a" }} />
+            </div>
             <h2 className="font-heading text-5xl font-bold text-white sm:text-6xl">
               Numbers that <span style={{ color: "#d4820a" }}>actually move the business</span>
             </h2>

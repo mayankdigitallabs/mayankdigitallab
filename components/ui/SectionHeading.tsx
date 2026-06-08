@@ -25,16 +25,15 @@ export function SectionHeading({
   return (
     <div className={cn("mb-10 space-y-4", centered ? "text-center" : "text-left", className)}>
       {eyebrow ? (
-        <p
-          className={cn(
-            "inline-flex rounded-full border px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em]",
-            dark
-              ? "border-brand-300/30 bg-brand-400/10 text-brand-200"
-              : "border-brand-200 bg-brand-50 text-brand-700"
-          )}
-        >
-          {eyebrow}
-        </p>
+        <div className="flex items-center gap-3.5">
+          <span
+            className="text-[11px] font-semibold uppercase tracking-[0.22em]"
+            style={{ color: "#d4820a" }}
+          >
+            {eyebrow}
+          </span>
+          <div className="h-px w-11" style={{ background: "#d4820a" }} />
+        </div>
       ) : null}
       <h2
         className={cn(

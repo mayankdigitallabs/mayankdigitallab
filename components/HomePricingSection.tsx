@@ -18,9 +18,12 @@ export function HomePricingSection() {
         <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl" />
         <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
         <Container className="relative">
-          <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-brand-400">
-            Transparent Pricing
-          </p>
+          <div className="mb-4 flex items-center gap-3.5">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: "#d4820a" }}>
+              Transparent Pricing
+            </span>
+            <div className="h-px w-11" style={{ background: "#d4820a" }} />
+          </div>
           <h2 className="font-heading text-5xl font-bold leading-tight text-white sm:text-6xl">
             Pricing <span style={{ color: "#d4820a" }}>Plans</span>
           </h2>
