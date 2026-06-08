@@ -17,7 +17,6 @@ import {
 import { HomeBannerSlider } from "@/components/HomeBannerSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
-import { ScaleWithConfidence } from "@/components/ScaleWithConfidence";
 import { HomePricingSection } from "@/components/HomePricingSection";
 import { ServiceCard } from "@/components/ServiceCard";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -234,11 +233,14 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════
-          RESULTS: concrete numbers (proof + dwell time for SEO)
+          RESULTS + SCALE: unified proof section
          ═══════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-20">
+      <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#0d1633] to-ink-900 py-16 sm:py-24">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-brand-500/10 to-transparent" />
+        <div className="pointer-events-none absolute -right-40 top-1/2 h-[500px] w-[500px] -translate-y-1/2 rounded-full bg-brand-600/10 blur-[120px]" />
         <Container className="relative">
+
+          {/* Header */}
           <div className="mx-auto mb-12 max-w-3xl text-center">
             <p className="mb-3 inline-flex rounded-full border border-brand-300/30 bg-brand-400/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-brand-200">
               Real Results
@@ -251,31 +253,55 @@ export default function HomePage() {
             </p>
           </div>
 
+          {/* Result cards */}
           <div className="grid gap-6 md:grid-cols-3">
             {resultCards.map(({ icon: Icon, metric, label, detail }) => (
               <div
                 key={label}
-                className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-600/10"
+                className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm transition hover:-translate-y-1 hover:border-brand-400/40 hover:bg-white/8"
               >
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brand-400 via-brand-500 to-brand-600 opacity-0 transition group-hover:opacity-100" />
+                <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-400/60 to-transparent" />
                 <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-brand-600 text-white shadow-lg shadow-brand-600/25">
                   <Icon className="h-6 w-6" />
                 </div>
-                <div className="mt-6 font-heading text-5xl font-bold bg-gradient-to-br from-brand-500 to-brand-700 bg-clip-text text-transparent sm:text-6xl">
+                <div className="mt-6 font-heading text-5xl font-bold bg-gradient-to-br from-brand-300 to-brand-500 bg-clip-text text-transparent sm:text-6xl">
                   {metric}
                 </div>
-                <div className="mt-2 text-lg font-semibold text-ink-900">{label}</div>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">{detail}</p>
+                <div className="mt-2 text-lg font-semibold text-white">{label}</div>
+                <p className="mt-2 text-sm leading-relaxed text-slate-400">{detail}</p>
               </div>
             ))}
           </div>
+
+          {/* Divider */}
+          <div className="my-14 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
+
+          {/* Scale with confidence strip */}
+          <div className="grid items-center gap-10 lg:grid-cols-2">
+            <div>
+              <h3 className="font-heading text-2xl font-bold leading-snug sm:text-3xl">
+                <span className="text-white">Scale with confidence.</span>{" "}
+                <span className="text-slate-400">Handle every lead, campaign, and workflow with consistent speed and reliability, even during peak growth periods.</span>
+              </h3>
+            </div>
+            <div className="grid grid-cols-3 gap-6">
+              {[
+                { value: "150+", label: "Projects delivered worldwide", color: "from-amber-400 to-orange-500" },
+                { value: "40+",  label: "Happy clients across 12 countries", color: "from-brand-400 to-violet-500" },
+                { value: "4.9★", label: "Average client rating", color: "from-brand-300 to-cyan-400" },
+              ].map((s) => (
+                <div key={s.label}>
+                  <p className={`font-heading text-4xl font-bold bg-gradient-to-br ${s.color} bg-clip-text text-transparent sm:text-5xl`}>
+                    {s.value}
+                  </p>
+                  <p className="mt-2 text-sm leading-snug text-slate-400">{s.label}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
         </Container>
       </section>
-
-      {/* ═══════════════════════════════════════════════════════════
-          SCALE WITH CONFIDENCE: Stripe-style animated wave band
-         ═══════════════════════════════════════════════════════════ */}
-      <ScaleWithConfidence />
 
       {/* ═══════════════════════════════════════════════════════════
           GROWTH ENGINE DIAGRAM: Stripe-style connected services
