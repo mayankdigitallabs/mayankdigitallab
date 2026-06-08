@@ -184,7 +184,7 @@ export default function ContactPage() {
               <div className="h-px w-11" style={{ background: "#d4820a" }} />
             </div>
             <p className="font-heading text-2xl font-bold text-white sm:text-3xl">
-              Connect instantly — no forms needed
+              Connect instantly, no forms needed
             </p>
             <p className="mt-1 text-sm text-slate-400">Response within one business day guaranteed.</p>
           </div>
