@@ -1248,7 +1248,7 @@ function NewsletterBanner() {
           </p>
         ) : (
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-            <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
               <input
                 type="email"
                 placeholder="Your email address"
@@ -1263,8 +1263,9 @@ function NewsletterBanner() {
                   color: C.cream,
                   fontSize: 13,
                   outline: "none",
-                  minWidth: 200,
+                  width: "100%",
                   fontFamily: fontSans,
+                  boxSizing: "border-box",
                 }}
               />
               <button
@@ -1281,7 +1282,7 @@ function NewsletterBanner() {
                   fontSize: 13,
                   cursor: status === "loading" ? "not-allowed" : "pointer",
                   fontFamily: fontSans,
-                  whiteSpace: "nowrap",
+                  width: "100%",
                   opacity: status === "loading" ? 0.7 : 1,
                 }}
               >
