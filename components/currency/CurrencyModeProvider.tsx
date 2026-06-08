@@ -29,7 +29,7 @@ function detectCurrencyByLocale(): CurrencyMode {
 }
 
 export function CurrencyModeProvider({ children }: { children: ReactNode }) {
-  const [mode, setMode] = useState<CurrencyMode>("usd");
+  const [mode, setMode] = useState<CurrencyMode>("inr");
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY);
