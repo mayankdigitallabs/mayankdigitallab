@@ -276,7 +276,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3760138/pexels-photo-3760138.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Religious tourism and local business: Mathura digital marketing
   "digital-marketing-agency-mathura-2026":
-    "https://images.pexels.com/photos/3760200/pexels-photo-3760200.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── UP Major Cities - Batch 2 ──
   // Tourism, leather, hospitality: Agra digital marketing
@@ -308,7 +308,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184362/pexels-photo-3184362.jpeg?auto=compress&cs=tinysrgb&w=800",
   // NCR manufacturing, real estate: Faridabad digital marketing
   "digital-marketing-agency-faridabad-2026":
-    "https://images.pexels.com/photos/3184363/pexels-photo-3184363.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3182814/pexels-photo-3182814.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Rajasthan city pages (Batch 3) ──
   "digital-marketing-agency-jodhpur-2026":
@@ -410,11 +410,11 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-belgaum-2026":
     "https://images.pexels.com/photos/3184408/pexels-photo-3184408.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-davangere-2026":
-    "https://images.pexels.com/photos/3184409/pexels-photo-3184409.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-bellary-2026":
     "https://images.pexels.com/photos/3184410/pexels-photo-3184410.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-shimoga-2026":
-    "https://images.pexels.com/photos/3184411/pexels-photo-3184411.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-tumkur-2026":
     "https://images.pexels.com/photos/3184412/pexels-photo-3184412.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-udupi-2026":
@@ -446,7 +446,7 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-bhopal-2026":
     "https://images.pexels.com/photos/3184374/pexels-photo-3184374.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-indore-2026":
-    "https://images.pexels.com/photos/3184375/pexels-photo-3184375.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-jabalpur-2026":
     "https://images.pexels.com/photos/3184376/pexels-photo-3184376.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-gwalior-2026":
@@ -473,7 +473,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Tourism business planning: Haridwar digital marketing
   "digital-marketing-agency-haridwar-2026":
-    "https://images.pexels.com/photos/3760194/pexels-photo-3760194.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Yoga retreat and wellness marketing: Rishikesh digital marketing
   "digital-marketing-agency-rishikesh-2026":
     "https://images.pexels.com/photos/3182815/pexels-photo-3182815.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -596,7 +596,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/7679822/pexels-photo-7679822.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Hacker / dark cyber security - prompt injection attacks
   "prompt-injection-attacks-guide-2026":
-    "https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Indian farmer with smartphone in field - AI agriculture India
   "ai-agriculture-india-2026":
     "https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -618,7 +618,7 @@ const coverImages: Record<string, string> = {
   "ai-emergent-behavior-guide-2026":
     "https://images.pexels.com/photos/8386421/pexels-photo-8386421.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-tokens-explained-2026":
-    "https://images.pexels.com/photos/18069695/pexels-photo-18069695.png?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-job-losses-2026":
     "https://images.pexels.com/photos/3760790/pexels-photo-3760790.jpeg?auto=compress&cs=tinysrgb&w=800",
   "ai-meeting-bots-zoom-otter-2026":
@@ -755,7 +755,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/534229/pexels-photo-534229.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI insurance claims - documents and professional review
   "ai-insurance-claims-automation-2026":
-    "https://images.pexels.com/photos/3760102/pexels-photo-3760102.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI scholarship finder - students studying
   "ai-scholarship-finder-students-2026":
     "https://images.pexels.com/photos/5905440/pexels-photo-5905440.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -782,7 +782,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI sports coaching - cricket/athlete training
   "ai-sports-coaching-india-athletes-2026":
-    "https://images.pexels.com/photos/163452/pexels-photo-163452.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI quality control manufacturing - factory inspection
   "ai-quality-control-manufacturing-2026":
     "https://images.pexels.com/photos/3825573/pexels-photo-3825573.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -824,25 +824,59 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/8386429/pexels-photo-8386429.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Shopify store dashboard with AI integration - Shopify Claude AI connector
   "shopify-claude-ai-connector-2026":
-    "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Three AI model boxes on screen - which Claude model uses fewer tokens
   "which-claude-model-uses-less-tokens-2026":
     "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Team working on outsourcing strategy - outsource digital marketing India
   "outsource-digital-marketing-india-2026":
-    "https://images.pexels.com/photos/7414148/pexels-photo-7414148.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Developer working on website redesign - cost guide India
   "website-redesign-cost-india-2026":
     "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Analytics dashboard on laptop - Google Ads budget guide India
   "google-ads-budget-guide-india-2026":
-    "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Business team in meeting - B2B lead generation India
   "b2b-lead-generation-india-2026":
     "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Doctor using laptop - digital marketing for clinics India
   "digital-marketing-for-clinics-india":
     "https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "top-digital-marketing-agencies-gurugram-2026":
+    "https://images.pexels.com/photos/5799538/pexels-photo-5799538.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-ludhiana-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-jalandhar-2026":
+    "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-patiala-2026":
+    "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bathinda-2026":
+    "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-mohali-2026":
+    "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-pathankot-2026":
+    "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-hisar-2026":
+    "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-rohtak-2026":
+    "https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-panipat-2026":
+    "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-karnal-2026":
+    "https://images.pexels.com/photos/3182814/pexels-photo-3182814.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "ga4-alternatives-mixpanel-best-analytics-tools-2026":
+    "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "seo-services-india-pricing-guide-2026":
+    "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "google-ads-agency-india-how-to-choose-2026":
+    "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "website-development-company-india-cost-timeline-2026":
+    "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "social-media-marketing-services-india-2026":
+    "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "email-marketing-automation-services-india-2026":
+    "https://images.pexels.com/photos/3153201/pexels-photo-3153201.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =
