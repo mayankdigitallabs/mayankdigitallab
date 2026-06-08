@@ -1196,6 +1196,7 @@ function NewsletterBanner() {
 
   return (
     <div
+      className="blog-newsletter"
       style={{
         background: C.dark,
         borderRadius: 14,
@@ -1448,7 +1449,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
       />
 
       {/* ── HERO HEADER ── */}
-      <div style={{ background: C.dark, padding: "52px 24px 44px" }}>
+      <div className="blog-hero" style={{ background: C.dark, padding: "52px 24px 44px" }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <p
             style={{
@@ -1481,18 +1482,36 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
       </div>
 
       {/* ── MAIN CONTENT ── */}
-      <div style={{ maxWidth: 1180, margin: "0 auto", padding: "36px 24px 64px" }}>
+      <div className="blog-content" style={{ maxWidth: 1180, margin: "0 auto", padding: "36px 24px 64px" }}>
         <div style={{ display: "flex", gap: 28, alignItems: "flex-start" }}>
 
           {/* ── LEFT: Posts ── */}
           <div style={{ flex: 1, minWidth: 0 }}>
 
             {/* Mobile filter strip (hidden on lg+) */}
-            <div
-              className="lg:hidden"
-              style={{ overflowX: "auto", paddingBottom: 10, marginBottom: 20, borderBottom: `1px solid ${C.border}` }}
-            >
-              <div style={{ display: "flex", gap: 8, width: "max-content", paddingBottom: 2 }}>
+            <div className="lg:hidden" style={{ marginBottom: 20, borderBottom: `1px solid ${C.border}`, paddingBottom: 14 }}>
+              {/* Mobile search */}
+              <input
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                placeholder="Search articles..."
+                style={{
+                  width: "100%",
+                  padding: "9px 16px",
+                  borderRadius: 999,
+                  border: `1.5px solid ${C.border}`,
+                  background: C.cardBg,
+                  fontSize: 13,
+                  color: C.body,
+                  outline: "none",
+                  fontFamily: fontSans,
+                  marginBottom: 12,
+                  boxSizing: "border-box",
+                }}
+              />
+              {/* Category pills */}
+              <div style={{ overflowX: "auto", paddingBottom: 4 }}>
+              <div style={{ display: "flex", gap: 8, width: "max-content" }}>
                 {categories.map((cat) => {
                   const isActive = activeCategory === cat;
                   return (
@@ -1517,6 +1536,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                     </button>
                   );
                 })}
+              </div>
               </div>
             </div>
 
@@ -1555,7 +1575,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                     >
                       Editor&apos;s Picks
                     </p>
-                    <div className="grid grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       {editorsPicks.map((post) => (
                         <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
                       ))}

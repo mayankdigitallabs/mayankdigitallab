@@ -23,7 +23,7 @@ export function PageBanner({
   priority = true,
 }: PageBannerProps) {
   return (
-    <section style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
+    <section className="pb-section" style={{ position: "relative", overflow: "hidden", minHeight: 640 }}>
       <style
         dangerouslySetInnerHTML={{
           __html: `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');.pb-left{padding:36px 20px;}.pb-grid-right{grid-template-columns:1fr;}@media(min-width:1024px){.pb-left{padding:72px 56px 72px 64px;}.pb-grid-right{grid-template-columns:1fr 1px 400px;}}`,
@@ -41,7 +41,7 @@ export function PageBanner({
 
       {/* Full-bleed grid - no max-width container */}
       <div
-        className={right ? "pb-grid-right" : undefined}
+        className={`pb-grid-inner${right ? " pb-grid-right" : ""}`}
         style={{
           position: "relative",
           zIndex: 1,
