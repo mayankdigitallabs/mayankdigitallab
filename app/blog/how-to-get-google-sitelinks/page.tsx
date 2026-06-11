@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Get Google Sitelinks: 8 Step Guide",
+  title: "8 Ways to Get Google Sitelinks 2026",
   description:
-    "Learn how Google sitelinks work and 8 proven steps to get sitelinks for your website. Internal links, schema, sitemap, and indexing tips for India 2026.",
+    "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-get-google-sitelinks",
   },
   openGraph: {
-    title: "How to Get Google Sitelinks: 8 Proven Steps for 2026",
+    title: "8 Ways to Get Google Sitelinks Fast: SEO Guide 2026",
     description:
-      "Learn how Google sitelinks work and 8 proven steps to get sitelinks for your website. Internal links, schema, sitemap, and indexing tips for India 2026.",
+      "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-get-google-sitelinks",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Get Google Sitelinks: 8 Proven Steps for 2026",
+    title: "8 Ways to Get Google Sitelinks Fast: SEO Guide 2026",
     description:
-      "Learn how Google sitelinks work and 8 proven steps to get sitelinks for your website. Internal links, schema, sitemap, and indexing tips for India 2026.",
+      "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
     images: [
       "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

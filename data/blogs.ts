@@ -14,8 +14,8 @@
 export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-get-google-sitelinks",
-    title: "How to Get Your Website Pages to Appear as Google Sitelinks",
-    description: "Learn how Google sitelinks work and 8 proven steps to get sitelinks for your website. Internal links, schema, sitemap, and indexing tips for India 2026.",
+    title: "8 Ways to Get Google Sitelinks Fast: SEO Guide for 2026",
+    description: "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
     date: "2026-06-12",
     category: "SEO",
     readTime: "8 min read",
