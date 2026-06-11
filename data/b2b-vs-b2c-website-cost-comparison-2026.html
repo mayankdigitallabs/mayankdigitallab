@@ -1,0 +1,1131 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee;
+  --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0;
+}
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+h4 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.05rem; color: var(--brown-dark); margin: 24px 0 8px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-toc { background: var(--accent-light); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 32px 0 40px; }
+.mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+.mdl-toc ol { margin: 0 0 0 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-table-wrap { overflow-x: auto; margin: 24px 0; border-radius: 8px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+th { background: var(--brown-dark); color: var(--cream); padding: 12px 14px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.5px; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+tr:nth-child(even) td { background: var(--accent-light); }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+.mdl-callout { background: #fff8ee; border: 1px solid #f1d999; padding: 20px 24px; border-radius: 8px; margin: 24px 0; font-size: 15px; }
+.mdl-callout strong { color: var(--orange); }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/b2b-vs-b2c-website-cost-comparison-2026#article",
+      "headline": "B2B vs B2C Website Development Cost Comparison: WordPress vs Shopify vs Custom Code vs Global Platforms (2026 Guide)",
+      "description": "WordPress, Shopify, custom code, BigCommerce, Magento, Webflow compared. Real B2B vs B2C website cost, hidden fees, and total ownership numbers for 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/669996/pexels-photo-669996.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-12T11:00:00+05:30",
+      "dateModified": "2026-06-12T11:00:00+05:30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/b2b-vs-b2c-website-cost-comparison-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 7800,
+      "timeRequired": "PT30M",
+      "articleSection": "Web Development",
+      "keywords": ["b2b website development cost", "b2c website development cost", "wordpress vs shopify cost", "custom code website cost", "bigcommerce vs shopify b2b", "magento adobe commerce pricing", "webflow vs framer cost", "wix studio pricing 2026", "headless commerce cost", "shopify plus pricing 2026", "b2b ecommerce platform comparison", "website development cost india", "website development cost usa", "ecommerce platform pricing 2026", "composable commerce pricing"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "B2B vs B2C Website Cost 2026", "item": "https://www.mayankdigitallabs.in/blog/b2b-vs-b2c-website-cost-comparison-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the cheapest way to launch a B2C ecommerce website in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The cheapest legitimate path is Shopify Starter at $5/mo, Wix Light at $17/mo, or DIY WooCommerce at $100 to $300 for the first year. For a full B2C launch with real functionality, plan $1,500 to $5,000 in the first year covering hosting, theme, apps, and 1 to 2 weeks of setup labor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a B2B ecommerce website cost in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small B2B website on WooCommerce built by an Indian freelancer ranges from INR 1.5 lakh to 6 lakh ($1,800 to $7,200). A mid-size B2B portal with customer accounts and ERP sync built by an Indian agency runs INR 8 lakh to 35 lakh ($10,000 to $42,000). Enterprise builds with custom code or Adobe Commerce start at INR 35 lakh ($42,000) and exceed INR 2 crore ($240,000) for complex cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Shopify cheaper than custom code in the long run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For under $5M annual revenue, Shopify is almost always cheaper than custom code. Platform fees plus apps usually total $10,000 to $80,000 per year, while comparable custom code requires $60,000 to $300,000 per year in developer salaries. Above $20M revenue or with very custom workflows, custom code or headless can become cost-competitive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Shopify and Shopify Plus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shopify Basic, Shopify, and Advanced range from $29 to $299/mo. Shopify Plus starts at $2,300/mo and unlocks checkout customization, native B2B features like company accounts and customer-specific catalogs, draft orders, Launchpad scheduling, scripts, and a dedicated launch manager. Plus is typically chosen by brands above $5M annual revenue or with B2B requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can WordPress handle large B2B catalogs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WordPress with WooCommerce performs well up to 5,000 to 10,000 SKUs on solid managed hosting. Past that, performance degrades unless significant custom engineering is invested. For 20,000+ SKU B2B catalogs, BigCommerce, Adobe Commerce, or custom code on Next.js with Postgres typically outperform WordPress."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I budget for ongoing website maintenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plan 15% to 25% of the initial build cost per year for ongoing maintenance, security patches, plugin updates, and small feature work. For SaaS platforms like Shopify, plan $200 to $2,000 per month for apps and a freelancer. For custom code, plan $2,000 to $30,000 per month for ongoing developer time depending on team size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is headless commerce and is it worth the cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Headless commerce separates the storefront from the commerce backend, letting you build custom frontends against the same product, order, and customer data. It is worth the cost when revenue is above $5M, you need custom UX that platforms cannot deliver, or you sell across multiple channels. For most businesses under $5M, headless adds complexity without meaningful gain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build a B2B website on each platform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Realistic timelines for a mid-size B2B build: WordPress 6 to 12 weeks, Shopify Plus B2B 8 to 16 weeks, BigCommerce 6 to 14 weeks, Adobe Commerce 16 to 40 weeks, custom code 12 to 36 weeks. Quote requests, ERP integration, and customer-specific pricing add 4 to 12 weeks regardless of platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a developer for Shopify or BigCommerce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a basic launch, no. Both Shopify and BigCommerce can be set up by a non-technical founder in 1 to 3 days using free or premium themes. For a polished brand, custom B2B features, integrations with ERP/CRM, or unique workflows, plan for a Shopify Expert or BigCommerce Partner. Hourly rates: $50 to $250 per hour depending on region and specialization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I migrate from WordPress to Shopify if my store is growing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Migrate if WooCommerce performance is hurting conversion, you spend more than 4 hours per month on security and updates, you struggle to find reliable WordPress developers, or you need built-in multi-currency and tax. Stay if content marketing drives most revenue and your setup is stable. Migration cost ranges from $5,000 to $40,000 depending on store size and customizations."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>B2B vs B2C Website Cost 2026</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+
+  <div class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/669996/pexels-photo-669996.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Comparing B2B and B2C website development cost across WordPress, Shopify, custom code, and global platforms in 2026"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <p class="mdl-hero-caption">Platform choice is rarely a pure tech decision. It is a budget, hiring, and 3-year commitment all at once.</p>
+  </div>
+
+  <h1>B2B vs B2C Website Development Cost Comparison: WordPress vs Shopify vs Custom Code vs Other Global Platforms (2026 Guide)</h1>
+
+  <div class="mdl-meta-bar">
+    <span>By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span>Last reviewed</span>
+    <time datetime="2026-06-12" class="mdl-meta-date">June 12, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span>30 min read</span>
+  </div>
+
+  <p>Picking a website platform is rarely a pure technology decision. It is a budget decision, a hiring decision, and a 3-year commitment all at once. The right platform for a 5,000-SKU industrial supplier with net-30 customers is not the right platform for a fashion brand chasing 20,000 daily visitors. This guide breaks down every major option for 2026, with realistic pricing in USD, regional variation, and clear choose-if and avoid-if calls for both B2B and B2C scenarios.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#tldr">TL;DR: Quick Summary Table</a></li>
+      <li><a href="#b2b-vs-b2c-why">Why Platform Choice Differs for B2B vs B2C</a></li>
+      <li><a href="#wordpress">WordPress + WooCommerce</a></li>
+      <li><a href="#shopify">Shopify (Basic to Plus)</a></li>
+      <li><a href="#custom-code">Custom Code (Next.js, Laravel, Django)</a></li>
+      <li><a href="#wix">Wix and Wix Studio</a></li>
+      <li><a href="#squarespace">Squarespace</a></li>
+      <li><a href="#webflow">Webflow</a></li>
+      <li><a href="#bigcommerce">BigCommerce</a></li>
+      <li><a href="#magento">Magento / Adobe Commerce</a></li>
+      <li><a href="#framer">Framer</a></li>
+      <li><a href="#headless">Headless Commerce (Hydrogen, commercetools, Medusa)</a></li>
+      <li><a href="#master-table">Master Comparison Table</a></li>
+      <li><a href="#b2b-features">B2B-Specific Feature Comparison</a></li>
+      <li><a href="#decision">Decision Framework</a></li>
+      <li><a href="#budget">Budget-Based Recommendations</a></li>
+      <li><a href="#verdicts">Final Verdicts and Future Trends</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="tldr">TL;DR: Quick Summary Table</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>The 30-second answer:</strong> For B2C launches under $10K, choose Shopify. For B2B catalogs with quotes and net terms, choose BigCommerce or Shopify Plus. For content-heavy B2B lead generation, choose WordPress. For unique workflows or SaaS-like products, choose custom code. Adobe Commerce and headless are reserved for enterprise scale.</p>
+  </div>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Starting Price</th>
+        <th>Best For</th>
+        <th>First-Year Total (Small Business)</th>
+        <th>Scalability Cap</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>WordPress + WooCommerce</td><td>$100/yr hosting</td><td>Content-heavy B2B, blogs, lead gen</td><td>$1,500 to $8,000</td><td>Mid-size, with effort</td></tr>
+      <tr><td>Shopify Basic to Advanced</td><td>$29 to $399/mo</td><td>D2C brands, fast B2C launches</td><td>$3,000 to $12,000</td><td>Mid-size</td></tr>
+      <tr><td>Shopify Plus</td><td>$2,300/mo+</td><td>High-volume D2C and B2B</td><td>$40,000 to $150,000</td><td>Enterprise</td></tr>
+      <tr><td>Custom Code (Next.js, Laravel)</td><td>Project-based</td><td>SaaS, unique workflows, marketplaces</td><td>$8,000 to $80,000</td><td>Unlimited</td></tr>
+      <tr><td>Wix and Wix Studio</td><td>$17 to $159/mo</td><td>Tiny businesses, portfolios</td><td>$500 to $3,000</td><td>Small only</td></tr>
+      <tr><td>Squarespace</td><td>$16 to $52/mo</td><td>Solopreneurs, services, light commerce</td><td>$400 to $2,500</td><td>Small to mid</td></tr>
+      <tr><td>Webflow</td><td>$14 to $212/mo</td><td>Marketing sites with CMS, agencies</td><td>$1,500 to $15,000</td><td>Mid-size</td></tr>
+      <tr><td>BigCommerce</td><td>$29 to $400+/mo</td><td>B2B catalogs, multi-storefront brands</td><td>$2,000 to $25,000</td><td>Enterprise</td></tr>
+      <tr><td>Magento / Adobe Commerce</td><td>Cloud $22K/yr+</td><td>Complex B2B, multi-brand enterprises</td><td>$50,000 to $500,000</td><td>Unlimited</td></tr>
+      <tr><td>Framer</td><td>$5 to $200+/mo</td><td>Marketing landing pages, startups</td><td>$500 to $4,000</td><td>Small to mid</td></tr>
+      <tr><td>Headless Commerce</td><td>Varies widely</td><td>Composable commerce, custom UX</td><td>$25,000 to $300,000</td><td>Unlimited</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="b2b-vs-b2c-why">1. Why Platform Choice and Pricing Differ for B2B vs B2C</h2>
+
+  <p>The fundamental difference is what the website is asked to do.</p>
+
+  <p><strong>B2C websites optimize for high transaction volume from anonymous buyers.</strong> A typical D2C brand may serve 50,000 visitors per day, each spending 90 seconds on the site, with a checkout that must complete in under 30 seconds. Speed, conversion rate optimization, and mobile checkout dominate the priority list. The site does not need to know who the customer is until they hit Add to Cart.</p>
+
+  <p><strong>B2B websites optimize for relationship-based, account-driven workflows.</strong> A typical B2B portal may serve 200 logged-in buyers per day, each spending 15 minutes browsing customer-specific catalogs, downloading PDF spec sheets, and submitting quote requests. The site must handle:</p>
+
+  <ul>
+    <li>Customer-specific pricing (Customer A pays $14/unit, Customer B pays $11/unit on the same product)</li>
+    <li>Bulk pricing tiers (volume discounts at 100, 500, 1,000 units)</li>
+    <li>Net-30, net-60, and net-90 payment terms with credit limits</li>
+    <li>Quote requests that bypass standard checkout</li>
+    <li>Multi-user accounts (one company has 5 buyers with different approval limits)</li>
+    <li>Tax exemption certificate handling</li>
+    <li>Punchout catalogs and ERP integration</li>
+  </ul>
+
+  <p>These workflows cost real money to build. A B2B website with proper account management can cost 3 to 10 times more than the equivalent B2C website on the same platform.</p>
+
+  <h3>What "B2B-ready" actually means</h3>
+
+  <p>When you read that a platform supports B2B, check for these specific features:</p>
+
+  <ol>
+    <li>Customer groups with assigned price lists</li>
+    <li>Quantity break pricing rules</li>
+    <li>Quote request with admin approval workflow</li>
+    <li>Net terms billing (not just credit card capture)</li>
+    <li>Multi-user company accounts with role permissions</li>
+    <li>Custom catalog visibility per customer</li>
+    <li>ERP/CRM webhook integrations</li>
+    <li>Tax-exempt customer flag</li>
+  </ol>
+
+  <p>Most platforms market B2B support, but only Shopify Plus, BigCommerce Enterprise, Adobe Commerce, and properly built custom code cover all 8 out of the box.</p>
+
+  <h2 id="wordpress">2. WordPress + WooCommerce</h2>
+
+  <p>WordPress powers around 43% of all websites globally as of 2026, and WooCommerce sits on top for ecommerce. The combination is open-source, infinitely customizable, and has the largest plugin ecosystem of any platform.</p>
+
+  <h3>Pricing Breakdown (USD)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr><th>Cost Item</th><th>DIY</th><th>Freelancer</th><th>Agency</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Domain (annual)</td><td>$10 to $15</td><td>$10 to $15</td><td>$10 to $15</td></tr>
+      <tr><td>Shared hosting</td><td>$4 to $15/mo</td><td>$10 to $30/mo</td><td>$30 to $100/mo</td></tr>
+      <tr><td>Managed WP hosting</td><td>$25 to $50/mo</td><td>$50 to $150/mo</td><td>$150 to $1,500/mo</td></tr>
+      <tr><td>Theme (premium)</td><td>$0 to $80 once</td><td>$80 to $200 once</td><td>Custom $1,000 to $15,000</td></tr>
+      <tr><td>WooCommerce core</td><td>Free</td><td>Free</td><td>Free</td></tr>
+      <tr><td>Essential plugins</td><td>$0 to $300/yr</td><td>$300 to $1,200/yr</td><td>$500 to $5,000/yr</td></tr>
+      <tr><td>Setup labor</td><td>20 to 80 hrs (your time)</td><td>$800 to $5,000</td><td>$5,000 to $40,000</td></tr>
+      <tr><td>Monthly maintenance</td><td>$0 (your time)</td><td>$50 to $200/mo</td><td>$200 to $2,000/mo</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>B2B Cost Estimate on WooCommerce</h3>
+
+  <p>A small B2B WooCommerce site with customer accounts, quote requests, and 200 SKUs costs <strong>$4,000 to $18,000 in year 1</strong> (with plugins like B2B for WooCommerce, WPML for multi-language, Wholesale Suite) and <strong>$2,000 to $8,000 ongoing per year</strong>.</p>
+
+  <p>Mid-size B2B (500 to 5,000 SKUs, customer-specific pricing, ERP sync) costs <strong>$25,000 to $90,000 in year 1</strong> and <strong>$10,000 to $35,000 ongoing per year</strong>. Enterprise B2B on WooCommerce is rare and not recommended. Performance degrades past 10,000 SKUs or 1,000 concurrent users without significant custom engineering.</p>
+
+  <h3>B2C Cost Estimate on WooCommerce</h3>
+
+  <p>Small D2C WooCommerce shop with 50 to 200 SKUs: <strong>$1,500 to $7,000 year 1</strong>, <strong>$800 to $3,500 ongoing</strong>. Mid-size B2C with 1,000 to 10,000 SKUs: <strong>$15,000 to $60,000 year 1</strong>, <strong>$8,000 to $25,000 ongoing</strong>.</p>
+
+  <h3>Hidden Costs WooCommerce Founders Forget</h3>
+
+  <ul>
+    <li>Plugin license renewals (often 50% off in year 2 onwards, but mandatory for updates)</li>
+    <li>SSL certificate ($0 with Let's Encrypt to $200/yr extended validation)</li>
+    <li>Security plugin (WordFence, Sucuri): $100 to $500/yr</li>
+    <li>Backup service (UpdraftPlus, BlogVault): $50 to $300/yr</li>
+    <li>Page builder (Elementor Pro, Bricks): $50 to $200/yr</li>
+    <li>Performance plugin (WP Rocket, Perfmatters): $50 to $250/yr</li>
+    <li>Payment gateway transaction fees: 2.4% to 3.5% (Stripe, PayPal, Razorpay)</li>
+    <li>Developer retainer for security patches and updates: $100 to $1,000/mo</li>
+  </ul>
+
+  <h3>Regional Notes</h3>
+
+  <p>An identical WooCommerce build can cost $40,000 in the US and $8,000 in India for the same scope:</p>
+  <ul>
+    <li><strong>US/Europe freelancer</strong>: $40 to $120 per hour</li>
+    <li><strong>India/SE Asia freelancer</strong>: $12 to $40 per hour</li>
+    <li><strong>US agency</strong>: $120 to $250 per hour</li>
+    <li><strong>India agency</strong>: $25 to $75 per hour</li>
+  </ul>
+
+  <h3>Choose WordPress + WooCommerce if:</h3>
+  <ul>
+    <li>Content marketing and SEO are core to the business strategy (B2B lead gen, publishers, services)</li>
+    <li>You want full ownership and source code access</li>
+    <li>Budget is tight but you have technical comfort or a developer</li>
+    <li>You need multilingual support across many languages</li>
+    <li>You want maximum plugin flexibility for niche features</li>
+  </ul>
+
+  <h3>Avoid WordPress + WooCommerce if:</h3>
+  <ul>
+    <li>You expect more than 10,000 SKUs or 1,000 concurrent users</li>
+    <li>You do not have someone to handle security updates monthly</li>
+    <li>You need built-in B2B features without piecing together 5 plugins</li>
+    <li>You want a hands-off, fully managed solution</li>
+    <li>Your team has no comfort with technical setup</li>
+  </ul>
+
+  <h3>Real-World Use Cases</h3>
+  <ul>
+    <li>A B2B industrial parts supplier with 4,000 SKUs uses WooCommerce + Wholesale Suite to give 80 distributor accounts custom pricing and net-30 billing</li>
+    <li>A health and beauty content site uses WooCommerce to sell 30 supplements while running a 200-post blog that drives 80% of revenue through SEO</li>
+  </ul>
+
+  <h3>Closest Alternatives to WordPress + WooCommerce</h3>
+  <ul>
+    <li><strong>Shopify</strong> if you want zero hosting headaches and a managed experience</li>
+    <li><strong>Webflow + ecommerce</strong> if you prioritize visual design over plugin extensibility</li>
+    <li><strong>Custom Next.js + headless CMS</strong> if you have engineering capacity and want scale</li>
+  </ul>
+
+  <h2 id="shopify">3. Shopify (Basic to Shopify Plus)</h2>
+
+  <p>Shopify is the default recommendation for D2C ecommerce in 2026. It runs over 4.8 million stores globally, including Allbirds, Gymshark, and Heinz. Shopify Plus is the enterprise tier with built-in B2B features.</p>
+
+  <h3>Shopify Plan Pricing</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr><th>Plan</th><th>Monthly (Annual)</th><th>Transaction Fee (3rd party gateway)</th><th>Best For</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Starter</td><td>$5/mo</td><td>5%</td><td>Social selling, link in bio</td></tr>
+      <tr><td>Basic</td><td>$29/mo (or $25 annual)</td><td>2.0%</td><td>Solopreneurs, side hustles</td></tr>
+      <tr><td>Shopify</td><td>$79/mo (or $65 annual)</td><td>1.0%</td><td>Growing brands</td></tr>
+      <tr><td>Advanced</td><td>$299/mo (or $239 annual)</td><td>0.5%</td><td>$500K+ revenue brands</td></tr>
+      <tr><td>Plus</td><td>$2,300/mo (or custom)</td><td>0.15%</td><td>$5M+ revenue, B2B, enterprise</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Shopify Payments removes the third-party transaction fee but charges its own card processing rate (2.4% to 2.9% in most regions).</p>
+
+  <h3>Hidden Costs Most Founders Forget</h3>
+
+  <ul>
+    <li><strong>Apps</strong>: Most stores run 8 to 25 paid apps. Common costs: Klaviyo $20 to $400/mo, Judge.me $15 to $40/mo, Rebuy $99 to $499/mo, Recharge $99 to $499/mo. Total app stack: $200 to $1,500/mo typical, $3,000+/mo for mature brands.</li>
+    <li><strong>Theme</strong>: Free themes work for basic stores. Premium themes (Out of the Sandbox, Pixel Union, Maestrooo) cost $300 to $400 one-time. Custom theme development from a Shopify Expert: $5,000 to $50,000.</li>
+    <li><strong>Domain</strong>: $10 to $20/yr through Shopify or a third party.</li>
+    <li><strong>Payment processing</strong>: 2.4% to 2.9% via Shopify Payments. International cards: extra 1%.</li>
+    <li><strong>Currency conversion</strong>: 1.5% per transaction in non-base currency unless Shopify Markets Pro is enabled.</li>
+    <li><strong>Email automation</strong>: Klaviyo or Mailchimp $20 to $1,000+/mo depending on list size.</li>
+    <li><strong>Tax compliance</strong>: Avalara or TaxJar $20 to $500/mo for multi-state US sellers.</li>
+  </ul>
+
+  <h3>B2B Cost Estimate on Shopify</h3>
+
+  <p><strong>Small B2B on standard Shopify</strong> (using apps like SparkLayer, Wholesale Club, B2B Wave): <strong>$5,000 to $15,000 year 1</strong>, <strong>$3,000 to $9,000 ongoing</strong>.</p>
+
+  <p><strong>Mid-size B2B with Shopify Plus B2B features</strong> (native company accounts, customer-specific catalogs, draft orders, net terms via apps): <strong>$50,000 to $140,000 year 1</strong>, <strong>$35,000 to $80,000 ongoing</strong>.</p>
+
+  <p><strong>Enterprise B2B on Shopify Plus</strong> with custom storefront, ERP sync, multi-brand: <strong>$120,000 to $500,000 year 1</strong>, <strong>$60,000 to $250,000 ongoing</strong>.</p>
+
+  <h3>B2C Cost Estimate on Shopify</h3>
+
+  <ul>
+    <li><strong>Small D2C launch</strong>: $2,000 to $8,000 year 1, $1,800 to $6,000 ongoing</li>
+    <li><strong>Growing brand ($500K to $5M revenue)</strong>: $15,000 to $50,000 year 1, $12,000 to $40,000 ongoing</li>
+    <li><strong>Enterprise D2C on Shopify Plus</strong>: $60,000 to $300,000 year 1, $50,000 to $200,000 ongoing</li>
+  </ul>
+
+  <h3>Choose Shopify if:</h3>
+  <ul>
+    <li>You want the fastest path from idea to live store (under 7 days)</li>
+    <li>You sell physical or digital products direct to consumers</li>
+    <li>You value PCI compliance, hosting, and security being someone else's problem</li>
+    <li>You want a huge app ecosystem and Shopify Expert network</li>
+    <li>You want native multi-channel selling (Instagram, TikTok, Amazon, POS)</li>
+  </ul>
+
+  <h3>Avoid Shopify if:</h3>
+  <ul>
+    <li>You need deep content marketing or a 500-post blog (Shopify blogs are weaker than WordPress)</li>
+    <li>Your business model is subscription-only with complex billing</li>
+    <li>You need custom checkout flows on plans below Plus</li>
+    <li>Your B2B workflows require punchout catalogs or complex tax exemption logic</li>
+    <li>You will outgrow it: migrating off Shopify is harder than migrating off WooCommerce</li>
+  </ul>
+
+  <h3>Real-World Use Cases</h3>
+  <ul>
+    <li>A D2C skincare brand doing $8M/yr runs on Shopify Plus with Klaviyo, Recharge for subscriptions, and a custom theme. Annual platform spend: $90,000.</li>
+    <li>A B2B industrial equipment dealer uses Shopify Plus B2B with SparkLayer for customer-specific catalogs and Loop for returns. Annual spend: $120,000.</li>
+  </ul>
+
+  <h3>Closest Alternatives to Shopify</h3>
+  <ul>
+    <li><strong>WooCommerce</strong> for full control and lower entry cost</li>
+    <li><strong>BigCommerce</strong> for built-in B2B without paying Plus pricing</li>
+    <li><strong>Headless Shopify with Hydrogen</strong> for custom storefront experiences</li>
+  </ul>
+
+  <h2 id="custom-code">4. Custom Code (Next.js, Laravel, Django, Rails)</h2>
+
+  <p>Custom code means hiring developers to build the website from scratch using a framework. The tradeoff: maximum flexibility and ownership, at the cost of higher upfront spend and ongoing engineering needs.</p>
+
+  <h3>Common Stacks in 2026</h3>
+  <ul>
+    <li><strong>Next.js + Node.js</strong> (React-based, fast frontend, great for SaaS and content)</li>
+    <li><strong>Laravel + Vue/Inertia</strong> (PHP, mature, popular in Europe and India)</li>
+    <li><strong>Django + React</strong> (Python, popular for data-heavy apps and B2B portals)</li>
+    <li><strong>Ruby on Rails + React</strong> (mature, fast development, used by Shopify itself)</li>
+    <li><strong>MERN stack</strong> (MongoDB + Express + React + Node, full JavaScript)</li>
+  </ul>
+
+  <h3>Project Cost Ranges (USD)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr><th>Scope</th><th>Freelancer (US/EU)</th><th>Freelancer (India)</th><th>Agency (US)</th><th>Agency (India)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Marketing site with CMS</td><td>$4,000 to $15,000</td><td>$1,500 to $5,000</td><td>$20,000 to $60,000</td><td>$5,000 to $18,000</td></tr>
+      <tr><td>Small ecommerce</td><td>$10,000 to $35,000</td><td>$4,000 to $12,000</td><td>$40,000 to $150,000</td><td>$12,000 to $45,000</td></tr>
+      <tr><td>B2B portal with accounts</td><td>$20,000 to $80,000</td><td>$8,000 to $30,000</td><td>$80,000 to $400,000</td><td>$25,000 to $120,000</td></tr>
+      <tr><td>SaaS application</td><td>$40,000 to $250,000</td><td>$15,000 to $80,000</td><td>$150,000 to $1M+</td><td>$50,000 to $400,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Hosting and Infrastructure</h3>
+  <ul>
+    <li><strong>Vercel</strong> (Next.js): $20 to $400/mo for most apps</li>
+    <li><strong>AWS / GCP / Azure</strong>: $50 to $5,000+/mo depending on traffic and services</li>
+    <li><strong>DigitalOcean / Hetzner</strong>: $20 to $500/mo for VPS or managed Kubernetes</li>
+    <li><strong>Cloudflare Workers + R2</strong>: $5 to $200/mo for edge-deployed apps</li>
+    <li><strong>Database</strong>: Postgres on Neon/Supabase $0 to $400/mo, Aurora $200 to $2,000+/mo</li>
+    <li><strong>CDN and caching</strong>: $20 to $500/mo (Cloudflare, Fastly, BunnyCDN)</li>
+  </ul>
+
+  <h3>Hidden Costs Founders Underestimate</h3>
+  <ul>
+    <li>Ongoing developer retainer: $1,500 to $20,000/mo to maintain, fix bugs, ship features</li>
+    <li>Security audits: $5,000 to $50,000 per audit, recommended yearly for B2B</li>
+    <li>DevOps and monitoring: Datadog, Sentry, New Relic $50 to $2,000/mo</li>
+    <li>Compliance: SOC 2 audit $30,000 to $100,000 if selling to enterprise</li>
+    <li>Hidden onboarding cost when a developer leaves: 2 to 4 weeks of lost productivity per departure</li>
+  </ul>
+
+  <h3>Regional Developer Rates in 2026</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr><th>Region</th><th>Mid-Level Dev (hour)</th><th>Senior Dev (hour)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>US East/West</td><td>$80 to $180</td><td>$150 to $300</td></tr>
+      <tr><td>Western Europe</td><td>$60 to $140</td><td>$100 to $220</td></tr>
+      <tr><td>Eastern Europe</td><td>$35 to $80</td><td>$60 to $130</td></tr>
+      <tr><td>India</td><td>$20 to $55</td><td>$45 to $100</td></tr>
+      <tr><td>Philippines</td><td>$18 to $40</td><td>$35 to $75</td></tr>
+      <tr><td>Latin America</td><td>$30 to $70</td><td>$60 to $120</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Cost differential: a $200,000 enterprise B2B build in the US can cost $50,000 to $80,000 in India with comparable quality if the team is experienced.</p>
+
+  <h3>Choose Custom Code if:</h3>
+  <ul>
+    <li>Your business model is unique (marketplace, SaaS, complex workflow)</li>
+    <li>You need to integrate with 5+ systems (ERP, CRM, billing, analytics, accounting)</li>
+    <li>You expect to handle 1M+ visitors per month or 100K+ orders per month</li>
+    <li>You have engineering leadership in-house or strong agency relationship</li>
+    <li>Your data security needs go beyond what SaaS platforms guarantee</li>
+  </ul>
+
+  <h3>Avoid Custom Code if:</h3>
+  <ul>
+    <li>You are a first-time founder validating an idea (use Shopify or Webflow first)</li>
+    <li>You have no in-house technical leadership</li>
+    <li>You expect to operate the site without ongoing developer help</li>
+    <li>Your needs fit a standard ecommerce pattern (use a platform instead)</li>
+    <li>Speed to market matters more than feature flexibility</li>
+  </ul>
+
+  <h3>Real-World Use Cases</h3>
+  <ul>
+    <li>A B2B SaaS platform for logistics built on Next.js + Postgres + Stripe: $180,000 initial build, $14,000/mo ongoing team</li>
+    <li>A custom marketplace connecting suppliers and buyers on Laravel + Vue + AWS: $250,000 build, $22,000/mo ongoing</li>
+  </ul>
+
+  <h3>Closest Alternatives to Custom Code</h3>
+  <ul>
+    <li><strong>Headless commerce</strong> (Shopify Hydrogen, commercetools, Medusa) gives custom frontend with managed backend</li>
+    <li><strong>Webflow + Xano or Supabase</strong> can deliver custom-feeling apps at lower cost</li>
+    <li><strong>Low-code platforms</strong> (Bubble, Retool) for internal tools at one-tenth the cost</li>
+  </ul>
+
+  <h2 id="wix">5. Wix and Wix Studio</h2>
+
+  <p>Wix has matured significantly since 2023. Wix Studio (the agency-focused builder) competes directly with Webflow in 2026.</p>
+
+  <h3>Wix Pricing (USD per month)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan</th><th>Monthly</th><th>Storage</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Light</td><td>$17</td><td>2 GB</td><td>Personal sites</td></tr>
+      <tr><td>Core</td><td>$29</td><td>50 GB</td><td>Small business</td></tr>
+      <tr><td>Business</td><td>$36</td><td>100 GB</td><td>Ecommerce starters</td></tr>
+      <tr><td>Business Elite</td><td>$159</td><td>Unlimited</td><td>Growing businesses</td></tr>
+      <tr><td>Wix Studio</td><td>Pay-per-site for agencies</td><td>Varies</td><td>Multi-client agencies</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>B2B and B2C Suitability</h3>
+
+  <p>Wix's B2B features are limited to basic password-protected sections and simple form-based quote requests. Customer-specific pricing requires third-party app integrations that are clunky compared to Shopify or BigCommerce. For B2C, Wix's ecommerce works fine for shops under $500K annual revenue with under 200 SKUs.</p>
+
+  <h3>Cost Estimate</h3>
+  <ul>
+    <li><strong>Small business website</strong>: $500 to $2,500/yr</li>
+    <li><strong>Small ecommerce</strong>: $800 to $4,000/yr</li>
+    <li><strong>Mid-size</strong>: not recommended; migrate to Shopify or custom</li>
+  </ul>
+
+  <h3>Choose Wix if you are a solopreneur or small business doing it yourself, prefer drag-and-drop, and your traffic and SKU count will stay small. Avoid Wix if you need real B2B features, expect to scale, or want full data portability.</h3>
+
+  <h3>Closest Alternatives to Wix</h3>
+  <ul>
+    <li><strong>Squarespace</strong> for cleaner aesthetics</li>
+    <li><strong>Webflow</strong> for full design control</li>
+    <li><strong>Shopify</strong> if ecommerce is the primary use case</li>
+  </ul>
+
+  <h2 id="squarespace">6. Squarespace</h2>
+
+  <p>Squarespace is the leading tasteful-out-of-the-box website builder. It is heavily used by photographers, designers, restaurants, coaches, and small commerce brands.</p>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan</th><th>Monthly</th><th>Transaction Fee</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Personal</td><td>$16</td><td>N/A (no commerce)</td><td>Portfolios</td></tr>
+      <tr><td>Business</td><td>$23</td><td>3%</td><td>Service businesses with light selling</td></tr>
+      <tr><td>Commerce Basic</td><td>$28</td><td>0%</td><td>Small product brands</td></tr>
+      <tr><td>Commerce Advanced</td><td>$52</td><td>0%</td><td>Subscription and abandoned cart</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Cost Estimate</h3>
+  <ul>
+    <li><strong>Service business</strong>: $300 to $800/yr</li>
+    <li><strong>Small commerce</strong>: $500 to $1,800/yr</li>
+    <li><strong>Mid-size</strong>: rarely chosen at this tier</li>
+  </ul>
+
+  <p>Choose Squarespace if design polish out of the box matters and you sell creative services, coaching, or curated products. Avoid Squarespace if you need B2B features (none worth mentioning) or will exceed 500 SKUs or $500K revenue.</p>
+
+  <h3>Closest Alternatives to Squarespace</h3>
+  <ul>
+    <li><strong>Wix</strong> for slightly more flexibility</li>
+    <li><strong>Shopify</strong> if commerce is core</li>
+    <li><strong>Webflow</strong> for design-forward businesses willing to invest more</li>
+  </ul>
+
+  <h2 id="webflow">7. Webflow</h2>
+
+  <p>Webflow is the design-led visual builder favored by marketing teams and agencies. It outputs clean code, has a strong CMS, and integrates well with Make.com and Zapier for automation.</p>
+
+  <h3>Webflow Pricing (USD per month, annual billing)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan Type</th><th>Plan</th><th>Monthly</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Site Plan</td><td>Basic</td><td>$14</td><td>Static marketing</td></tr>
+      <tr><td>Site Plan</td><td>CMS</td><td>$23</td><td>Blogs and dynamic content</td></tr>
+      <tr><td>Site Plan</td><td>Business</td><td>$39</td><td>High-traffic marketing</td></tr>
+      <tr><td>Site Plan</td><td>Enterprise</td><td>Custom ($2,000+/mo)</td><td>Large brands</td></tr>
+      <tr><td>Ecommerce</td><td>Standard</td><td>$29</td><td>Small commerce</td></tr>
+      <tr><td>Ecommerce</td><td>Plus</td><td>$74</td><td>Growing commerce</td></tr>
+      <tr><td>Ecommerce</td><td>Advanced</td><td>$212</td><td>Mid-size commerce</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Cost Estimate</h3>
+  <ul>
+    <li><strong>DIY marketing site</strong>: $700 to $2,500/yr</li>
+    <li><strong>Designer-built site</strong>: $5,000 to $25,000 build + $300 to $1,000/yr</li>
+    <li><strong>Agency-built with custom interactions</strong>: $15,000 to $80,000 + $1,000 to $5,000/yr</li>
+  </ul>
+
+  <h3>B2B vs B2C Suitability</h3>
+
+  <p>Webflow excels at B2B marketing sites: lead generation forms, custom content layouts, gated whitepapers, and SEO-friendly blog setups. It is weaker for true B2B ecommerce (no native account-specific pricing). For B2C, Webflow Ecommerce works for boutique brands with under 1,000 SKUs but is overshadowed by Shopify on transactional features.</p>
+
+  <p>Choose Webflow if brand and visual design are core differentiators, you want a CMS marketing site with great SEO, and you have a designer comfortable with Webflow's learning curve. Avoid Webflow if you need true B2B ecommerce, your team is non-technical, or you expect more than 10,000 CMS items per collection.</p>
+
+  <h3>Closest Alternatives to Webflow</h3>
+  <ul>
+    <li><strong>Framer</strong> for similar quality with steeper interaction polish</li>
+    <li><strong>WordPress + Elementor</strong> for plugin flexibility</li>
+    <li><strong>Custom Next.js</strong> when scale demands it</li>
+  </ul>
+
+  <h2 id="bigcommerce">8. BigCommerce</h2>
+
+  <p>BigCommerce is the strongest non-Shopify SaaS ecommerce platform for B2B. It has native quote management, customer groups, and price lists built into mid-tier plans.</p>
+
+  <h3>BigCommerce Pricing (USD per month)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan</th><th>Monthly</th><th>Annual Sales Cap</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Standard</td><td>$29</td><td>$50,000</td><td>Starter shops</td></tr>
+      <tr><td>Plus</td><td>$79</td><td>$180,000</td><td>Growing brands</td></tr>
+      <tr><td>Pro</td><td>$299</td><td>$400,000</td><td>Established brands</td></tr>
+      <tr><td>Enterprise</td><td>Custom ($400 to $15,000/mo)</td><td>Unlimited</td><td>High-volume and B2B</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>B2B-Specific Features Worth Highlighting</h3>
+  <ul>
+    <li>Customer groups with assigned price lists</li>
+    <li>Quote management built into core</li>
+    <li>Configurable shipping and tax by customer</li>
+    <li>Multi-storefront from one backend (B2B + B2C catalogs side by side)</li>
+    <li>Native Punchout catalog support on Enterprise</li>
+  </ul>
+
+  <h3>Cost Estimate</h3>
+  <ul>
+    <li><strong>Small B2B/B2C on Plus</strong>: $1,200 to $5,000/yr</li>
+    <li><strong>Mid-size B2B on Pro</strong>: $5,000 to $20,000/yr</li>
+    <li><strong>Enterprise B2B</strong>: $20,000 to $200,000/yr</li>
+  </ul>
+
+  <p>Choose BigCommerce if you sell B2B and need built-in customer groups and price lists without paying Shopify Plus, want a multi-storefront B2B + B2C setup, or want lower transaction fees (BigCommerce charges 0% transaction fees on all plans). Avoid BigCommerce if app needs are common (Shopify's ecosystem is 3 to 5 times larger).</p>
+
+  <h3>Closest Alternatives to BigCommerce</h3>
+  <ul>
+    <li><strong>Shopify Plus B2B</strong> for richer app ecosystem at higher cost</li>
+    <li><strong>Adobe Commerce</strong> for very large catalogs and complex tax</li>
+    <li><strong>Custom code</strong> when off-the-shelf B2B does not fit</li>
+  </ul>
+
+  <h2 id="magento">9. Magento / Adobe Commerce</h2>
+
+  <p>Magento is now Adobe Commerce. The open-source version (Magento Open Source) is free; the cloud-hosted enterprise version (Adobe Commerce Cloud) starts at $22,000/yr and scales into hundreds of thousands.</p>
+
+  <h3>Adobe Commerce Pricing (USD)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Edition</th><th>Pricing</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Magento Open Source</td><td>Free (self-hosted)</td><td>Mid-size with strong dev team</td></tr>
+      <tr><td>Adobe Commerce (on-prem)</td><td>$22,000+ /yr license</td><td>Mid-size to large</td></tr>
+      <tr><td>Adobe Commerce Cloud</td><td>$40,000 to $500,000+/yr</td><td>Enterprise B2B and B2C</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Hidden Costs</h3>
+  <ul>
+    <li>Implementation: $30,000 to $1M+ for Adobe Commerce Cloud (typical $80,000 to $250,000)</li>
+    <li>Hosting (open source): $100 to $5,000/mo</li>
+    <li>Magento developer rates: $80 to $200/hr (specialized, scarcer than WordPress devs)</li>
+    <li>Ongoing maintenance: $5,000 to $50,000/mo for serious deployments</li>
+    <li>Adobe Commerce certification and integration partners often required</li>
+  </ul>
+
+  <p>Choose Magento / Adobe Commerce if you are enterprise-scale ($50M+ revenue or 100K+ SKUs), need deep B2B features, have in-house tech leadership, or need on-premise deployment. Avoid Magento if you are below $5M revenue, do not have a dedicated technical leader, want to ship fast, or your team prefers modern stacks.</p>
+
+  <h3>Real-World Use Cases</h3>
+  <ul>
+    <li>A multi-brand fashion conglomerate with 30 country sites and 80,000 SKUs runs Adobe Commerce Cloud at approximately $400,000/yr</li>
+    <li>A B2B industrial distributor with custom pricing for 5,000 accounts uses Magento Open Source with a dedicated 6-engineer team</li>
+  </ul>
+
+  <h3>Closest Alternatives to Magento</h3>
+  <ul>
+    <li><strong>BigCommerce Enterprise</strong> at one-third the cost for many B2B use cases</li>
+    <li><strong>Shopify Plus</strong> for D2C brands that do not need Magento's complexity</li>
+    <li><strong>Headless commercetools</strong> for true composable architecture</li>
+  </ul>
+
+  <h2 id="framer">10. Framer</h2>
+
+  <p>Framer started as a design tool and is now a serious site builder used by startups and indie brands. It excels at visually striking marketing sites.</p>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan</th><th>Monthly</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Free</td><td>$0</td><td>Single page, framer.website subdomain</td></tr>
+      <tr><td>Mini</td><td>$5</td><td>Custom domain, light traffic</td></tr>
+      <tr><td>Basic</td><td>$15</td><td>Marketing sites</td></tr>
+      <tr><td>Pro</td><td>$30</td><td>Growing startups</td></tr>
+      <tr><td>Business</td><td>$200+</td><td>Bigger teams</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Choose Framer if you are a startup launching a marketing site with strong visual identity, like the design-tool-first workflow, and want fast publishing with great animation tooling. Avoid Framer if you need ecommerce, a deep CMS, or B2B portal features.</p>
+
+  <h3>Closest Alternatives to Framer</h3>
+  <ul>
+    <li><strong>Webflow</strong> for richer CMS and ecommerce</li>
+    <li><strong>Next.js</strong> for full code control</li>
+    <li><strong>Squarespace</strong> for simpler workflows</li>
+  </ul>
+
+  <h2 id="headless">11. Headless Commerce (Shopify Hydrogen, commercetools, Medusa)</h2>
+
+  <p>Headless commerce separates the storefront (frontend) from the commerce engine (backend). This unlocks custom UX while keeping a managed backend.</p>
+
+  <h3>Key Options</h3>
+
+  <h4>Shopify Hydrogen + Oxygen</h4>
+  <ul>
+    <li>Hydrogen: free open-source React/Remix framework</li>
+    <li>Oxygen: Shopify's hosting (free on Plus, included)</li>
+    <li>Requires Shopify backend ($29 to $2,300+/mo)</li>
+    <li>Implementation: $30,000 to $250,000</li>
+  </ul>
+
+  <h4>commercetools</h4>
+  <ul>
+    <li>Enterprise composable commerce platform</li>
+    <li>Pricing: $50,000 to $500,000+/yr</li>
+    <li>Used by Audi, NFL Shop, Sephora</li>
+    <li>Implementation: $200,000 to $2M+</li>
+  </ul>
+
+  <h4>Medusa</h4>
+  <ul>
+    <li>Open-source headless commerce (Node.js)</li>
+    <li>Self-hosted: $50 to $1,000/mo infrastructure</li>
+    <li>Implementation: $20,000 to $150,000</li>
+    <li>Strong for unique B2B logic</li>
+  </ul>
+
+  <p><strong>Saleor, Vendure, Swell, Crystallize</strong> are other open-source or low-cost headless options worth evaluating.</p>
+
+  <p>Choose headless if you need custom storefront UX that platforms cannot deliver, want to swap frontend frameworks without re-platforming commerce, need multi-channel commerce (web + mobile app + POS + voice), and have engineering capacity. Avoid headless if you have under $5M revenue and a small team, speed to market matters more than long-term flexibility, or your use case is standard ecommerce.</p>
+
+  <h2 id="master-table">12. Master Comparison Table</h2>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Starting Price</th>
+        <th>B2B Suitability</th>
+        <th>B2C Suitability</th>
+        <th>Ease of Use</th>
+        <th>Scalability</th>
+        <th>First-Year TCO (Small Business)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>WordPress + WooCommerce</td><td>$100/yr</td><td>High (with plugins)</td><td>Medium</td><td>Medium</td><td>Mid-Size</td><td>$1,500 to $8,000</td></tr>
+      <tr><td>Shopify Basic-Advanced</td><td>$29-299/mo</td><td>Medium</td><td>Very High</td><td>Very High</td><td>Mid-Size</td><td>$3,000 to $12,000</td></tr>
+      <tr><td>Shopify Plus</td><td>$2,300/mo+</td><td>High (native B2B)</td><td>Very High</td><td>High</td><td>Enterprise</td><td>$40,000 to $150,000</td></tr>
+      <tr><td>Custom Code</td><td>Project-based</td><td>Very High</td><td>Very High</td><td>Low</td><td>Unlimited</td><td>$8,000 to $80,000</td></tr>
+      <tr><td>Wix</td><td>$17 to $159/mo</td><td>Low</td><td>Medium</td><td>Very High</td><td>Small</td><td>$500 to $3,000</td></tr>
+      <tr><td>Squarespace</td><td>$16 to $52/mo</td><td>Very Low</td><td>Medium</td><td>Very High</td><td>Small</td><td>$400 to $2,500</td></tr>
+      <tr><td>Webflow</td><td>$14 to $212/mo</td><td>Medium (marketing)</td><td>Medium</td><td>Medium</td><td>Mid-Size</td><td>$1,500 to $15,000</td></tr>
+      <tr><td>BigCommerce</td><td>$29 to $400+/mo</td><td>Very High</td><td>High</td><td>High</td><td>Enterprise</td><td>$2,000 to $25,000</td></tr>
+      <tr><td>Adobe Commerce</td><td>$22,000/yr+</td><td>Very High</td><td>Very High</td><td>Low</td><td>Unlimited</td><td>$50,000 to $500,000</td></tr>
+      <tr><td>Framer</td><td>$5 to $200+/mo</td><td>Low</td><td>Low (marketing only)</td><td>High</td><td>Small to Mid</td><td>$500 to $4,000</td></tr>
+      <tr><td>Headless Commerce</td><td>Varies widely</td><td>Very High</td><td>Very High</td><td>Very Low</td><td>Unlimited</td><td>$25,000 to $300,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="b2b-features">13. B2B-Specific Feature Comparison</h2>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead>
+      <tr><th>Feature</th><th>WooCommerce</th><th>Shopify Plus</th><th>BigCommerce</th><th>Adobe Commerce</th><th>Custom Code</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Customer-specific catalogs</td><td>Plugin</td><td>Native</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>Quantity break pricing</td><td>Plugin</td><td>Native</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>Quote requests with approval</td><td>Plugin</td><td>Native</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>Net terms payment</td><td>Plugin</td><td>App</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>Multi-user company accounts</td><td>Plugin</td><td>Native</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>ERP/CRM integrations</td><td>Plugin</td><td>App ecosystem</td><td>App ecosystem</td><td>Native</td><td>API integration</td></tr>
+      <tr><td>Tax exemption certificates</td><td>Plugin</td><td>Avalara/TaxJar</td><td>Native</td><td>Native</td><td>Build it</td></tr>
+      <tr><td>Punchout catalog support</td><td>Rare plugin</td><td>Plus only</td><td>Enterprise</td><td>Native</td><td>Build it</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="decision">14. Decision Framework: How to Pick the Right Platform</h2>
+
+  <p>Ask these 7 questions in order. The answer to question 1 narrows the field most.</p>
+
+  <h3>Question 1: B2B or B2C?</h3>
+  <ul>
+    <li>B2B with account-driven workflows: BigCommerce, Shopify Plus, Adobe Commerce, or Custom</li>
+    <li>B2C with direct selling: Shopify, BigCommerce, WooCommerce, Custom</li>
+  </ul>
+
+  <h3>Question 2: What is your 12-month revenue target?</h3>
+  <ul>
+    <li>Under $200,000: Shopify Basic, WooCommerce, BigCommerce Standard</li>
+    <li>$200,000 to $2M: Shopify, WooCommerce with managed hosting, BigCommerce Plus</li>
+    <li>$2M to $10M: Shopify Advanced, BigCommerce Pro, Shopify Plus on the cusp</li>
+    <li>$10M to $50M: Shopify Plus, BigCommerce Enterprise</li>
+    <li>$50M+: Adobe Commerce, headless, custom</li>
+  </ul>
+
+  <h3>Question 3: How much custom logic does your business need?</h3>
+  <ul>
+    <li>Minimal: any SaaS platform works</li>
+    <li>Moderate: Shopify Plus, BigCommerce, WooCommerce</li>
+    <li>Heavy: Custom code, headless commerce, Adobe Commerce</li>
+  </ul>
+
+  <h3>Question 4: How many SKUs or product variants will you handle?</h3>
+  <ul>
+    <li>Under 100: any platform</li>
+    <li>100 to 2,000: most platforms handle this fine</li>
+    <li>2,000 to 20,000: Shopify Plus, BigCommerce, Adobe, custom</li>
+    <li>20,000+: Adobe Commerce, custom, headless</li>
+  </ul>
+
+  <h3>Question 5: How content-heavy is your strategy?</h3>
+  <ul>
+    <li>Heavy (1,000+ blog posts, complex SEO): WordPress wins</li>
+    <li>Moderate: Webflow, Shopify with blog</li>
+    <li>Light: any</li>
+  </ul>
+
+  <h3>Question 6: What is your team's technical capacity?</h3>
+  <ul>
+    <li>No technical staff: Shopify, Wix, Squarespace</li>
+    <li>One marketing-savvy person: Webflow, Framer, Shopify</li>
+    <li>Junior developer: WordPress, BigCommerce, Shopify</li>
+    <li>Senior dev team: Custom code, headless, Adobe Commerce</li>
+  </ul>
+
+  <h3>Question 7: What is your total 3-year budget?</h3>
+  <ul>
+    <li>Under $10,000: Shopify Basic, Wix, Squarespace, WooCommerce DIY</li>
+    <li>$10,000 to $50,000: Shopify Advanced, BigCommerce, WooCommerce with agency, Webflow</li>
+    <li>$50,000 to $250,000: Shopify Plus, BigCommerce Enterprise, custom mid-build</li>
+    <li>$250,000+: Adobe Commerce, custom enterprise, headless</li>
+  </ul>
+
+  <h2 id="budget">15. Budget-Based Recommendations</h2>
+
+  <h3>Under $500 First Year</h3>
+  <ul>
+    <li>Wix Light or Squarespace Personal for a simple service site</li>
+    <li>Shopify Starter to test ecommerce with a link-in-bio shop</li>
+    <li>DIY required</li>
+  </ul>
+
+  <h3>$500 to $5,000 First Year</h3>
+  <ul>
+    <li>Shopify Basic + 2 paid apps for a launching D2C brand</li>
+    <li>WooCommerce on managed hosting with freelancer setup</li>
+    <li>Webflow Basic + designer template for a marketing site</li>
+    <li>BigCommerce Standard for B2C or light B2B</li>
+  </ul>
+
+  <h3>$5,000 to $50,000 First Year</h3>
+  <ul>
+    <li>Shopify or Advanced + custom theme for an established B2C brand</li>
+    <li>WooCommerce with agency build for content-heavy B2B</li>
+    <li>BigCommerce Pro with B2B features for mid-size B2B</li>
+    <li>Custom Next.js marketing site with India-based agency</li>
+  </ul>
+
+  <h3>$50,000+ First Year</h3>
+  <ul>
+    <li>Shopify Plus with custom theme and integration work</li>
+    <li>BigCommerce Enterprise B2B for distributor-style businesses</li>
+    <li>Adobe Commerce Open Source with dedicated agency</li>
+    <li>Custom code MERN or Laravel for unique workflows</li>
+    <li>Headless commerce with Hydrogen or Medusa for premium UX</li>
+  </ul>
+
+  <h2 id="verdicts">16. Final Verdicts and Future Trends</h2>
+
+  <h3>For B2B businesses in 2026</h3>
+  <ul>
+    <li><strong>Best overall:</strong> BigCommerce Pro or Enterprise. Native B2B features, lower TCO than Shopify Plus, multi-storefront support.</li>
+    <li><strong>Best for content-driven B2B lead gen:</strong> WordPress with custom theme and lead capture tools. Content marketing remains the highest-ROI B2B channel.</li>
+    <li><strong>Best for enterprise B2B with complex catalogs:</strong> Adobe Commerce Cloud or headless commercetools.</li>
+    <li><strong>Best for unique workflows:</strong> Custom code on Next.js or Laravel with a strong agency partner.</li>
+  </ul>
+
+  <h3>For B2C businesses in 2026</h3>
+  <ul>
+    <li><strong>Best overall:</strong> Shopify. Time-to-market, app ecosystem, payment infrastructure, and partner network are unmatched.</li>
+    <li><strong>Best for high-revenue brands:</strong> Shopify Plus with Hydrogen for custom storefront UX.</li>
+    <li><strong>Best budget-conscious launch:</strong> WooCommerce DIY or Shopify Basic. Both can take a brand from zero to $1M revenue.</li>
+    <li><strong>Best for design-forward brands:</strong> Webflow Ecommerce or Shopify with a custom theme by a Shopify Expert.</li>
+  </ul>
+
+  <h3>Future Trends to Watch</h3>
+  <ul>
+    <li><strong>AI-assisted builders:</strong> Wix ADI, Shopify Magic, Webflow AI are reducing setup time from days to hours.</li>
+    <li><strong>Composable commerce:</strong> commercetools, Medusa, Saleor are gaining market share as enterprises move away from monolithic platforms.</li>
+    <li><strong>Headless adoption:</strong> Brands above $5M revenue are increasingly going headless to control UX while keeping backend simple.</li>
+    <li><strong>Indian and SE Asian platforms:</strong> Vinkulin, GoKwik, Pickrr-powered checkouts are reshaping the Indian D2C tech stack.</li>
+    <li><strong>Embedded payments and BNPL:</strong> All major platforms now support Klarna, Afterpay, Razorpay, Simpl natively.</li>
+    <li><strong>Privacy-first analytics:</strong> Brands are adopting Plausible, PostHog, and first-party data tools alongside or instead of GA4.</li>
+  </ul>
+
+  <p>For our deeper take on what these platforms cost in India specifically, see our <a href="/blog/website-development-company-india-cost-timeline-2026">website development cost and timeline guide for India 2026</a>. For ecommerce-specific budget planning, read <a href="/blog/digital-marketing-cost-india-2026">digital marketing cost in India 2026</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Choosing the Right Platform?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we have built and migrated websites across every major platform listed above. We help founders and business owners pick the platform that matches their revenue stage, technical capacity, and growth horizon, then we deliver the build with realistic timelines and transparent pricing.</p>
+      <div class="mdl-cta-services">
+        <span>&#10003; B2B Ecommerce Builds</span>
+        <span>&#10003; D2C Shopify Setup</span>
+        <span>&#10003; Custom Next.js Apps</span>
+        <span>&#10003; WooCommerce Development</span>
+        <span>&#10003; Platform Migrations</span>
+        <span>&#10003; Headless Commerce Strategy</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Book a Free Platform Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. 30 minute call with senior strategist.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing and ecommerce systems for businesses across India and 12+ countries. I write about SEO, AI automation, web development, and growth strategy that I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>What is the cheapest way to launch a B2C ecommerce website in 2026?</h3>
+      <p>The cheapest legitimate path is Shopify Starter at $5/mo (link-in-bio), Wix Light at $17/mo (full site), or DIY WooCommerce at $100 to $300 for the first year. For a full B2C launch with real functionality, plan $1,500 to $5,000 in the first year covering hosting, theme, apps, and 1 to 2 weeks of setup labor.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much does a B2B ecommerce website cost in India?</h3>
+      <p>A small B2B website on WooCommerce built by an Indian freelancer ranges from INR 1.5 lakh to 6 lakh ($1,800 to $7,200). A mid-size B2B portal with customer accounts and ERP sync built by an Indian agency runs INR 8 lakh to 35 lakh ($10,000 to $42,000). Enterprise builds with custom code or Adobe Commerce start at INR 35 lakh ($42,000) and exceed INR 2 crore ($240,000) for complex cases.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Is Shopify cheaper than custom code in the long run?</h3>
+      <p>For under $5M annual revenue, Shopify is almost always cheaper than custom code. The platform fees plus apps usually total $10,000 to $80,000 per year, while comparable custom code requires $60,000 to $300,000 per year in developer salaries. Above $20M revenue or with very custom workflows, custom code or headless can become cost-competitive and may pay off through better conversion.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is the difference between Shopify and Shopify Plus?</h3>
+      <p>Shopify (Basic, Shopify, Advanced) is the standard tier ranging from $29 to $299/mo. Shopify Plus starts at $2,300/mo and unlocks checkout customization, native B2B features (company accounts, customer-specific catalogs, draft orders), Launchpad scheduling, scripts, and a dedicated launch manager. Plus is typically chosen by brands above $5M annual revenue or with B2B requirements.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can WordPress handle large B2B catalogs?</h3>
+      <p>WordPress with WooCommerce performs well up to 5,000 to 10,000 SKUs on solid managed hosting. Past that, performance degrades unless significant custom engineering (object caching, search offloading to Algolia or Elasticsearch, custom database indexes) is invested. For 20,000+ SKU B2B catalogs, BigCommerce, Adobe Commerce, or custom code on Next.js with Postgres typically outperform WordPress.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much should I budget for ongoing website maintenance?</h3>
+      <p>Plan 15% to 25% of the initial build cost per year for ongoing maintenance, security patches, plugin updates, and small feature work. For SaaS platforms like Shopify, plan $200 to $2,000 per month for apps and a freelancer. For custom code, plan $2,000 to $30,000 per month for ongoing developer time depending on team size. Cutting maintenance budgets is the top reason sites become slow, insecure, or break under traffic spikes.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is headless commerce and is it worth the cost?</h3>
+      <p>Headless commerce separates the storefront from the commerce backend, letting you build custom frontends (web, mobile app, POS, kiosk) against the same product, order, and customer data. It is worth the cost when revenue is above $5M, you need custom UX that platforms cannot deliver, or you sell across multiple channels. For most businesses under $5M, headless adds complexity without meaningful gain.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does it take to build a B2B website on each platform?</h3>
+      <p>Realistic timelines for a mid-size B2B build: WordPress 6 to 12 weeks, Shopify Plus B2B 8 to 16 weeks, BigCommerce 6 to 14 weeks, Adobe Commerce 16 to 40 weeks, custom code 12 to 36 weeks. Quote requests, ERP integration, and customer-specific pricing add 4 to 12 weeks regardless of platform. Plan 50% buffer over any agency timeline estimate.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Do I need a developer for Shopify or BigCommerce?</h3>
+      <p>For a basic launch, no. Both Shopify and BigCommerce can be set up by a non-technical founder in 1 to 3 days using free or premium themes. For a polished brand, custom B2B features, integrations with ERP/CRM, or unique workflows, plan for a Shopify Expert or BigCommerce Partner. Hourly rates: $50 to $250 per hour depending on region and specialization. Most brands spend $5,000 to $30,000 on expert work in year one beyond the platform fees.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Should I migrate from WordPress to Shopify if my store is growing?</h3>
+      <p>Migrate if WooCommerce performance is hurting conversion, you spend more than 4 hours per month on security and updates, you struggle to find reliable WordPress developers, or you need built-in multi-currency and tax. Stay if content marketing drives most revenue and your setup is stable. Migration cost ranges from $5,000 to $40,000 depending on store size and customizations.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Which platform has the best SEO out of the box?</h3>
+      <p>WordPress remains the SEO leader due to its content flexibility and Yoast/Rank Math plugins. Shopify and BigCommerce have improved significantly and now offer competitive on-page SEO. Webflow and Framer have strong technical SEO foundations. Wix and Squarespace have caught up in 2026 but still trail WordPress for content-heavy SEO strategies. The platform matters less than the content strategy, internal linking, and technical execution.</p>
+    </div>
+  </section>
+
+</article>

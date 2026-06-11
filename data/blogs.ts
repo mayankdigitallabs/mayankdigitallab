@@ -13,6 +13,17 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "b2b-vs-b2c-website-cost-comparison-2026",
+    title: "B2B vs B2C Website Cost in 2026: WordPress, Shopify, Custom Code & Global Platforms Compared",
+    description: "WordPress, Shopify, custom code, BigCommerce, Magento, Webflow compared. Real B2B vs B2C website cost, hidden fees, and total ownership numbers for 2026.",
+    date: "2026-06-12",
+    category: "Web Development",
+    readTime: "30 min read",
+    keywords: ["b2b website development cost", "b2c website development cost", "wordpress vs shopify cost", "custom code website cost", "bigcommerce vs shopify b2b", "magento adobe commerce pricing", "webflow vs framer cost", "wix studio pricing 2026", "headless commerce cost", "shopify plus pricing 2026", "b2b ecommerce platform comparison", "website development cost india", "ecommerce platform pricing 2026"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "how-to-get-google-sitelinks",
     title: "8 Ways to Get Google Sitelinks Fast: SEO Guide for 2026",
     description: "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
