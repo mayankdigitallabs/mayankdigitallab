@@ -13,6 +13,17 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "digital-marketing-agency-gurugram-pricing-guide-2026",
+    title: "How to Choose a Digital Marketing Agency in Gurugram: 2026 Checklist and Pricing Guide",
+    description: "Real 2026 pricing for Gurugram digital marketing agencies: SEO, Google Ads, social. 10-point checklist, red flags, and Delhi vs Noida cost comparison inside.",
+    date: "2026-06-12",
+    category: "Local SEO",
+    readTime: "18 min read",
+    keywords: ["digital marketing agency in gurugram", "best digital marketing company gurugram", "seo agency gurugram", "digital marketing services gurugram price", "digital marketing cost gurugram", "gurugram ppc agency pricing", "social media marketing gurugram cost", "hire digital marketing agency gurgaon", "google ads agency gurugram price", "digital marketing freelancer gurugram", "small business digital marketing gurugram", "delhi vs gurugram vs noida agency pricing", "digital marketing retainer india"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "b2b-vs-b2c-website-cost-comparison-2026",
     title: "B2B vs B2C Website Cost 2026: 11 Platforms Compared (Shopify, WordPress, Custom Code & More)",
     description: "B2B builds cost $5K to $500K, B2C from $1.5K. Compare 11 platforms: Shopify, WordPress, BigCommerce, Magento, custom code with real 2026 prices and fees.",
