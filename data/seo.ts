@@ -130,6 +130,11 @@ export const internalLinkGroups = {
   home: [
     { label: "Explore Services", href: "/services", description: "See full delivery scope across web, SEO, ads, and automation." },
     { label: "Compare Pricing Plans", href: "/pricing", description: "Review package tiers, inclusions, and support options." },
+    { label: "About Mayank Digital Labs", href: "/about", description: "Meet the founder, our process, and why brands choose us." },
+    { label: "SEO Agency in Gurugram", href: "/seo-agency-gurugram", description: "Rank higher on Google with technical, on-page, and off-page SEO." },
+    { label: "Google Ads Agency in Gurugram", href: "/google-ads-agency-gurugram", description: "Performance PPC campaigns built for lower CPL and higher ROAS." },
+    { label: "Client Testimonials", href: "/testimonials", description: "Verified client feedback across web, SEO, and paid media projects." },
+    { label: "Frequently Asked Questions", href: "/faqs", description: "Answers on process, pricing, timelines, and how we work." },
     {
       label: "AI Agent Pricing",
       href: "/pricing?category=ai-agent-automation",

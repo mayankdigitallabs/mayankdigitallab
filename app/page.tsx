@@ -703,7 +703,31 @@ export default function HomePage() {
             description="Based in Gurugram, we serve growing businesses across Delhi NCR with SEO, Google Ads, web development, and AI automation. Local knowledge, measurable results."
             dark
           />
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          {/* Featured Gurugram service tiles — sitelink boost for high-priority commercial pages */}
+          <div className="mt-10 grid gap-4 sm:grid-cols-2">
+            <Link
+              href="/seo-agency-gurugram"
+              className="group flex items-start gap-4 rounded-2xl border border-brand-400/40 bg-brand-500/10 p-5 transition hover:border-brand-300 hover:bg-brand-500/15"
+            >
+              <div className="flex-1">
+                <p className="font-heading text-lg font-semibold text-white group-hover:text-brand-200">SEO Agency in Gurugram</p>
+                <p className="mt-1 text-sm text-slate-300">Technical, on-page and off-page SEO for Gurugram businesses. Rank for high-intent local searches.</p>
+              </div>
+              <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-brand-300 transition group-hover:translate-x-0.5" />
+            </Link>
+            <Link
+              href="/google-ads-agency-gurugram"
+              className="group flex items-start gap-4 rounded-2xl border border-brand-400/40 bg-brand-500/10 p-5 transition hover:border-brand-300 hover:bg-brand-500/15"
+            >
+              <div className="flex-1">
+                <p className="font-heading text-lg font-semibold text-white group-hover:text-brand-200">Google Ads Agency in Gurugram</p>
+                <p className="mt-1 text-sm text-slate-300">Search + Performance Max campaigns built for lower CPL and predictable lead flow.</p>
+              </div>
+              <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-brand-300 transition group-hover:translate-x-0.5" />
+            </Link>
+          </div>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {[
               { city: "Gurugram", href: "/digital-marketing-agency-gurugram", desc: "Our home base. SEO, ads and AI for Gurugram businesses." },
               { city: "Delhi", href: "/digital-marketing-delhi", desc: "Full-service digital marketing across the capital." },
