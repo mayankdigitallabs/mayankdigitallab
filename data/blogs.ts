@@ -12,6 +12,17 @@
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "how-to-get-google-sitelinks",
+    title: "How to Get Your Website Pages to Appear as Google Sitelinks",
+    description: "Learn how Google sitelinks work and 8 proven steps to get sitelinks for your website. Internal links, schema, sitemap, and indexing tips for India 2026.",
+    date: "2026-06-12",
+    category: "SEO",
+    readTime: "8 min read",
+    keywords: ["google sitelinks", "how to get sitelinks", "sitelinks seo", "google search sitelinks", "internal linking seo", "sitelinks india", "seo agency india"],
+    featured: true,
+    published: true,
+  },
   // ── SCHEDULED: May 30 ─────────────────────────────────────────────
   {
     slug: "ai-scholarship-finder-students-2026",
