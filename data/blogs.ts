@@ -14,12 +14,12 @@
 export const blogPosts: BlogPost[] = [
   {
     slug: "b2b-vs-b2c-website-cost-comparison-2026",
-    title: "B2B vs B2C Website Cost in 2026: WordPress, Shopify, Custom Code & Global Platforms Compared",
-    description: "WordPress, Shopify, custom code, BigCommerce, Magento, Webflow compared. Real B2B vs B2C website cost, hidden fees, and total ownership numbers for 2026.",
+    title: "B2B vs B2C Website Cost 2026: 11 Platforms Compared (Shopify, WordPress, Custom Code & More)",
+    description: "B2B builds cost $5K to $500K, B2C from $1.5K. Compare 11 platforms: Shopify, WordPress, BigCommerce, Magento, custom code with real 2026 prices and fees.",
     date: "2026-06-12",
     category: "Web Development",
     readTime: "30 min read",
-    keywords: ["b2b website development cost", "b2c website development cost", "wordpress vs shopify cost", "custom code website cost", "bigcommerce vs shopify b2b", "magento adobe commerce pricing", "webflow vs framer cost", "wix studio pricing 2026", "headless commerce cost", "shopify plus pricing 2026", "b2b ecommerce platform comparison", "website development cost india", "ecommerce platform pricing 2026"],
+    keywords: ["shopify vs wordpress cost 2026", "b2b website development cost 2026", "b2c website development cost 2026", "ecommerce platform comparison 2026", "shopify plus pricing 2026", "bigcommerce vs shopify b2b", "magento adobe commerce pricing", "custom code website cost", "wordpress vs shopify 2026", "headless commerce cost 2026", "website development cost india", "webflow vs framer 2026", "wix studio pricing 2026", "best ecommerce platform 2026", "ecommerce website cost comparison"],
     featured: true,
     published: true,
   },
