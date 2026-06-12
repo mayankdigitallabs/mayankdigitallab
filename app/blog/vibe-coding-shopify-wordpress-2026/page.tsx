@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/8636614/pexels-photo-8636614.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "AI vibe coding for Shopify and WordPress development",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     description:
       "Vibe coding guide for Shopify & WordPress 2026: Claude Code, Cursor, Bolt, MCP, APIs, headless setups. Every connection method, costs in INR, and when to hire help.",
     images: [
-      "https://images.pexels.com/photos/8636614/pexels-photo-8636614.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

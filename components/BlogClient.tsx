@@ -18,7 +18,7 @@ interface BlogClientProps {
 const coverImages: Record<string, string> = {
   // AI agent automation dashboard for small business
   "ai-agents-for-small-business-india-2026":
-    "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/7681731/pexels-photo-7681731.jpeg?auto=compress&cs=tinysrgb&w=800",
   // WordPress vs Shopify vs Custom Code comparison
   "wordpress-vs-shopify-vs-custom-code-india-2026":
     "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -27,10 +27,10 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/6963944/pexels-photo-6963944.jpeg?auto=compress&cs=tinysrgb&w=800",
   // AI vibe coding for Shopify and WordPress
   "vibe-coding-shopify-wordpress-2026":
-    "https://images.pexels.com/photos/8636614/pexels-photo-8636614.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Founder comparing pricing on laptop with checklist
+    "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team comparing digital marketing agency pricing on laptop
   "digital-marketing-agency-gurugram-pricing-guide-2026":
-    "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3183188/pexels-photo-3183188.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Business team comparing platform pricing on laptops
   "b2b-vs-b2c-website-cost-comparison-2026":
     "https://images.pexels.com/photos/669996/pexels-photo-669996.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -854,7 +854,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Laptop showing website design - cost guide India
   "website-redesign-cost-india-2026":
-    "https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/196643/pexels-photo-196643.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Analytics dashboard on laptop - Google Ads budget guide India
   "google-ads-budget-guide-india-2026":
     "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",

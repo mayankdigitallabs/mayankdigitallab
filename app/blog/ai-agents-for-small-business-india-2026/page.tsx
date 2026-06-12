@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/7681731/pexels-photo-7681731.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "AI agent automation for Indian small businesses",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     description:
       "Real AI agent use cases for Indian small businesses: cost from INR 49,999 setup, monthly INR 14,999. ROI math, 7 industry examples, DIY vs agency compared.",
     images: [
-      "https://images.pexels.com/photos/8438918/pexels-photo-8438918.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/7681731/pexels-photo-7681731.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

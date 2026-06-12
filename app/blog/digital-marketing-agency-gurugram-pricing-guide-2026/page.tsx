@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3183188/pexels-photo-3183188.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Founder comparing digital marketing agency pricing in Gurugram on laptop with checklist",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description:
       "Real 2026 pricing for Gurugram digital marketing agencies: SEO, Google Ads, social. 10-point checklist, red flags, and Delhi vs Noida cost comparison inside.",
     images: [
-      "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3183188/pexels-photo-3183188.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

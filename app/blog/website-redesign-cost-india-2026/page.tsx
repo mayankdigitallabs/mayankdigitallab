@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/196643/pexels-photo-196643.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "website redesign cost India - developer working on redesign",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Find out what a website redesign costs in India in 2026. Prices for freelancers, mid agencies, and custom builds, plus what is included and what to ask.",
     images: [
-      "https://images.pexels.com/photos/2678066/pexels-photo-2678066.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/196643/pexels-photo-196643.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
