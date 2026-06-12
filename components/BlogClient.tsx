@@ -825,18 +825,18 @@ const coverImages: Record<string, string> = {
   // Coins and calculator on desk - digital marketing cost India
   "digital-marketing-cost-india-2026":
     "https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Business team reviewing agency proposal - choose digital marketing agency Gurugram
+  // Diverse team collaborating on digital marketing strategies - choose agency Gurugram
   "choose-digital-marketing-agency-gurugram-2026":
-    "https://images.pexels.com/photos/5799538/pexels-photo-5799538.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/6476260/pexels-photo-6476260.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Search bar and ads comparison on screen - SEO vs Google Ads
   "seo-vs-google-ads-which-is-better-2026":
     "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Upward growth chart - how long SEO takes results India
   "how-long-seo-takes-results-india-2026":
     "https://images.pexels.com/photos/735911/pexels-photo-735911.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Client and agency team in first meeting - what to expect 90 days
+  // Hands analyzing marketing data on laptop - what to expect 90 days
   "what-to-expect-digital-marketing-agency-90-days":
-    "https://images.pexels.com/photos/1587014/pexels-photo-1587014.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/7651801/pexels-photo-7651801.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Google and Meta ads platforms on laptop - Google Ads vs Meta Ads India
   "google-ads-vs-meta-ads-india-2026":
     "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -854,7 +854,7 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Laptop showing website design - cost guide India
   "website-redesign-cost-india-2026":
-    "https://images.pexels.com/photos/196643/pexels-photo-196643.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/326514/pexels-photo-326514.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Analytics dashboard on laptop - Google Ads budget guide India
   "google-ads-budget-guide-india-2026":
     "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",

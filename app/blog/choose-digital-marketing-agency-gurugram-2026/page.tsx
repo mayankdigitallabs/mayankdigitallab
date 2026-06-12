@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/6476260/pexels-photo-6476260.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Business team choosing a digital marketing agency in Gurugram",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "How to Choose a Digital Marketing Agency in Gurugram 2026",
     description: "How to choose a digital marketing agency in Gurugram: 7 questions to ask, red flags to avoid and what real results look like. Free agency audit checklist 2026.",
     images: [
-      "https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/6476260/pexels-photo-6476260.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
     creator: "@mayankdigitallabs",
   },
