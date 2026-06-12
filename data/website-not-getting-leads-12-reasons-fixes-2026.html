@@ -1,0 +1,479 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0; }
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-toc { background: var(--accent-light); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 32px 0 40px; }
+.mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+.mdl-toc ol { margin: 0 0 0 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-table-wrap { overflow-x: auto; margin: 24px 0; border-radius: 8px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 600px; }
+th { background: var(--brown-dark); color: var(--cream); padding: 12px 14px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.5px; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+tr:nth-child(even) td { background: var(--accent-light); }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/website-not-getting-leads-12-reasons-fixes-2026#article",
+      "headline": "Website Not Getting Leads? 12 Reasons Why and How to Fix Each One (2026)",
+      "description": "Website not generating leads in 2026? 12 specific reasons with free diagnostic tools (GSC, PageSpeed, GA4) and exact fixes. Self-audit checklist inside.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/6963944/pexels-photo-6963944.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Person", "name": "Mayank Kumar Prajapati", "url": "https://www.mayankdigitallabs.in/about", "jobTitle": "Founder, Mayank Digital Labs", "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"] },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" } },
+      "datePublished": "2026-06-12T17:00:00+05:30",
+      "dateModified": "2026-06-12T17:00:00+05:30",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/website-not-getting-leads-12-reasons-fixes-2026" },
+      "inLanguage": "en", "wordCount": 3745, "timeRequired": "PT15M", "articleSection": "SEO",
+      "keywords": ["website not generating leads", "why is my website not getting traffic", "how to get leads from website india", "website conversion optimization", "low website traffic fix"]
+    },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "Website Not Getting Leads? 12 Fixes", "item": "https://www.mayankdigitallabs.in/blog/website-not-getting-leads-12-reasons-fixes-2026" }
+    ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Why is my website not getting any traffic in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "The most common reasons are: pages not indexed on Google, no SEO foundation, slow page load on mobile, and no active acquisition channel. Audit each of these systematically. A typical site fixing all 4 issues sees traffic 5 to 15x within 6 months." } },
+      { "@type": "Question", "name": "How long does it take to fix website lead generation?", "acceptedAnswer": { "@type": "Answer", "text": "Speed and indexing fixes show results in 1 to 4 weeks. Conversion fixes (CTAs, forms, trust signals) impact leads within 30 days. Content and SEO fixes take 3 to 9 months for full traffic recovery. Most businesses see meaningful lead increases within 60 to 120 days." } },
+      { "@type": "Question", "name": "How much does it cost to fix a website that is not generating leads?", "acceptedAnswer": { "@type": "Answer", "text": "DIY fixes cost only your time. Freelancer help for technical fixes runs INR 15,000 to 80,000. Agency-led improvement programs range INR 1.5 lakh to 8 lakh for a 90-day engagement. SEO retainers: INR 9,999 to 75,000/month. Complete rebuild: INR 60,000 to 5 lakh." } },
+      { "@type": "Question", "name": "Should I rebuild my website or just fix it?", "acceptedAnswer": { "@type": "Answer", "text": "Rebuild if the site is over 7 years old, uses outdated tech, has been hacked, is not mobile responsive, or you have made 50+ patchwork fixes. Fix if the foundation is solid and you have specific issues. Get an unbiased SEO audit before deciding." } },
+      { "@type": "Question", "name": "Can I use Google Analytics to find why my website is not getting leads?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open GA4. Check total monthly users, engagement time, conversion events, and source/medium breakdown. No organic traffic means SEO problem; no paid traffic means no ad spend; zero conversions means forms or CTAs broken." } },
+      { "@type": "Question", "name": "Is Google PageSpeed Insights free and reliable?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, PageSpeed Insights is free and official Google, the same data Google uses for ranking. Target mobile scores of 70+ and Core Web Vitals all in green. Improvements often correlate with improved rankings within 30 to 90 days." } },
+      { "@type": "Question", "name": "How do I know if my website is mobile-friendly?", "acceptedAnswer": { "@type": "Answer", "text": "Open your site on your phone. If anything looks broken or hard to use, you have a mobile problem. Use Google's Mobile-Friendly Test or Search Console's Mobile Usability report. Both are free." } },
+      { "@type": "Question", "name": "What is a Google Business Profile and how does it help leads?", "acceptedAnswer": { "@type": "Answer", "text": "Google Business Profile is a free business listing that appears when people search your business or services + location. It drives 30 to 60% of phone calls and direction clicks for local service businesses in India." } },
+      { "@type": "Question", "name": "How many blog posts should I have to get leads from my website?", "acceptedAnswer": { "@type": "Answer", "text": "Plan for at least 20 to 50 well-written blog posts targeting buyer-intent keywords, published over 12 months. Quality matters more than quantity: 30 deep 1,500-word posts beat 100 thin 300-word posts every time." } },
+      { "@type": "Question", "name": "What is the cheapest way to start getting leads from my website?", "acceptedAnswer": { "@type": "Answer", "text": "Three near-free actions: set up and optimize Google Business Profile, add a WhatsApp click-to-chat button and lead form to every page, publish 2 new helpful blog posts per month targeting long-tail keywords. Combined cost INR 0 to 5,000/month. Expected lead impact: 5 to 25 new inquiries per month within 90 days." } }
+    ]}
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> &rsaquo; </span><a href="/blog">Blog</a><span aria-hidden="true"> &rsaquo; </span><span>Website Not Getting Leads? 12 Fixes</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/6963944/pexels-photo-6963944.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Diagnosing why a website is not generating leads on laptop dashboard" width="1200" height="630" loading="eager" />
+    <p class="mdl-hero-caption">The diagnosis is almost never one big issue. It is 3 to 6 small problems that together choke off every lead.</p>
+  </div>
+
+  <h1>Website Not Getting Leads? 12 Reasons Why and How to Fix Each One (2026)</h1>
+
+  <div class="mdl-meta-bar">
+    <span>By</span> <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span> <span>Last reviewed</span> <time datetime="2026-06-12" class="mdl-meta-date">June 12, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span> <span>15 min read</span>
+  </div>
+
+  <p>You spent money on a website. You wait for leads. Nothing happens. Or worse, a trickle of contact form submissions that turn out to be spam.</p>
+
+  <p>This is the most common complaint from Indian business owners and founders. The diagnosis is almost never one big issue. It is a chain of 3 to 6 small problems that together choke off every potential lead. Fix them one at a time and traffic plus leads start moving within 30 to 90 days.</p>
+
+  <p>This guide walks through the 12 most common reasons websites do not generate leads, how to diagnose each one using free tools (Google Search Console, PageSpeed Insights, GA4), and the exact fix. A self-audit checklist at the end lets you score your site in 20 minutes.</p>
+
+  <h2>TL;DR Self-Audit Checklist</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Use this in the next 20 minutes.</strong> Score 1 point per fix. Score 9+ means fundamentals are solid. Score under 5 means your site is structurally broken and needs an SEO audit before further investment.</p>
+  </div>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Check</th><th>Score</th></tr></thead>
+    <tbody>
+      <tr><td>Page loads in under 3 seconds on mobile (PageSpeed Insights)</td><td>1</td></tr>
+      <tr><td>Site indexed in Google (site:yourdomain.com returns pages)</td><td>1</td></tr>
+      <tr><td>Every page has a unique title and meta description</td><td>1</td></tr>
+      <tr><td>Clear CTA visible above the fold on homepage</td><td>1</td></tr>
+      <tr><td>Lead form OR WhatsApp button visible on every page</td><td>1</td></tr>
+      <tr><td>Google Business Profile verified with photos and reviews</td><td>1</td></tr>
+      <tr><td>At least 10 blog posts published in the last 12 months</td><td>1</td></tr>
+      <tr><td>Mobile site works without horizontal scroll</td><td>1</td></tr>
+      <tr><td>Trust signals visible (testimonials, logos, certifications)</td><td>1</td></tr>
+      <tr><td>Keywords match what your customers actually search</td><td>1</td></tr>
+      <tr><td>Lead follow-up system in place (CRM or WhatsApp auto-reply)</td><td>1</td></tr>
+      <tr><td>Paid ads running OR strong organic traffic source</td><td>1</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>For a deeper analysis with specific recommendations, our <a href="/audits">SEO Audit Report (INR 1,999)</a> covers all 12 areas with a 48-hour turnaround.</p>
+
+  <h2>1. Page Loading Speed Is Too Slow</h2>
+
+  <p><strong>The Problem:</strong> If your site takes more than 3 seconds to load on mobile, 53% of visitors leave before it finishes. Google also ranks slow sites lower because Core Web Vitals (LCP, FID, CLS) are official ranking factors.</p>
+
+  <p><strong>How to Diagnose:</strong> Open <strong>PageSpeed Insights</strong> (free, pagespeed.web.dev). Enter your URL. Largest Contentful Paint should be under 2.5 seconds, First Input Delay under 100ms, Cumulative Layout Shift under 0.1.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Compress all images (TinyPNG, Squoosh) before uploading</li>
+    <li>Switch to WebP or AVIF image format</li>
+    <li>Install a caching plugin (WP Rocket for WordPress, free Shopify CDN)</li>
+    <li>Move hosting to a managed provider (Kinsta, WP Engine, Cloudways for WordPress)</li>
+    <li>Defer JavaScript and CSS that does not load above the fold</li>
+    <li>Use a CDN (Cloudflare Free works)</li>
+  </ol>
+  <p>Typical fix takes 2 to 8 hours of dev work. Expect speed score to rise from 30 to 75+ on mobile.</p>
+
+  <h2>2. The Site Is Not Indexed on Google</h2>
+
+  <p><strong>The Problem:</strong> Your pages do not exist in Google's index, so no organic traffic is possible. Common causes: accidental noindex tags, blocked robots.txt, no XML sitemap, broken canonical URLs.</p>
+
+  <p><strong>How to Diagnose:</strong></p>
+  <ol>
+    <li>Google search <code>site:yourdomain.com</code>. If fewer than half your pages appear, you have an indexing problem.</li>
+    <li>Open <strong>Google Search Console</strong> (free). Check Coverage report for excluded pages and errors.</li>
+    <li>Test individual URLs with the URL Inspection tool.</li>
+  </ol>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Submit your XML sitemap to Search Console</li>
+    <li>Remove any noindex tags from public pages</li>
+    <li>Fix robots.txt blocks</li>
+    <li>Set canonical URLs correctly</li>
+    <li>Request indexing for important pages via Search Console URL Inspection</li>
+  </ol>
+  <p>Allow 5 to 21 days for Google to recrawl after fixes.</p>
+
+  <h2>3. Weak or Missing Calls to Action</h2>
+
+  <p><strong>The Problem:</strong> Visitors land on a page and have no clear next step. CTAs that say "Submit" or "Click Here" or that hide below the fold convert 5 to 10x worse than specific action-oriented CTAs.</p>
+
+  <p><strong>How to Diagnose:</strong> Open your homepage on mobile. Without scrolling, can you identify exactly what you sell, one next step the visitor should take, and a visible button or contact option in the first screen? If any answer is no, your CTAs are weak.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Place a primary CTA button above the fold on every page</li>
+    <li>Use specific action-promise language ("Get a Free 30-Min SEO Audit" beats "Contact Us")</li>
+    <li>Pair primary CTA with a secondary low-commitment option</li>
+    <li>A/B test button colors only after copy is solid</li>
+    <li>Repeat CTA every 2 to 3 screens of content on long pages</li>
+  </ol>
+
+  <h2>4. No Lead Forms or WhatsApp Button</h2>
+
+  <p><strong>The Problem:</strong> Visitors who want to contact you cannot find how. Lead forms hidden on contact pages get 80% fewer submissions than forms placed inline on service pages and the homepage.</p>
+
+  <p><strong>How to Diagnose:</strong> Audit each main page. Count the number of conversion options on each. If any page has fewer than 2 (1 form + 1 WhatsApp/phone), it is leaking leads.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Add a sticky WhatsApp button (bottom-right) on every page</li>
+    <li>Embed a short lead form (name + phone + service interest) on service pages and homepage</li>
+    <li>Use a tool like Tally, Typeform, or HubSpot Forms for clean UX</li>
+    <li>Add a phone number in the header that mobile users can tap to call</li>
+    <li>Test forms weekly: a broken form is silent revenue loss</li>
+  </ol>
+
+  <h2>5. No Google Business Profile or Weak Local Listings</h2>
+
+  <p><strong>The Problem:</strong> For local service businesses in India (real estate, healthcare, retail, services), Google Business Profile drives 30 to 60% of phone calls. Without it, the local pack and Google Maps cannot rank you.</p>
+
+  <p><strong>How to Diagnose:</strong></p>
+  <ol>
+    <li>Search your business name + city. Does a Google Business Profile card appear?</li>
+    <li>Search "[your service] near me" or "[your service] in [city]". Are you in the local 3-pack?</li>
+    <li>Check your GBP listing for: verified status, photos, hours, services, reviews.</li>
+  </ol>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Claim or verify your Google Business Profile at business.google.com</li>
+    <li>Add 15+ photos (logo, exterior, interior, team, products, work in progress)</li>
+    <li>List all services with descriptions</li>
+    <li>Add posts weekly (offers, blog excerpts, project highlights)</li>
+    <li>Ask satisfied clients for Google reviews (target 25+ in first 6 months)</li>
+    <li>Add the GBP listing to JustDial, Sulekha, IndiaMART, MouthShut, Practo, Magicbricks</li>
+  </ol>
+
+  <h2>6. Thin Content or No Real Information</h2>
+
+  <p><strong>The Problem:</strong> Pages with under 300 words rank poorly. Pages that copy stock text compete with thousands of identical sites. Visitors leave because the content does not answer their actual questions.</p>
+
+  <p><strong>How to Diagnose:</strong> Audit each page. Count words. Check if the content answers what you sell, who it is for, how it works, what it costs (ranges), and why pick you over alternatives. Pages missing 3+ of these are thin.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Rewrite each main service page to 800 to 1,500 words</li>
+    <li>Add unique sections: pricing ranges, process, FAQ, case study snippets</li>
+    <li>Include images, infographics, or short videos</li>
+    <li>Use schema markup (Service, FAQ, Organization)</li>
+    <li>Update content every 3 to 6 months to keep dateModified fresh</li>
+  </ol>
+
+  <h2>7. No Blog or Content Marketing</h2>
+
+  <p><strong>The Problem:</strong> In 2026, Google rewards sites that publish regular, original, helpful content. A site with 5 service pages and zero blog posts has almost no chance to rank for anything beyond branded queries.</p>
+
+  <p><strong>How to Diagnose:</strong> Check your blog. Count posts published in the last 12 months. If under 10, your content engine is too slow to compete.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Publish 2 to 4 blog posts per month minimum</li>
+    <li>Target long-tail queries your customers search (use Ahrefs, SEMrush, or Google's "People Also Ask")</li>
+    <li>Each post 1,500 to 2,500 words for technical topics, 800 to 1,200 for local/service topics</li>
+    <li>Internal link from blog posts to service pages with anchor text</li>
+    <li>Refresh top posts every 6 months for freshness signals</li>
+  </ol>
+
+  <h2>8. Mobile Site Issues</h2>
+
+  <p><strong>The Problem:</strong> 70% of Indian web traffic is mobile in 2026. If buttons are too small, text overflows, images break, or forms are hard to fill on mobile, you lose the majority of potential leads.</p>
+
+  <p><strong>How to Diagnose:</strong> Open your site on your phone. Try to read text without zooming, tap buttons without overlap, fill a form, scroll a table. Check Google Search Console for "Mobile Usability" errors.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Switch to a mobile-first theme or rebuild on a responsive framework</li>
+    <li>Set minimum tap target size: 48px x 48px for buttons</li>
+    <li>Use 16px+ font size for body text</li>
+    <li>Test forms with thumb-only input</li>
+    <li>Compress hero images so they load in under 2 seconds on 4G</li>
+  </ol>
+
+  <h2>9. No Trust Signals</h2>
+
+  <p><strong>The Problem:</strong> First-time visitors do not know if you are legitimate. Without trust signals, even good traffic does not convert. Indian buyers especially want to see real reviews, real people, and proof of past work.</p>
+
+  <p><strong>How to Diagnose:</strong> Look at each main page. Count visible trust elements: client logos, testimonials, case studies, awards, years in business, number of clients, Google reviews. Less than 4 visible elements per page = trust gap.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Add a logo strip with 6 to 10 recognizable client or partner logos</li>
+    <li>Embed 3 to 5 testimonials with photos and full names on homepage and service pages</li>
+    <li>Publish 2 to 5 detailed case studies with metrics</li>
+    <li>Display certifications (Google Partner, Meta Business Partner, ISO)</li>
+    <li>Add "X happy clients" or "Y projects delivered" stat blocks</li>
+    <li>Link to verified Google reviews and Clutch listings</li>
+  </ol>
+
+  <h2>10. Wrong Keywords (Targeting What Nobody Searches)</h2>
+
+  <p><strong>The Problem:</strong> You optimize for "premium quality solutions" when customers actually search "cheap SEO in Delhi" or "best digital marketing agency near me". Misaligned keywords mean zero ranking traction.</p>
+
+  <p><strong>How to Diagnose:</strong></p>
+  <ol>
+    <li>Open Google Search Console &rarr; Performance report</li>
+    <li>Check what queries you currently rank for</li>
+    <li>Compare against what you want to rank for</li>
+    <li>Use Google's autosuggest: type "[your service] in [city]"</li>
+    <li>Use SEMrush or Ahrefs (free trial) to research keyword volumes</li>
+  </ol>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Rewrite page titles and H1s with the keywords customers actually use</li>
+    <li>Target long-tail variations ("digital marketing agency in Gurugram for real estate" vs just "digital marketing agency")</li>
+    <li>Add location keywords if you serve local clients</li>
+    <li>Map keywords to pages: one main keyword per page, no overlap</li>
+    <li>Update meta descriptions to include keyword + CTR-driving language</li>
+  </ol>
+
+  <h2>11. No Lead Follow-Up System</h2>
+
+  <p><strong>The Problem:</strong> A lead form fires an email to your inbox. You see it 6 hours later. The lead has moved on. Without an instant follow-up system, you lose 60 to 80% of inbound leads to slow response.</p>
+
+  <p><strong>How to Diagnose:</strong> Submit a fake lead through your own contact form. Time how long until someone responds. If over 15 minutes, your follow-up is too slow.</p>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Set up automated email + WhatsApp auto-reply within 60 seconds of submission</li>
+    <li>Push every lead into a CRM (Zoho, HubSpot, Pipedrive) for tracking</li>
+    <li>Create a follow-up sequence: instant acknowledgment, 24-hour nudge, 72-hour final</li>
+    <li>Use AI agents (see our <a href="/ai-agent-automation-services">AI Agent Automation Services</a>) for intelligent qualification</li>
+    <li>Track lead-to-meeting and lead-to-customer ratios monthly</li>
+  </ol>
+
+  <h2>12. No Paid Ads and No Strong Organic Source</h2>
+
+  <p><strong>The Problem:</strong> You launched a site and waited for traffic to magically appear. Without either Google Ads, Meta Ads, or 12+ months of consistent SEO, your traffic stays under 100 visits/month forever. No traffic equals no leads.</p>
+
+  <p><strong>How to Diagnose:</strong> Check Google Analytics for monthly sessions. Check Google Search Console for organic clicks. Check Meta Ads Manager for ad spend.</p>
+  <ul>
+    <li>Sessions under 500/month? Traffic is the bottleneck.</li>
+    <li>Zero ad spend and zero ranking? You have no acquisition engine.</li>
+  </ul>
+
+  <p><strong>The Fix:</strong></p>
+  <ol>
+    <li>Decide your primary channel: paid ads (faster) or organic SEO (compounds for years)</li>
+    <li>For paid: start with Google Search ads on 3 to 5 high-intent keywords at INR 500 to 1,500/day</li>
+    <li>For organic: publish 8 to 12 blog posts targeting long-tail keywords, build internal links, do basic outreach</li>
+    <li>Most businesses need both: paid for 0 to 6 months while SEO compounds</li>
+    <li>Set a 12-month traffic target and measure monthly progress</li>
+  </ol>
+
+  <h2>How to Prioritize Fixes</h2>
+
+  <p>If you can only fix 3 things in the next 30 days, do these in order:</p>
+  <ol>
+    <li><strong>Indexing + Speed</strong> (Issues 1 and 2): foundational, nothing else matters until these work</li>
+    <li><strong>Lead capture</strong> (Issues 3, 4, 11): if traffic is decent but leads are low, fix conversion</li>
+    <li><strong>Content</strong> (Issues 6, 7): the long-term traffic engine</li>
+  </ol>
+  <p>After these 3 are solid, layer in trust signals, GBP optimization, and paid ads.</p>
+
+  <h2>When to Hire Help vs Fix It Yourself</h2>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Issue</th><th>DIY Possible</th><th>Hire Help When</th></tr></thead>
+    <tbody>
+      <tr><td>Speed (Issue 1)</td><td>Yes with caching plugin</td><td>Site uses old theme or has deep bloat</td></tr>
+      <tr><td>Indexing (Issue 2)</td><td>Yes via Search Console</td><td>Multiple technical errors, redirects, canonicals broken</td></tr>
+      <tr><td>CTAs and forms (Issues 3, 4)</td><td>Yes if using page builder</td><td>Conversion rate optimization needs A/B tests</td></tr>
+      <tr><td>GBP (Issue 5)</td><td>Yes (1 to 2 hours)</td><td>Always</td></tr>
+      <tr><td>Content (Issues 6, 7)</td><td>Yes for short pages</td><td>Long-form SEO content for ranking</td></tr>
+      <tr><td>Mobile UX (Issue 8)</td><td>Limited (theme changes)</td><td>Significant layout issues</td></tr>
+      <tr><td>Trust signals (Issue 9)</td><td>Yes</td><td>Always</td></tr>
+      <tr><td>Keywords (Issue 10)</td><td>Yes with free tools</td><td>Competitive niches</td></tr>
+      <tr><td>Follow-up (Issue 11)</td><td>Yes with Zapier</td><td>AI agents for complex flows</td></tr>
+      <tr><td>Traffic (Issue 12)</td><td>DIY possible</td><td>Paid ads above INR 50K/month spend</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>A common pattern: Indian founders DIY the first 3 to 4 fixes, then hire help once they see ROI from initial improvements.</p>
+
+  <h2>How Mayank Digital Labs Helps</h2>
+
+  <p>Most of the 12 issues above show up in 70%+ of websites we audit. Our <a href="/audits">SEO Audit Report (INR 1,999)</a> covers all 12 areas with specific recommendations, free for any business considering an upgrade.</p>
+
+  <p>If you want to fix the underlying issues, our <a href="/services#seo-services">SEO Services</a> cover technical SEO, on-page, and content. For broader strategy, <a href="/contact">book a free strategy call</a> where we will diagnose the top 3 gaps live and outline a 90-day plan.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Get a Custom Diagnosis</h2>
+      <p>Our <strong>SEO Audit Report</strong> is a fixed-price INR 1,999 service that delivers a 25 to 40 page PDF in 48 hours covering all 12 areas above plus competitor analysis. After review, implement fixes yourself or engage our team. Either way, you walk away with a clear action plan.</p>
+      <div class="mdl-cta-services">
+        <span>&#10003; 12-Point Audit</span><span>&#10003; Speed Diagnosis</span><span>&#10003; SEO Indexing Check</span><span>&#10003; Mobile UX Review</span><span>&#10003; Competitor Analysis</span><span>&#10003; 48-Hour Delivery</span>
+      </div>
+      <a href="/audits" class="mdl-cta-btn">Order Audit (INR 1,999) &rarr;</a>
+      <p class="mdl-cta-sub">Or <a href="/contact" style="color:#f5c97a">book a free strategy call</a> first.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing and lead-generation systems for businesses across India and 12+ countries.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a><span aria-hidden="true">&middot;</span><a href="/about">About</a><span aria-hidden="true">&middot;</span><a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>Why is my website not getting any traffic in 2026?</h3>
+      <p>The most common reasons are: pages not indexed on Google (check Search Console), no SEO foundation (no keywords, weak content), slow page load on mobile, and no active acquisition channel (paid ads or content marketing). A typical site fixing all 4 issues sees traffic 5 to 15x within 6 months.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does it take to fix website lead generation?</h3>
+      <p>Speed and indexing fixes show results in 1 to 4 weeks. Conversion fixes (CTAs, forms, trust signals) impact leads within 30 days. Content and SEO fixes take 3 to 9 months for full traffic recovery. Most businesses see meaningful lead increases within 60 to 120 days.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How much does it cost to fix a website that is not generating leads?</h3>
+      <p>DIY fixes cost only your time. Freelancer help for technical fixes runs INR 15,000 to 80,000. Agency-led website improvement programs range INR 1.5 lakh to 8 lakh for a 90-day engagement. SEO retainers: INR 9,999 to 75,000/month. A complete rebuild: INR 60,000 to 5 lakh.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Should I rebuild my website or just fix it?</h3>
+      <p>Rebuild if: the site is over 7 years old, uses outdated tech, has been hacked, is not mobile responsive, or you have made 50+ patchwork fixes that broke. Fix if: the foundation is solid and you have specific issues. Get an unbiased SEO audit before deciding.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can I use Google Analytics to find why my website is not getting leads?</h3>
+      <p>Yes. Open GA4. Check: total monthly users (traffic problem if low), engagement time (under 30 seconds means thin content), conversion events (zero conversions means forms or CTAs broken), source/medium breakdown (no organic traffic means SEO problem, no paid traffic means no ad spend).</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Is Google PageSpeed Insights free and reliable?</h3>
+      <p>Yes, PageSpeed Insights (pagespeed.web.dev) is free, official Google, and the same data Google uses for ranking. Target mobile scores of 70+ and Core Web Vitals all in the green. Improvements often correlate with improved rankings and conversion rates within 30 to 90 days.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How do I know if my website is mobile-friendly?</h3>
+      <p>Open your site on your phone. If anything looks broken or hard to use, you have a mobile problem. Also use Google's Mobile-Friendly Test or Search Console's Mobile Usability report. Both are free.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is a Google Business Profile and how does it help leads?</h3>
+      <p>Google Business Profile is a free business listing that appears when people search your business or services + location. It drives 30 to 60% of phone calls and direction clicks for local service businesses in India. Without a verified GBP, you miss most local searches in Indian cities.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How many blog posts should I have to get leads from my website?</h3>
+      <p>To rank consistently in 2026, plan for at least 20 to 50 well-written blog posts targeting buyer-intent keywords, published over 12 months. Quality matters more than quantity: 30 deep 1,500-word posts beat 100 thin 300-word posts every time.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is the cheapest way to start getting leads from my website?</h3>
+      <p>Three near-free actions: (1) Set up and optimize Google Business Profile, (2) Add a WhatsApp click-to-chat button and lead form to every page, (3) Publish 2 new helpful blog posts per month targeting long-tail "near me" or "in [city]" keywords. Combined cost: INR 0 to 5,000/month. Expected lead impact: 5 to 25 new inquiries per month within 90 days.</p>
+    </div>
+  </section>
+</article>

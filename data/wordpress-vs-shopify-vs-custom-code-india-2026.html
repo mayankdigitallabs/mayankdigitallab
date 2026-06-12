@@ -1,0 +1,485 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0; }
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-toc { background: var(--accent-light); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 32px 0 40px; }
+.mdl-toc h2 { font-size: 1rem; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+.mdl-toc ol { margin: 0 0 0 20px; }
+.mdl-toc li { margin-bottom: 6px; font-size: 15px; }
+.mdl-table-wrap { overflow-x: auto; margin: 24px 0; border-radius: 8px; border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 680px; }
+th { background: var(--brown-dark); color: var(--cream); padding: 12px 14px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.5px; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+tr:nth-child(even) td { background: var(--accent-light); }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/wordpress-vs-shopify-vs-custom-code-india-2026#article",
+      "headline": "WordPress vs Shopify vs Custom Code in 2026: Which Is Right for Your Indian Business?",
+      "description": "WordPress, Shopify, custom code compared for Indian businesses. INR + USD costs, B2B vs B2C, hidden fees, decision framework, real examples.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Person", "name": "Mayank Kumar Prajapati", "url": "https://www.mayankdigitallabs.in/about", "jobTitle": "Founder, Mayank Digital Labs", "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"] },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" } },
+      "datePublished": "2026-06-12T16:00:00+05:30",
+      "dateModified": "2026-06-12T16:00:00+05:30",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/wordpress-vs-shopify-vs-custom-code-india-2026" },
+      "inLanguage": "en", "wordCount": 3475, "timeRequired": "PT15M", "articleSection": "Web Development",
+      "keywords": ["wordpress vs shopify india", "wordpress vs custom website", "shopify vs custom code", "best platform for business website india", "woocommerce vs shopify cost"]
+    },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "WordPress vs Shopify vs Custom Code India 2026", "item": "https://www.mayankdigitallabs.in/blog/wordpress-vs-shopify-vs-custom-code-india-2026" }
+    ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Which is cheaper for a small Indian business: WordPress or Shopify?", "acceptedAnswer": { "@type": "Answer", "text": "WordPress is cheaper in year 1 (INR 15,000 to 50,000 for a DIY setup) compared to Shopify (INR 30,000 to 80,000 minimum). However, WordPress requires more ongoing time for maintenance and updates. Shopify costs more but is fully managed." } },
+      { "@type": "Question", "name": "Can I migrate from WordPress to Shopify if my store grows?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Migration tools like LitExtension, Cart2Cart, and Matrixify handle most data automatically. Budget INR 30,000 to 3,00,000 depending on store size. Plan for 2 to 8 weeks of execution including theme rebuild and SEO redirect mapping." } },
+      { "@type": "Question", "name": "Is custom code overkill for my Indian small business?", "acceptedAnswer": { "@type": "Answer", "text": "For most businesses under INR 5 crore revenue, yes. Custom code shines when your business logic does not fit a standard ecommerce or marketing pattern: SaaS, marketplaces, complex B2B portals." } },
+      { "@type": "Question", "name": "How long does it take to build a Shopify store in India?", "acceptedAnswer": { "@type": "Answer", "text": "Basic Shopify store with a free or premium theme: 3 to 7 days. Custom theme by a Shopify Expert: 4 to 10 weeks. Shopify Plus enterprise build: 8 to 20 weeks." } },
+      { "@type": "Question", "name": "What is the average yearly cost of running a Shopify store in India?", "acceptedAnswer": { "@type": "Answer", "text": "For a launching brand: INR 50,000 to 1,50,000. For a growing brand at INR 50 lakh revenue: INR 4 to 12 lakh. For Shopify Plus brands at INR 5+ cr revenue: INR 25 lakh to 1 crore yearly." } },
+      { "@type": "Question", "name": "Can WooCommerce handle 10,000 products?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with proper hosting (Kinsta, Cloudways, WP Engine), object caching, and database optimization. Past 10,000 SKUs or 1,000 concurrent users, you need significant custom engineering or consider migrating." } },
+      { "@type": "Question", "name": "Does Google rank WordPress better than Shopify?", "acceptedAnswer": { "@type": "Answer", "text": "No, Google does not favor one platform over another. Both rank equally well with good content, internal linking, technical SEO, and Core Web Vitals scores. WordPress traditionally has stronger content management features which can help for content-heavy strategies." } },
+      { "@type": "Question", "name": "Should I hire a freelancer or agency for my Indian website build?", "acceptedAnswer": { "@type": "Answer", "text": "Hire a freelancer for budgets under INR 1 lakh and simple scope. Hire an agency for budgets above INR 2 lakh, complex scope, or when you need ongoing maintenance." } },
+      { "@type": "Question", "name": "What payment gateways work best with WordPress and Shopify in India?", "acceptedAnswer": { "@type": "Answer", "text": "For WooCommerce: Razorpay, PayU, CCAvenue, Cashfree, Instamojo. Transaction fees 1.5% to 2.5% domestic. For Shopify: Razorpay is most popular Indian gateway, plus Cashfree and PayU. Same fee range." } },
+      { "@type": "Question", "name": "Can I run a B2B catalog with WordPress?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with plugins like B2B for WooCommerce, Wholesale Suite, or Aelia Currency Switcher. WordPress handles B2B up to mid-size complexity (5,000 SKUs, 200 customer accounts). For larger B2B, evaluate Shopify Plus B2B, BigCommerce, or custom code." } }
+    ]}
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true"> &rsaquo; </span><a href="/blog">Blog</a><span aria-hidden="true"> &rsaquo; </span><span>WordPress vs Shopify vs Custom Code India 2026</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="WordPress vs Shopify vs Custom Code comparison for Indian businesses 2026" width="1200" height="630" loading="eager" />
+    <p class="mdl-hero-caption">Picking a platform is one of the most expensive decisions an Indian business makes.</p>
+  </div>
+
+  <h1>WordPress vs Shopify vs Custom Code in 2026: Which Is Right for Your Indian Business?</h1>
+
+  <div class="mdl-meta-bar">
+    <span>By</span> <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span> <span>Last reviewed</span> <time datetime="2026-06-12" class="mdl-meta-date">June 12, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span> <span>15 min read</span>
+  </div>
+
+  <p>Picking a website platform is one of the most expensive technical decisions an Indian business makes. Get it right and you compound results for 5+ years. Get it wrong and you waste INR 3 to 30 lakh on a rebuild within 18 months.</p>
+
+  <p>This guide compares the three platforms that account for 80%+ of business website builds in India in 2026: WordPress (with or without WooCommerce), Shopify (Basic to Plus), and custom code (Next.js, Laravel, Django). For each you get realistic INR and USD pricing, B2B vs B2C suitability, pros and cons, choose-if and avoid-if verdicts, and real Indian business examples.</p>
+
+  <nav class="mdl-toc" aria-label="Table of Contents">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#tldr">TL;DR</a></li>
+      <li><a href="#wordpress">WordPress + WooCommerce</a></li>
+      <li><a href="#shopify">Shopify (Basic to Plus)</a></li>
+      <li><a href="#custom">Custom Code (Next.js, Laravel, Django)</a></li>
+      <li><a href="#master-table">Master Comparison Table</a></li>
+      <li><a href="#decision">Decision Framework by Budget</a></li>
+      <li><a href="#mistakes">Common Mistakes Indian Founders Make</a></li>
+      <li><a href="#faq">Frequently Asked Questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="tldr">TL;DR</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Quick verdicts for Indian businesses:</strong> Under INR 30K budget go WooCommerce DIY or Shopify Basic. INR 30K-1L: Shopify with theme customization or WooCommerce with freelancer. INR 1-5L: Shopify Advanced custom theme, WooCommerce with agency, or basic custom Next.js. INR 5L+: Shopify Plus, custom code on Next.js or Laravel, or headless commerce.</p>
+  </div>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Platform</th><th>Setup (INR)</th><th>Yearly (INR)</th><th>B2B</th><th>B2C</th><th>Ease</th><th>Scalability</th></tr></thead>
+    <tbody>
+      <tr><td>WordPress + WooCommerce</td><td>20K to 2.5L</td><td>12K to 1L</td><td>High (with plugins)</td><td>Medium</td><td>Medium</td><td>Mid-size</td></tr>
+      <tr><td>Shopify (Basic to Advanced)</td><td>30K to 3L</td><td>30K to 1L</td><td>Medium</td><td>Very High</td><td>Very High</td><td>Mid-size</td></tr>
+      <tr><td>Shopify Plus</td><td>5L to 20L</td><td>22L+</td><td>High (native B2B)</td><td>Very High</td><td>High</td><td>Enterprise</td></tr>
+      <tr><td>Custom Code</td><td>80K to 30L+</td><td>1L to 25L+</td><td>Very High</td><td>Very High</td><td>Low</td><td>Unlimited</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="wordpress">1. WordPress (with WooCommerce for Ecommerce)</h2>
+
+  <p>WordPress powers 43% of all websites globally as of 2026. WooCommerce sits on top of WordPress for ecommerce. The combination is open-source, infinitely customizable, and has the biggest plugin ecosystem of any platform.</p>
+
+  <h3>Cost Breakdown for Indian Businesses</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Cost Item</th><th>DIY</th><th>Freelancer</th><th>Agency</th></tr></thead>
+    <tbody>
+      <tr><td>Domain (yearly)</td><td>INR 800 to 1,200</td><td>INR 800 to 1,200</td><td>INR 800 to 1,200</td></tr>
+      <tr><td>Shared hosting (yearly)</td><td>INR 3,500 to 12,000</td><td>INR 8,000 to 25,000</td><td>INR 25,000 to 80,000</td></tr>
+      <tr><td>Managed WP hosting</td><td>INR 25,000 to 50,000/yr</td><td>INR 50,000 to 1,50,000/yr</td><td>INR 1,50,000 to 6,00,000/yr</td></tr>
+      <tr><td>Theme (premium)</td><td>Free to INR 6,000</td><td>INR 6,000 to 18,000</td><td>Custom INR 80,000 to 12,00,000</td></tr>
+      <tr><td>WooCommerce core</td><td>Free</td><td>Free</td><td>Free</td></tr>
+      <tr><td>Essential plugins (yearly)</td><td>Free to INR 25,000</td><td>INR 25,000 to 1,00,000</td><td>INR 40,000 to 4,00,000</td></tr>
+      <tr><td>Setup labor</td><td>Your time</td><td>INR 60,000 to 4,00,000</td><td>INR 3,50,000 to 30,00,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>B2B vs B2C Suitability</h3>
+
+  <p><strong>B2B on WordPress:</strong> Strong choice for content-heavy lead generation businesses. WordPress's blog and SEO capabilities are unmatched. With plugins like B2B for WooCommerce, Wholesale Suite, and WPML, you can build customer-specific pricing, quote requests, and multi-language sites. Best for INR 2 to 25 lakh first-year budgets.</p>
+
+  <p><strong>B2C on WordPress:</strong> Works fine for small to mid-size brands (under INR 5 crore annual revenue). Performance and ease lag behind Shopify above 5,000 SKUs or 50,000 monthly visitors.</p>
+
+  <h3>Hidden Costs Indian Founders Forget</h3>
+  <ul>
+    <li>Plugin renewal fees yearly (50% off after year 1, but mandatory for updates): INR 8,000 to 60,000</li>
+    <li>Security plugins (Wordfence, Sucuri): INR 8,000 to 40,000/yr</li>
+    <li>Backup service (UpdraftPlus, BlogVault): INR 4,000 to 25,000/yr</li>
+    <li>Page builder (Elementor Pro, Bricks): INR 4,500 to 18,000/yr</li>
+    <li>Performance plugin (WP Rocket): INR 4,500 to 20,000/yr</li>
+    <li>Developer retainer for security patches: INR 8,000 to 80,000/month</li>
+    <li>Payment gateway fees: 2% to 3% per transaction (Razorpay, PayU, CCAvenue)</li>
+  </ul>
+
+  <h3>Choose WordPress + WooCommerce if:</h3>
+  <ul>
+    <li>Content marketing and SEO are core to your business strategy</li>
+    <li>You want full ownership and source code</li>
+    <li>Budget is tight (under INR 1 lakh first-year)</li>
+    <li>You need multilingual support (Indian regional languages)</li>
+    <li>You want maximum plugin flexibility</li>
+  </ul>
+
+  <h3>Avoid WordPress + WooCommerce if:</h3>
+  <ul>
+    <li>You expect more than 10,000 SKUs or 1,000 concurrent users</li>
+    <li>You do not want monthly maintenance overhead</li>
+    <li>You need built-in B2B features without piecing together plugins</li>
+    <li>You prioritize a hands-off, managed experience</li>
+  </ul>
+
+  <h3>Real Indian Examples</h3>
+  <ul>
+    <li>A B2B industrial parts supplier in Pune runs WooCommerce + Wholesale Suite for 4,000 SKUs with custom pricing for 80 distributor accounts. Total setup INR 4.8 lakh, ongoing INR 35,000/month.</li>
+    <li>A health and beauty content site in Mumbai uses WooCommerce to sell 30 supplements while running a 200-post blog that drives 80% of revenue. Total platform spend INR 60,000/year.</li>
+  </ul>
+
+  <h2 id="shopify">2. Shopify (Basic to Shopify Plus)</h2>
+
+  <p>Shopify is the default recommendation for D2C ecommerce in India in 2026. It runs over 30,000 active Indian stores including Mamaearth, boAt, Sleepy Owl, and SUGAR Cosmetics.</p>
+
+  <h3>Shopify Plan Pricing (INR-equivalent at 2026 rates)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Plan</th><th>USD Monthly</th><th>INR Equivalent</th><th>Transaction Fee</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Starter</td><td>$5</td><td>INR 420</td><td>5%</td><td>Social selling</td></tr>
+      <tr><td>Basic</td><td>$29</td><td>INR 2,400</td><td>2.0%</td><td>Solo D2C launches</td></tr>
+      <tr><td>Shopify</td><td>$79</td><td>INR 6,500</td><td>1.0%</td><td>Growing brands</td></tr>
+      <tr><td>Advanced</td><td>$299</td><td>INR 24,800</td><td>0.5%</td><td>INR 4 cr+ revenue</td></tr>
+      <tr><td>Plus</td><td>$2,300+</td><td>INR 1,90,000+</td><td>0.15%</td><td>INR 40 cr+ revenue or B2B</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Hidden Costs Indian Founders Forget</h3>
+  <ul>
+    <li><strong>Apps:</strong> Most stores use 8 to 25 paid apps. Total app stack runs INR 15,000 to 1,00,000/month typically.</li>
+    <li><strong>Theme:</strong> Premium themes cost INR 25,000 to 35,000 one-time. Custom theme by a Shopify Expert: INR 4 to 40 lakh.</li>
+    <li><strong>Currency conversion:</strong> 1.5% per international transaction unless Shopify Markets Pro is enabled.</li>
+    <li><strong>Email automation:</strong> Klaviyo INR 1,500 to 35,000/month based on subscriber count.</li>
+    <li><strong>Tax compliance:</strong> Avalara or TaxJar for GST handling INR 1,500 to 25,000/month.</li>
+  </ul>
+
+  <h3>Choose Shopify if:</h3>
+  <ul>
+    <li>You want the fastest path from idea to live store</li>
+    <li>You sell physical or digital products direct to consumers</li>
+    <li>You value PCI compliance and hosting handled for you</li>
+    <li>You want a huge app ecosystem and partner network</li>
+    <li>You want native multi-channel selling (Instagram, WhatsApp, Amazon, POS)</li>
+  </ul>
+
+  <h3>Avoid Shopify if:</h3>
+  <ul>
+    <li>You need deep content marketing or 500+ blog posts</li>
+    <li>Your business model is subscription-only with complex billing</li>
+    <li>You need custom checkout flows on plans below Plus</li>
+    <li>B2B workflows require punchout catalogs or complex tax exemption logic</li>
+  </ul>
+
+  <h3>Real Indian Examples</h3>
+  <ul>
+    <li>A D2C skincare brand in Bangalore doing INR 3 cr/year runs Shopify Advanced with Klaviyo, Recharge for subscriptions, and a custom theme. Annual platform spend INR 12 lakh.</li>
+    <li>A B2B industrial equipment dealer in Gurugram uses Shopify Plus B2B with SparkLayer for customer-specific catalogs. Annual spend INR 32 lakh.</li>
+  </ul>
+
+  <h2 id="custom">3. Custom Code (Next.js, Laravel, Django)</h2>
+
+  <p>Custom code means hiring developers to build the website from scratch using a framework. Maximum flexibility, maximum ownership, highest upfront spend and ongoing engineering needs.</p>
+
+  <h3>Project Cost Ranges in India (INR)</h3>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Scope</th><th>Freelancer</th><th>Boutique Agency</th><th>Mid-Size Agency</th><th>Enterprise</th></tr></thead>
+    <tbody>
+      <tr><td>Marketing site with CMS</td><td>1.2L to 4L</td><td>4L to 12L</td><td>12L to 25L</td><td>25L+</td></tr>
+      <tr><td>Small ecommerce</td><td>3L to 10L</td><td>10L to 30L</td><td>25L to 60L</td><td>60L+</td></tr>
+      <tr><td>B2B portal with accounts</td><td>7L to 25L</td><td>25L to 75L</td><td>60L to 1.5Cr</td><td>1.5Cr+</td></tr>
+      <tr><td>SaaS application</td><td>12L to 75L</td><td>50L to 2Cr</td><td>1Cr to 5Cr</td><td>5Cr+</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Hosting and Infrastructure (Monthly)</h3>
+  <ul>
+    <li><strong>Vercel</strong> (Next.js): INR 1,500 to 30,000/month for most apps</li>
+    <li><strong>AWS / GCP / Azure:</strong> INR 4,000 to 4,00,000/month depending on traffic</li>
+    <li><strong>DigitalOcean / Hetzner:</strong> INR 1,500 to 40,000/month</li>
+    <li><strong>Database:</strong> Postgres on Neon or Supabase Free to INR 30,000/month</li>
+    <li><strong>CDN:</strong> Cloudflare Free to INR 35,000/month</li>
+  </ul>
+
+  <h3>Choose Custom Code if:</h3>
+  <ul>
+    <li>Your business model is unique (marketplace, SaaS, complex workflow)</li>
+    <li>You need to integrate with 5+ systems (ERP, CRM, billing, accounting)</li>
+    <li>You expect 1M+ visitors per month or 1L+ orders per month</li>
+    <li>You have engineering leadership in-house or strong agency relationship</li>
+    <li>Your data security needs exceed SaaS platform guarantees</li>
+  </ul>
+
+  <h3>Avoid Custom Code if:</h3>
+  <ul>
+    <li>You are a first-time founder validating an idea</li>
+    <li>You have no in-house technical leadership</li>
+    <li>You expect to operate without ongoing developer help</li>
+    <li>Your needs fit a standard ecommerce or marketing site pattern</li>
+    <li>Speed to market matters more than feature flexibility</li>
+  </ul>
+
+  <h3>Real Indian Examples</h3>
+  <ul>
+    <li>A B2B SaaS platform for logistics in Bangalore built on Next.js + Postgres + Razorpay: INR 14 lakh initial build, INR 1.1 lakh/month ongoing team.</li>
+    <li>A custom marketplace in Mumbai connecting suppliers and buyers on Laravel + Vue + AWS: INR 22 lakh build, INR 1.8 lakh/month ongoing.</li>
+  </ul>
+
+  <h2 id="master-table">Master Comparison Table</h2>
+
+  <div class="mdl-table-wrap">
+  <table>
+    <thead><tr><th>Factor</th><th>WordPress + WooCommerce</th><th>Shopify (Basic-Advanced)</th><th>Shopify Plus</th><th>Custom Code</th></tr></thead>
+    <tbody>
+      <tr><td>Starting price (yearly)</td><td>INR 12K</td><td>INR 30K</td><td>INR 22L</td><td>INR 1L+</td></tr>
+      <tr><td>Ease of use</td><td>Medium</td><td>Very High</td><td>High</td><td>Low</td></tr>
+      <tr><td>Time to launch</td><td>2 to 8 weeks</td><td>1 to 3 weeks</td><td>8 to 16 weeks</td><td>12 to 36 weeks</td></tr>
+      <tr><td>B2B suitability</td><td>High (with plugins)</td><td>Medium</td><td>High (native B2B)</td><td>Very High</td></tr>
+      <tr><td>B2C suitability</td><td>Medium</td><td>Very High</td><td>Very High</td><td>Very High</td></tr>
+      <tr><td>Scalability</td><td>Mid-size</td><td>Mid-size</td><td>Enterprise</td><td>Unlimited</td></tr>
+      <tr><td>SEO out of the box</td><td>Excellent</td><td>Good</td><td>Good</td><td>Depends on build</td></tr>
+      <tr><td>Total ownership</td><td>Full</td><td>Platform locked</td><td>Platform locked</td><td>Full</td></tr>
+      <tr><td>First-year total (small biz)</td><td>INR 30K to 2L</td><td>INR 2L to 10L</td><td>INR 22L+</td><td>INR 5L to 25L</td></tr>
+      <tr><td>First-year total (mid biz)</td><td>INR 5L to 25L</td><td>INR 10L to 50L</td><td>INR 50L to 2Cr</td><td>INR 25L to 1Cr</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="decision">Decision Framework by Budget</h2>
+
+  <h3>Budget: Under INR 30,000 (First Year)</h3>
+  <ul>
+    <li><strong>WordPress + WooCommerce DIY:</strong> Free CMS, INR 8,000 to 15,000 hosting + plugins, your own time for setup.</li>
+    <li><strong>Shopify Basic with free theme:</strong> INR 30,000/year platform fees, no apps, basic functionality.</li>
+    <li><strong>NOT recommended:</strong> Wix/Squarespace (limited B2B), custom code (impossible at this budget).</li>
+  </ul>
+
+  <h3>Budget: INR 30,000 to 1 Lakh (First Year)</h3>
+  <ul>
+    <li><strong>WordPress + WooCommerce with freelancer:</strong> Better theme, 5-8 plugins, custom homepage. Setup INR 25,000 to 60,000, ongoing INR 12,000 to 30,000/year.</li>
+    <li><strong>Shopify Basic + premium theme + 3-5 apps:</strong> Setup INR 30,000 to 50,000, ongoing INR 50,000 to 80,000/year.</li>
+    <li>Best for: small D2C brands, local service businesses, simple lead gen sites.</li>
+  </ul>
+
+  <h3>Budget: INR 1 to 5 Lakh (First Year)</h3>
+  <ul>
+    <li><strong>WordPress + WooCommerce with agency:</strong> Custom theme, advanced SEO, lead capture, 10+ plugins. INR 1.5 to 4 lakh setup.</li>
+    <li><strong>Shopify Advanced + custom theme:</strong> Mid-tier D2C ready for scale. INR 2 to 4 lakh year 1.</li>
+    <li><strong>Custom Next.js marketing site:</strong> Best for unique design or content needs. INR 2 to 5 lakh build.</li>
+    <li><strong>Basic Custom B2B portal:</strong> Possible at the high end with experienced freelancer.</li>
+  </ul>
+
+  <h3>Budget: INR 5 Lakh+ (First Year)</h3>
+  <ul>
+    <li><strong>Shopify Plus</strong> (INR 22L+/year platform fees): D2C brands above INR 5 cr revenue or with B2B needs.</li>
+    <li><strong>Custom code on Next.js, Laravel, or Django:</strong> SaaS, marketplaces, complex B2B portals.</li>
+    <li><strong>WordPress + WooCommerce with mid-size agency:</strong> Mid-size B2B with ERP integration.</li>
+    <li><strong>Headless commerce</strong> (Shopify Hydrogen, commercetools): Custom UX with managed backend.</li>
+  </ul>
+
+  <h3>Choosing Between Platforms at the Same Budget Tier</h3>
+  <ul>
+    <li><strong>If content marketing is core</strong> &rarr; WordPress</li>
+    <li><strong>If speed-to-market and operational ease are priorities</strong> &rarr; Shopify</li>
+    <li><strong>If you have unique business logic that does not fit either</strong> &rarr; Custom</li>
+  </ul>
+
+  <h2 id="mistakes">Common Mistakes Indian Founders Make</h2>
+
+  <ol>
+    <li><strong>Picking the platform their friend uses</strong> instead of evaluating against their own business model</li>
+    <li><strong>Underestimating ongoing costs:</strong> every platform has hidden monthly costs that add up</li>
+    <li><strong>Building custom too early:</strong> most pre-revenue startups should use Shopify or WordPress to validate</li>
+    <li><strong>Sticking with WordPress past its breaking point:</strong> above 10,000 SKUs or 1L visitors/month, migrate</li>
+    <li><strong>Not budgeting for maintenance:</strong> 15 to 25% of build cost should be budgeted yearly for upkeep</li>
+  </ol>
+
+  <h2>How Mayank Digital Labs Helps Indian Businesses Pick</h2>
+
+  <p>We build websites and ecommerce stores on all three platforms: WordPress, Shopify, and custom code (Next.js + Node.js, Laravel). We do not push a single platform on every client. Instead, we run a 30-minute discovery call to understand:</p>
+
+  <ul>
+    <li>Your business model (B2B, B2C, marketplace, SaaS)</li>
+    <li>Revenue target in 12 to 36 months</li>
+    <li>Technical capacity of your team</li>
+    <li>Total budget for build and 3-year ownership</li>
+    <li>Speed-to-market requirements</li>
+  </ul>
+
+  <p>Based on that, we recommend the platform that matches. Sometimes that means recommending Shopify when you came expecting WordPress, or telling you not to go custom when your needs fit a SaaS platform.</p>
+
+  <p>If you want a no-pressure recommendation, <a href="/contact">book a free strategy call</a> or explore our <a href="/pricing?category=website-packages">website packages pricing</a>. To see real client outcomes across platforms, browse our <a href="/portfolio">portfolio</a> and <a href="/services#website-design-development">services page</a>.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Picking the Right Platform?</h2>
+      <p>We build on all three platforms: WordPress, Shopify, and custom code (Next.js, Laravel). Book a free 30-minute strategy call where we will recommend the best fit for your specific business goals and budget.</p>
+      <div class="mdl-cta-services">
+        <span>&#10003; WordPress + WooCommerce</span><span>&#10003; Shopify Setup</span><span>&#10003; Shopify Plus B2B</span><span>&#10003; Custom Next.js Apps</span><span>&#10003; Laravel Development</span><span>&#10003; Platform Migrations</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Book a Free Platform Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. We will tell you if we are not the right fit.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems and websites on WordPress, Shopify, and custom code for businesses across India and 12+ countries.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a><span aria-hidden="true">&middot;</span><a href="/about">About</a><span aria-hidden="true">&middot;</span><a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="mdl-faq-item">
+      <h3>Which is cheaper for a small Indian business: WordPress or Shopify?</h3>
+      <p>WordPress is cheaper in year 1 (INR 15,000 to 50,000 for a DIY setup) compared to Shopify (INR 30,000 to 80,000 minimum). However, WordPress requires more ongoing time investment for maintenance, security updates, and plugin management. Shopify costs more but is fully managed.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can I migrate from WordPress to Shopify if my store grows?</h3>
+      <p>Yes. Migration tools (LitExtension, Cart2Cart, Matrixify) handle most data automatically. Expect to budget INR 30,000 to 3,00,000 depending on store size and customizations. Plan for 2 to 8 weeks of execution including theme rebuild, app re-setup, and SEO redirect mapping.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Is custom code overkill for my Indian small business?</h3>
+      <p>For most businesses under INR 5 crore revenue, yes. Custom code shines when your business logic does not fit a standard ecommerce or marketing pattern: SaaS, marketplaces, complex B2B portals, multi-tenant platforms. For typical D2C brands, content sites, or local services, Shopify or WordPress deliver 95% of the value at 20% of the cost.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>How long does it take to build a Shopify store in India?</h3>
+      <p>Basic Shopify store with a free or premium theme: 3 to 7 days. Custom theme by a Shopify Expert: 4 to 10 weeks. Shopify Plus enterprise build with full integrations: 8 to 20 weeks. Add 4 to 8 weeks for content, photography, and product setup.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What is the average yearly cost of running a Shopify store in India?</h3>
+      <p>For a launching brand: INR 50,000 to 1,50,000 (platform + apps + freelancer maintenance). For a growing brand at INR 50 lakh annual revenue: INR 4 to 12 lakh. For Shopify Plus brands at INR 5+ cr revenue: INR 25 lakh to 1 crore yearly.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can WooCommerce handle 10,000 products?</h3>
+      <p>Yes, with proper hosting (managed WordPress on Kinsta, Cloudways, or WP Engine), object caching, and database optimization. Past 10,000 SKUs or 1,000 concurrent users, you need significant custom engineering work or consider migrating to Shopify Plus, BigCommerce, or Adobe Commerce.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Does Google rank WordPress better than Shopify?</h3>
+      <p>No, Google does not favor one platform over another. Both can rank equally well with good content, internal linking, technical SEO, and Core Web Vitals scores. WordPress traditionally has stronger content management features (better blogs, better URL structures, easier multilingual SEO) which can give it an edge for content-heavy strategies.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Should I hire a freelancer or agency for my Indian website build?</h3>
+      <p>Hire a freelancer for budgets under INR 1 lakh and simple scope. Hire an agency for budgets above INR 2 lakh, complex scope, or when you need ongoing maintenance. Freelancers offer 40 to 60% cost savings but carry continuity risk if they become unavailable.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>What payment gateways work best with WordPress and Shopify in India?</h3>
+      <p>For WordPress/WooCommerce: Razorpay, PayU, CCAvenue, Cashfree, Instamojo. Transaction fees 1.5% to 2.5% domestic, 3% to 4% international. For Shopify: Razorpay (most popular Indian), Cashfree, PayU. Same fee range. Shopify Payments via Razorpay removes the third-party transaction fee on plans.</p>
+    </div>
+
+    <div class="mdl-faq-item">
+      <h3>Can I run a B2B catalog with WordPress?</h3>
+      <p>Yes, with plugins like B2B for WooCommerce, Wholesale Suite, or Aelia Currency Switcher for multi-currency. WordPress handles B2B up to mid-size complexity well (5,000 SKUs, 200 customer accounts). For larger or more complex B2B, evaluate Shopify Plus B2B, BigCommerce Enterprise, or custom code.</p>
+    </div>
+  </section>
+</article>
