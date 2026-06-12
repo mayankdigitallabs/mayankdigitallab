@@ -16,9 +16,9 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
-  // AI agent automation dashboard for small business
+  // ChatGPT interface on computer screen - AI agents for small business
   "ai-agents-for-small-business-india-2026":
-    "https://images.pexels.com/photos/7681731/pexels-photo-7681731.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/16027824/pexels-photo-16027824.jpeg?auto=compress&cs=tinysrgb&w=800",
   // WordPress vs Shopify vs Custom Code comparison
   "wordpress-vs-shopify-vs-custom-code-india-2026":
     "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=800",
