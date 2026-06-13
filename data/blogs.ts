@@ -13,6 +13,17 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "whatsapp-ai-chatbot-india-guide",
+    title: "WhatsApp AI Chatbot for Business in India: Setup, Cost & Benefits in 2026",
+    description: "Want a WhatsApp AI chatbot for your Indian business? Complete guide on how it works, what it costs, setup steps, and how to automate lead follow-ups 24/7.",
+    date: "2026-06-14",
+    category: "CRM & Automation",
+    readTime: "8 min read",
+    keywords: ["whatsapp ai chatbot india", "whatsapp chatbot business india", "whatsapp automation india", "ai chatbot whatsapp india 2026", "whatsapp bot for business india"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "crm-automation-india-guide",
     title: "CRM Automation for Indian Businesses: How to Stop Losing Leads in 2026",
     description: "Are you losing leads because of slow follow-ups? Learn how CRM automation works for Indian businesses, what tools to use, and how to set it up affordably.",

@@ -16,6 +16,9 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Smartphone with AI chat interface in hand - WhatsApp AI chatbot India
+  "whatsapp-ai-chatbot-india-guide":
+    "https://images.pexels.com/photos/31466991/pexels-photo-31466991.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Two business team members reviewing sales pipeline graphs on a laptop - CRM automation India
   "crm-automation-india-guide":
     "https://images.pexels.com/photos/6016350/pexels-photo-6016350.jpeg?auto=compress&cs=tinysrgb&w=800",
