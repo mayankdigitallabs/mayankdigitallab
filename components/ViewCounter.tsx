@@ -78,17 +78,21 @@ export function ViewCounter({ slug }: Props) {
       style={{
         fontFamily: "'DM Mono', monospace",
         fontSize: 12,
-        color: "#72665a",
+        color: "#b86e08",
         letterSpacing: "0.3px",
         display: "inline-flex",
         alignItems: "center",
         gap: 6,
+        padding: "4px 12px",
+        borderRadius: 999,
+        background: "rgba(212,130,10,0.12)",
+        border: "1px solid rgba(212,130,10,0.28)",
       }}
       aria-label={`${count} people read this blog`}
     >
       <EyeIcon />
       <span>
-        <strong style={{ color: "#1a1208", fontWeight: 600 }}>
+        <strong style={{ color: "#d4820a", fontWeight: 700 }}>
           {formatViewCount(count)}
         </strong>{" "}
         reads

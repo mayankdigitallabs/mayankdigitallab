@@ -1019,12 +1019,24 @@ function PostMeta({ date, readTime, showAuthor = true, viewCount }: { date: stri
       {viewCount !== undefined && viewCount > 0 && (
         <>
           <span style={{ opacity: 0.4 }}>·</span>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: 4 }} aria-label={`${viewCount} reads`}>
+          <span
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 4,
+              padding: "2px 8px",
+              borderRadius: 999,
+              background: "rgba(212,130,10,0.12)",
+              border: "1px solid rgba(212,130,10,0.28)",
+              color: "#b86e08",
+            }}
+            aria-label={`${viewCount} reads`}
+          >
             <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
               <circle cx="12" cy="12" r="3" />
             </svg>
-            {formatViewCount(viewCount)} reads
+            <span><strong style={{ fontWeight: 600 }}>{formatViewCount(viewCount)}</strong> reads</span>
           </span>
         </>
       )}
@@ -1145,12 +1157,24 @@ function PickCard({ post, onCategoryClick, viewCount }: { post: BlogPost; onCate
             {viewCount !== undefined && viewCount > 0 && (
               <>
                 <span style={{ opacity: 0.4 }}>·</span>
-                <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }} aria-label={`${viewCount} reads`}>
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 3,
+                    padding: "1px 6px",
+                    borderRadius: 999,
+                    background: "rgba(212,130,10,0.12)",
+                    border: "1px solid rgba(212,130,10,0.28)",
+                    color: "#b86e08",
+                  }}
+                  aria-label={`${viewCount} reads`}
+                >
                   <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
                     <circle cx="12" cy="12" r="3" />
                   </svg>
-                  {formatViewCount(viewCount)} reads
+                  <span><strong style={{ fontWeight: 600 }}>{formatViewCount(viewCount)}</strong> reads</span>
                 </span>
               </>
             )}
