@@ -13,6 +13,17 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "crm-automation-india-guide",
+    title: "CRM Automation for Indian Businesses: How to Stop Losing Leads in 2026",
+    description: "Are you losing leads because of slow follow-ups? Learn how CRM automation works for Indian businesses, what tools to use, and how to set it up affordably.",
+    date: "2026-06-14",
+    category: "CRM & Automation",
+    readTime: "8 min read",
+    keywords: ["crm automation india", "crm automation for small business india", "automated crm india", "lead management automation india", "crm setup india 2026"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "digital-marketing-agency-gurugram-buyers-guide",
     title: "Digital Marketing Agency in Gurugram: Complete 2026 Buyer's Guide",
     description: "Looking for a digital marketing agency in Gurugram? This complete buyer's guide covers what to look for, what to pay, and how to measure real results in 2026.",
