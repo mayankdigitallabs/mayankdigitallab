@@ -24,6 +24,20 @@
 
 ## SLUG RULES
 
+**Golden format: `[service]-[city]-[content-type]`**
+
+Every new blog slug must follow this pattern. Drop the city segment only when the topic is genuinely global (tool reviews, AI explainers).
+
+```
+✅ seo-agency-delhi-guide
+✅ google-ads-agency-noida-buyers-guide
+✅ meta-ads-agency-ghaziabad-guide
+✅ ai-automation-agency-delhi-ncr
+✅ website-development-company-gurugram
+✅ digital-marketing-agency-gurugram-buyers-guide
+```
+
+Other rules:
 - Lowercase + hyphens only
 - Under 60 characters
 - No camelCase, no stop words
@@ -31,12 +45,10 @@
 - Yearly content (annual reports, predictions): year IN slug
 
 ```
-✅ /blog/zoho-crm-automation-small-business
-✅ /blog/digital-marketing-agency-indore
 ✅ /blog/seo-trends-2026          (yearly content)
 ✅ /blog/state-of-ai-india-2026   (yearly content)
-❌ /blog/zoho-crm-automation-small-business-2026   (evergreen with year)
 ❌ /blog/whatIsZohoCRM
+❌ /blog/zoho-crm-automation-small-business-2026   (evergreen with year)
 ```
 
 **Where "2026" goes:**

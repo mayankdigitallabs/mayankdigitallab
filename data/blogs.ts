@@ -13,6 +13,17 @@
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "digital-marketing-agency-gurugram-buyers-guide",
+    title: "Digital Marketing Agency in Gurugram: Complete 2026 Buyer's Guide",
+    description: "Looking for a digital marketing agency in Gurugram? This complete buyer's guide covers what to look for, what to pay, and how to measure real results in 2026.",
+    date: "2026-06-14",
+    category: "Local SEO",
+    readTime: "8 min read",
+    keywords: ["digital marketing agency gurugram", "digital marketing company gurugram", "best digital marketing agency gurugram", "online marketing agency gurugram", "digital marketing services gurugram"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "vibe-coding-shopify-wordpress-2026",
     title: "Vibe Coding for Shopify & WordPress in 2026: Every Possible Way to Connect AI",
     description: "Vibe coding guide for Shopify & WordPress 2026: Claude Code, Cursor, Bolt, MCP, APIs, headless setups. Every connection method, costs in INR, and when to hire help.",
