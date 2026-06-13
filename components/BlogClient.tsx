@@ -991,7 +991,14 @@ function CategoryBadge({
   );
 }
 
-function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTime: string; showAuthor?: boolean }) {
+function formatViewCount(n: number): string {
+  if (n < 1000) return String(n);
+  if (n < 10000) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "K";
+  if (n < 1000000) return Math.round(n / 1000) + "K";
+  return (n / 1000000).toFixed(1).replace(/\.0$/, "") + "M";
+}
+
+function PostMeta({ date, readTime, showAuthor = true, viewCount }: { date: string; readTime: string; showAuthor?: boolean; viewCount?: number }) {
   return (
     <div
       style={{
@@ -1009,12 +1016,24 @@ function PostMeta({ date, readTime, showAuthor = true }: { date: string; readTim
       <span>{formatDate(date)}</span>
       <span style={{ opacity: 0.4 }}>·</span>
       <span>{readTime}</span>
+      {viewCount !== undefined && viewCount > 0 && (
+        <>
+          <span style={{ opacity: 0.4 }}>·</span>
+          <span style={{ display: "inline-flex", alignItems: "center", gap: 4 }} aria-label={`${viewCount} reads`}>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            {formatViewCount(viewCount)} reads
+          </span>
+        </>
+      )}
     </div>
   );
 }
 
 /* Latest Post: large card */
-function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+function LatestPostCard({ post, onCategoryClick, viewCount }: { post: BlogPost; onCategoryClick: (cat: string) => void; viewCount?: number }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none", display: "block" }}>
       <article
@@ -1065,7 +1084,7 @@ function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryC
           <p style={{ fontSize: 13, color: C.muted, lineHeight: 1.72, margin: "0 0 16px", flex: 1 }}>
             {post.description}
           </p>
-          <PostMeta date={post.date} readTime={post.readTime} />
+          <PostMeta date={post.date} readTime={post.readTime} viewCount={viewCount} />
         </div>
       </article>
     </Link>
@@ -1073,7 +1092,7 @@ function LatestPostCard({ post, onCategoryClick }: { post: BlogPost; onCategoryC
 }
 
 /* Editor's Pick small card */
-function PickCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+function PickCard({ post, onCategoryClick, viewCount }: { post: BlogPost; onCategoryClick: (cat: string) => void; viewCount?: number }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
       <article
@@ -1131,7 +1150,7 @@ function PickCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: 
 }
 
 /* Grid post card */
-function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: (cat: string) => void }) {
+function GridCard({ post, onCategoryClick, viewCount }: { post: BlogPost; onCategoryClick: (cat: string) => void; viewCount?: number }) {
   return (
     <Link href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
       <article
@@ -1182,7 +1201,7 @@ function GridCard({ post, onCategoryClick }: { post: BlogPost; onCategoryClick: 
           <p style={{ fontSize: 12, color: C.muted, lineHeight: 1.65, margin: "0 0 14px" }}>
             {post.description.length > 105 ? post.description.slice(0, 105) + "…" : post.description}
           </p>
-          <PostMeta date={post.date} readTime={post.readTime} showAuthor={false} />
+          <PostMeta date={post.date} readTime={post.readTime} showAuthor={false} viewCount={viewCount} />
         </div>
       </article>
     </Link>
@@ -1334,6 +1353,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
   const [searchTerm, setSearchTerm] = useState(() => searchParams.get("q") ?? "");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [isDesktop, setIsDesktop] = useState(false);
+  const [viewCounts, setViewCounts] = useState<Record<string, number>>({});
 
   useEffect(() => {
     const check = () => setIsDesktop(window.innerWidth >= 1024);
@@ -1341,6 +1361,23 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
     window.addEventListener("resize", check);
     return () => window.removeEventListener("resize", check);
   }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    const slugs = initialBlogPosts.map((p) => p.slug);
+    if (slugs.length === 0) return;
+    fetch(`/api/views?slugs=${encodeURIComponent(slugs.join(","))}`, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((data) => {
+        if (!cancelled && data && typeof data.counts === "object") {
+          setViewCounts(data.counts as Record<string, number>);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [initialBlogPosts]);
 
   // Sidebar quick-contact form
   const [sidebarForm, setSidebarForm] = useState({ firstName: "", lastName: "", phone: "", message: "" });
@@ -1580,7 +1617,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                   >
                     Latest Post
                   </p>
-                  <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} />
+                  <LatestPostCard post={latestPost} onCategoryClick={setActiveCategory} viewCount={viewCounts[latestPost.slug]} />
                 </div>
 
                 {/* Right: Editor's Picks */}
@@ -1600,7 +1637,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       {editorsPicks.map((post) => (
-                        <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+                        <PickCard key={post.slug} post={post} onCategoryClick={setActiveCategory} viewCount={viewCounts[post.slug]} />
                       ))}
                     </div>
                   </div>
@@ -1635,7 +1672,7 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
                 <>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {visibleGridPosts.map((post) => (
-                      <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} />
+                      <GridCard key={post.slug} post={post} onCategoryClick={setActiveCategory} viewCount={viewCounts[post.slug]} />
                     ))}
                   </div>
 
