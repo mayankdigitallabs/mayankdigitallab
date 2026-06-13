@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { getAllBlogPosts, type BlogPost } from "@/data/blogs";
 import { CopyLinkButton } from "@/components/CopyLinkButton";
 import { siteConfig } from "@/data/site";
@@ -40,7 +40,7 @@ interface Props {
 }
 
 /* ─────────────────────────────────────────────
-   BlogPostLayout — wraps every single blog post
+   BlogPostLayout - wraps every single blog post
    with sidebar + social share + related posts
 ───────────────────────────────────────────── */
 export function BlogPostLayout({ post, html }: Props) {

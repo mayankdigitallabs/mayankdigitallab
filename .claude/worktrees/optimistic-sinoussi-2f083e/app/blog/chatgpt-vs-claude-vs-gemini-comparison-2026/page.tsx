@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "ChatGPT vs Claude vs Gemini comparison 2026 — developer evaluating AI chatbot tools on a laptop",
+          alt: "ChatGPT vs Claude vs Gemini comparison 2026 - developer evaluating AI chatbot tools on a laptop",
         },
       ],
     },

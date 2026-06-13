@@ -66,7 +66,7 @@ export function ViewCounter({ slug }: Props) {
         aria-label="Loading read count"
       >
         <EyeIcon />
-        <span style={{ opacity: 0.5 }}>—</span>
+        <span style={{ opacity: 0.5 }}>...</span>
       </span>
     );
   }

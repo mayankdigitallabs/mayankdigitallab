@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { CurrencyToggle } from "@/components/currency/CurrencyToggle";
@@ -11,7 +11,7 @@ import { internalLinkGroups, seoKeywords } from "@/data/seo";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Pricing 2026 — SEO, Ads, Websites & AI Packages",
+  title: "Digital Marketing Pricing 2026 - SEO, Ads, Websites & AI Packages",
   description:
     "Transparent USD + INR pricing for website development, SEO retainers, Google Ads, Meta Ads, social media, email marketing, and AI agent automation. No hidden charges.",
   keywords: [...seoKeywords.pricing],

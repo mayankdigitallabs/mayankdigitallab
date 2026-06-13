@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -26,7 +26,7 @@ export function generateMetadata(): Metadata {
           url: "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
-          alt: "Agentic AI in DevOps — software developer monitoring automated CI/CD pipelines on multiple screens",
+          alt: "Agentic AI in DevOps - software developer monitoring automated CI/CD pipelines on multiple screens",
         },
       ],
     },

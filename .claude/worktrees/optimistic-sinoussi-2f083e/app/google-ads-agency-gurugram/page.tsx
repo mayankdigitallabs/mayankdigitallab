@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2, Target, TrendingUp, BarChart3, Zap, ShieldCheck, Search } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -9,7 +9,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency in Gurugram — PPC Management | Mayank Digital Labs",
+  title: "Google Ads Agency in Gurugram - PPC Management | Mayank Digital Labs",
   description:
     "Expert Google Ads agency in Gurugram. Mayank Digital Labs manages Search, Display, and Performance Max campaigns for Gurugram businesses. Lowest cost-per-lead guaranteed. Free audit.",
   keywords: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     canonical: "/google-ads-agency-gurugram"
   },
   openGraph: {
-    title: "Google Ads Agency in Gurugram — PPC Management | Mayank Digital Labs",
+    title: "Google Ads Agency in Gurugram - PPC Management | Mayank Digital Labs",
     description:
       "Google Search, Display, and Performance Max ad campaigns for Gurugram businesses. Lowest cost-per-lead, weekly reporting, no hidden fees.",
     url: `${siteConfig.domain}/google-ads-agency-gurugram`,
@@ -40,13 +40,13 @@ const adServices = [
     icon: Search,
     title: "Google Search Ads",
     description:
-      "Show your business at the top of Google when customers in Gurugram search for your exact service. Pay only when someone clicks — zero wasted impressions."
+      "Show your business at the top of Google when customers in Gurugram search for your exact service. Pay only when someone clicks - zero wasted impressions."
   },
   {
     icon: Target,
     title: "Performance Max Campaigns",
     description:
-      "Google's AI-powered format that shows your ads across Search, YouTube, Maps, and Display simultaneously — maximising reach for the same budget."
+      "Google's AI-powered format that shows your ads across Search, YouTube, Maps, and Display simultaneously - maximising reach for the same budget."
   },
   {
     icon: TrendingUp,
@@ -58,7 +58,7 @@ const adServices = [
     icon: BarChart3,
     title: "Conversion Tracking & Analytics",
     description:
-      "We set up full conversion tracking (calls, form fills, purchases) so you know exactly which ads are generating revenue — not just clicks."
+      "We set up full conversion tracking (calls, form fills, purchases) so you know exactly which ads are generating revenue - not just clicks."
   },
   {
     icon: Zap,
@@ -70,7 +70,7 @@ const adServices = [
     icon: ShieldCheck,
     title: "Monthly Reporting",
     description:
-      "Clear weekly and monthly reports: ad spend, clicks, conversions, cost-per-lead, and recommendations for the next sprint — no jargon, just numbers."
+      "Clear weekly and monthly reports: ad spend, clicks, conversions, cost-per-lead, and recommendations for the next sprint - no jargon, just numbers."
   }
 ];
 
@@ -83,7 +83,7 @@ const faqs: FAQItem[] = [
   {
     question: "How quickly can Google Ads generate leads?",
     answer:
-      "Google Ads can generate leads within days of launch. Unlike SEO which takes months, paid search ads go live immediately after account approval and campaign setup — typically 3–7 business days."
+      "Google Ads can generate leads within days of launch. Unlike SEO which takes months, paid search ads go live immediately after account approval and campaign setup - typically 3–7 business days."
   },
   {
     question: "Do you work on existing Google Ads accounts or only new ones?",
@@ -98,7 +98,7 @@ const faqs: FAQItem[] = [
   {
     question: "Can you run Meta Ads (Facebook/Instagram) alongside Google Ads?",
     answer:
-      "Yes. Most of our clients run both Google Ads and Meta Ads simultaneously for maximum funnel coverage — Google captures search intent, Meta builds brand awareness and retargeting."
+      "Yes. Most of our clients run both Google Ads and Meta Ads simultaneously for maximum funnel coverage - Google captures search intent, Meta builds brand awareness and retargeting."
   }
 ];
 
@@ -147,10 +147,10 @@ export default function GoogleAdsAgencyGurugramPage() {
             Google Ads · Gurugram
           </p>
           <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
-            Google Ads Agency in Gurugram — Get Leads Fast
+            Google Ads Agency in Gurugram - Get Leads Fast
           </h1>
           <p className="mt-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-            <strong className="text-white">Mayank Digital Labs</strong> is a Google Ads management agency in Gurugram. We set up, manage, and optimise Search, Display, and Performance Max campaigns to generate qualified leads for your Gurugram business — at the lowest possible cost-per-lead.
+            <strong className="text-white">Mayank Digital Labs</strong> is a Google Ads management agency in Gurugram. We set up, manage, and optimise Search, Display, and Performance Max campaigns to generate qualified leads for your Gurugram business - at the lowest possible cost-per-lead.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <PrimaryLink href="/contact#lead-form">Get Free Google Ads Audit</PrimaryLink>
@@ -165,8 +165,8 @@ export default function GoogleAdsAgencyGurugramPage() {
             {[
               "Free Google Ads audit for existing accounts",
               "Campaigns live within 3–7 business days",
-              "Full conversion tracking — calls, forms, purchases",
-              "Weekly performance reports — no jargon"
+              "Full conversion tracking - calls, forms, purchases",
+              "Weekly performance reports - no jargon"
             ].map((point) => (
               <li key={point} className="flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 text-brand-300" />
@@ -183,14 +183,14 @@ export default function GoogleAdsAgencyGurugramPage() {
           <SectionHeading
             eyebrow="Why Google Ads"
             title="Why Gurugram businesses choose Google Ads for lead generation"
-            description="Google Ads puts your business in front of customers who are actively searching for what you offer — right now, not months from now."
+            description="Google Ads puts your business in front of customers who are actively searching for what you offer - right now, not months from now."
           />
           <div className="prose prose-slate max-w-none text-sm sm:text-base text-slate-600 leading-relaxed space-y-4">
             <p>
-              Unlike social media ads where you interrupt people scrolling their feed, Google Search Ads reach people with <strong>active buying intent</strong>. When someone types "digital marketing agency Gurugram" or "plumber near me Gurgaon" — they are ready to hire right now.
+              Unlike social media ads where you interrupt people scrolling their feed, Google Search Ads reach people with <strong>active buying intent</strong>. When someone types "digital marketing agency Gurugram" or "plumber near me Gurgaon" - they are ready to hire right now.
             </p>
             <p>
-              For Gurugram businesses in competitive industries like real estate, coaching, legal, and healthcare — Google Ads is often the fastest route to qualified leads while your SEO rankings build organically.
+              For Gurugram businesses in competitive industries like real estate, coaching, legal, and healthcare - Google Ads is often the fastest route to qualified leads while your SEO rankings build organically.
             </p>
             <p>
               The challenge is setup and management. Poorly structured campaigns waste 40–60% of ad spend on irrelevant clicks. Our Gurugram Google Ads team sets up proper match types, negative keywords, ad extensions, and conversion tracking to ensure every rupee works.
@@ -205,7 +205,7 @@ export default function GoogleAdsAgencyGurugramPage() {
           <SectionHeading
             eyebrow="What We Manage"
             title="Google Ads services included in our Gurugram packages"
-            description="Full-service PPC management — from account setup to creative and ongoing optimisation."
+            description="Full-service PPC management - from account setup to creative and ongoing optimisation."
             align="center"
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -298,7 +298,7 @@ export default function GoogleAdsAgencyGurugramPage() {
         <Container className="max-w-3xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-300 mb-4">FREE GOOGLE ADS AUDIT</p>
           <h2 className="font-heading text-3xl font-semibold text-white sm:text-4xl">
-            Stop wasting ad budget — start generating qualified leads
+            Stop wasting ad budget - start generating qualified leads
           </h2>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
             We will audit your Google Ads account for free and show you exactly where your budget is being wasted and how to fix it. Or we will build a new campaign from scratch. No commitment required.

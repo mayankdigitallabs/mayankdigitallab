@@ -8,7 +8,7 @@ import { contactFaqs } from "@/data/faqs";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Mayank Digital Labs — Free Strategy Call for SEO, Ads & Websites",
+  title: "Contact Mayank Digital Labs - Free Strategy Call for SEO, Ads & Websites",
   description:
     "Book a free strategy call with Mayank Digital Labs, Gurugram. Discuss SEO, Google Ads, website development, and AI automation for your business. Response within 24 hours.",
   alternates: {

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import fs from "node:fs";
 import path from "node:path";
 import { getBlogPostBySlug } from "@/data/blogs";
@@ -21,7 +21,7 @@ export function generateMetadata(): Metadata {
       url: `${siteConfig.domain}/blog/${post.slug}`,
       siteName: "Mayank Digital Lab",
       locale: "en_US",
-      images: [{ url: "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO Guide 2026 — keyword research and ranking on Google" }]
+      images: [{ url: "https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO Guide 2026 - keyword research and ranking on Google" }]
     },
     twitter: { card: "summary_large_image", title: post.title, description: post.description, images: ["https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1200"] }
   };

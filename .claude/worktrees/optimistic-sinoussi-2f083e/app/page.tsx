@@ -35,7 +35,7 @@ import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation — Mayank Digital Labs",
+  title: "Digital Marketing Agency in Gurugram | SEO, Ads, AI Automation - Mayank Digital Labs",
   description:
     "Mayank Digital Labs is a digital marketing agency in Gurugram offering SEO, Google Ads, Meta Ads, website development, and AI automation. Serving businesses worldwide. Free strategy call.",
   alternates: {
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, websites & AI automation — Mayank Digital Labs, Gurugram. Free strategy call.",
+      "SEO, Google Ads, Meta Ads, websites & AI automation - Mayank Digital Labs, Gurugram. Free strategy call.",
     images: ["/og-image.png"]
   }
 };
@@ -181,7 +181,7 @@ export default function HomePage() {
               Premium Digital Growth Partner
             </p>
             <h1 className="font-heading text-balance text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-              Digital Marketing Agency in Gurugram — Websites, SEO & AI Automation
+              Digital Marketing Agency in Gurugram - Websites, SEO & AI Automation
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
               We help businesses worldwide scale with website development, SEO, Instagram & LinkedIn marketing,

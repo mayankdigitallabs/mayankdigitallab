@@ -1378,7 +1378,12 @@ export function BlogClient({ initialBlogPosts }: BlogClientProps) {
     let cancelled = false;
     const slugs = initialBlogPosts.map((p) => p.slug);
     if (slugs.length === 0) return;
-    fetch(`/api/views?slugs=${encodeURIComponent(slugs.join(","))}`, { cache: "no-store" })
+    fetch(`/api/views`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      cache: "no-store",
+      body: JSON.stringify({ slugs }),
+    })
       .then((r) => r.json())
       .then((data) => {
         if (!cancelled && data && typeof data.counts === "object") {

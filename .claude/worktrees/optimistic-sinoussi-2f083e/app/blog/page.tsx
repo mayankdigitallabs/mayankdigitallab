@@ -4,7 +4,7 @@ import { getAllBlogPosts } from "@/data/blogs";
 import { BlogClient } from "@/components/BlogClient";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Blog 2026 — SEO, AI & Automation Guides | Mayank Digital Labs",
+  title: "Digital Marketing Blog 2026 - SEO, AI & Automation Guides | Mayank Digital Labs",
   description:
     "Expert guides on SEO, AI automation, n8n, MCP integrations, Google Ads, and digital marketing for businesses worldwide. Free, practical advice published daily.",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     follow: true
   },
   openGraph: {
-    title: "Digital Marketing Blog 2026 — SEO, AI & Automation | Mayank Digital Labs",
+    title: "Digital Marketing Blog 2026 - SEO, AI & Automation | Mayank Digital Labs",
     description:
       "Free guides on SEO, AI automation, MCP, n8n, Google Ads, and website strategy for businesses worldwide.",
     url: `${siteConfig.domain}/blog`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Blog 2026 — SEO, AI & Automation | Mayank Digital Labs",
+    title: "Digital Marketing Blog 2026 - SEO, AI & Automation | Mayank Digital Labs",
     description:
       "Free daily guides on SEO, AI automation, n8n, MCP, Google Ads, and digital marketing strategy.",
     creator: "@mayankdigitallabs"

@@ -5,7 +5,7 @@ import { getBlogPostBySlug } from "@/data/blogs";
 import { BlogPostLayout } from "@/components/BlogPostLayout";
 
 export const metadata: Metadata = {
-  title: "What is MCP (Model Context Protocol)? Complete Guide 2026 — How AI Connects to Everything",
+  title: "What is MCP (Model Context Protocol)? Complete Guide 2026 - How AI Connects to Everything",
   description: "Learn what MCP (Model Context Protocol) is, how it works, and how people worldwide use it. Step-by-step setup guide, 20 real-world use cases, code examples, and architecture diagrams. Easy enough for beginners, deep enough for developers.",
   keywords: "MCP, Model Context Protocol, MCP tutorial, MCP guide, MCP setup, Claude MCP, AI tools integration, MCP server, MCP client, MCP examples, anthropic MCP, AI protocol, LLM tools, AI integration 2026",
   authors: [{ name: "Mayank Digital Lab" }],
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     type: "article",
     siteName: "Mayank Digital Lab",
     title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
-    description: "Learn how MCP lets AI connect to files, GitHub, Gmail, databases, and 200+ tools. Step-by-step setup, 20 real-world use cases, and code examples — for everyone from beginners to developers.",
+    description: "Learn how MCP lets AI connect to files, GitHub, Gmail, databases, and 200+ tools. Step-by-step setup, 20 real-world use cases, and code examples - for everyone from beginners to developers.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol",
     images: [
       {
         url: "https://www.mayankdigitallabs.in/og-mcp-guide.png",
         width: 1200,
         height: 630,
-        alt: "MCP Model Context Protocol — Complete Guide 2026 covering architecture, setup, and real-world use cases"
+        alt: "MCP Model Context Protocol - Complete Guide 2026 covering architecture, setup, and real-world use cases"
       }
     ],
     locale: "en_US",

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
@@ -9,7 +9,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Gurugram — SEO, Google Ads & AI Automation | Mayank Digital Labs",
+  title: "Digital Marketing Agency in Gurugram - SEO, Google Ads & AI Automation | Mayank Digital Labs",
   description:
     "Top digital marketing agency in Gurugram. Mayank Digital Labs offers SEO, Google Ads, Meta Ads, website development, and AI automation for Gurugram businesses. Free strategy call.",
   keywords: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
     description:
-      "SEO, Google Ads, Meta Ads, website development, and AI automation for Gurugram businesses. Free strategy call — response within 24 hours.",
+      "SEO, Google Ads, Meta Ads, website development, and AI automation for Gurugram businesses. Free strategy call - response within 24 hours.",
     url: `${siteConfig.domain}/digital-marketing-agency-gurugram`,
     type: "website",
     locale: "en_US"
@@ -42,7 +42,7 @@ const highlightPoints = [
   "SEO + paid ads + website CRO under one execution team",
   "Weekly reporting with clear lead and pipeline metrics",
   "Fast implementation with conversion-first assets",
-  "Transparent pricing in INR and USD — no hidden charges",
+  "Transparent pricing in INR and USD - no hidden charges",
   "AI automation to reduce manual follow-up and speed up sales"
 ];
 
@@ -56,7 +56,7 @@ const servicesOffered = [
   {
     title: "Google Ads Management",
     description:
-      "We run Search, Display, and Performance Max campaigns on Google — targeting high-intent Gurugram buyers and optimizing for lowest cost-per-lead.",
+      "We run Search, Display, and Performance Max campaigns on Google - targeting high-intent Gurugram buyers and optimizing for lowest cost-per-lead.",
     href: "/google-ads-agency-gurugram"
   },
   {
@@ -68,13 +68,13 @@ const servicesOffered = [
   {
     title: "Website Development",
     description:
-      "Fast, mobile-first websites built to convert visitors into leads. From landing pages to full business websites — designed for Gurugram and global audiences.",
+      "Fast, mobile-first websites built to convert visitors into leads. From landing pages to full business websites - designed for Gurugram and global audiences.",
     href: "/website-development-company-delhi-ncr"
   },
   {
     title: "AI Agent Automation",
     description:
-      "Automate lead follow-up, WhatsApp responses, CRM updates, and appointment booking using AI agents — saving your team hours every week.",
+      "Automate lead follow-up, WhatsApp responses, CRM updates, and appointment booking using AI agents - saving your team hours every week.",
     href: "/ai-agent-automation-services"
   },
   {
@@ -94,7 +94,7 @@ const whyGurugram = [
   {
     stat: "INR + USD",
     label: "Transparent dual-currency pricing",
-    detail: "All plans are listed in both INR and USD. No surprise charges — what you see on the pricing page is what you pay."
+    detail: "All plans are listed in both INR and USD. No surprise charges - what you see on the pricing page is what you pay."
   },
   {
     stat: "24 hrs",
@@ -104,7 +104,7 @@ const whyGurugram = [
   {
     stat: "All-in-One",
     label: "One agency for all channels",
-    detail: "Website, SEO, ads, social, email, and AI automation — all managed under one team so strategy and execution stay aligned."
+    detail: "Website, SEO, ads, social, email, and AI automation - all managed under one team so strategy and execution stay aligned."
   }
 ];
 
@@ -279,7 +279,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
           <SectionHeading
             eyebrow="Our Services"
             title="Digital marketing services for Gurugram businesses"
-            description="From SEO to AI automation — everything under one roof so your marketing stays aligned."
+            description="From SEO to AI automation - everything under one roof so your marketing stays aligned."
             align="center"
           />
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -317,7 +317,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
             ))}
           </div>
           <p className="mt-6 text-sm text-slate-600 max-w-2xl">
-            Not sure if we cover your industry? <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">Send us a message</Link> — we respond within 24 hours with an honest assessment.
+            Not sure if we cover your industry? <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">Send us a message</Link> - we respond within 24 hours with an honest assessment.
           </p>
         </Container>
       </section>
@@ -340,7 +340,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
               {
                 step: "02",
                 title: "Audit & Roadmap",
-                detail: "We audit your website, existing channels, and competition — then send a custom growth roadmap."
+                detail: "We audit your website, existing channels, and competition - then send a custom growth roadmap."
               },
               {
                 step: "03",
@@ -369,7 +369,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
           <SectionHeading
             eyebrow="Agency vs Freelancer"
             title="Why hire a digital marketing agency in Gurugram instead of a freelancer?"
-            description="Both have merits — here is an honest comparison to help you decide."
+            description="Both have merits - here is an honest comparison to help you decide."
           />
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
@@ -407,14 +407,14 @@ export default function DigitalMarketingAgencyGurugramPage() {
           <SectionHeading
             eyebrow="Learn More"
             title="Free guides for Gurugram business owners"
-            description="Read our practical guides on SEO, digital marketing, and AI automation — written for local businesses."
+            description="Read our practical guides on SEO, digital marketing, and AI automation - written for local businesses."
           />
           <div className="grid gap-3 sm:grid-cols-2">
             {[
               { label: "Top 5 Reasons Your Gurugram Business Needs SEO in 2026", href: "/blog/gurugram-business-seo-guide-2026" },
-              { label: "Website Cost in Gurugram 2025 — Real Price Breakdown", href: "/blog/website-cost-gurugram-2025" },
-              { label: "Website vs Instagram Page — Which is Better for Business?", href: "/blog/website-vs-instagram-page-business-2026" },
-              { label: "Complete SEO Guide 2026 — How to Rank #1 on Google", href: "/blog/complete-seo-guide-2026" }
+              { label: "Website Cost in Gurugram 2025 - Real Price Breakdown", href: "/blog/website-cost-gurugram-2025" },
+              { label: "Website vs Instagram Page - Which is Better for Business?", href: "/blog/website-vs-instagram-page-business-2026" },
+              { label: "Complete SEO Guide 2026 - How to Rank #1 on Google", href: "/blog/complete-seo-guide-2026" }
             ].map((item) => (
               <Link
                 key={item.href}
@@ -448,7 +448,7 @@ export default function DigitalMarketingAgencyGurugramPage() {
             Ready to grow your Gurugram business with digital marketing?
           </h2>
           <p className="mt-4 text-base text-slate-300 leading-relaxed">
-            Book a free 30-minute strategy call. We will review your current marketing, identify quick-win opportunities, and share a practical roadmap — no commitment required.
+            Book a free 30-minute strategy call. We will review your current marketing, identify quick-win opportunities, and share a practical roadmap - no commitment required.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <PrimaryLink href="/contact#lead-form">Book Free Strategy Call →</PrimaryLink>
