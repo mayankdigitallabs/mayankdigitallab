@@ -1140,8 +1140,20 @@ function PickCard({ post, onCategoryClick, viewCount }: { post: BlogPost; onCate
           >
             {post.title}
           </h3>
-          <p style={{ fontSize: 10, color: C.muted, fontFamily: fontMono, margin: 0 }}>
-            {formatDate(post.date)}
+          <p style={{ fontSize: 10, color: C.muted, fontFamily: fontMono, margin: 0, display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+            <span>{formatDate(post.date)}</span>
+            {viewCount !== undefined && viewCount > 0 && (
+              <>
+                <span style={{ opacity: 0.4 }}>·</span>
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }} aria-label={`${viewCount} reads`}>
+                  <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                  {formatViewCount(viewCount)} reads
+                </span>
+              </>
+            )}
           </p>
         </div>
       </article>
