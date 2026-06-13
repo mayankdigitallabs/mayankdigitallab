@@ -102,18 +102,13 @@ How to [Keyword] Step-by-Step (Even If You're a Beginner)
 
 ---
 
-## WORD COUNT BY BLOG TYPE
+## WORD COUNT
 
-| Type | Word Count |
-|---|---|
-| Technical / AI / Tool / Automation | 1800–2200 |
-| Complex analysis (defense, geopolitics, ethics) | 2000–2500 |
-| Comparison (A vs B vs C) | 1800–2200 |
-| City T4 (small towns, tourist) | 800–1200 |
-| City T3 (mid-size) | 1500–1800 |
-| City T2 (major cities) | 2000–2500 (use service page, not /blog/) |
-| City T1 (metros) | Skip blog format |
-| Pillar / cluster hub | 2500+ |
+**Target: 1800–2200 words per blog (uniform standard across all types).**
+
+Measured as article body only — excludes Company CTA, Author Bio, and FAQ boilerplate. Applies to technical, AI/tool, comparison, city, and pillar blogs alike.
+
+**If a blog is already over 2200 words, leave it alone.** Don't trim, don't rewrite to fit the band. The cap is for new blogs; existing longer blogs stay as-is.
 
 **City tier reference:**
 - T1: Mumbai, Bangalore, Chennai, Hyderabad, Kolkata, Pune, Ahmedabad
