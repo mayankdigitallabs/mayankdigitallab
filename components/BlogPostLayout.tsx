@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { getAllBlogPosts, type BlogPost } from "@/data/blogs";
 import { CopyLinkButton } from "@/components/CopyLinkButton";
-import { ViewCounter } from "@/components/ViewCounter";
 import { siteConfig } from "@/data/site";
 import { getCoverImage } from "@/lib/coverImages";
 
@@ -370,20 +369,6 @@ export function BlogPostLayout({ post, html }: Props) {
         {/* ── Main article content ── */}
         <main style={{ minWidth: 0 }}>
           <div dangerouslySetInnerHTML={{ __html: html }} />
-
-          {/* Read count */}
-          <div
-            style={{
-              maxWidth: 820,
-              margin: "24px auto 0",
-              padding: "0 24px",
-              display: "flex",
-              alignItems: "center",
-              gap: 8,
-            }}
-          >
-            <ViewCounter slug={post.slug} />
-          </div>
 
           {/* Social share */}
           <div className="bpl-share">
