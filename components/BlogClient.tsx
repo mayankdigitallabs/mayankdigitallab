@@ -16,6 +16,24 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Robot arm assisting a professional with book and coffee - AI Automation Agency Delhi NCR
+  "ai-automation-agency-delhi-ncr":
+    "https://images.pexels.com/photos/8439069/pexels-photo-8439069.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone showing LinkedIn app on orange background - LinkedIn B2B Marketing Delhi NCR
+  "linkedin-marketing-b2b-delhi-ncr":
+    "https://images.pexels.com/photos/16564260/pexels-photo-16564260.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Remote work analytics dashboard on laptop - SEO vs GEO 2026
+  "seo-vs-geo-2026":
+    "https://images.pexels.com/photos/5882683/pexels-photo-5882683.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop with analytics dashboard - Traditional SEO vs AI SEO India 2026
+  "traditional-seo-vs-ai-seo-india-2026":
+    "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Hands typing on a laptop with the ChatGPT interface visible - What is GEO India 2026
+  "what-is-geo-india-2026":
+    "https://images.pexels.com/photos/16094039/pexels-photo-16094039.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Two business colleagues in modern office discussing AI search strategy - GEO agency Gurugram
+  "geo-agency-gurugram":
+    "https://images.pexels.com/photos/7651562/pexels-photo-7651562.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Hand holding smartphone displaying WhatsApp app screen - WhatsApp AI chatbot India
   "whatsapp-ai-chatbot-india-guide":
     "https://images.pexels.com/photos/4132538/pexels-photo-4132538.jpeg?auto=compress&cs=tinysrgb&w=800",

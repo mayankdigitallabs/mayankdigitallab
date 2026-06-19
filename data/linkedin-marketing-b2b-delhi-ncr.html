@@ -1,0 +1,434 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/linkedin-marketing-b2b-delhi-ncr#article",
+      "headline": "LinkedIn Marketing for B2B Businesses in Delhi NCR: Full 2026 Guide",
+      "description": "Want more B2B leads from LinkedIn in Delhi NCR? Full guide on profile optimization, content strategy, outreach, and LinkedIn Ads for Indian B2B brands.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/16564260/pexels-photo-16564260.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-19T10:00:00+00:00",
+      "dateModified": "2026-06-19T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/linkedin-marketing-b2b-delhi-ncr"
+      },
+      "inLanguage": "en",
+      "wordCount": 2010,
+      "timeRequired": "PT9M",
+      "articleSection": "Social Media",
+      "keywords": ["linkedin marketing delhi ncr", "linkedin b2b marketing india", "linkedin agency delhi", "linkedin ads india", "b2b linkedin strategy india 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "LinkedIn Marketing B2B Delhi NCR", "item": "https://www.mayankdigitallabs.in/blog/linkedin-marketing-b2b-delhi-ncr" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is LinkedIn worth it for B2B companies in Delhi NCR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LinkedIn has over 130 million users in India and Delhi NCR is the largest professional cluster in the country after Bangalore. For B2B brands selling to IT services, SaaS, BFSI, logistics, manufacturing, and enterprise buyers, LinkedIn is now the highest-intent paid channel in 2026. CXO targeting, account-based outreach, and Lead Gen Forms make it the cheapest source of qualified sales conversations in NCR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do LinkedIn Ads cost in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cost per click on LinkedIn Ads in India in 2026 ranges from Rs 120 to Rs 450 for Sponsored Content, Rs 30 to Rs 90 per send for Message Ads, and Rs 250 to Rs 800 per qualified lead through Lead Gen Forms. Daily budgets start at Rs 800. Most B2B brands in Delhi NCR spend Rs 80,000 to Rs 4 lakh per month on LinkedIn Ads as part of a full demand-gen program."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kind of LinkedIn content works for Indian B2B?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Founder POVs, customer case studies with real numbers, behind-the-scenes hiring and team posts, industry data, and short carousels that break down a process get the most engagement from Indian decision-makers. Generic motivational posts and pure product launches underperform. The format that works in 2026 is a personal story or strong opinion in the first three lines, followed by structured value in the body."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need LinkedIn Sales Navigator for B2B in NCR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you sell to mid-market or enterprise accounts in Delhi NCR, Sales Navigator pays for itself within one quarter. It unlocks advanced filters (company size, function, seniority, headquarters in Gurugram or Noida), saved searches, InMail credits, and CRM sync. Sales Navigator Core is Rs 7,499 per user per month in India. For solo founders, the free LinkedIn search plus a clear ICP is enough to start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does LinkedIn B2B marketing take to show results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Outbound through Sales Navigator and InMail produces the first qualified meetings inside 30 days. Paid LinkedIn Ads start delivering Lead Gen Form submissions within the first two weeks of optimization. Organic content takes 90 to 120 days to build inbound flow because the LinkedIn algorithm rewards consistency. A balanced program that runs all three channels shows pipeline impact between week four and week eight."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>LinkedIn Marketing B2B Delhi NCR</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/16564260/pexels-photo-16564260.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="linkedin marketing delhi ncr: smartphone showing LinkedIn app on bright background"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>LinkedIn is the highest-intent B2B channel for Delhi NCR firms selling to IT, SaaS, BFSI, and enterprise buyers in 2026.</figcaption>
+  </figure>
+
+  <h1>LinkedIn Marketing for B2B Businesses in Delhi NCR: Full 2026 Guide</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-19" class="mdl-meta-date">June 19, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p><strong>LinkedIn marketing in Delhi NCR</strong> is the most predictable B2B pipeline channel an Indian company can run in 2026. The platform now has over 130 million Indian users, and the heaviest concentration of CXOs, founders, procurement heads, and IT decision-makers outside Bangalore sits in Gurugram, Noida, and Delhi. If your B2B brand sells SaaS, IT services, consulting, logistics, manufacturing, or financial products into Indian enterprises, LinkedIn is where those buyers spend roughly 45 minutes a day. This guide covers the full playbook: company page and profile setup, content pillars that get C-suite engagement, outreach scripts that do not feel spammy, paid Ads cost ranges in INR, Sales Navigator use cases, and how to measure pipeline contribution honestly.</p>
+
+  <h2>Why LinkedIn is the right B2B channel for Delhi NCR in 2026</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>LinkedIn marketing</strong> for B2B businesses in Delhi NCR is the practice of using LinkedIn organic content, outbound messages, and paid Ads to reach decision-makers at NCR companies and turn them into sales conversations. It works because over 70 percent of senior Indian B2B buyers research vendors on LinkedIn before taking a first meeting.</p>
+  </div>
+
+  <p>Three structural shifts have pushed LinkedIn ahead of every other paid channel for B2B firms in NCR. First, Google search intent for B2B vendors has fragmented across AI chat and review sites, so buyers now form short-lists by following founders and operators on LinkedIn. Second, cold email reply rates in India have fallen below 1 percent for outbound that does not come from a real human profile. Third, LinkedIn Lead Gen Forms now connect natively to HubSpot, Zoho, and Salesforce, so the lead reaches your sales team inside ten minutes.</p>
+
+  <p>For a Delhi NCR firm selling into enterprises, that combination matters. A Gurugram IT services company can identify every CIO of a top 500 Indian enterprise in Sales Navigator, warm them with founder content, engage them with InMail, and capture their RFI through a paid form, all inside one platform.</p>
+
+  <h2>Set up the profile and company page for B2B discovery</h2>
+
+  <p>Most NCR B2B brands fail on LinkedIn before posting a single update because the profile and company page are built like resumes instead of landing pages. Treat both as conversion assets.</p>
+
+  <h3>Founder and sales-rep personal profiles</h3>
+
+  <p>In Indian B2B, the founder profile outperforms the company page on engagement by roughly 5 to 8 times. Build it deliberately.</p>
+
+  <ul>
+    <li><strong>Banner.</strong> Replace the default sky-blue with a 1584 by 396 graphic that names the problem you solve and the result you deliver. Add the city (Gurugram, Noida, Delhi) so NCR searches surface you.</li>
+    <li><strong>Headline.</strong> 220 characters. Format: "I help [ICP] in [outcome]. Founder, [Company]. [Notable proof point]." Skip "Passionate about" and "Driven by".</li>
+    <li><strong>About section.</strong> 2,000 characters. Open with the result you produce, list three case studies with numbers, end with a clear "Message me if..." trigger.</li>
+    <li><strong>Featured.</strong> Pin a case study, a recorded webinar, and your top three posts. This is the second thing buyers click.</li>
+    <li><strong>Skills and endorsements.</strong> Order them so the top three match your sales motion, not your hobbies.</li>
+  </ul>
+
+  <h3>Company page</h3>
+
+  <p>The company page does not produce engagement, but it produces credibility. Buyers check it before they accept your meeting. Get five elements right.</p>
+
+  <ul>
+    <li>Logo, banner, tagline, and About copy that names your ICP, region (Delhi NCR / Gurugram / Noida), and proof.</li>
+    <li>Specialities list filled with the keywords your buyers actually search.</li>
+    <li>Custom Call to Action button connected to a strategy-call form, not a generic "Visit website".</li>
+    <li>Three to five Showcase Pages if you sell distinct products or industry verticals.</li>
+    <li>Active Life tab. Companies that post twice a week look alive; companies that posted last in 2024 look dead.</li>
+  </ul>
+
+  <h2>Content pillars that move Indian decision-makers</h2>
+
+  <p>The LinkedIn algorithm in 2026 rewards two things: dwell time and meaningful comments. Both come from content that opens a loop in the first three lines and pays it off in the next twelve. The five pillars below are the format mix that works across the NCR B2B brands we have helped scale.</p>
+
+  <h3>1. Founder POV posts</h3>
+
+  <p>Short text posts where the founder takes a clear, sometimes contrarian position on an industry topic. Example for a Gurugram SaaS founder: "We turned down a 1.4 crore deal last quarter. Here is why." These pull CXOs into the comments because they argue back.</p>
+
+  <h3>2. Customer wins with numbers</h3>
+
+  <p>One-screen case studies. Buyer, before, action, after, number. Indian B2B buyers are skeptical of vague claims, so the post lives or dies on the specificity of the number. "Reduced GTM cycle from 11 weeks to 4 weeks" beats "improved efficiency".</p>
+
+  <h3>3. Process carousels</h3>
+
+  <p>Eight to twelve slide carousels that walk through a system, framework, or breakdown. Carousels still get the highest dwell time on the platform. Save them for evergreen topics that potential buyers can share inside their team.</p>
+
+  <h3>4. Behind-the-scenes</h3>
+
+  <p>New hire announcements, office moves, team workshops, client kick-offs. These signal momentum. NCR enterprise buyers track which vendors are growing because growth correlates with delivery reliability.</p>
+
+  <h3>5. Industry data and original research</h3>
+
+  <p>Original survey data on Indian B2B is rare. If you run a 50-respondent survey of NCR CIOs once a year and publish the chart, you will earn the strongest backlinks and inbound DMs of any post you write. This is the highest-impact content asset for a Delhi NCR B2B brand.</p>
+
+  <p>Rule of thumb for cadence: founder posts three times a week, company page twice a week. Stay consistent for 90 days before judging results. The platform takes time to learn your audience.</p>
+
+  <h2>LinkedIn outreach scripts that do not feel spammy</h2>
+
+  <p>The fastest way to get banned in Indian B2B circles is to send a templated pitch as the first connection request. The strongest NCR sales teams now run a three-touch sequence over two weeks. Each touch is short, personal, and named.</p>
+
+  <p><strong>Touch 1, connection request.</strong> No pitch. Reference a specific post the buyer wrote, a recent funding, or a shared event in NCR. One sentence, under 200 characters.</p>
+
+  <p><strong>Touch 2, day three.</strong> A short message that gives before it asks. Share a relevant data point, a tool, or an article. Mention your work in one line at the end. No meeting ask yet.</p>
+
+  <p><strong>Touch 3, day eight.</strong> Now the ask. Frame it as a 15-minute conversation around a problem you have seen at similar companies. Offer one concrete insight you will share on the call. End with two specific time slots.</p>
+
+  <p>This sequence pulls reply rates from the 1 to 3 percent of cold outreach up to 12 to 18 percent on warm ICP lists. Track reply rate weekly. Anything under 8 percent means the script or the targeting is off.</p>
+
+  <h2>LinkedIn Ads in India: formats, costs, and what to budget</h2>
+
+  <p>Paid LinkedIn in India in 2026 has matured. The five formats that matter for B2B in Delhi NCR are Sponsored Content, Message Ads, Conversation Ads, Document Ads, and Lead Gen Forms. Each has a distinct cost profile in INR.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Ad format</th>
+        <th>Typical INR cost (2026)</th>
+        <th>Best use</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sponsored Content (single image)</td>
+        <td>Rs 120 to Rs 350 per click</td>
+        <td>Top-of-funnel awareness, thought-leadership reach</td>
+      </tr>
+      <tr>
+        <td>Sponsored Content (video)</td>
+        <td>Rs 4 to Rs 12 per view</td>
+        <td>Founder explainers, customer testimonials</td>
+      </tr>
+      <tr>
+        <td>Document Ads (carousel PDF)</td>
+        <td>Rs 250 to Rs 600 per download</td>
+        <td>Lead magnets, gated reports, RFP templates</td>
+      </tr>
+      <tr>
+        <td>Message Ads (single InMail)</td>
+        <td>Rs 30 to Rs 90 per send</td>
+        <td>Event invites, free audit offers</td>
+      </tr>
+      <tr>
+        <td>Conversation Ads (multi-step)</td>
+        <td>Rs 60 to Rs 150 per send</td>
+        <td>Demo bookings, qualification flows</td>
+      </tr>
+      <tr>
+        <td>Lead Gen Forms (CPL)</td>
+        <td>Rs 250 to Rs 800 per qualified lead</td>
+        <td>Sales-ready leads with auto-filled fields</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>For most Delhi NCR B2B firms, a working monthly LinkedIn Ads budget is Rs 80,000 to Rs 4 lakh. Below Rs 80,000, the bid floor and audience size will not let the campaign optimize. Above Rs 4 lakh, organic content and outbound usually start producing cheaper leads. Split the budget 60 percent on Lead Gen Forms targeting bottom-funnel ICPs, 25 percent on Sponsored Content for awareness, and 15 percent on Message or Conversation Ads for specific account plays.</p>
+
+  <p>For brands that need a wider performance marketing strategy alongside LinkedIn, the <a href="/blog/digital-marketing-agency-gurugram-buyers-guide">Gurugram digital marketing agency buyer's guide</a> walks through how to evaluate a partner and what to actually pay.</p>
+
+  <h2>LinkedIn Sales Navigator: when it pays for itself</h2>
+
+  <p>Sales Navigator is the single highest-ROI tool a B2B sales team in NCR can buy. The Core plan is roughly Rs 7,499 per user per month, Advanced sits near Rs 10,500, and Advanced Plus with CRM sync is custom-priced.</p>
+
+  <p>You are ready for Sales Navigator when three signals are true. First, you can name the ICP with 4 to 6 filters (industry, company size, function, seniority, headquarters in Gurugram or Noida, technology used). Second, you have a working outbound sequence. Third, you have one rep dedicated to LinkedIn motion full time.</p>
+
+  <p>The use cases that justify the spend in NCR:</p>
+
+  <ul>
+    <li><strong>Account-based outreach.</strong> Build a list of 200 target accounts. Add every relevant buyer at each. Save the search. Get alerts when someone changes job or posts.</li>
+    <li><strong>Trigger-based plays.</strong> Filter for "changed jobs in last 90 days" or "posted on LinkedIn in last 30 days". New buyers are 4x more open to vendor conversations.</li>
+    <li><strong>InMail to closed inboxes.</strong> Buyers who do not accept connection requests will often reply to a one-paragraph InMail with a clear hypothesis.</li>
+    <li><strong>CRM sync (Advanced Plus).</strong> Surface LinkedIn signals against existing pipeline. A deal stuck in negotiation gains urgency when the buyer just liked your competitor.</li>
+  </ul>
+
+  <p>Pair Sales Navigator with a well-set-up CRM. If the CRM side of your stack is shaky, the <a href="/blog/crm-automation-india-guide">CRM automation guide for Indian businesses</a> covers the foundation you need before scaling outbound.</p>
+
+  <h2>How to measure pipeline contribution honestly</h2>
+
+  <p>The hardest part of LinkedIn B2B is attribution. Buyers research for weeks before they fill a form. Last-touch tracking will understate LinkedIn's role by 60 percent. Run a multi-touch view with these five metrics.</p>
+
+  <ul>
+    <li><strong>Profile views from ICP companies.</strong> Sales Navigator and the free version both show this. Rising views from your target accounts is the earliest signal that demand is building.</li>
+    <li><strong>Reply rate on outbound.</strong> Healthy is 12 to 18 percent on a warm ICP list. Under 8 percent means messaging or targeting needs work.</li>
+    <li><strong>Self-reported source on lead forms.</strong> Add a "How did you hear about us?" field. LinkedIn will show up far above what your analytics tool credits.</li>
+    <li><strong>Pipeline influenced.</strong> Tag every deal in the CRM where any contact engaged with you on LinkedIn in the last 90 days. This is the real number to report.</li>
+    <li><strong>Cost per qualified meeting.</strong> Total LinkedIn spend (organic time + ads + tools) divided by sales-qualified meetings. The benchmark in NCR B2B in 2026 is Rs 8,000 to Rs 22,000 per qualified meeting, well below cold email or trade shows.</li>
+  </ul>
+
+  <p>If you want a partner to run the full LinkedIn motion alongside SEO and paid search, our <a href="/services">growth services</a> page covers the engagement models we work with for NCR B2B brands.</p>
+
+  <h2>Industry-specific notes for Delhi NCR B2B</h2>
+
+  <p>Three NCR verticals run LinkedIn differently and it is worth knowing what works for each.</p>
+
+  <p><strong>IT services firms in Gurugram.</strong> Founder thought leadership beats sales-led outreach. The buyer is a CIO or VP Engineering who reads, not a procurement lead who scans. Invest in founder posts and Document Ads with technical breakdowns.</p>
+
+  <p><strong>B2B SaaS in Noida and Delhi.</strong> Customer case studies and category-creation posts are the engine. Run Lead Gen Forms against competitor audiences. Use Conversation Ads for free-trial signups.</p>
+
+  <p><strong>Logistics, manufacturing, and industrial B2B in NCR.</strong> Sales Navigator outbound dominates here because the buyer is rarely active in the feed. Combine outbound with Message Ads tied to compliance, cost, or supply-chain themes.</p>
+
+  <p>Across all three, the founder voice is non-negotiable. A Delhi NCR B2B brand without an active founder profile in 2026 is competing with one hand tied behind its back.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://business.linkedin.com/marketing-solutions" target="_blank" rel="noopener">LinkedIn Marketing Solutions (official)</a></li>
+      <li><a href="https://business.linkedin.com/sales-solutions/sales-navigator" target="_blank" rel="noopener">LinkedIn Sales Navigator (India pricing)</a></li>
+      <li><a href="https://www.linkedin.com/help/lms/answer/a425068" target="_blank" rel="noopener">LinkedIn Lead Gen Forms documentation</a></li>
+      <li><a href="https://news.linkedin.com/about-us#Statistics" target="_blank" rel="noopener">LinkedIn India usage statistics</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with LinkedIn B2B Marketing?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we run full-stack LinkedIn programs for Delhi NCR B2B brands: founder content, company page management, Sales Navigator outbound, Lead Gen Forms, and CRM integration. We measure pipeline impact, not vanity reach. From IT services in Gurugram to SaaS in Noida, we ship campaigns that produce qualified sales conversations.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; LinkedIn Profile &amp; Page Setup</span>
+        <span>&#9989; Founder Content Programs</span>
+        <span>&#9989; Sales Navigator Outbound</span>
+        <span>&#9989; LinkedIn Ads &amp; Lead Gen Forms</span>
+        <span>&#9989; CRM &amp; Zoho Integration</span>
+        <span>&#9989; Pipeline Reporting</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Is LinkedIn worth it for B2B companies in Delhi NCR?</h3>
+      <p>Yes. LinkedIn has over 130 million users in India and Delhi NCR is the largest professional cluster in the country after Bangalore. For B2B brands selling to IT services, SaaS, BFSI, logistics, manufacturing, and enterprise buyers, LinkedIn is now the highest-intent paid channel in 2026. CXO targeting, account-based outreach, and Lead Gen Forms make it the cheapest source of qualified sales conversations in NCR.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How much do LinkedIn Ads cost in India?</h3>
+      <p>Cost per click on LinkedIn Ads in India in 2026 ranges from Rs 120 to Rs 450 for Sponsored Content, Rs 30 to Rs 90 per send for Message Ads, and Rs 250 to Rs 800 per qualified lead through Lead Gen Forms. Daily budgets start at Rs 800. Most B2B brands in Delhi NCR spend Rs 80,000 to Rs 4 lakh per month on LinkedIn Ads as part of a full demand-gen program.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What kind of LinkedIn content works for Indian B2B?</h3>
+      <p>Founder POVs, customer case studies with real numbers, behind-the-scenes hiring and team posts, industry data, and short carousels that break down a process get the most engagement from Indian decision-makers. Generic motivational posts and pure product launches underperform. The format that works in 2026 is a personal story or strong opinion in the first three lines, followed by structured value in the body.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Do I need LinkedIn Sales Navigator for B2B in NCR?</h3>
+      <p>If you sell to mid-market or enterprise accounts in Delhi NCR, Sales Navigator pays for itself within one quarter. It unlocks advanced filters (company size, function, seniority, headquarters in Gurugram or Noida), saved searches, InMail credits, and CRM sync. Sales Navigator Core is Rs 7,499 per user per month in India. For solo founders, the free LinkedIn search plus a clear ICP is enough to start.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does LinkedIn B2B marketing take to show results?</h3>
+      <p>Outbound through Sales Navigator and InMail produces the first qualified meetings inside 30 days. Paid LinkedIn Ads start delivering Lead Gen Form submissions within the first two weeks of optimization. Organic content takes 90 to 120 days to build inbound flow because the LinkedIn algorithm rewards consistency. A balanced program that runs all three channels shows pipeline impact between week four and week eight.</p>
+    </div>
+  </section>
+
+</article>

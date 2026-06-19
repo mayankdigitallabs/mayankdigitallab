@@ -1,0 +1,438 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/traditional-seo-vs-ai-seo-india-2026#article",
+      "headline": "Traditional SEO vs AI SEO: What Indian Businesses Must Know in 2026",
+      "description": "Should you focus on traditional Google SEO or shift to AI SEO in 2026? Honest breakdown of what's changed and what Indian businesses should prioritise.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-19T10:00:00+00:00",
+      "dateModified": "2026-06-19T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/traditional-seo-vs-ai-seo-india-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2010,
+      "timeRequired": "PT9M",
+      "articleSection": "SEO & AI Search",
+      "keywords": ["traditional SEO vs AI SEO india", "AI SEO india 2026", "future of SEO india", "google SEO vs chatgpt optimization", "digital marketing 2026 india"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Traditional SEO vs AI SEO India 2026", "item": "https://www.mayankdigitallabs.in/blog/traditional-seo-vs-ai-seo-india-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is traditional SEO dead in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Traditional SEO is not dead in 2026, it is the foundation AI search is built on. Google AI Overviews, Perplexity, and ChatGPT search all crawl, index, and rank content using the same on-page signals, backlinks, and technical SEO basics that worked five years ago. What has shifted is that traditional SEO alone is no longer enough. You also need AEO and GEO layers to win citations in AI answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between traditional SEO and AI SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Traditional SEO optimises content to rank on Google's blue-link results. AI SEO is an umbrella term covering Answer Engine Optimisation (AEO) for AI Overviews and Generative Engine Optimisation (GEO) for ChatGPT, Perplexity, and Gemini. AI SEO focuses on getting cited inside AI-generated answers rather than just appearing on a results page. Most expert practitioners run traditional SEO and AI SEO together, not as separate strategies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should an Indian SMB split a Rs 25,000 to 50,000 monthly SEO budget in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most Indian SMBs in 2026, a 70 percent traditional SEO and 30 percent AI SEO split works well. Spend the 70 percent on technical SEO, content depth, internal linking, and quality backlinks. Spend the 30 percent on structured data, FAQ schema, comparison content, and citations in places AI assistants quote from like Reddit, Quora, YouTube, and trusted industry publications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google AI Overview hurt organic clicks for Indian businesses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, partially. AI Overviews now appear on 30 to 45 percent of Indian commercial queries and reduce click-through on the top organic result by around 25 to 35 percent. However, when your site is cited as a source inside the AI Overview, you often get more qualified traffic than before. The losers are thin informational pages. The winners are pages with original data, expert opinion, and clear answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will ChatGPT and Perplexity replace Google search in India by 2030?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlikely as a full replacement. Indian users still default to Google for shopping, local services, and Hindi queries. As of 2026, ChatGPT and Perplexity together hold roughly 8 to 12 percent of research-style queries among urban professionals in India, growing fast. The smart play is to optimise for both channels rather than betting on one. Google will remain the volume channel for at least the next four to five years."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Traditional SEO vs AI SEO India 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Traditional SEO vs AI SEO India 2026: laptop displaying a search analytics dashboard with real-time data"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>An honest 2026 view from the trenches: traditional SEO is the floor, AI SEO is the upgrade, and Indian SMBs need both.</figcaption>
+  </figure>
+
+  <h1>Traditional SEO vs AI SEO: What Indian Businesses Must Know in 2026</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-19" class="mdl-meta-date">June 19, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p>The <strong>traditional SEO vs AI SEO</strong> debate is the single most confused topic for Indian business owners in 2026. Every LinkedIn post says traditional SEO is dead, every Google update report says the opposite, and most agencies are quietly billing the same retainer with new vocabulary on the invoice. The honest answer is messier than either side admits. Traditional SEO still drives the bulk of qualified organic traffic for Indian businesses. AI SEO is real, growing, and ignoring it for two more years will hurt. What you actually need is a clear split between the two and a budget that matches the way Indian buyers search today. This guide walks through what has changed, what has not, and how an SMB with a real budget should spend in 2026.</p>
+
+  <h2>What traditional SEO and AI SEO actually mean in 2026</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Traditional SEO</strong> is the practice of optimising a website to rank on Google's blue-link results. <strong>AI SEO</strong> is the umbrella covering AEO and GEO, which optimise content to get cited inside AI answers from Google AI Overviews, ChatGPT, Perplexity, and Gemini. Most Indian businesses in 2026 need both running together, not one replacing the other.</p>
+  </div>
+
+  <p>Traditional SEO is what most Indian agencies have sold for the last decade. It is keyword research, on-page optimisation, technical fixes, link building, content publishing, and tracking rank in Google Search Console. The work is still real and still matters.</p>
+
+  <p>AI SEO is a newer category and people use the term loosely. Properly defined, it includes two things. Answer Engine Optimisation (AEO) is the work of getting your content cited inside Google AI Overviews and inside featured snippets that AI assistants read. Generative Engine Optimisation (GEO) is the broader work of getting cited inside large language model answers from ChatGPT, Perplexity, Claude, and Gemini.</p>
+
+  <p>The mistake most Indian founders make is treating these as rival strategies. They are not. AI assistants read the same web that Google indexes. If your site is not crawlable, fast, and well structured, no AI engine will find you either. AI SEO is a layer on top of traditional SEO, not a replacement for it.</p>
+
+  <h2>What has actually changed in Indian search in 2026</h2>
+
+  <p>Five shifts are real and worth taking seriously this year. Skip them and your traffic will quietly leak over the next eighteen months.</p>
+
+  <h3>1. AI Overviews now show on roughly a third of Indian commercial queries</h3>
+
+  <p>By mid 2026, Google AI Overviews appear on 30 to 45 percent of commercial searches in India, up from under 10 percent in early 2025. Queries like "best CRM for small business India" or "how much does a website cost in Gurugram" now show a generative summary above the first organic result. The summary typically cites three to seven source pages.</p>
+
+  <h3>2. Zero-click searches have climbed past 60 percent on informational queries</h3>
+
+  <p>For pure information searches (what is GST, what is RERA, what is a sole proprietorship), more than six in ten Indian searches now end without a single click on any website. The user reads the AI Overview and leaves. For commercial searches the number is lower, around 35 to 45 percent, but still material.</p>
+
+  <h3>3. ChatGPT, Perplexity, and Gemini collectively hold 8 to 12 percent of research queries among urban Indians</h3>
+
+  <p>This is small versus Google's 85 percent plus, but it is growing roughly 4x year on year among professionals, founders, and college students in Tier 1 cities. For B2B and high-ticket B2C, this is already the channel a CFO uses to vet your company before a sales call.</p>
+
+  <h3>4. Voice and conversational queries are dominant on Indian mobile</h3>
+
+  <p>Hindi, Tamil, Telugu, and Marathi voice queries on Google Lens and Google Assistant are now common. AI Overviews handle these natively. Traditional keyword-stuffed pages do not.</p>
+
+  <h3>5. Backlinks still matter, but quality bar has risen</h3>
+
+  <p>Spammy directory links and PBN networks now get devalued within weeks rather than years. Citations on Reddit, Quora, YouTube descriptions, trusted Indian publications (YourStory, Inc42, Mint, ET, The Ken), and well-known industry blogs carry far more weight than any guest post farm.</p>
+
+  <h2>What is still true about traditional SEO in 2026</h2>
+
+  <p>Most of traditional SEO still works. Anyone telling you otherwise is selling something. Six pillars are as load-bearing as ever.</p>
+
+  <ul>
+    <li><strong>Technical SEO is non-negotiable.</strong> Site speed, mobile usability, crawlability, indexability, schema markup, and clean URLs are the cost of entry for both Google and AI engines.</li>
+    <li><strong>Search intent matching still wins.</strong> Whether the user types into Google or asks ChatGPT, the page that best matches the intent gets cited.</li>
+    <li><strong>Internal linking shapes ranking.</strong> A clean site architecture with deep internal links concentrates topical authority. The <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> covers the structure in detail.</li>
+    <li><strong>Quality backlinks still pull weight.</strong> Domain authority is not dead. It is harder to fake, that is all.</li>
+    <li><strong>Content depth beats content quantity.</strong> A 2,000 word page that answers a question fully outranks ten 400 word pages on the same topic.</li>
+    <li><strong>Local SEO and Google Business Profile drive footfall.</strong> For service businesses in Indian cities, GBP and local pack rankings still account for 40 to 60 percent of inbound enquiries.</li>
+  </ul>
+
+  <p>If you run a salon in Pune or a coaching centre in Lucknow, traditional local SEO will outperform any AI SEO experiment for the next two years. The volume is on Google Maps and Google search, not on Perplexity.</p>
+
+  <h2>What AI SEO actually means in practice</h2>
+
+  <p>AI SEO sounds abstract. The execution is concrete and looks like this.</p>
+
+  <h3>Structured answers and FAQ schema</h3>
+
+  <p>AI engines pull from clearly labelled answers. A page with a question as an H2, a 40 to 80 word answer immediately below it, and matching FAQ schema gets cited 3x more often than a wall of prose. This is the single highest-ROI AI SEO change an Indian website can make in a weekend.</p>
+
+  <h3>Comparison and listicle content</h3>
+
+  <p>ChatGPT and Perplexity love comparison content. Pages titled "X vs Y" or "best X in 2026" get cited heavily, especially when they contain a real comparison table, pros and cons, and a clear verdict. Generic puffery does not get picked up.</p>
+
+  <h3>Original data and proprietary insights</h3>
+
+  <p>AI engines actively reward sites that publish numbers nobody else has. A small Indian agency publishing "we audited 47 D2C brands and 38 had broken sitemap.xml" will outrank a global brand with no original data. Survey results, pricing benchmarks, and case study numbers are gold.</p>
+
+  <h3>Citations in trusted external places</h3>
+
+  <p>ChatGPT and Perplexity weight Reddit threads, Quora answers, YouTube descriptions, and industry publications heavily. Building citations to your brand and your founder's name in those places is now a real SEO task, not just PR.</p>
+
+  <h3>E-E-A-T signals on every page</h3>
+
+  <p>Author bylines with credentials, last reviewed dates, sources, and bio pages with LinkedIn and contact links matter more than ever. AI engines visibly favour content that signals a real human and a real business behind it.</p>
+
+  <h2>How an Indian SMB with Rs 25,000 to 50,000 monthly should split the budget</h2>
+
+  <p>The defensible split for most Indian SMBs in 2026 is 70 percent traditional SEO and 30 percent AI SEO. Below is what that looks like in rupees for a typical Rs 35,000 monthly budget.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Activity</th>
+        <th>Monthly spend</th>
+        <th>Bucket</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Technical SEO audit and fixes</td>
+        <td>Rs 4,000</td>
+        <td>Traditional</td>
+      </tr>
+      <tr>
+        <td>Content writing (4 to 6 long-form blogs)</td>
+        <td>Rs 12,000</td>
+        <td>Traditional + AI</td>
+      </tr>
+      <tr>
+        <td>On-page optimisation and internal linking</td>
+        <td>Rs 3,500</td>
+        <td>Traditional</td>
+      </tr>
+      <tr>
+        <td>Backlink building and digital PR</td>
+        <td>Rs 5,000</td>
+        <td>Traditional</td>
+      </tr>
+      <tr>
+        <td>FAQ schema, structured data, AEO blocks</td>
+        <td>Rs 3,000</td>
+        <td>AI SEO</td>
+      </tr>
+      <tr>
+        <td>Reddit, Quora, YouTube citations</td>
+        <td>Rs 4,000</td>
+        <td>AI SEO</td>
+      </tr>
+      <tr>
+        <td>Tracking, reporting, GSC monitoring</td>
+        <td>Rs 3,500</td>
+        <td>Both</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>For agencies serving Indian clients, this is roughly the split we recommend at <a href="/seo-agency-gurugram">our Gurugram SEO desk</a> and what the broader <a href="/services">services team</a> delivers across cities. The exact ratio shifts by industry. Local service businesses tilt to 80 percent traditional. SaaS and B2B tilt to 60 percent traditional. Pure publishers and affiliate sites are closest to a 50/50 mix.</p>
+
+  <h2>Where to invest first if you are starting fresh</h2>
+
+  <p>If your site is new or your SEO has been quiet for a year, the order of operations matters. Do them in this sequence.</p>
+
+  <ol>
+    <li><strong>Fix technical hygiene.</strong> Run a Screaming Frog or Ahrefs site audit. Patch broken links, fix Core Web Vitals, add sitemap.xml, register on Google Search Console and Bing Webmaster Tools.</li>
+    <li><strong>Lock down on-page basics.</strong> Title tags, meta descriptions, H1s, image alts, and internal links on every priority page.</li>
+    <li><strong>Publish two or three pillar pages.</strong> Long-form content for your top three commercial keywords. Aim for 1,800 to 2,500 words each. Add FAQ schema.</li>
+    <li><strong>Add AEO answer blocks.</strong> Insert clear question and answer pairs inside every page, with structured data. This single step is what gets you into AI Overviews.</li>
+    <li><strong>Build citations in Indian-trusted sources.</strong> Get listed on Justdial, Sulekha, IndiaMART, GoodFirms, and Clutch. Drop genuine answers on Reddit and Quora. Get a Wikipedia page if you qualify.</li>
+    <li><strong>Earn one or two strong backlinks per month.</strong> A guest post on YourStory or Inc42 carries more weight than fifty PBN links. The <a href="/blog/digital-marketing-agency-gurugram-buyers-guide">digital marketing agency buyers guide</a> covers the link strategy in more depth.</li>
+    <li><strong>Track everything.</strong> Google Search Console, GA4, and a rank tracker like Ahrefs or SE Ranking. Without numbers you cannot tell what worked.</li>
+  </ol>
+
+  <h2>A decision framework by industry and budget</h2>
+
+  <p>Different industries face different mixes of Google and AI traffic. Here is a working framework to set your split.</p>
+
+  <ul>
+    <li><strong>Local services (clinics, salons, coaching, real estate):</strong> 80 percent traditional, 20 percent AI SEO. Volume is on Google Maps and local pack. AI Overviews rarely cover hyperlocal queries yet.</li>
+    <li><strong>D2C ecommerce:</strong> 70 percent traditional, 30 percent AI SEO. Product pages still rank on Google. Comparison content and reviews get cited in AI answers.</li>
+    <li><strong>B2B SaaS and consulting:</strong> 60 percent traditional, 40 percent AI SEO. Decision makers research with ChatGPT and Perplexity. Citations there are now part of the sales funnel.</li>
+    <li><strong>Publishers and affiliate sites:</strong> 50 percent traditional, 50 percent AI SEO. Informational queries are hit hardest by zero-click. Original data and listicles survive.</li>
+    <li><strong>Agencies and freelancers:</strong> 65 percent traditional, 35 percent AI SEO. Your prospects search "best agency in X city" on Google but vet you on ChatGPT.</li>
+  </ul>
+
+  <p>Tier 1 metros (Mumbai, Bangalore, Delhi NCR, Hyderabad, Chennai) see AI engines used much more. Tier 3 and Tier 4 city customers still rely almost entirely on Google. Adjust the mix accordingly.</p>
+
+  <h2>What to stop doing in 2026</h2>
+
+  <p>Three habits are now actively wasting Indian SEO budgets. Cut them this quarter.</p>
+
+  <ul>
+    <li><strong>Stop buying PBN links and cheap guest posts.</strong> They get devalued in weeks and risk a manual penalty.</li>
+    <li><strong>Stop publishing thin AI-generated content with no edit.</strong> Google's Helpful Content system and AI engines both penalise this. A 600 word ChatGPT first draft pushed live with no human edit will not rank in 2026.</li>
+    <li><strong>Stop chasing exact-match keyword density.</strong> Semantic search and AI engines read intent, not repetition. Write for a human, optimise structure for a machine.</li>
+  </ul>
+
+  <h2>The honest take</h2>
+
+  <p>If you only remember one thing, remember this. Traditional SEO is the floor your house sits on. AI SEO is the second floor you add on top. Anyone trying to sell you a house without a foundation is selling air. Anyone refusing to build the second floor in 2026 is going to lose the next five years of compounding organic growth.</p>
+
+  <p>For an Indian SMB in 2026, the correct mental model is not traditional SEO vs AI SEO. It is traditional SEO plus AI SEO, with the split tuned to your industry, budget, and city. Get the foundation right first, then layer AEO and GEO on top, then track what actually drives qualified enquiries. That is the playbook that works.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://developers.google.com/search/docs" target="_blank" rel="noopener">Google Search Central documentation</a></li>
+      <li><a href="https://blog.google/products/search/generative-ai-search/" target="_blank" rel="noopener">Google AI Overviews announcement and updates</a></li>
+      <li><a href="https://searchengineland.com/" target="_blank" rel="noopener">Search Engine Land coverage of AI search shifts</a></li>
+      <li><a href="https://ahrefs.com/blog/" target="_blank" rel="noopener">Ahrefs SEO blog and industry research</a></li>
+      <li><a href="https://www.semrush.com/blog/" target="_blank" rel="noopener">Semrush research on AI Overview impact</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with SEO and AI Search Strategy?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we run blended SEO programmes for Indian businesses, covering technical SEO, content depth, backlinks, AEO answer blocks, FAQ schema, and AI citation building on Reddit, Quora, and trusted industry publications. We ship rankings, not slide decks.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; Technical SEO Audit &amp; Fixes</span>
+        <span>&#9989; AEO &amp; FAQ Schema Setup</span>
+        <span>&#9989; Long-form Content Strategy</span>
+        <span>&#9989; Backlink &amp; Digital PR</span>
+        <span>&#9989; AI Citation Building</span>
+        <span>&#9989; Reporting &amp; Rank Tracking</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Is traditional SEO dead in 2026?</h3>
+      <p>No. Traditional SEO is not dead in 2026, it is the foundation AI search is built on. Google AI Overviews, Perplexity, and ChatGPT search all crawl, index, and rank content using the same on-page signals, backlinks, and technical SEO basics that worked five years ago. What has shifted is that traditional SEO alone is no longer enough. You also need AEO and GEO layers to win citations in AI answers.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is the difference between traditional SEO and AI SEO?</h3>
+      <p>Traditional SEO optimises content to rank on Google's blue-link results. AI SEO is an umbrella term covering Answer Engine Optimisation (AEO) for AI Overviews and Generative Engine Optimisation (GEO) for ChatGPT, Perplexity, and Gemini. AI SEO focuses on getting cited inside AI-generated answers rather than just appearing on a results page. Most expert practitioners run traditional SEO and AI SEO together, not as separate strategies.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How should an Indian SMB split a Rs 25,000 to 50,000 monthly SEO budget in 2026?</h3>
+      <p>For most Indian SMBs in 2026, a 70 percent traditional SEO and 30 percent AI SEO split works well. Spend the 70 percent on technical SEO, content depth, internal linking, and quality backlinks. Spend the 30 percent on structured data, FAQ schema, comparison content, and citations in places AI assistants quote from like Reddit, Quora, YouTube, and trusted industry publications.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Does Google AI Overview hurt organic clicks for Indian businesses?</h3>
+      <p>Yes, partially. AI Overviews now appear on 30 to 45 percent of Indian commercial queries and reduce click-through on the top organic result by around 25 to 35 percent. However, when your site is cited as a source inside the AI Overview, you often get more qualified traffic than before. The losers are thin informational pages. The winners are pages with original data, expert opinion, and clear answers.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Will ChatGPT and Perplexity replace Google search in India by 2030?</h3>
+      <p>Unlikely as a full replacement. Indian users still default to Google for shopping, local services, and Hindi queries. As of 2026, ChatGPT and Perplexity together hold roughly 8 to 12 percent of research-style queries among urban professionals in India, growing fast. The smart play is to optimise for both channels rather than betting on one. Google will remain the volume channel for at least the next four to five years.</p>
+    </div>
+  </section>
+
+</article>
