@@ -25,7 +25,7 @@ const nextConfig: NextConfig = {
               "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googletagmanager.com *.google-analytics.com *.amplitude.com *.vercel-insights.com *.vercel-scripts.com",
               "style-src 'self' 'unsafe-inline' fonts.googleapis.com",
               "font-src 'self' fonts.gstatic.com",
-              "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.gstatic.com *.mayankdigitallabs.in",
+              "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.gstatic.com *.mayankdigitallabs.in *.cdninstagram.com *.fbcdn.net",
               "connect-src 'self' *.google-analytics.com *.amplitude.com *.mixpanel.com *.vercel-insights.com wa.me",
               "media-src 'self'",
               "frame-src https://maps.google.com https://www.google.com",
@@ -106,6 +106,16 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "images.pexels.com",
+        pathname: "/**"
+      },
+      {
+        protocol: "https",
+        hostname: "**.cdninstagram.com",
+        pathname: "/**"
+      },
+      {
+        protocol: "https",
+        hostname: "**.fbcdn.net",
         pathname: "/**"
       }
     ]

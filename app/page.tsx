@@ -18,6 +18,7 @@ import { HomeBannerSlider } from "@/components/HomeBannerSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
 import { HomePricingSection } from "@/components/HomePricingSection";
+import { InstagramCarousel } from "@/components/InstagramCarousel";
 import { ServiceCard } from "@/components/ServiceCard";
 import { ProjectCard } from "@/components/ProjectCard";
 import { TestimonialsSlider } from "@/components/TestimonialsSlider";
@@ -34,6 +35,7 @@ import { internalLinkGroups, seoKeywords } from "@/data/seo";
 import { highlightCards, services } from "@/data/services";
 import { getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
+import { getInstagramPosts } from "@/lib/instagram";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in India | SEO, Google Ads, Web & AI",
@@ -194,10 +196,11 @@ const homeOfferCatalogSchema = {
 };
 
 
-export default function HomePage() {
+export default async function HomePage() {
   const latestBlogs = getAllBlogPosts()
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, 3);
+  const instagramPosts = await getInstagramPosts(8);
 
   return (
     <div>
@@ -776,6 +779,11 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* ═══════════════════════════════════════════════════════════
+          INSTAGRAM CAROUSEL: latest posts, click to expand in lightbox
+         ═══════════════════════════════════════════════════════════ */}
+      <InstagramCarousel posts={instagramPosts} />
     </div>
   );
 }
