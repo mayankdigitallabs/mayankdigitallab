@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Script from "next/script";
 import { useState } from "react";
@@ -277,7 +277,7 @@ export function AuditsClient() {
             },
             {
               q: "Can I get a refund?",
-              a: "If we haven't started the audit or scheduled the call, yes - full refund, no questions. Once work has started, refunds are not available. Email us at mayankdigitallab@gmail.com.",
+              a: "If we haven't started the audit or scheduled the call, yes - full refund, no questions. Once work has started, refunds are not available. Email us at hello@mayankdigitallabs.in.",
             },
             {
               q: "What if I want a custom scope beyond these?",

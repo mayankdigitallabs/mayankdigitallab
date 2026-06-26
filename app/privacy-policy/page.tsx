@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -33,7 +33,7 @@ const sections = [
     body: [
       "Mayank Digital Labs is a digital marketing agency providing SEO, paid advertising, website development, social media marketing, and AI automation services.",
       "For the purposes of India's Digital Personal Data Protection Act 2023 (DPDPA) and the Information Technology Act 2000, Mayank Digital Labs acts as the Data Fiduciary for personal data collected through our website and services.",
-      "Contact: mayankdigitallab@gmail.com",
+      "Contact: hello@mayankdigitallabs.in",
     ],
   },
   {
@@ -106,7 +106,7 @@ const sections = [
       "Correction: ask us to correct inaccurate or incomplete data.",
       "Erasure: request deletion of your personal data where we have no legal obligation to retain it.",
       "Grievance redressal: raise a complaint about how we handle your data.",
-      "To exercise any of these rights, email mayankdigitallab@gmail.com with the subject line 'Data Request'. We will respond within 30 days.",
+      "To exercise any of these rights, email hello@mayankdigitallabs.in with the subject line 'Data Request'. We will respond within 30 days.",
     ],
   },
   {
@@ -144,7 +144,7 @@ const sections = [
     heading: "Contact & Complaints",
     color: "#059669",
     body: [
-      "For privacy-related queries, contact: mayankdigitallab@gmail.com",
+      "For privacy-related queries, contact: hello@mayankdigitallabs.in",
       "If you are unsatisfied with our response, you may lodge a complaint with India's Data Protection Board of India once operational under the DPDPA 2023.",
     ],
   },
@@ -264,7 +264,7 @@ export default function PrivacyPolicyPage() {
                   Data request or complaint?
                 </p>
                 <p className="text-slate-300 text-sm leading-relaxed mb-4">
-                  Email us at <span className="text-amber-400">mayankdigitallab@gmail.com</span> with
+                  Email us at <span className="text-amber-400">hello@mayankdigitallabs.in</span> with
                   the subject line "Data Request". We respond within 30 days.
                 </p>
                 <a

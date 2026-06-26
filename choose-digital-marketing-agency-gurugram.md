@@ -362,7 +362,7 @@ When this article is published on the website, add the following JSON-LD blocks 
   "image": "https://www.mayankdigitallabs.in/og-image.png",
   "url": "https://www.mayankdigitallabs.in",
   "telephone": "+91 8882663340",
-  "email": "mayankdigitallab@gmail.com",
+  "email": "hello@mayankdigitallabs.in",
   "priceRange": "INR 9,999 to 2,00,000+ per month",
   "address": {
     "@type": "PostalAddress",

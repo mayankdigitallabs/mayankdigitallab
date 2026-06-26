@@ -14,7 +14,7 @@ export const siteConfig = {
   countryCode: "IN",
   mapEmbedQuery: "Mayank Digital Labs, Sector 39, Gurugram, Haryana 122022",
   phone: "+91 8882663340",
-  email: "mayankdigitallab@gmail.com",
+  email: "hello@mayankdigitallabs.in",
   calendlyUrl: "https://calendly.com/mayankdigitallab",
   workingHours: "Mon - Sat: 10:00 AM to 7:00 PM IST",
   workingHoursDisplay: "Mon \u2013 Sat: 10:00 AM \u2013 7:00 PM IST",

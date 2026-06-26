@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { Phone, Mail, MessageCircle } from "lucide-react";
 
 interface PageBannerProps {
@@ -103,7 +103,7 @@ export function PageBanner({
 export function BannerContactRight() {
   const items = [
     { icon: <Phone size={15} />, label: "CALL US", value: "+91 8882663340", href: "tel:+918882663340" },
-    { icon: <Mail size={15} />, label: "EMAIL", value: "mayankdigitallab@gmail.com", href: "mailto:mayankdigitallab@gmail.com" },
+    { icon: <Mail size={15} />, label: "EMAIL", value: "hello@mayankdigitallabs.in", href: "mailto:hello@mayankdigitallabs.in" },
     { icon: <MessageCircle size={15} />, label: "WHATSAPP", value: "+91 8882663340", href: "https://wa.me/918882663340" },
   ];
   return (

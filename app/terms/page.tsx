@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/site";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -129,7 +129,7 @@ const sections = [
     num: "12",
     heading: "Contact",
     body: [
-      "For questions about these terms, email us at mayankdigitallab@gmail.com or use the contact form at mayankdigitallabs.in/contact.",
+      "For questions about these terms, email us at hello@mayankdigitallabs.in or use the contact form at mayankdigitallabs.in/contact.",
     ],
   },
 ];
