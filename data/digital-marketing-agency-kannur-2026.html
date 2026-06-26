@@ -1,0 +1,337 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; color: #1a1208; margin-bottom: 24px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 16px; }
+  .mdl-article ul { padding-left: 20px; margin-bottom: 16px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; text-decoration: none; }
+  .mdl-article a:hover { text-decoration: underline; }
+  .mdl-hero { margin: 32px 0; border-radius: 8px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; padding: 8px 0; }
+  .mdl-meta-bar { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; margin: 12px 0 32px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-toc { background: #fff8ee; border: 1px solid #e8d8b0; border-radius: 6px; padding: 20px 24px; margin: 32px 0; }
+  .mdl-toc h2 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin: 0 0 12px; }
+  .mdl-toc ol { padding-left: 18px; margin: 0; }
+  .mdl-toc li { font-size: 14px; line-height: 1.8; color: #2a221a; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-services-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  .mdl-services-table th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-services-table td { padding: 12px 16px; border-bottom: 1px solid #e8d8b0; color: #2a221a; vertical-align: top; }
+  .mdl-services-table tr:nth-child(even) td { background: #fff8ee; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  .mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 0 48px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8d8b0; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; color: #2a221a; margin: 0; }
+  .mdl-refs { max-width: 820px; margin: 0 auto; padding: 0 0 48px; }
+  .mdl-refs h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 16px; }
+  .mdl-refs ul { padding-left: 20px; }
+  .mdl-refs li { font-size: 14px; line-height: 1.8; color: #72665a; margin-bottom: 6px; }
+  .mdl-refs a { color: #d4820a; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kannur-2026#article",
+      "headline": "Digital Marketing Agency in Kannur for Handloom Textile, Plywood Units and Theyyam Beach Tourism",
+      "description": "Digital marketing for Kannur handloom textile, plywood units and Theyyam beach tourism. Local SEO and Google Ads to grow your Kannur business in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3184442/pexels-photo-3184442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" }
+      },
+      "datePublished": "2026-06-26T08:00:00+00:00",
+      "dateModified": "2026-06-26T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kannur-2026" },
+      "inLanguage": "en",
+      "wordCount": 1500,
+      "timeRequired": "PT8M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency Kannur", "Kannur handloom textile SEO", "plywood manufacturer Google Ads", "Theyyam cultural tourism marketing", "beach hotel SEO Kerala"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Kannur Digital Marketing 2026", "item": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kannur-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does digital marketing cost in Kannur?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Digital marketing in Kannur ranges from Rs 10,000 to Rs 60,000 per month in 2026. Handloom and plywood manufacturers typically spend Rs 15,000 to Rs 35,000 per month on B2B SEO and Google Ads. Beach hotels and Theyyam tourism operators budget Rs 18,000 to Rs 40,000 monthly for SEO, Meta Ads and Instagram content built around seasonal demand." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which industries in Kannur benefit most from digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kannur cotton handloom weavers and exporters, beedi manufacturers, plywood and timber units in Kanhirode, Theyyam cultural tourism operators, beach hotels and homestays in Payyambalam and Muzhappilangad, Gulf NRI service firms, and Ayurveda wellness centres benefit most from digital marketing in Kannur." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does SEO take to show results for Kannur handloom and plywood businesses?",
+          "acceptedAnswer": { "@type": "Answer", "text": "SEO for Kannur handloom and plywood businesses typically shows results in 3 to 5 months. B2B keywords like Kannur cotton handloom supplier and Kerala plywood manufacturer rank within 4 to 6 months. Local searches such as plywood dealer near Thalassery often rank within 8 to 10 weeks with proper Google Business Profile and review building." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire a digital marketing agency for Kannur instead of a Kozhikode agency?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A Kannur-focused agency understands Theyyam season tourism timing, the Kanhirode plywood cluster's B2B buyer base, handloom export buyer patterns in Europe and Japan, and Muzhappilangad drive-in beach search behaviour. Kozhikode agencies cover their own city's commerce primarily and rarely build dedicated Kannur landing pages or campaigns." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress" class="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> › </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> › </span>
+  <span>Kannur Digital Marketing 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">Digital Marketing · Kannur</span>
+  <h1>Digital Marketing Agency in Kannur for Handloom Textile, Plywood Units and Theyyam Beach Tourism</h1>
+
+  <div class="mdl-meta-bar">
+    <span>By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">·</span>
+    <span>Last reviewed</span>
+    <time datetime="2026-06-26" class="mdl-meta-date">June 26, 2026</time>
+    <span class="mdl-meta-sep">·</span>
+    <span>8 min read</span>
+  </div>
+
+  <figure class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3184442/pexels-photo-3184442.jpeg?auto=compress&cs=tinysrgb&w=800"
+      alt="digital marketing agency Kannur handloom textile plywood Theyyam beach tourism Kerala"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Kannur: home of the Kannur cotton handloom tradition, Kanhirode plywood cluster, Theyyam ritual heritage, and the Muzhappilangad drive-in beach</figcaption>
+  </figure>
+
+  <p>A <strong>digital marketing agency in Kannur</strong> helps handloom textile exporters, plywood and timber manufacturers, beach hotels, Theyyam cultural tourism operators, and beedi units reach buyers across India and abroad. Kannur is one of Kerala's most distinctive commercial centres: a globally respected cotton handloom hub, a major plywood manufacturing belt around Kanhirode, and the cultural home of the Theyyam ritual. Each segment has its own search-driven buyer base, and this article maps the 2026 playbook in plain language.</p>
+
+  <nav class="mdl-toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#what-is">What does a digital marketing agency in Kannur do?</a></li>
+      <li><a href="#services">Core services for Kannur businesses</a></li>
+      <li><a href="#industries">Kannur's key industries</a></li>
+      <li><a href="#handloom-b2b">Handloom and plywood B2B SEO</a></li>
+      <li><a href="#tourism">Theyyam and beach tourism marketing</a></li>
+      <li><a href="#timeline">Results timeline</a></li>
+      <li><a href="#why-us">Why choose Mayank Digital Labs?</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is">What does a digital marketing agency in Kannur do?</h2>
+  <div class="mdl-aeo-answer">
+    <p><strong>A digital marketing agency in Kannur</strong> helps handloom weavers, plywood manufacturers, beach hotels, Theyyam tourism operators, and beedi units grow online through SEO, Google Ads, and content built around Kannur's cotton handloom heritage and north Kerala tourism in 2026.</p>
+  </div>
+  <p>Kannur sits on the Malabar coast and is one of Kerala's most economically layered districts. Handloom weavers around Kannur, Payyanur, and Pinarayi produce cotton fabric, shirts, and home textiles that are exported to Europe, Japan, and parts of South-East Asia. The Kanhirode-Azhikkal belt is a major plywood and timber cluster supplying construction and furniture buyers across India. Beedi rolling, although in decline, remains a meaningful livelihood for many households in and around Kannur city. On top of all this sits a strong cultural and beach tourism economy that draws visitors for Theyyam season and the Muzhappilangad drive-in beach.</p>
+  <p>Each economy now runs on online discovery. International handloom buyers Google sustainable Indian cotton suppliers, plywood dealers across India search Kerala marine plywood manufacturer, Theyyam tourists search Theyyam calendar Kannur and Theyyam tour package, and beach travellers compare Muzhappilangad and Payyambalam stays on Booking.com before deciding. A focused Kannur digital marketing plan converts this intent into bookings, orders, and brand equity.</p>
+
+  <h2 id="services">Core services for Kannur businesses</h2>
+  <table class="mdl-services-table">
+    <thead><tr><th>Service</th><th>What it does for Kannur businesses</th><th>Best for</th></tr></thead>
+    <tbody>
+      <tr><td>Local and International SEO</td><td>Ranks handloom and plywood firms for Indian and international B2B buyer searches</td><td>Handloom weavers, plywood manufacturers, exporters</td></tr>
+      <tr><td>Google Ads</td><td>Captures immediate buyer enquiries for plywood, handloom, and beach tourism queries</td><td>B2B manufacturers, hotels, tour operators</td></tr>
+      <tr><td>Tourism Content and Reels</td><td>Visual storytelling for Theyyam, Muzhappilangad beach, and homestays that drives bookings</td><td>Hotels, homestays, tour operators, photographers</td></tr>
+      <tr><td>Google Business Profile</td><td>Local map visibility on Kannur town, Thalassery, and Payyanur high streets</td><td>Shops, hotels, clinics, restaurants</td></tr>
+      <tr><td>LinkedIn B2B Campaigns</td><td>Reaches procurement managers at flooring, furniture, and apparel buyers in India and abroad</td><td>Plywood, handloom, packaging units</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="industries">Kannur's key industries and digital marketing needs</h2>
+
+  <h3>Handloom Cotton Textile and Apparel</h3>
+  <p>Kannur cotton handloom is recognised as a GI-tagged craft and supplies cotton shirts, fabric by the metre, table linen, and curtains to retailers in India and abroad. International buyers in Europe and Japan are especially active in this segment, often searching sustainable cotton handloom India, GOTS certified handloom Kerala, and natural dye cotton supplier. Handloom firms with English-language product websites, certifications listed, and clean Instagram catalogues consistently receive direct international enquiries that would otherwise go through trading intermediaries.</p>
+
+  <h3>Plywood and Timber Manufacturing</h3>
+  <p>Kanhirode and the wider Kannur industrial belt produce commercial plywood, marine plywood, block board, and laminated panels supplied to dealers and contractors across India. B2B buyers compare specifications, BIS and IS 710 compliance, MOQ, and delivery terms before placing orders. SEO that ranks for plywood manufacturer Kerala, marine plywood Kannur, and BWP plywood supplier paired with Google Ads delivers consistent dealer enquiries.</p>
+
+  <h3>Beedi and Tobacco</h3>
+  <p>Beedi manufacturing in Kannur is in long-term decline but still represents employment for many. Larger beedi brands can use a small digital presence focused on B2B distributor onboarding and brand authenticity content. This is a niche category and rarely needs heavy ad budgets.</p>
+
+  <h3>Theyyam Cultural Tourism</h3>
+  <p>Theyyam is one of India's most visually striking ritual traditions, performed in north Kerala temples mostly between November and April. Domestic and international tourists plan dedicated trips around the Theyyam calendar. Tour operators and homestays that build a clear Theyyam season landing page with the actual performance calendar, photographer-friendly tips, and local etiquette consistently outrank generic Kerala tourism pages for these high-intent searches.</p>
+
+  <h3>Beach Hotels and Homestays</h3>
+  <p>Muzhappilangad drive-in beach, Payyambalam beach, and Thottada attract domestic tourists, especially from Bangalore, Hyderabad, and Chennai. Hotels and homestays benefit from clear pricing pages, Google Business Profile photos, Booking.com and Airbnb optimisation, and Google Ads on terms like beach resort near Kannur and homestay Thottada beach.</p>
+
+  <h3>Gulf NRI Service Firms and Ayurveda</h3>
+  <p>Kannur has a meaningful Gulf NRI population. Money transfer, travel, and Hajj and Umrah operators benefit from Google Ads geo-targeted to the UAE, Saudi Arabia, and Oman. Ayurveda hospitals attract European wellness travellers during the monsoon season, similar to Alappuzha and Kochi.</p>
+
+  <h2 id="handloom-b2b">Handloom and Plywood B2B SEO Strategy for Kannur</h2>
+  <p>B2B SEO for Kannur handloom and plywood manufacturers focuses on specification-rich, certification-led content. Buyers are professionals comparing 8 to 15 suppliers and the decision cycle is 6 to 14 weeks. Read our <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> for the technical foundation that supports this kind of ranking.</p>
+  <p>Practical B2B SEO actions for Kannur exporters and manufacturers in 2026:</p>
+  <ul>
+    <li>Create a separate product page for each line (cotton shirting, table linen, marine plywood, commercial plywood, block board)</li>
+    <li>Publish specification PDFs with BIS, GOTS, or ISO certification logos</li>
+    <li>Add factory walk-through videos and weaver or worker stories that build authenticity</li>
+    <li>Run LinkedIn outbound to procurement managers at target brands and dealers</li>
+    <li>Build a clear international enquiry page with HS codes, MOQ, and packaging options</li>
+  </ul>
+
+  <h2 id="tourism">Theyyam and Beach Tourism Marketing in Kannur</h2>
+  <p>Theyyam tourism marketing is structurally different from B2B. The buyer is an individual traveller or small group with a 30 to 90 day planning window and a strong photography and culture interest. Operators that publish an honest, updated Theyyam calendar, photographer etiquette guide, and homestay package combinations consistently win this audience. Beach tourism follows a similar pattern but with higher seasonality from June (monsoon discounts) and from October to February (peak Bangalore and Hyderabad traffic). See our <a href="/blog/n8n-vs-make-vs-zapier-complete-guide-2026">automation comparison guide</a> for tools that automate enquiry handling and booking follow-up.</p>
+
+  <h2 id="timeline">Results Timeline for Kannur Businesses</h2>
+  <ul>
+    <li><strong>Month 1:</strong> Website audit, Google Business Profile setup, B2B product pages and Theyyam calendar built, Google Ads launched on high-intent terms</li>
+    <li><strong>Month 2-3:</strong> First B2B enquiries from Google Ads, organic rankings climb for long-tail handloom and plywood queries, tourism Reels gain traction</li>
+    <li><strong>Month 4-6:</strong> Page 1 rankings for primary B2B and tourism terms, Theyyam season bookings show meaningful uplift, plywood dealer enquiries become regular</li>
+    <li><strong>Month 6+:</strong> Sustained B2B enquiries, lower OTA and trade-fair dependence, brand authority for Kannur handloom and Theyyam tourism categories</li>
+  </ul>
+
+  <h2 id="why-us">Why Kannur businesses choose Mayank Digital Labs</h2>
+  <ul>
+    <li>Handloom and plywood B2B SEO with certification-led content for Indian and international buyers</li>
+    <li>Theyyam tourism content systems built around the actual ritual calendar</li>
+    <li>Beach hotel and homestay Google Ads tuned to Bangalore, Hyderabad, and Chennai demand</li>
+    <li>Gulf NRI campaigns for money transfer, travel, and Hajj-Umrah operators</li>
+    <li>Bilingual Malayalam and English content for north Kerala buyer audiences</li>
+  </ul>
+  <p>Explore how we serve businesses in nearby <a href="/blog/digital-marketing-agency-kozhikode-2026">Kozhikode</a> or read our <a href="/services">full services list</a> for an overview.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Grow Your Kannur Business with Digital Marketing</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Kannur handloom exporters, plywood manufacturers, beach hotels, and Theyyam tourism operators rank higher on Google, generate more direct B2B enquiries and bookings, and reduce broker and OTA dependence. We build systems that get results.</p>
+      <div class="mdl-cta-services">
+        <span>SEO &amp; Content Marketing</span>
+        <span>Google Ads &amp; Meta Ads</span>
+        <span>LinkedIn B2B Campaigns</span>
+        <span>Website Design &amp; Dev</span>
+        <span>WhatsApp &amp; CRM Automation</span>
+        <span>Zoho CRM Setup</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to see how we can help.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients. Reach me at hello@mayankdigitallabs.in.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">·</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How much does digital marketing cost in Kannur?</h3>
+      <p>Digital marketing in Kannur ranges from Rs 10,000 to Rs 60,000 per month in 2026. Handloom and plywood manufacturers typically spend Rs 15,000 to Rs 35,000 per month on B2B SEO and Google Ads. Beach hotels and Theyyam tourism operators budget Rs 18,000 to Rs 40,000 monthly for SEO, Meta Ads and Instagram content tied to seasonal demand.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which industries in Kannur benefit most from digital marketing?</h3>
+      <p>Kannur cotton handloom weavers and exporters, beedi manufacturers, plywood and timber units in Kanhirode, Theyyam cultural tourism operators, beach hotels and homestays in Payyambalam and Muzhappilangad, Gulf NRI service firms, and Ayurveda wellness centres benefit most.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does SEO take to show results for Kannur handloom and plywood businesses?</h3>
+      <p>SEO for Kannur handloom and plywood businesses typically shows results in 3 to 5 months. B2B keywords like Kannur cotton handloom supplier and Kerala plywood manufacturer rank within 4 to 6 months. Local searches such as plywood dealer near Thalassery often rank within 8 to 10 weeks with proper Google Business Profile and review building.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Why hire a digital marketing agency for Kannur instead of a Kozhikode agency?</h3>
+      <p>A Kannur-focused agency understands Theyyam season tourism timing, the Kanhirode plywood cluster's B2B buyer base, handloom export buyer patterns in Europe and Japan, and Muzhappilangad drive-in beach search behaviour. Kozhikode agencies cover their own city's commerce primarily and rarely build dedicated Kannur landing pages.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Kannur" target="_blank" rel="noopener">Wikipedia: Kannur, handloom GI tag, Theyyam tradition and economy</a></li>
+      <li><a href="https://www.keralatourism.org/destination/kannur/14" target="_blank" rel="noopener">Kerala Tourism: Kannur district overview and Theyyam</a></li>
+      <li><a href="https://handlooms.gov.in/" target="_blank" rel="noopener">Ministry of Textiles: Handloom development and export support</a></li>
+    </ul>
+  </div>
+</article>
