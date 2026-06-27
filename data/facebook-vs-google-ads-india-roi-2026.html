@@ -1,0 +1,479 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/facebook-vs-google-ads-india-roi-2026#article",
+      "headline": "Facebook Ads vs Google Ads in India: Which Gives Better ROI in 2026?",
+      "description": "Facebook Ads or Google Ads, which gives better ROI for Indian businesses in 2026? Compare CPC, targeting, lead quality, festive spend and budget playbooks.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-27T10:00:00+00:00",
+      "dateModified": "2026-06-27T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/facebook-vs-google-ads-india-roi-2026"
+      },
+      "inLanguage": "en",
+      "wordCount": 2050,
+      "timeRequired": "PT9M",
+      "articleSection": "Performance Marketing",
+      "keywords": ["facebook ads vs google ads india", "meta ads vs google ads", "which is better facebook or google ads india", "ppc vs social ads india 2026"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Facebook vs Google Ads India 2026", "item": "https://www.mayankdigitallabs.in/blog/facebook-vs-google-ads-india-roi-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which gives better ROI in India in 2026: Facebook Ads or Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on buyer intent. Google Ads usually wins for high-intent, high-ticket services like B2B SaaS, legal, medical, real estate, and home services where buyers actively search for a solution. Facebook and Instagram Ads usually win for D2C, fashion, beauty, fitness, EdTech, and impulse-led ecommerce where demand has to be created. Most healthy Indian budgets blend both in a 60-40 or 70-30 split."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average CPC in India for Facebook Ads and Google Ads in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Facebook and Instagram CPC in India sits between INR 4 and INR 22 across most categories, with finance, insurance, and luxury hitting INR 30 to 60. Google Ads search CPC ranges from INR 8 for ecommerce queries to INR 250 plus for legal, education, and B2B SaaS keywords. Display and YouTube CPCs on Google are closer to social, between INR 2 and INR 12."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Meta lead quality worse than Google Ads in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cold Meta leads are often lower intent because users were not actively searching. But with a clean lead form, a strong qualifier question, and quick WhatsApp follow-up within 5 minutes, Meta leads convert close to Google leads at a lower cost. Quality varies sharply by industry. Real estate and edtech see worse Meta quality. D2C, salons, and gyms see comparable or better quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should a small Indian business split its budget between Facebook and Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with INR 30,000 to 60,000 per month per channel for two months to gather data. If you sell a search-driven service, lean 70 percent to Google. If you sell a demand-creation product, lean 70 percent to Meta. Reset the split every quarter based on blended ROAS, not channel-level vanity metrics. Always reserve 10 to 15 percent for testing new creatives or audiences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there compliance rules in India that affect Facebook and Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Ministry of Information and Broadcasting restricts ads for real-money gaming, betting, and certain fintech and crypto categories. RBI rules govern lending, BNPL, and investment promotions. PMLA applies to financial advertisers. Both Meta and Google require advertiser verification, GST details, and Indian KYC for finance, healthcare, gambling, and political ads inside India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Facebook and Google Ads work during the Indian festive season?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but auction prices rise sharply between Onam in August and the end of EOSS in January. CPMs on Meta jump 40 to 80 percent and Google Shopping CPCs climb 25 to 50 percent. Smart Indian advertisers build creative and audiences six weeks before Diwali, lock budgets in advance, and shift weight to retargeting and Performance Max in October and November when fresh prospecting gets expensive."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Facebook vs Google Ads India 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Facebook Ads vs Google Ads India ROI comparison: smartphone showing social ads next to a laptop showing Google search ads"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>Facebook and Instagram Ads create demand. Google Ads captures demand. Indian advertisers in 2026 win by knowing which job each channel does best.</figcaption>
+  </figure>
+
+  <h1>Facebook Ads vs Google Ads in India: Which Gives Better ROI in 2026?</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-27" class="mdl-meta-date">June 27, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p><strong>Facebook Ads vs Google Ads in India</strong> is the question every Indian founder, marketing head, and SME owner asks before signing off the first performance budget of 2026. Both channels work. Both also fail loudly when used for the wrong job. This guide compares Meta Ads and Google Ads strictly through the lens of Indian buyers, Indian INR budgets, Indian compliance, and the festival cycle that decides half the year's revenue. You will see real CPC ranges for 2026, lead quality patterns we have measured across D2C, B2B, services, real estate, and edtech, a decision framework by industry, a budget split playbook, and the five most expensive mistakes Indian advertisers keep repeating.</p>
+
+  <h2>The honest answer: it depends on intent and funnel stage</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Facebook Ads vs Google Ads in India</strong> comes down to buyer intent. Google Ads usually wins when buyers actively search for a solution (B2B, legal, real estate, home services). Meta Ads usually wins when demand has to be created (D2C, fashion, fitness, edtech). Most healthy Indian budgets in 2026 blend both at a 60-40 or 70-30 ratio.</p>
+  </div>
+
+  <p>There is no single winner. The honest answer is that the right channel is a function of three variables: industry, where the buyer sits in the funnel, and the average order value. A pediatric clinic in Pune that runs Google Search for "child doctor near me" will outperform any Meta campaign for new patients. A D2C beauty brand in Bengaluru selling a INR 799 night cream to first-time buyers will spend three times the cost per purchase on Google compared with a strong Instagram Reel.</p>
+
+  <p>Here is how the two channels split work across the Indian buyer journey in 2026:</p>
+
+  <ul>
+    <li><strong>Demand creation (top of funnel).</strong> Meta Ads (Facebook, Instagram, WhatsApp Ads, Threads) wins on reach and creative storytelling at low cost. Indian CPMs on Reels are still the cheapest among large Tier-1 ad platforms.</li>
+    <li><strong>Demand capture (bottom of funnel).</strong> Google Search wins because the buyer has already typed the problem. Performance Max and Shopping Ads sit between the two.</li>
+    <li><strong>Remarketing.</strong> Meta is usually cheaper for video and social-proof remarketing. Google Display and YouTube remarketing wins for high-ticket B2B where the buyer needs repeated reassurance.</li>
+  </ul>
+
+  <p>For a D2C brand under INR 1,000 AOV, expect 65 to 75 percent of paid revenue from Meta in a healthy month. For a B2B SaaS or legal firm with a INR 50,000 plus ticket, expect 70 to 85 percent of paid pipeline from Google. For an ecommerce store with a mix of branded and unbranded demand, the split is often 50-50 with Performance Max running alongside Meta Advantage Plus.</p>
+
+  <h2>Indian CPC and CPM benchmarks for 2026</h2>
+
+  <p>Indian ad inventory is still among the cheapest in the world per impression, but auction prices have hardened in 2026 thanks to AI-driven bidding, festive demand, and a surge of D2C entrants. These are real ranges we see across client accounts and partner reports across Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, and Ahmedabad.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Category</th>
+        <th>Meta CPC (INR)</th>
+        <th>Google Search CPC (INR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>D2C beauty &amp; fashion</td>
+        <td>4 to 12</td>
+        <td>8 to 28</td>
+      </tr>
+      <tr>
+        <td>EdTech &amp; online courses</td>
+        <td>6 to 18</td>
+        <td>22 to 110</td>
+      </tr>
+      <tr>
+        <td>Real estate (residential)</td>
+        <td>8 to 30</td>
+        <td>45 to 220</td>
+      </tr>
+      <tr>
+        <td>B2B SaaS &amp; agency services</td>
+        <td>10 to 24</td>
+        <td>60 to 280</td>
+      </tr>
+      <tr>
+        <td>Healthcare &amp; clinics</td>
+        <td>5 to 16</td>
+        <td>18 to 95</td>
+      </tr>
+      <tr>
+        <td>Insurance &amp; lending</td>
+        <td>14 to 60</td>
+        <td>120 to 400</td>
+      </tr>
+      <tr>
+        <td>Local services (salons, gyms)</td>
+        <td>3 to 9</td>
+        <td>12 to 45</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Two patterns stand out. Google Search CPCs in regulated and high-ticket categories are now 5 to 12 times the equivalent Meta CPC. That gap forces most Indian SMBs to lead with Meta for prospecting and use Google only for high-intent searches. Second, festive CPMs on Meta from late September through Diwali frequently double the off-season rate, while Google Shopping inventory tightens by 25 to 50 percent.</p>
+
+  <h2>Targeting: Meta interest plus lookalike vs Google intent plus keyword</h2>
+
+  <p>Meta and Google sit on opposite sides of the targeting philosophy.</p>
+
+  <p>Meta's strength is interest, behaviour, and lookalike modelling. With Advantage Plus and broad audiences becoming the default in 2026, the platform has essentially handed targeting to its algorithm. You feed it a clean pixel, server-side Conversions API events, and a strong creative library. Meta then finds the right Indian buyer across Facebook, Instagram, Messenger, WhatsApp Ads, and Threads. Custom audiences from WhatsApp Business, CRM uploads, and pixel events still anchor retargeting.</p>
+
+  <p>Google's strength is keyword intent. A buyer typing "best CRM for real estate India" is two steps from a sale. Performance Max, broad match with smart bidding, and YouTube Demand Gen now extend Google into demand creation, but Search remains the highest-intent channel any Indian advertiser can buy. For local services, Local Service Ads and Google Business Profile listings dominate non-paid intent capture.</p>
+
+  <p>For Indian advertisers, the practical rule is simple. Meta is where you find people who do not yet know they need you. Google is where you meet people who already do. Treating either channel as a substitute for the other is the single most common reason performance budgets underperform in India. A healthy account uses both. Operators who pair these with a Zoho or HubSpot pipeline see the strongest blended ROAS, which is why we cover system integration inside our <a href="/blog/digital-marketing-agency-gurugram-buyers-guide">digital marketing agency in Gurugram buyer's guide</a>.</p>
+
+  <h2>Lead quality patterns in India</h2>
+
+  <p>Lead quality is where most agency vs in-house debates start. Meta lead forms convert cheap. The downside is that a lead who tapped through a Reel is usually colder than a lead who searched "Zoho consultant Mumbai" on Google. The fix is not to abandon Meta. It is to qualify hard and follow up fast.</p>
+
+  <p>What works in Indian accounts in 2026:</p>
+
+  <ul>
+    <li><strong>Add a qualifier question to every Meta lead form.</strong> Budget, intent, or timeline. Filters out 30 to 50 percent of low-intent submissions.</li>
+    <li><strong>Use WhatsApp follow-up inside 5 minutes.</strong> Indian Meta leads cool fast. A 5-minute response time can lift contact-to-meeting rates by 2 to 3 times.</li>
+    <li><strong>Route Meta leads to a human, Google leads to a calendar.</strong> Google leads often book themselves. Meta leads need a human nudge.</li>
+    <li><strong>Score and pause aggressively.</strong> If a Meta ad set produces zero qualified leads in 7 days at scaling spend, kill it.</li>
+  </ul>
+
+  <p>Industries where Meta lead quality is reliably strong in India: D2C beauty, fashion, fitness, salons and clinics, local food brands, parenting and baby products. Industries where Meta lead quality is reliably weak: residential real estate (high tyre-kicker rate), commodity edtech, and B2B SaaS over INR 25,000 ARPU.</p>
+
+  <h2>Festival season patterns: Diwali, weddings, IPL, EOSS</h2>
+
+  <p>The Indian ad calendar is unlike any other large market. Four periods change the auction completely.</p>
+
+  <ul>
+    <li><strong>Onam to Diwali (August to early November).</strong> Meta CPMs rise 40 to 80 percent. Google Shopping CPCs climb 25 to 50 percent. Budget calendars should be locked by July and creative refreshed weekly.</li>
+    <li><strong>Wedding season (October to February).</strong> Jewellery, apparel, beauty, hospitality, and home decor see a 2 to 4 times demand spike. Hyper-targeted Meta with shopping integration outperforms broad Google for most categories outside of search-led booking.</li>
+    <li><strong>IPL (March to May).</strong> JioCinema and Disney Plus Hotstar capture eyeballs. Meta video and YouTube CPMs cool for non-cricket niches. Smart advertisers use this lull to reset audiences and refresh creative.</li>
+    <li><strong>EOSS (December to January).</strong> End of season sale drives heavy retargeting demand. Google PMAX wins for last-mile conversion. Meta wins for fresh prospecting on discount-led creative.</li>
+  </ul>
+
+  <p>Brands that plan creative and budget around this calendar consistently outperform brands that run a flat monthly spend across the year.</p>
+
+  <h2>Compliance: MIB ad rules, online gaming, fintech and Meta moderation in India</h2>
+
+  <p>Indian compliance is no longer optional. Both Meta and Google reject creatives daily for advertiser verification gaps, missing disclosures, or category-level restrictions. The categories that need extra care in 2026:</p>
+
+  <ul>
+    <li><strong>Real-money gaming and fantasy sports.</strong> Ministry of Information and Broadcasting (MIB) rules and state-level bans (Tamil Nadu, Andhra Pradesh, Telangana) restrict targeting and creative.</li>
+    <li><strong>Lending, BNPL and crypto.</strong> RBI advisories and SEBI rules apply. Both Meta and Google require certification, GST and registered entity proof. PMLA touches financial advertisers handling KYC.</li>
+    <li><strong>Healthcare and pharma.</strong> Drugs and Magic Remedies Act, plus Meta's global pharma policy, means most prescription content is restricted. Wellness and supplements need careful claim review.</li>
+    <li><strong>Political and issue ads.</strong> Both platforms require Indian advertiser verification, government-issued ID and a disclaimer for every creative.</li>
+    <li><strong>Influencer disclosure.</strong> ASCI guidelines mandate clear paid partnership tags on Meta. Non-compliant promotions are getting flagged inside hours.</li>
+  </ul>
+
+  <p>Meta moderation in India has tightened sharply in 2026 following partnerships with Indian fact-checkers. Expect creative rejections for unverified medical claims, weight-loss before-after content, financial return guarantees, and adult or political imagery. A rejected ad account is harder to recover than a banned creative, so build clean creatives from the start.</p>
+
+  <h2>Decision framework by industry</h2>
+
+  <p>This is the simplified call we make for new Indian clients in week one. It is a starting point, not a final rulebook.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Industry</th>
+        <th>Primary channel</th>
+        <th>Suggested split (Meta / Google)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>D2C beauty, fashion, food</td>
+        <td>Meta</td>
+        <td>70 / 30</td>
+      </tr>
+      <tr>
+        <td>EdTech (mass courses)</td>
+        <td>Meta + YouTube</td>
+        <td>60 / 40</td>
+      </tr>
+      <tr>
+        <td>EdTech (premium, B2B)</td>
+        <td>Google Search</td>
+        <td>30 / 70</td>
+      </tr>
+      <tr>
+        <td>Real estate (residential)</td>
+        <td>Google + Meta video</td>
+        <td>40 / 60</td>
+      </tr>
+      <tr>
+        <td>B2B SaaS, agency, legal</td>
+        <td>Google Search</td>
+        <td>20 / 80</td>
+      </tr>
+      <tr>
+        <td>Local services (salon, gym, clinic)</td>
+        <td>Meta + Google Local</td>
+        <td>55 / 45</td>
+      </tr>
+      <tr>
+        <td>Ecommerce (multi-SKU)</td>
+        <td>Performance Max + Meta Advantage Plus</td>
+        <td>50 / 50</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Budget allocation playbook for Indian advertisers</h2>
+
+  <p>A pragmatic month-one to month-six budget plan that we run with INR 50,000 to INR 10 lakh ad spends:</p>
+
+  <ol>
+    <li><strong>Month 1: Calibrate.</strong> Split budget evenly between Meta and Google. Run 3 ad sets each. Goal is data, not ROAS.</li>
+    <li><strong>Month 2: Reweight.</strong> Move 70 percent of spend toward the better blended ROAS channel. Cut anything below 1.5x.</li>
+    <li><strong>Months 3 to 4: Scale winners.</strong> Increase budget on top ad sets by 20 percent every 3 days. Hold creative refresh cadence weekly on Meta and bi-weekly on Google.</li>
+    <li><strong>Months 5 to 6: Add retargeting and brand layers.</strong> Layer in YouTube Demand Gen, Meta Advantage Plus Shopping, and WhatsApp re-engagement. Push for blended ROAS, not channel ROAS.</li>
+  </ol>
+
+  <p>Target blended ROAS by category in India 2026: D2C beauty 2.5 to 4x, fashion 3 to 5x, edtech 1.8 to 3x on first purchase, real estate measured by cost per qualified site visit (INR 1,800 to 6,000), B2B SaaS measured by cost per SQL (INR 4,500 to 18,000). Anything below these numbers needs a creative or funnel rebuild before more spend. For founders who need stronger CRM follow-up after the click, our <a href="/ai-chatbot-crm-automation">AI chatbot and CRM automation</a> stack closes the gap between ad click and qualified call.</p>
+
+  <h2>5 common mistakes Indian advertisers make</h2>
+
+  <p>The same errors show up across categories. Avoid all five and you outperform 80 percent of Indian ad accounts.</p>
+
+  <ol>
+    <li><strong>Treating Meta and Google as interchangeable.</strong> Founders move budget by gut. The right move is to map each rupee to a funnel stage, not a channel preference.</li>
+    <li><strong>Ignoring server-side tracking.</strong> Without Meta Conversions API and Google enhanced conversions, attribution is broken. iOS users and Chrome cookie restrictions in 2026 make this non-negotiable.</li>
+    <li><strong>Running stale creative.</strong> Indian Meta creative burns out in 7 to 14 days. Refresh weekly. Most underperforming accounts have one ad running for two months.</li>
+    <li><strong>Optimising for clicks, not revenue.</strong> CTR vanity metrics hide poor purchase value. Always tie back to cost per acquisition, blended ROAS, and customer lifetime value.</li>
+    <li><strong>Skipping the foundation.</strong> A clean website, fast Core Web Vitals, structured data, and a healthy organic baseline lift paid performance 20 to 40 percent. The same foundation work in our <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> applies to paid landing pages too. If you want to dig into how AI search now shapes paid pages, the <a href="/blog/what-is-geo-india-2026">GEO India 2026 guide</a> is the next read.</li>
+  </ol>
+
+  <p>The brands that win paid media in India in 2026 are not the ones with the biggest budgets. They are the ones who match channel to intent, plan around the Indian calendar, respect Indian compliance, and treat Meta and Google as a system rather than a fight.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://www.facebook.com/business/help" target="_blank" rel="noopener">Meta for Business: ad policies and Conversions API</a></li>
+      <li><a href="https://support.google.com/google-ads/answer/2375464" target="_blank" rel="noopener">Google Ads policies and advertiser verification</a></li>
+      <li><a href="https://mib.gov.in/" target="_blank" rel="noopener">Ministry of Information and Broadcasting (MIB), Government of India</a></li>
+      <li><a href="https://www.ascionline.in/" target="_blank" rel="noopener">Advertising Standards Council of India (ASCI) guidelines</a></li>
+      <li><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India advisories on financial advertising</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Running Facebook and Google Ads in India?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we run performance marketing for Indian D2C brands, B2B SaaS, real estate, edtech, and local service businesses. We build full-funnel Meta and Google Ads systems, set up server-side tracking, plan around the Indian festive cycle, and report blended ROAS across channels, not channel-level vanity metrics.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; Meta Ads (Facebook, Instagram, WhatsApp)</span>
+        <span>&#9989; Google Search, Shopping, Performance Max</span>
+        <span>&#9989; Conversions API &amp; Server-Side Tracking</span>
+        <span>&#9989; Creative Strategy &amp; Reel Production</span>
+        <span>&#9989; Landing Page &amp; CRO Audits</span>
+        <span>&#9989; Festive Season Campaign Planning</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>Which gives better ROI in India in 2026: Facebook Ads or Google Ads?</h3>
+      <p>It depends on buyer intent. Google Ads usually wins for high-intent, high-ticket services like B2B SaaS, legal, medical, real estate, and home services where buyers actively search for a solution. Facebook and Instagram Ads usually win for D2C, fashion, beauty, fitness, EdTech, and impulse-led ecommerce where demand has to be created. Most healthy Indian budgets blend both in a 60-40 or 70-30 split.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is the average CPC in India for Facebook Ads and Google Ads in 2026?</h3>
+      <p>Facebook and Instagram CPC in India sits between INR 4 and INR 22 across most categories, with finance, insurance, and luxury hitting INR 30 to 60. Google Ads search CPC ranges from INR 8 for ecommerce queries to INR 250 plus for legal, education, and B2B SaaS keywords. Display and YouTube CPCs on Google are closer to social, between INR 2 and INR 12.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Is Meta lead quality worse than Google Ads in India?</h3>
+      <p>Cold Meta leads are often lower intent because users were not actively searching. But with a clean lead form, a strong qualifier question, and quick WhatsApp follow-up within 5 minutes, Meta leads convert close to Google leads at a lower cost. Quality varies sharply by industry. Real estate and edtech see worse Meta quality. D2C, salons, and gyms see comparable or better quality.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How should a small Indian business split its budget between Facebook and Google Ads?</h3>
+      <p>Start with INR 30,000 to 60,000 per month per channel for two months to gather data. If you sell a search-driven service, lean 70 percent to Google. If you sell a demand-creation product, lean 70 percent to Meta. Reset the split every quarter based on blended ROAS, not channel-level vanity metrics. Always reserve 10 to 15 percent for testing new creatives or audiences.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Are there compliance rules in India that affect Facebook and Google Ads?</h3>
+      <p>Yes. The Ministry of Information and Broadcasting restricts ads for real-money gaming, betting, and certain fintech and crypto categories. RBI rules govern lending, BNPL, and investment promotions. PMLA applies to financial advertisers. Both Meta and Google require advertiser verification, GST details, and Indian KYC for finance, healthcare, gambling, and political ads inside India.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Do Facebook and Google Ads work during the Indian festive season?</h3>
+      <p>Yes, but auction prices rise sharply between Onam in August and the end of EOSS in January. CPMs on Meta jump 40 to 80 percent and Google Shopping CPCs climb 25 to 50 percent. Smart Indian advertisers build creative and audiences six weeks before Diwali, lock budgets in advance, and shift weight to retargeting and Performance Max in October and November when fresh prospecting gets expensive.</p>
+    </div>
+  </section>
+
+</article>

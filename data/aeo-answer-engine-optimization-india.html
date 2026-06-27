@@ -1,0 +1,407 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/aeo-answer-engine-optimization-india#article",
+      "headline": "What is AEO (Answer Engine Optimization)? A Plain-English Guide for Indian Business Owners",
+      "description": "Answer Engine Optimization (AEO) helps your business appear in direct AI answers on Google, ChatGPT, and Perplexity. Here is how it works for India in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-27T10:00:00+00:00",
+      "dateModified": "2026-06-27T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/aeo-answer-engine-optimization-india"
+      },
+      "inLanguage": "en",
+      "wordCount": 2025,
+      "timeRequired": "PT9M",
+      "articleSection": "SEO & AI Search",
+      "keywords": ["answer engine optimization india", "AEO india 2026", "voice search SEO india", "AI answer box india", "featured snippet optimization india"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "AEO India Guide 2026", "item": "https://www.mayankdigitallabs.in/blog/aeo-answer-engine-optimization-india" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Answer Engine Optimization (AEO)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer Engine Optimization (AEO) is the practice of structuring your content so that search engines and AI assistants can pull a direct answer from your page and serve it to the user. The goal is to win the answer box on Google, the spoken reply on voice search, and the cited paragraph inside ChatGPT, Gemini, or Perplexity. It is SEO tuned for one-shot answers rather than long lists of blue links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is AEO different from SEO and GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO ranks pages on Google search results pages. AEO targets the direct answers, featured snippets, and People Also Ask blocks that sit above those results. GEO (Generative Engine Optimization) targets AI engines like ChatGPT and Perplexity that synthesise full answers from many sources. AEO and GEO use similar answer-shaped writing, but AEO focuses on Google surfaces and voice, while GEO focuses on the AI chat surfaces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does AEO matter for Indian businesses in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google AI Overviews now appear on roughly 60 percent of informational queries from Indian users, and two out of three mobile searches end without a single click. Voice search in Hindi, Tamil, Telugu, and Marathi is exploding through JioVoice, Truecaller, and WhatsApp. If your page does not give a direct answer in the first 50 words, the AI Overview and the voice assistant will read someone else's answer aloud."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What schema markup should I add for AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use FAQPage schema for question and answer blocks, HowTo schema for step-by-step content, Article schema on every blog, Product or Service schema on landing pages, and LocalBusiness schema on contact pages. Only mark up content that is actually visible on the page. Hidden FAQ schema is treated as spam by Google and many AI engines will silently ignore the citation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does AEO take to show results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Featured snippet wins on Google often appear within 4 to 8 weeks of publishing or refreshing an answer-shaped page, provided the page already ranks in the top 10 for the target query. Voice answers and ChatGPT citations usually trail by another 4 to 6 weeks because those systems re-index less aggressively. Brand-new domains should expect 3 to 6 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a small Indian business compete on AEO without a big budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AEO rewards precise answers, clear schema, and topical depth more than raw domain authority. A focused 10-page site with sharp FAQ blocks, named examples, and structured data can win snippets above national brands. Pick five high-intent prompts your customers actually ask, write 50-word answers under matching H2 headings, validate the schema, and refresh quarterly."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>AEO India Guide 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Answer Engine Optimization India: laptop screen showing an AI-generated direct answer with citations"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>Google AI Overviews, voice assistants, and ChatGPT now read out one answer instead of ten blue links. AEO is the work that gets your business named in that answer.</figcaption>
+  </figure>
+
+  <h1>What is AEO (Answer Engine Optimization)? A Plain-English Guide for Indian Business Owners</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-27" class="mdl-meta-date">June 27, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p><strong>Answer Engine Optimization (AEO)</strong> is the practice of writing and structuring your website so that search engines and AI assistants can lift a direct, one-shot answer straight from your page. It matters now because Google AI Overviews, voice assistants on JioVoice and Truecaller, and chat tools like ChatGPT and Perplexity have replaced the old list of blue links for most everyday queries in India. If your page does not deliver a clean answer in the first 50 words, the AI reads out someone else's reply. This plain-English guide walks Indian business owners through what AEO is, how it differs from SEO and GEO, the six things to optimise this quarter, a 30-day starter checklist, and the common mistakes to avoid.</p>
+
+  <h2>What AEO actually means</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Answer Engine Optimization (AEO)</strong> is the practice of structuring content so that search engines and AI assistants can extract a direct answer from your page and serve it to the user. It targets Google answer boxes, voice replies, and the cited paragraphs inside ChatGPT, Gemini, and Perplexity, not the traditional list of blue links.</p>
+  </div>
+
+  <p>The term sounds technical, but the idea is simple. A traditional search engine returns a page of ten links and asks the user to pick one. An answer engine returns a single reply and reads it out, or shows it as a box at the top of the page. AEO is the writing and markup work that decides whose answer gets quoted.</p>
+
+  <p>For an Indian customer on a Jio handset in Lucknow, the difference shows up every day. They tap the Google app and speak: "best dentist near me with EMI option". The phone replies with one name and address. There is no second-place finisher. Either you are the answer or you are not even in the conversation. That is the channel AEO optimises for.</p>
+
+  <h2>Why AEO matters in India right now</h2>
+
+  <p>The behaviour of Indian searchers has shifted faster than most marketing teams have absorbed. The data points worth knowing:</p>
+
+  <ul>
+    <li><strong>Google AI Overviews appear on roughly 60 percent of informational searches.</strong> On those queries, the click-through to position one fell by 25 to 35 percent in 2026. The Overview is now the result.</li>
+    <li><strong>Zero-click searches hit 65 percent on mobile.</strong> Two out of three mobile queries end without a single outbound click. The user got the answer on the search page itself.</li>
+    <li><strong>Voice search in Indian languages exploded.</strong> JioVoice, Truecaller voice assistant, and WhatsApp voice notes powered by Sarvam and Krutrim now process Hindi, Tamil, Telugu, Marathi, and Bengali queries at production scale.</li>
+    <li><strong>ChatGPT crossed 200 million Indian users.</strong> India is OpenAI's largest market by user count. Perplexity has become the research default for founders, journalists, and product teams.</li>
+    <li><strong>Featured snippet real estate quintupled.</strong> Google now shows direct answers, recipe cards, finance tables, definition boxes, and How-To carousels above the fold on most queries.</li>
+  </ul>
+
+  <p>If your business depends on inbound discovery, AEO is the difference between getting named in the answer and being invisible on the second screen. For deeper context on the related shift toward AI engines, the <a href="/blog/what-is-geo-india-2026">GEO 2026 guide</a> and the <a href="/blog/seo-vs-geo-2026">SEO vs GEO breakdown</a> both pair well with this article.</p>
+
+  <h2>AEO vs SEO vs GEO: a quick comparison</h2>
+
+  <p>Three acronyms are getting mixed up in Indian marketing decks in 2026. They are related, but they target different surfaces.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Term</th>
+        <th>What it targets</th>
+        <th>Primary surface</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>SEO</td>
+        <td>Ranking blue links</td>
+        <td>Google and Bing search result pages</td>
+      </tr>
+      <tr>
+        <td>AEO</td>
+        <td>Direct answers and voice replies</td>
+        <td>Featured snippets, People Also Ask, Google AI Overviews, voice assistants</td>
+      </tr>
+      <tr>
+        <td>GEO</td>
+        <td>Citations inside AI-generated answers</td>
+        <td>ChatGPT, Gemini, Perplexity, Claude, Copilot</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The simplest way to think about it: SEO is the foundation, AEO is how you win the answer box on Google and voice, and GEO is how you get cited inside long AI chat replies. The writing techniques overlap, but the surfaces and signals are different. A page that wins all three is structured, sourced, and dated correctly. If you want the full SEO base layer first, the <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> walks through it end to end.</p>
+
+  <h2>The six things to optimise for AEO</h2>
+
+  <p>Across hundreds of Indian SMB pages, the same six levers move the needle. None of them require a six-figure budget.</p>
+
+  <h3>1. Answer-shaped writing under matching H2 headings</h3>
+
+  <p>For every prompt a customer might ask, write the H2 as the question almost verbatim. The first 40 to 60 words under that H2 should be a complete, standalone answer. Google extracts that block for the featured snippet. ChatGPT and Perplexity extract the same block for their cited reply. Voice assistants read it aloud. One H2, one direct answer, then the longer explanation.</p>
+
+  <h3>2. FAQ schema (used honestly)</h3>
+
+  <p>Add FAQPage JSON-LD schema to every page that has visible question and answer blocks. Match the schema exactly to the visible text. The schema tells crawlers which paragraphs are answers, which speeds up snippet eligibility and AI citation. Do not stuff fake questions into schema that do not appear on the page. Google now flags that as spam and AI engines silently drop the page from their citation pool.</p>
+
+  <h3>3. Structured snippets and tables</h3>
+
+  <p>Comparison tables, pricing tables, step lists, and definition boxes get extracted more often than walls of prose. If you have data, put it in a table. If you have steps, number them and consider HowTo schema. Indian buyers love seeing prices, timelines, and inclusions in tabular form, and answer engines reward the same structure.</p>
+
+  <h3>4. Schema markup beyond FAQ</h3>
+
+  <p>Article schema on every blog. LocalBusiness on the contact page (with address, GST number, opening hours). Product or Service schema on landing pages. Organization schema on the homepage. BreadcrumbList everywhere. Person schema on author pages. Each of these is a signal that says "I am a real entity with structured information". Validate every page with Google's Rich Results Test before publishing.</p>
+
+  <h3>5. Page speed and clean HTML</h3>
+
+  <p>Answer engines crawl your page, parse it, and extract the answer in milliseconds. A slow page with broken HTML gets skipped. Core Web Vitals still matter. LCP under 2.5 seconds, INP under 200 ms, CLS under 0.1. On Indian mobile networks, that often means compressing images, lazy-loading below-the-fold media, and stripping unused JavaScript.</p>
+
+  <h3>6. Semantic clarity and intent matching</h3>
+
+  <p>Write the way buyers ask. "How much does SEO cost in Gurugram" is a real prompt. "What is the best WhatsApp chatbot in India" is a real prompt. Your title, H2, and first paragraph should mirror the prompt without sounding robotic. Cover the close variants in your content (synonyms, related entities, named cities, named tools) so the engine can confidently match your page to the query.</p>
+
+  <h2>The Indian context: voice, vernacular, and local intent</h2>
+
+  <p>One thing Indian operators get wrong is treating AEO as a global checklist. The signals are global, but the language and the surfaces are local.</p>
+
+  <p><strong>Voice search in Hindi, Tamil, and Telugu is not a future trend.</strong> JioVoice processes hundreds of millions of Hindi queries a month. Truecaller's voice assistant is the default on tens of millions of feature phones and budget Androids. Inside WhatsApp, voice notes turned into queries through Sarvam and Krutrim now route to AI answers on the same surface. If your page has no Hindi or vernacular variant for a common service like "plumber near me" or "dentist appointment", you cede that traffic.</p>
+
+  <p><strong>Truecaller queries skew toward local services.</strong> "AC repair Gurugram", "tutor for class 10 Aligarh", "best hospital Bareilly". These are short, intent-rich prompts. AEO content for Indian service businesses should match that brevity. Long, hedged answers lose to crisp, specific ones.</p>
+
+  <p><strong>Local intent dominates.</strong> "Near me" queries make up a third of mobile searches in India. LocalBusiness schema with accurate address, hours, GST, and phone is now table stakes. A Google Business Profile with active reviews and Q and A turned on is the single biggest unlock for local AEO.</p>
+
+  <h2>A 30-day AEO starter checklist</h2>
+
+  <p>A practical, four-week plan that any Indian SMB owner or in-house marketer can run.</p>
+
+  <ol>
+    <li><strong>Day 1 to 3.</strong> List the 20 questions your customers actually ask in calls, WhatsApp messages, and emails. These are your target prompts.</li>
+    <li><strong>Day 4 to 6.</strong> Open Google, ChatGPT, Gemini, and Perplexity. Type the 20 prompts. Note which competitors get cited. Document the baseline.</li>
+    <li><strong>Day 7 to 14.</strong> Rewrite or create 10 pages, one per top prompt. Each page opens with a 40 to 60 word direct answer under an H2 that matches the prompt almost word for word.</li>
+    <li><strong>Day 15 to 18.</strong> Add FAQPage schema to every page with a Q and A section. Add Article, LocalBusiness, and Organization schema where relevant. Validate with the Rich Results Test.</li>
+    <li><strong>Day 19 to 22.</strong> Compress hero images, fix any LCP issues, and remove unused scripts. Confirm Core Web Vitals in Google Search Console.</li>
+    <li><strong>Day 23 to 26.</strong> Update Google Business Profile. Add services, photos, opening hours, and the Q and A section with your top five customer questions and answers.</li>
+    <li><strong>Day 27 to 30.</strong> Re-run the 20 prompts on Google, ChatGPT, Gemini, and Perplexity. Note new citations and snippet wins. Decide which pages to expand next quarter.</li>
+  </ol>
+
+  <p>One disciplined month gives most Indian SMBs their first snippet wins and at least a few voice answer citations. For ongoing AEO work or a deeper audit, the <a href="/services">Mayank Digital Labs services page</a> outlines the retainer and project tracks.</p>
+
+  <h2>The common mistakes Indian brands keep making</h2>
+
+  <p>Five mistakes appear on almost every AEO audit. Avoid these and you are already ahead of most competitors.</p>
+
+  <ul>
+    <li><strong>FAQ schema spam.</strong> Marking up questions that do not appear visibly on the page, or stuffing 20 questions to game the snippet. Google now demotes pages caught doing this and AI engines silently drop them from citation.</li>
+    <li><strong>Keyword stuffing in the answer block.</strong> The first 60 words under each H2 should read like a clear human reply, not a list of keywords. AI extractors prefer natural-sounding answers because they get re-read aloud through voice.</li>
+    <li><strong>Fake author profiles.</strong> A byline with no LinkedIn, no other published work, and no headshot triggers E-E-A-T downgrades. Use real names, real bios, and real photos. Real beats clever every single time.</li>
+    <li><strong>Vague answers hedged into uselessness.</strong> "It depends on many factors" is not an answer. Engines lift sharp, specific replies. If the real answer is "Rs 15,000 to Rs 40,000 per month", say so and explain why.</li>
+    <li><strong>No update or refresh cycle.</strong> AEO pages decay faster than blue-link pages because freshness is a stronger signal in the answer ecosystem. Refresh top pages quarterly, update the visible "Last reviewed" date, and refresh the dateModified in JSON-LD.</li>
+  </ul>
+
+  <h2>Where AEO is heading next</h2>
+
+  <p>The trajectory across 2026 and 2027 is clear. Google AI Overviews will expand from informational to commercial queries. Voice will keep eating typed search on Indian feature phones and entry-level smartphones. WhatsApp will quietly become an answer surface as Meta layers AI replies into Business accounts. The brands that own the answer on each of these surfaces will own the customer relationship that follows.</p>
+
+  <p>AEO is not a new acronym to chase. It is the discipline that future-proofs your content against every shift away from blue links. Get the answer block right, get the schema right, get the freshness right, and you will be cited on Google, read out by JioVoice, and quoted inside ChatGPT all from the same page. That is the new compounding asset for an Indian business, and the work to build it starts with one prompt and one 60-word answer.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google Search AI features and AI Overviews documentation</a></li>
+      <li><a href="https://developers.google.com/search/docs/appearance/structured-data/faqpage" target="_blank" rel="noopener">Google FAQPage structured data specification</a></li>
+      <li><a href="https://schema.org/FAQPage" target="_blank" rel="noopener">Schema.org FAQPage and Article specifications</a></li>
+      <li><a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Google Rich Results Test</a></li>
+      <li><a href="https://docs.perplexity.ai/" target="_blank" rel="noopener">Perplexity Sonar API and citation model</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help with AEO and AI Search?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Indian businesses win Google AI Overviews, voice answers, and ChatGPT citations through structured AEO audits, schema rollouts, answer-shaped content, and Google Business Profile work. We have run this playbook on D2C brands, B2B SaaS, and local-services businesses, and we report snippet wins and citations gained, not just keyword positions.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; AEO Audit &amp; Snippet Strategy</span>
+        <span>&#9989; FAQ &amp; Schema Architecture</span>
+        <span>&#9989; Answer-Shaped Content Writing</span>
+        <span>&#9989; Voice &amp; Vernacular SEO</span>
+        <span>&#9989; Local Listings &amp; GBP</span>
+        <span>&#9989; AI Overview Optimisation</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is Answer Engine Optimization (AEO)?</h3>
+      <p>Answer Engine Optimization (AEO) is the practice of structuring your content so that search engines and AI assistants can pull a direct answer from your page and serve it to the user. The goal is to win the answer box on Google, the spoken reply on voice search, and the cited paragraph inside ChatGPT, Gemini, or Perplexity. It is SEO tuned for one-shot answers rather than long lists of blue links.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How is AEO different from SEO and GEO?</h3>
+      <p>SEO ranks pages on Google search results pages. AEO targets the direct answers, featured snippets, and People Also Ask blocks that sit above those results. GEO (Generative Engine Optimization) targets AI engines like ChatGPT and Perplexity that synthesise full answers from many sources. AEO and GEO use similar answer-shaped writing, but AEO focuses on Google surfaces and voice, while GEO focuses on the AI chat surfaces.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Why does AEO matter for Indian businesses in 2026?</h3>
+      <p>Google AI Overviews now appear on roughly 60 percent of informational queries from Indian users, and two out of three mobile searches end without a single click. Voice search in Hindi, Tamil, Telugu, and Marathi is exploding through JioVoice, Truecaller, and WhatsApp. If your page does not give a direct answer in the first 50 words, the AI Overview and the voice assistant will read someone else's answer aloud.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What schema markup should I add for AEO?</h3>
+      <p>Use FAQPage schema for question and answer blocks, HowTo schema for step-by-step content, Article schema on every blog, Product or Service schema on landing pages, and LocalBusiness schema on contact pages. Only mark up content that is actually visible on the page. Hidden FAQ schema is treated as spam by Google and many AI engines will silently ignore the citation.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does AEO take to show results?</h3>
+      <p>Featured snippet wins on Google often appear within 4 to 8 weeks of publishing or refreshing an answer-shaped page, provided the page already ranks in the top 10 for the target query. Voice answers and ChatGPT citations usually trail by another 4 to 6 weeks because those systems re-index less aggressively. Brand-new domains should expect 3 to 6 months.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can a small Indian business compete on AEO without a big budget?</h3>
+      <p>Yes. AEO rewards precise answers, clear schema, and topical depth more than raw domain authority. A focused 10-page site with sharp FAQ blocks, named examples, and structured data can win snippets above national brands. Pick five high-intent prompts your customers actually ask, write 50-word answers under matching H2 headings, validate the schema, and refresh quarterly.</p>
+    </div>
+  </section>
+
+</article>

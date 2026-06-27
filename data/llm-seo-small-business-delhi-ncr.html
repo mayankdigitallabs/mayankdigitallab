@@ -1,0 +1,466 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/llm-seo-small-business-delhi-ncr#article",
+      "headline": "LLM SEO for Small Businesses in Delhi NCR: How to Get Cited by AI in 2026",
+      "description": "Small businesses in Delhi NCR can now get cited by ChatGPT, Claude, and Perplexity without a big budget. A practical LLM SEO playbook for 2026, with costs.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/17485707/pexels-photo-17485707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-27T10:00:00+00:00",
+      "dateModified": "2026-06-27T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/llm-seo-small-business-delhi-ncr"
+      },
+      "inLanguage": "en",
+      "wordCount": 2096,
+      "timeRequired": "PT9M",
+      "articleSection": "SEO & AI Search",
+      "keywords": ["LLM SEO india", "LLM optimization delhi ncr", "small business AI SEO india", "get cited by chatgpt india", "AI visibility small business delhi"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "LLM SEO for Small Businesses in Delhi NCR", "item": "https://www.mayankdigitallabs.in/blog/llm-seo-small-business-delhi-ncr" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is LLM SEO for small businesses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LLM SEO is the practice of structuring your website, content, and entity signals so that large language models like ChatGPT, Claude, Gemini, and Perplexity cite your business when they answer a user prompt. For small businesses, it focuses on niche depth, clean schema, real author bylines, and credible Indian citations rather than expensive link building or paid distribution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LLM SEO cost a small business in Delhi NCR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Delhi NCR small business can run a usable LLM SEO programme on 15,000 to 40,000 INR per month, depending on whether you write content in-house or hire freelancers. The core cost sits in writer fees and a small PR budget for Indian outreach. Schema, listings, Wikidata, and Google Business Profile work is largely free once you know what to do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Gurugram or Noida small business outrank a national brand on ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and it happens often. LLMs reward niche depth and original local data, not just domain size. A focused Gurugram CA firm or a Noida dental clinic that publishes specific, well-structured answers about its city and service can get cited inside ChatGPT and Perplexity ahead of much larger national directories that publish thin, generic pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI engines should a Delhi NCR small business optimise for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with ChatGPT, Perplexity, and Google Gemini AI Overviews because they drive the bulk of Indian AI search volume in 2026. Claude is the next layer, especially for B2B and professional services. Optimising for one usually lifts the others, since they share the same underlying signals: schema, authority citations, and clear entity pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before LLM SEO starts working for a small business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perplexity citations usually appear within 30 to 45 days because it indexes the live web aggressively. ChatGPT browsing citations follow within 60 to 90 days. Google AI Overviews can take 90 to 120 days because they depend on traditional ranking strength. A new domain will sit at the longer end of these ranges until basic authority signals build up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do JustDial, IndiaMART, and Sulekha listings help LLM SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, more than most operators expect. ChatGPT, Claude, and Perplexity all pull from these Indian directories when answering local queries about Gurugram, Noida, Faridabad, Ghaziabad, and Delhi. A complete, consistent JustDial, IndiaMART, and Sulekha profile that matches your Google Business Profile and website gives LLMs the corroborating signals they need to cite you with confidence."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>LLM SEO for Small Businesses in Delhi NCR</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/17485707/pexels-photo-17485707.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="LLM SEO for Delhi NCR small businesses: a shop owner using ChatGPT on a laptop"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>A Gurugram shop owner checking how ChatGPT describes her business. LLM SEO is the work that puts your brand inside those AI answers.</figcaption>
+  </figure>
+
+  <h1>LLM SEO for Small Businesses in Delhi NCR: How to Get Cited by AI in 2026</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-27" class="mdl-meta-date">June 27, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p><strong>LLM SEO</strong> is the practice of shaping your website, content, and entity signals so that large language models like ChatGPT, Claude, Gemini, and Perplexity cite your business when they answer a user prompt. For small businesses in Delhi NCR, this matters because more than half of buyers in Gurugram, Noida, Faridabad, Ghaziabad, and Delhi now ask an AI assistant before they ever open Google. If your CA firm, clinic, salon, or boutique factory is not named inside those answers, you are invisible to a fast-growing slice of the market. This guide explains what LLM SEO is in plain terms, how AI engines actually pick sources, why a small Noida or Gurugram operator can beat enterprises on this channel, and a 60-day plan with realistic rupee costs to start showing up.</p>
+
+  <h2>What LLM SEO actually means (in plain Hindi-English)</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>LLM SEO</strong> is the work of making your business easy for ChatGPT, Claude, Gemini, and Perplexity to recognise, trust, and cite when answering a user prompt. It uses the same core moves as SEO, but adds clean schema, real bylines, Indian directory listings, and credible citations so the AI confidently names your brand inside the answer.</p>
+  </div>
+
+  <p>Traditional SEO is about ranking a blue link. LLM SEO is about getting your brand named inside the AI's spoken or written answer. If a Sector 49 Gurugram resident asks ChatGPT, "best CA for startup ITR filing near me", a single sentence of synthesised text comes back, with two or three firm names and links. LLM SEO is the discipline of making sure one of those names is yours.</p>
+
+  <p>The mechanics are different from old Google SEO in three ways. First, the AI does not show ten results, it picks one to five. Second, it weighs entity signals (is this a real, verifiable business) almost as heavily as content quality. Third, it pulls from multiple sources including your website, Google Business Profile, JustDial, IndiaMART, Sulekha, Wikidata, LinkedIn, and Indian press mentions, then stitches them into a single answer. That stitching pattern is why niche depth beats domain authority on AI search.</p>
+
+  <h2>How LLMs actually retrieve and cite sources</h2>
+
+  <p>Each major engine has a slightly different stack, but the working model is the same.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Engine</th>
+        <th>How it retrieves</th>
+        <th>What it cites</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>ChatGPT (browsing)</td>
+        <td>Bing index plus selected partners and web crawl</td>
+        <td>2 to 5 direct URLs, named in footnotes</td>
+      </tr>
+      <tr>
+        <td>Claude</td>
+        <td>Web search via partner index, citation-first design</td>
+        <td>3 to 6 sources, often inline</td>
+      </tr>
+      <tr>
+        <td>Google Gemini and AI Overviews</td>
+        <td>Google index, knowledge graph, Maps and Business Profile</td>
+        <td>3 to 8 sources, with site-name pills</td>
+      </tr>
+      <tr>
+        <td>Perplexity</td>
+        <td>Sonar live index, very fresh crawl</td>
+        <td>5 to 10 inline citations</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>What this means in practice is that LLMs do not write from memory alone for local or commercial queries. They retrieve a small set of trusted sources, summarise them, and credit them. Your job is to be one of those trusted sources. That happens through a mix of being on the right indexes, having clean machine-readable signals, and earning enough corroboration across the wider web that the engine feels safe naming you.</p>
+
+  <p>If you want the upstream theory behind this, the <a href="/blog/what-is-geo-india-2026">2026 guide to GEO for Indian businesses</a> covers the academic foundations and the broader ranking signal set. This article focuses on the small-business execution layer.</p>
+
+  <h2>Why small businesses can beat enterprises here</h2>
+
+  <p>On traditional Google SEO, a Delhi NCR small business is usually outgunned by national portals and listing sites. On LLM SEO, the picture flips, for four reasons.</p>
+
+  <ul>
+    <li><strong>Niche depth beats domain authority.</strong> LLMs reward pages that answer one specific question completely. A 1,200 word page on "GST registration cost for proprietorship in Gurugram" written by a real CA can outrank a 50,000-page national directory because the national page has no depth on that exact prompt.</li>
+    <li><strong>Real entity signals are cheap to build.</strong> A clean About page, GST and CIN on Contact, founder photos, real LinkedIn profiles, and a Wikidata entry take a weekend, not a quarter.</li>
+    <li><strong>Indian directories punch above their weight.</strong> ChatGPT, Claude, and Perplexity actively pull from JustDial, IndiaMART, and Sulekha for local prompts. A complete profile on those three is free and moves citations within weeks.</li>
+    <li><strong>You can write in real operator voice.</strong> Enterprise content reads like committee work. A founder writing the way they actually speak to clients reads more credible to an LLM that has been trained to spot generic content farms.</li>
+  </ul>
+
+  <h2>The cheap moves that work in Delhi NCR</h2>
+
+  <p>These are the high-impact moves that cost little or nothing and deliver disproportionate LLM SEO gains for a Gurugram, Noida, Faridabad, Ghaziabad, or Delhi operator.</p>
+
+  <h3>1. Clean Article and FAQPage schema on every page</h3>
+
+  <p>Add Article schema to every blog post and FAQPage schema to every page with Q and A blocks. Add LocalBusiness schema on your Contact page with full address, phone, email, opening hours, and geo coordinates. Validate every page using Google's Rich Results Test. This is the single highest-impact technical move you can make, and it costs only your time.</p>
+
+  <h3>2. Named-author bylines with real LinkedIn profiles</h3>
+
+  <p>Replace any "Admin" or "Team" bylines with the real founder or senior staff name, photo, role, and a link to their LinkedIn. Add Person schema. LLMs are trained to demote anonymous content. A real Noida dentist or Gurugram CA writing under their own name is treated as a more trustworthy source than a faceless blog.</p>
+
+  <h3>3. Indian PR mentions</h3>
+
+  <p>You do not need an Inc42 cover story. A single quote in YourStory, ETtech, Mint, Moneycontrol, The Print, or Analytics India Magazine inside the next 90 days will move the needle. Pitch two to three sharp paragraphs of operator commentary on a current topic in your niche. Indian editors are starved for real founder voice. Budget zero to 15,000 INR for a freelance PR helper if you want to speed this up.</p>
+
+  <h3>4. Wikidata entry</h3>
+
+  <p>Create a Wikidata entry for your business. Add founder, founding date, headquarters city (Gurugram, Noida, Faridabad, Ghaziabad, or Delhi), industry, and at least three citation links to your own website, LinkedIn, and any press mention. LLMs are pre-trained on Wikidata, so a single clean entry has outsized influence on how AI engines describe your brand.</p>
+
+  <h3>5. Complete JustDial, IndiaMART, and Sulekha listings</h3>
+
+  <p>Make sure your name, address, phone, services, and business description are identical across JustDial, IndiaMART, and Sulekha. This Name-Address-Phone (NAP) consistency is what lets LLMs corroborate that you are a real business. Inconsistent listings actively hurt your AI visibility.</p>
+
+  <h3>6. Optimised Google Business Profile</h3>
+
+  <p>Fully fill out your Google Business Profile with all services, opening hours, real photos of your office or shop, a complete description, and at least 25 reviews. Google AI Overviews and Gemini lean heavily on Business Profile data for any "near me" or city-modified prompt.</p>
+
+  <h3>7. Structured FAQs on every service page</h3>
+
+  <p>Add a frequently asked questions block at the bottom of every service page, with four to six questions, 40 to 80 words each, marked up with FAQPage schema. Copy your actual questions from Google's "People Also Ask" panel. LLMs love to quote these blocks because they are ready-made answers.</p>
+
+  <h2>A budget-friendly 60-day plan in INR</h2>
+
+  <p>Here is a realistic 60-day LLM SEO plan for a Delhi NCR small business with a budget under 50,000 INR total.</p>
+
+  <table class="mdl-price-table">
+    <thead>
+      <tr>
+        <th>Days</th>
+        <th>Action</th>
+        <th>Estimated cost (INR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1 to 7</td>
+        <td>AI visibility audit. Run 20 prompts in ChatGPT, Claude, Gemini, Perplexity. Document who gets cited.</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>8 to 14</td>
+        <td>Rewrite About, Services, Contact. Add Organization, LocalBusiness, Person schema.</td>
+        <td>0 to 8,000</td>
+      </tr>
+      <tr>
+        <td>15 to 21</td>
+        <td>Create Wikidata entry. Update LinkedIn. Refresh Google Business Profile.</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>22 to 35</td>
+        <td>Publish four pillar pages, each 1,500 to 2,000 words, answer-shaped, with FAQ schema.</td>
+        <td>12,000 to 20,000</td>
+      </tr>
+      <tr>
+        <td>36 to 45</td>
+        <td>Complete and verify JustDial, IndiaMART, Sulekha listings. Match NAP exactly.</td>
+        <td>0 to 4,000 (premium listings optional)</td>
+      </tr>
+      <tr>
+        <td>46 to 55</td>
+        <td>Pitch two expert quotes to YourStory, ETtech, Mint, or Analytics India Magazine.</td>
+        <td>0 to 10,000 (freelance PR optional)</td>
+      </tr>
+      <tr>
+        <td>56 to 60</td>
+        <td>Re-run AI visibility audit. Measure citations gained.</td>
+        <td>0</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Total realistic cost for a 60-day programme: 12,000 to 42,000 INR. The same outcome bought through a national agency retainer would typically cost 80,000 to 1,50,000 INR per month.</p>
+
+  <h2>Tools to track AI citations (free and paid)</h2>
+
+  <ul>
+    <li><strong>Manual prompt log (free).</strong> A simple Google Sheet with 20 prompts and a monthly column. Re-run the prompts at the start of each month and tick who gets cited. This is the most honest tracker, and most agencies still use it.</li>
+    <li><strong>Otterly.AI (paid).</strong> Tracks your brand mentions across ChatGPT, Perplexity, and Gemini answers. Plans from around 29 USD per month.</li>
+    <li><strong>Profound (paid).</strong> Enterprise-grade AI search visibility tracking. Useful once you scale.</li>
+    <li><strong>AthenaHQ and Goodie AI (paid).</strong> Newer Indian and US tools tracking brand citation rate inside LLMs.</li>
+    <li><strong>Google Search Console and Bing Webmaster (free).</strong> Still essential. Many AI engines retrieve from Bing or Google indexes, so being well-crawled here is the upstream control.</li>
+  </ul>
+
+  <h2>Five mistakes Delhi NCR small businesses keep making</h2>
+
+  <ol>
+    <li><strong>Stuffing every page with "Gurugram, Noida, Faridabad, Ghaziabad, Delhi".</strong> LLMs flag prompt-engineered pages. Pick the one city you want to win on a page and write naturally about it.</li>
+    <li><strong>Using fake authors.</strong> "Content Team" or "Admin" tells the LLM you are a content farm. Use real bylines.</li>
+    <li><strong>Skipping JustDial and IndiaMART because they "look downmarket".</strong> They feed ChatGPT and Perplexity. Skipping them is leaving free AI visibility on the table.</li>
+    <li><strong>Inconsistent NAP.</strong> Your phone is +91 99999 11111 on the website, +91 9999911111 on JustDial, and +91 99999-11111 on IndiaMART. Pick one format and use it everywhere.</li>
+    <li><strong>Writing thin city pages.</strong> A 300-word "We serve Gurugram" page is worse than no page. LLMs prefer one deep page over five shallow ones.</li>
+  </ol>
+
+  <h2>A real-world example: a Gurugram CA firm</h2>
+
+  <p>Consider a fictional but realistic example. A two-partner CA firm in Sector 44 Gurugram, founded in 2019, with a website that ranks on page two of Google for "CA in Gurugram" and zero presence inside ChatGPT or Perplexity in March 2026.</p>
+
+  <p>Over 60 days, the firm runs the plan above. They rewrite About and Services with full schema, add a real founder byline on every page, create a Wikidata entry, complete JustDial and IndiaMART listings, publish four pillar pages ("GST registration for startups in Gurugram", "ITR filing for salaried professionals in Gurugram", "ROC compliance for private limited in Gurugram", "GST refund for exporters from Gurugram"), and pitch one expert quote to Inc42 on Budget 2026 compliance changes.</p>
+
+  <p>By day 45, Perplexity is citing them on three of the four pillar prompts. By day 75, ChatGPT browsing mode names them on "best CA for startup GST registration in Gurugram". By day 100, Google AI Overviews include them on two queries. Direct phone enquiries from the website rise from four a week to eleven a week, and the founders attribute roughly half the new leads to "they saw us on ChatGPT or Perplexity first". Total spend across 60 days was 38,000 INR, mostly on a freelance writer for the four pillar pages.</p>
+
+  <p>That is the order-of-magnitude outcome a focused Delhi NCR small business can expect when they run this honestly. The wider <a href="/blog/complete-seo-guide-2026">2026 SEO guide</a> is still useful as the foundation, and our <a href="/blog/geo-agency-gurugram">Gurugram GEO agency page</a> covers what done-for-you work looks like if you would rather hand it off.</p>
+
+  <h2>What to do this week</h2>
+
+  <p>If you take only three actions from this article, take these:</p>
+
+  <ol>
+    <li>Open ChatGPT, Claude, Gemini, and Perplexity. Run the 10 prompts your best customer would type. Write down who gets cited. That is your starting line.</li>
+    <li>Add Person schema and a real founder byline to every page that currently says "Admin" or "Team". This single move will lift your trust signals across every LLM.</li>
+    <li>Pick one cluster of three to four prompts you want to own (for example, all "ITR" prompts for Gurugram, or all "Invisalign" prompts for Noida). Plan four pillar pages that own that cluster.</li>
+  </ol>
+
+  <p>LLM SEO is in the rare window where the playbook works, the tools are mature, and most of your competitors in Delhi NCR are not running it yet. The brands that move now will own AI citations across their city and category for the next two to three years, and the brands that wait until 2027 will spend the rest of the decade buying back ground they could have taken for free in 2026. If you need a partner to run this end to end, our <a href="/services">services page</a> lays out exactly what that engagement looks like.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener">GEO: Generative Engine Optimization (Princeton &amp; IIT Delhi, 2023)</a></li>
+      <li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google Search AI features and AI Overviews documentation</a></li>
+      <li><a href="https://docs.perplexity.ai/" target="_blank" rel="noopener">Perplexity Sonar API and citation model</a></li>
+      <li><a href="https://www.wikidata.org/wiki/Help:Items" target="_blank" rel="noopener">Wikidata: how to create a business entity entry</a></li>
+      <li><a href="https://schema.org/LocalBusiness" target="_blank" rel="noopener">Schema.org LocalBusiness and FAQPage specifications</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Getting Cited by ChatGPT and Perplexity?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Delhi NCR small businesses get cited inside ChatGPT, Claude, Gemini, and Perplexity through structured LLM SEO audits, schema rollouts, entity-page builds, Indian directory cleanup, and answer-shaped content. We run this playbook for CA firms, clinics, D2C brands, and B2B services across Gurugram, Noida, Faridabad, Ghaziabad, and Delhi, and we report citations gained, not just keyword positions.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; LLM SEO Audit &amp; AI Visibility Scoring</span>
+        <span>&#9989; Schema &amp; Entity Architecture</span>
+        <span>&#9989; Answer-Shaped Pillar Content</span>
+        <span>&#9989; Indian PR &amp; Authority Links</span>
+        <span>&#9989; JustDial &amp; IndiaMART Cleanup</span>
+        <span>&#9989; Wikidata &amp; Knowledge Graph</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>What is LLM SEO for small businesses?</h3>
+      <p>LLM SEO is the practice of structuring your website, content, and entity signals so that large language models like ChatGPT, Claude, Gemini, and Perplexity cite your business when they answer a user prompt. For small businesses, it focuses on niche depth, clean schema, real author bylines, and credible Indian citations rather than expensive link building or paid distribution.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How much does LLM SEO cost a small business in Delhi NCR?</h3>
+      <p>A Delhi NCR small business can run a usable LLM SEO programme on 15,000 to 40,000 INR per month, depending on whether you write content in-house or hire freelancers. The core cost sits in writer fees and a small PR budget for Indian outreach. Schema, listings, Wikidata, and Google Business Profile work is largely free once you know what to do.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can a Gurugram or Noida small business outrank a national brand on ChatGPT?</h3>
+      <p>Yes, and it happens often. LLMs reward niche depth and original local data, not just domain size. A focused Gurugram CA firm or a Noida dental clinic that publishes specific, well-structured answers about its city and service can get cited inside ChatGPT and Perplexity ahead of much larger national directories that publish thin, generic pages.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which AI engines should a Delhi NCR small business optimise for?</h3>
+      <p>Start with ChatGPT, Perplexity, and Google Gemini AI Overviews because they drive the bulk of Indian AI search volume in 2026. Claude is the next layer, especially for B2B and professional services. Optimising for one usually lifts the others, since they share the same underlying signals: schema, authority citations, and clear entity pages.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long before LLM SEO starts working for a small business?</h3>
+      <p>Perplexity citations usually appear within 30 to 45 days because it indexes the live web aggressively. ChatGPT browsing citations follow within 60 to 90 days. Google AI Overviews can take 90 to 120 days because they depend on traditional ranking strength. A new domain will sit at the longer end of these ranges until basic authority signals build up.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Do JustDial, IndiaMART, and Sulekha listings help LLM SEO?</h3>
+      <p>Yes, more than most operators expect. ChatGPT, Claude, and Perplexity all pull from these Indian directories when answering local queries about Gurugram, Noida, Faridabad, Ghaziabad, and Delhi. A complete, consistent JustDial, IndiaMART, and Sulekha profile that matches your Google Business Profile and website gives LLMs the corroborating signals they need to cite you with confidence.</p>
+    </div>
+  </section>
+
+</article>

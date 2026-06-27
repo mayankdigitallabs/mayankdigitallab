@@ -16,6 +16,21 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Person working at laptop with AI interface visible - Rank on ChatGPT Gemini Perplexity Delhi NCR
+  "how-to-rank-on-chatgpt-gemini-perplexity-delhi-ncr":
+    "https://images.pexels.com/photos/17483907/pexels-photo-17483907.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop screen with AI answer interface - AEO Answer Engine Optimization India
+  "aeo-answer-engine-optimization-india":
+    "https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Small business owner using laptop with AI tools - LLM SEO small business Delhi NCR
+  "llm-seo-small-business-delhi-ncr":
+    "https://images.pexels.com/photos/17485707/pexels-photo-17485707.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Digital marketing platforms comparison - Facebook vs Google Ads India ROI 2026
+  "facebook-vs-google-ads-india-roi-2026":
+    "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Writer at desk drafting content with AI assistance - Write content cited by AI India
+  "write-content-cited-by-ai-india":
+    "https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Robot arm assisting a professional with book and coffee - AI Automation Agency Delhi NCR
   "ai-automation-agency-delhi-ncr":
     "https://images.pexels.com/photos/8439069/pexels-photo-8439069.jpeg?auto=compress&cs=tinysrgb&w=800",

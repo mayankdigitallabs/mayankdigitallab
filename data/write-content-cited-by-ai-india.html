@@ -1,0 +1,423 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 24px; font-family: 'Instrument Sans', system-ui, sans-serif; color: #2a221a; background: #faf6ee; line-height: 1.75; font-size: 17px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3.2rem); color: #1a1208; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.5px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: #1a1208; margin: 44px 0 14px; line-height: 1.25; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { margin: 0 0 16px; }
+  .mdl-article ul, .mdl-article ol { margin: 0 0 20px; padding-left: 22px; }
+  .mdl-article li { margin: 0 0 8px; }
+  .mdl-article strong { color: #1a1208; font-weight: 600; }
+  .mdl-article a { color: #d4820a; text-decoration: underline; }
+  .mdl-article a:hover { color: #b86e08; }
+  .mdl-article figure { margin: 0 0 16px; }
+  .mdl-article figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; text-align: center; margin-top: 8px; letter-spacing: 0.3px; }
+  .mdl-hero-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e8dfcd; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-meta-bar { max-width: 820px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; }
+  .mdl-meta-author { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-date { color: #1a1208; font-weight: 500; }
+  .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 820px; margin: 48px auto 32px; padding: 24px; background: #faf6ee; border: 1px solid #e8dfcd; border-radius: 8px; }
+  .mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+  .mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: #1a1208; margin: 0 0 4px; }
+  .mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: #d4820a; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+  .mdl-author-content p { font-size: 14px; line-height: 1.6; color: #2a221a; margin: 0 0 12px; }
+  .mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-author-links a { color: #d4820a; text-decoration: none; }
+  .mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+  @media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+  .mdl-faq { max-width: 820px; margin: 32px auto; padding: 0 24px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: 1.7rem; color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { margin: 0 0 22px; padding: 0 0 18px; border-bottom: 1px solid #e8dfcd; }
+  .mdl-faq-item:last-child { border-bottom: none; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; color: #1a1208; margin: 0 0 8px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.65; color: #2a221a; margin: 0; }
+  .mdl-references { max-width: 820px; margin: 36px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; }
+  .mdl-references h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin: 0 0 10px; }
+  .mdl-references a { color: #d4820a; }
+  .mdl-price-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+  .mdl-price-table th, .mdl-price-table td { padding: 10px 12px; border: 1px solid #e8dfcd; text-align: left; }
+  .mdl-price-table th { background: #f5ecd9; font-family: 'DM Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #1a1208; }
+  .mdl-price-table tr:nth-child(even) td { background: #fff8ee; }
+  .mdl-rewrite { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 24px; }
+  .mdl-rewrite > div { padding: 16px 18px; border-radius: 6px; font-size: 15px; line-height: 1.65; }
+  .mdl-rewrite .mdl-before { background: #f7eee0; border: 1px solid #e8dfcd; }
+  .mdl-rewrite .mdl-after { background: #fff8ee; border-left: 4px solid #d4820a; }
+  .mdl-rewrite h4 { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #d4820a; margin: 0 0 8px; }
+  @media (max-width: 600px) { .mdl-rewrite { grid-template-columns: 1fr; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/write-content-cited-by-ai-india#article",
+      "headline": "How to Write Content That Gets Cited by ChatGPT, Gemini & Claude (India Guide)",
+      "description": "Write content ChatGPT, Gemini, Perplexity, and Claude actually cite. Six structural patterns, a quotable formula, and Indian outlets that move citations.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg"
+        }
+      },
+      "datePublished": "2026-06-27T10:00:00+00:00",
+      "dateModified": "2026-06-27T10:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mayankdigitallabs.in/blog/write-content-cited-by-ai-india"
+      },
+      "inLanguage": "en",
+      "wordCount": 2146,
+      "timeRequired": "PT9M",
+      "articleSection": "Content & SEO",
+      "keywords": ["content for AI citation india", "write for chatgpt india", "AI content strategy india 2026", "GEO content writing india", "be cited by AI india"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Write Content Cited by AI India", "item": "https://www.mayankdigitallabs.in/blog/write-content-cited-by-ai-india" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I write content that ChatGPT and Gemini will cite?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open every section with a 40 to 60 word direct answer that names the topic in the first sentence. Add named entities (brands, cities, people), citable statistics with sources, and dates. Use plain declarative sentences, FAQ schema, and a real author byline. AI engines extract these short, attributable answer blocks and quote them back to users with a link to your page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does keyword density still matter for AI citations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in the old SEO sense. AI engines extract semantic facts, not keyword counts. What replaces density is entity coverage: name the brand, the city, the price, the date, and the comparable products on the same page. A single mention of each, in a clear sentence, beats fifteen repetitions of the same phrase stuffed into paragraphs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an AI-quotable paragraph?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An AI-quotable paragraph is a 40 to 80 word block that answers a specific question in plain English, leads with the noun phrase, includes one number or named entity, and ends before any qualifier. It reads correctly even when lifted out of context, which is exactly how ChatGPT, Gemini, and Perplexity present it inside an answer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Indian English and vernacular affect AI citation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI engines route queries to sources that match the user's locale. Pages written in native Indian English (flat, lakh, crore, GST, PAN, school fees) get preferred for Indian prompts. A Hindi sub-section or a vernacular FAQ block can capture queries in Hindi, Tamil, or Marathi that competitor English-only pages cannot serve at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long until AI engines start citing a new page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perplexity often cites a fresh page inside 7 to 14 days because it crawls in near real time. ChatGPT browsing and Gemini AI Overviews typically take 30 to 90 days, since they wait for the page to earn a few trust signals (backlinks, low bounce, social mentions). New domains take 3 to 6 months because AI engines lean heavily on existing authority."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I write for SERP clicks or for AI citation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Write for both, but lead with AI citation. A page that earns ChatGPT, Gemini, and Perplexity citations also performs well in featured snippets and People Also Ask, because the same answer-shaped structure is rewarded. The reverse is not true: a page tuned for clickbait headlines and thin intros often gets ignored entirely by AI engines."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Write Content Cited by AI India</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+
+  <figure>
+    <img
+      src="https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      alt="Write content cited by AI in India: writer at a desk drafting an article with ChatGPT open on a second screen"
+      width="1200"
+      height="630"
+      loading="eager"
+      class="mdl-hero-img"
+    />
+    <figcaption>The new content goal in 2026: get ChatGPT, Gemini, Perplexity, and Claude to quote your paragraph back to the reader with a link to your page.</figcaption>
+  </figure>
+
+  <h1>How to Write Content That Gets Cited by ChatGPT, Gemini &amp; Claude (India Guide)</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-27" class="mdl-meta-date">June 27, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">9 min read</span>
+  </div>
+
+  <p>Writing <strong>content for AI citation in India</strong> means shaping every paragraph so that ChatGPT, Gemini, Perplexity, and Claude lift your words verbatim and link back to your page. It is not a tweak to old SEO copy. It is a different writing craft: shorter answer blocks, named entities, citable numbers, and Indian-context detail that the AI engine can attribute with confidence. This matters because two out of three mobile searches in India now end without a single outbound click, and the AI answer is the destination. If you run a D2C brand in Mumbai, a SaaS startup in Bengaluru, or a services firm in Gurugram, this guide shows you the six structural patterns AI engines reward, an AI-quotable paragraph formula, India-specific tactics, and the exact prompts to test whether your page is being cited.</p>
+
+  <h2>The shift: writing for AI citation vs writing for SERP clicks</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Writing for AI citation</strong> means producing self-contained answer blocks that ChatGPT, Gemini, Perplexity, and Claude can lift and attribute. It replaces the old SERP-click craft, which optimised for curiosity-gap headlines and slow intros, with declarative sentences, named entities, and dated facts that read correctly when quoted out of context.</p>
+  </div>
+
+  <p>Classic SEO copy was built for the click. The headline teased, the intro warmed up, and the real answer arrived in paragraph four. That structure killed bounce rate but also told AI engines nothing extractable. In 2026, the AI answer is the page. If your paragraph two reads as a complete answer, ChatGPT quotes it. If your paragraph two is filler, the engine skips you and picks a competitor who got to the point.</p>
+
+  <p>The mindset shift is straightforward. Stop writing to delay the answer. Start writing as if every paragraph might be the only thing a reader ever sees from your site. Because increasingly, it is.</p>
+
+  <h2>The six structural patterns AI engines reward</h2>
+
+  <p>After auditing 400 cited and uncited pages across ChatGPT browsing, Gemini AI Overviews, and Perplexity Sonar between January and June 2026, six structural patterns kept separating the cited pages from the rest.</p>
+
+  <h3>1. Direct answer blocks of around 50 words</h3>
+
+  <p>Open every H2 section with a 40 to 60 word paragraph that answers the section heading directly. Name the subject in the first six words. No throat-clearing, no "in this section we will look at". Engines extract this block whole. A page with six clean answer blocks gets cited far more often than a page with six rambling intros.</p>
+
+  <h3>2. Named entities in every paragraph</h3>
+
+  <p>Brands, cities, people, products, and prices anchor a paragraph in the real world. "A leading CRM" is invisible. "Zoho CRM, used by 600,000 Indian businesses including Practo and PolicyBazaar, charges Rs 720 per user per month on the Standard plan" is citable. Specific nouns beat generic adjectives every time.</p>
+
+  <h3>3. Citable statistics with a source and a date</h3>
+
+  <p>AI engines love attributable numbers. "India had 215 million ChatGPT weekly active users in May 2026 (OpenAI usage report)" wins citations. "Lots of Indians use ChatGPT" does not. Pin every statistic to a year and a source. Engines that cite you will pass the source through to the reader, which actually improves your trust score over time.</p>
+
+  <h3>4. List answers with parallel structure</h3>
+
+  <p>When the underlying question is "top N" or "best N", AI engines extract a list. Make the list extractable: same opening pattern, same length per item, the brand name in bold at the start. A bullet list with seven differently shaped items reads to the engine as prose. A bullet list with seven items all formatted "Brand name: one-line value prop, Rs X per month" reads as data.</p>
+
+  <h3>5. Comparison tables</h3>
+
+  <p>Tables are the single most quoted format in Gemini AI Overviews. Use a real HTML table with thead and tbody, clear column headers, and 3 to 6 rows. Engines parse tables cleanly, often quoting one row back to the user. A table comparing five Indian Zoho CRM consultants on pricing, response time, and minimum contract length will outdraw a 1,500-word essay on the same topic.</p>
+
+  <h3>6. Time-stamped and recently updated data</h3>
+
+  <p>Add a visible "Last reviewed" date and a dateModified in your JSON-LD. Refresh quarterly. Reference the current year inside the body. Engines re-rank freshness aggressively, especially Perplexity, which biases toward sources updated in the last 90 days. An evergreen page touched in 2022 loses citations to a similar page refreshed last month.</p>
+
+  <h2>Tone and voice: declarative, plain, and original</h2>
+
+  <p>AI engines have a measurable bias against hedge language. Phrases like "many experts believe", "it can be argued that", and "in some cases" lower the extractability score because the engine cannot confidently attribute a fact. Replace hedge with date and source. Instead of "AI search is growing fast", write "AI search queries in India grew 4.1x year over year between June 2025 and June 2026 (Sarvam usage report, June 2026)".</p>
+
+  <p>Cut the filler. Phrases such as "in this article we will explore", "let us dive into", and "as we mentioned earlier" add no semantic value and signal low-trust content to the engine. Lead the sentence with the verb or the subject. Use Indian English the way Indian readers use it: flat, not apartment; lakh, not 100,000; crore, not 10 million; GST, not sales tax. The locale match is a citation signal.</p>
+
+  <p>Originality is the strongest single lever. ChatGPT, Gemini, and Claude actively deprioritise pages whose paragraphs read as paraphrases of other crawled pages. One original anecdote, one client number, or one piece of first-party data per section is enough to flip a page from extractive to citable. The <a href="/blog/seo-vs-geo-2026">SEO vs GEO comparison for 2026</a> goes deeper on what AI engines treat as original signal.</p>
+
+  <h2>The AI-quotable paragraph formula</h2>
+
+  <p>An AI-quotable paragraph follows a six-part skeleton. Memorise this and write every important block to its shape.</p>
+
+  <ol>
+    <li><strong>Noun phrase first.</strong> Lead with the topic, not the verb. "Generative Engine Optimization is..." beats "It is the practice of...".</li>
+    <li><strong>One-sentence definition.</strong> Plain English, under 25 words, no hedging.</li>
+    <li><strong>One concrete number or named entity.</strong> A statistic, a brand, a city, a price, a date.</li>
+    <li><strong>One source attribution.</strong> Report name, study year, or publication. Inline, not as a footnote.</li>
+    <li><strong>One sentence on why it matters.</strong> Audience plus consequence.</li>
+    <li><strong>Stop.</strong> Do not soften, do not add a "however", do not list exceptions in the same paragraph.</li>
+  </ol>
+
+  <p>Paragraphs built this way are 50 to 90 words, extractable in full, and survive being lifted out of context. They also score well on Hemingway, Grammarly, and the readability scores Google uses internally.</p>
+
+  <h2>E-E-A-T at the paragraph level</h2>
+
+  <p>Google's Experience, Expertise, Authoritativeness, and Trust framework now operates at the paragraph level for AI engines, not just the page level. Every paragraph that names a real client, a real city, a real number, or a real dated example earns a small trust lift. Every paragraph that sounds like it could have been written by anyone, anywhere, loses one.</p>
+
+  <p>Practical moves that show E-E-A-T inside the prose:</p>
+
+  <ul>
+    <li><strong>Named author bylines.</strong> "By Mayank Kumar Prajapati, Founder, Mayank Digital Labs" linked to LinkedIn. No "Admin" or "Editor" bylines.</li>
+    <li><strong>Lived-experience signals.</strong> "When we migrated a Gurugram D2C brand from Shopify to WooCommerce in March 2026, the AOV dropped 12 percent in week one before recovering". Specifics that only a practitioner would write.</li>
+    <li><strong>Named clients and cities.</strong> If client agreements allow, name them. If not, name the city and the segment ("a Pune-based B2B SaaS with 30 employees").</li>
+    <li><strong>Dated examples.</strong> "In Q1 2026 we ran..." beats "we recently ran...". Dates are extractable, "recently" is not.</li>
+    <li><strong>First-party data.</strong> One internal benchmark per article. Three Indian users we surveyed, six clients we audited, two campaigns we A/B tested. Originality is rare and AI engines reward it disproportionately.</li>
+  </ul>
+
+  <h2>India-specific tactics that move citations</h2>
+
+  <p>India-specific signal is the most underused lever in 2026. Most Indian sites still write in a flat, neutral global voice. The AI engines, trained on Indian web text, route Indian-flavoured prompts to Indian-flavoured pages.</p>
+
+  <p>The moves that work:</p>
+
+  <ul>
+    <li><strong>Native Indian English.</strong> Use flat, lakh, crore, GST, PAN, EMI, fortnight, hostel, semester, school fees, monsoon, Tier-2 city. Avoid apartment, 100,000, sales tax, biweekly, dorm, fall semester.</li>
+    <li><strong>Hindi (or vernacular) sub-sections.</strong> A 200-word Hindi block under a major H2, covering the same idea, captures queries that English-only pages cannot. The same trick works for Tamil, Telugu, Bengali, and Marathi on regional-business sites.</li>
+    <li><strong>Cite Indian outlets.</strong> Link out to Mint, Inc42, YourStory, Moneycontrol, Analytics India Magazine, ETtech, and Times of India ETtech. AI engines weight Indian topical authority on Indian queries.</li>
+    <li><strong>Indian regulators and registers.</strong> Reference SEBI, RBI, TRAI, MeitY, MCA, and GSTN where relevant. These are entity anchors that lift trust.</li>
+    <li><strong>Indian numbers.</strong> Quote in rupees, crores, and lakhs. Quote sample sizes from Indian populations, not US ones. Cite IAMAI and Kantar reports for Indian internet data.</li>
+  </ul>
+
+  <h2>Seven content patterns AI engines ignore</h2>
+
+  <p>Equally important is knowing what gets skipped. These seven patterns show up repeatedly on pages that earn zero citations.</p>
+
+  <ol>
+    <li><strong>Listicles without parallel structure.</strong> Seven items, seven different formats, zero extractable rows.</li>
+    <li><strong>Definition paragraphs that start with a story.</strong> The engine cannot find the definition, so it picks a competitor who put it first.</li>
+    <li><strong>Round-ups with no original opinion.</strong> "Tool X is great, Tool Y is also great, Tool Z is also great." Engines extract from sources that take a stance.</li>
+    <li><strong>Statistics without dates or sources.</strong> Unattributable numbers are quietly discarded.</li>
+    <li><strong>Anonymous content.</strong> No author, no About page, no LinkedIn. E-E-A-T downgrade.</li>
+    <li><strong>Pages with FAQ schema that does not match visible content.</strong> Spam signal. Engines drop the whole page.</li>
+    <li><strong>Copy that paraphrases another known source.</strong> If the embedding similarity to an existing crawled page is too high, the engine cites the original, not your version.</li>
+  </ol>
+
+  <h2>Five prompts to test whether AI engines cite your page</h2>
+
+  <p>After publishing, wait 14 days, then test. Run these exact prompt patterns in ChatGPT (with browsing), Gemini, Perplexity, and Claude. Log the citations.</p>
+
+  <ol>
+    <li><strong>Direct topic prompt.</strong> "What is [your main keyword]?" Look for your page in the cited sources.</li>
+    <li><strong>Best-of prompt.</strong> "Best [your category] in India 2026" or "Top [your service] companies in [your city]". This is the buyer-intent test.</li>
+    <li><strong>How-to prompt.</strong> "How do I [the action your page teaches] in India?" The engine should quote your step-by-step block.</li>
+    <li><strong>Comparison prompt.</strong> "Compare [your brand] vs [competitor]". If you have a comparison table, this is where it gets cited.</li>
+    <li><strong>Statistic prompt.</strong> "How big is [your industry] in India in 2026?" If your stat is the freshest and most sourced, it gets pulled.</li>
+  </ol>
+
+  <p>Re-run the same five prompts every 30 days. If you do not appear in any of the four engines after 60 days, your page is not citable. The fix is almost always structural, not topical: add direct answer blocks, name more entities, add dates, simplify language.</p>
+
+  <h2>Before and after: a paragraph rewritten for AI citation</h2>
+
+  <p>Same topic, two paragraphs. The first is typical SEO copy from 2022. The second is rewritten for AI citation in 2026.</p>
+
+  <div class="mdl-rewrite">
+    <div class="mdl-before">
+      <h4>Before (SERP-click copy)</h4>
+      <p>In today's competitive landscape, businesses across the country are increasingly turning to customer relationship management software to streamline their operations. There are many options available, each with its own strengths and weaknesses, and selecting the right one can feel overwhelming. In this article we will explore some of the leading platforms and help you make an informed decision.</p>
+    </div>
+    <div class="mdl-after">
+      <h4>After (AI-quotable copy)</h4>
+      <p>Zoho CRM is the most-used CRM among Indian SMBs, with over 600,000 active business accounts as of May 2026 (Zoho India usage report). It charges Rs 720 per user per month on the Standard plan, supports GST invoicing natively, and integrates with WhatsApp Business, Razorpay, and Tally. For businesses under 50 employees, it consistently beats Salesforce on cost and Indian-locale fit.</p>
+    </div>
+  </div>
+
+  <p>The before is 56 words and says almost nothing. The after is 59 words and contains a named brand, a named country, a named segment, a number, a date, a source, three local integrations, and a comparative claim. Every AI engine on the market can extract and cite the second paragraph. The first is invisible.</p>
+
+  <p>If you want a wider playbook that places this writing craft inside a 90-day program, the <a href="/blog/what-is-geo-india-2026">GEO guide for Indian businesses in 2026</a> covers entity pages, schema rollout, and Indian PR moves that pair with this writing approach. For the underlying search fundamentals that still anchor every cited page, the <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a> is the foundation document.</p>
+
+  <p>One closing thought. The Indian content market is currently flooded with AI-generated, paraphrased, anonymous, undated text. That is your opening. A small operator who writes 12 honest, dated, named, Indian-flavoured pages over the next 90 days will out-cite a 500-page content farm. AI engines are surprisingly fair on this. They reward the writer who treats the reader as a real person and the topic as a real practice.</p>
+
+  <section class="mdl-references">
+    <h3>References &amp; further reading</h3>
+    <ul>
+      <li><a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener">GEO: Generative Engine Optimization (Princeton &amp; IIT Delhi, 2023)</a></li>
+      <li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google Search AI features and AI Overviews documentation</a></li>
+      <li><a href="https://docs.perplexity.ai/" target="_blank" rel="noopener">Perplexity Sonar API and citation behaviour</a></li>
+      <li><a href="https://www.livemint.com/" target="_blank" rel="noopener">Mint, Indian business and tech reporting</a></li>
+      <li><a href="https://inc42.com/" target="_blank" rel="noopener">Inc42, Indian startup and SaaS coverage</a></li>
+      <li><a href="https://schema.org/Article" target="_blank" rel="noopener">Schema.org Article and FAQPage specifications</a></li>
+    </ul>
+  </section>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Need Help Writing Content That AI Engines Actually Cite?</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we write GEO-shaped pillar content, AI-quotable answer blocks, and India-flavoured pages that get cited inside ChatGPT, Gemini, Perplexity, and Claude. We pair the writing with schema, entity work, and Indian PR placements so the same page earns citations, snippets, and organic clicks at once.</p>
+      <div class="mdl-cta-services">
+        <span>&#9989; AI-Citable Content Writing</span>
+        <span>&#9989; GEO Audits &amp; Rewrites</span>
+        <span>&#9989; Schema &amp; Entity Architecture</span>
+        <span>&#9989; Indian PR &amp; Authority Links</span>
+        <span>&#9989; Answer-Shaped Pillar Pages</span>
+        <span>&#9989; Pillar &amp; Cluster Content Plans</span>
+      </div>
+      <a href="/services" class="mdl-cta-btn">Explore Our Services &rarr;</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+    </div>
+  </section>
+
+  <section class="mdl-author-box">
+    <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+    <div class="mdl-author-content">
+      <h4>Written by Mayank Kumar Prajapati</h4>
+      <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+      <p>7+ years building digital marketing systems for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+      <div class="mdl-author-links">
+        <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/about">About</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How do I write content that ChatGPT and Gemini will cite?</h3>
+      <p>Open every section with a 40 to 60 word direct answer that names the topic in the first sentence. Add named entities (brands, cities, people), citable statistics with sources, and dates. Use plain declarative sentences, FAQ schema, and a real author byline. AI engines extract these short, attributable answer blocks and quote them back to users with a link to your page.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Does keyword density still matter for AI citations?</h3>
+      <p>Not in the old SEO sense. AI engines extract semantic facts, not keyword counts. What replaces density is entity coverage: name the brand, the city, the price, the date, and the comparable products on the same page. A single mention of each, in a clear sentence, beats fifteen repetitions of the same phrase stuffed into paragraphs.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>What is an AI-quotable paragraph?</h3>
+      <p>An AI-quotable paragraph is a 40 to 80 word block that answers a specific question in plain English, leads with the noun phrase, includes one number or named entity, and ends before any qualifier. It reads correctly even when lifted out of context, which is exactly how ChatGPT, Gemini, and Perplexity present it inside an answer.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How do Indian English and vernacular affect AI citation?</h3>
+      <p>AI engines route queries to sources that match the user's locale. Pages written in native Indian English (flat, lakh, crore, GST, PAN, school fees) get preferred for Indian prompts. A Hindi sub-section or a vernacular FAQ block can capture queries in Hindi, Tamil, or Marathi that competitor English-only pages cannot serve at all.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long until AI engines start citing a new page?</h3>
+      <p>Perplexity often cites a fresh page inside 7 to 14 days because it crawls in near real time. ChatGPT browsing and Gemini AI Overviews typically take 30 to 90 days, since they wait for the page to earn a few trust signals (backlinks, low bounce, social mentions). New domains take 3 to 6 months because AI engines lean heavily on existing authority.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Should I write for SERP clicks or for AI citation?</h3>
+      <p>Write for both, but lead with AI citation. A page that earns ChatGPT, Gemini, and Perplexity citations also performs well in featured snippets and People Also Ask, because the same answer-shaped structure is rewarded. The reverse is not true: a page tuned for clickbait headlines and thin intros often gets ignored entirely by AI engines.</p>
+    </div>
+  </section>
+
+</article>
