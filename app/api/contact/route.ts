@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
   const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
   try {
-    await transporter.sendMail({
+    const info = await transporter.sendMail({
       from: `"Mayank Digital Labs Website" <${TO}>`,
       to: TO,
       replyTo: email,
@@ -57,6 +57,7 @@ export async function POST(req: NextRequest) {
         </div>
       `,
     });
+    console.log(`[CONTACT] Email sent to ${TO} | messageId=${info.messageId} | accepted=${info.accepted?.length ?? 0} | rejected=${info.rejected?.length ?? 0}`);
   } catch (err) {
     console.error("[CONTACT] Email send failed:", err);
     return NextResponse.json({ error: "Failed to send. Please try again or contact us directly." }, { status: 500 });
