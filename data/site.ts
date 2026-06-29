@@ -63,7 +63,10 @@ export const footerResources = [
   { label: "Testimonials", href: "/testimonials" },
   { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
-  { label: "FAQs", href: "/faqs" },
+  { label: "FAQs", href: "/faqs" }
+];
+
+export const footerLegalLinks = [
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "/terms" },
   { label: "Sitemap", href: "/sitemap.xml" }

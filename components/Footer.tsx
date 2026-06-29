@@ -1,6 +1,6 @@
 ﻿import Link from "next/link";
 import { Instagram, Linkedin, Facebook, Youtube, Phone, Mail, MapPin } from "lucide-react";
-import { footerResources, siteConfig } from "@/data/site";
+import { footerResources, footerLegalLinks, siteConfig } from "@/data/site";
 import { services } from "@/data/services";
 import { Container } from "@/components/ui/Container";
 import { BrandLogo } from "@/components/BrandLogo";
@@ -124,8 +124,19 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-slate-700 pt-6 text-center text-sm text-slate-400">
-          <p>&copy; {new Date().getFullYear()} Mayank Digital Labs. All rights reserved.</p>
+        <div className="mt-12 border-t border-slate-700 pt-6 text-sm text-slate-400">
+          <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+            <p>&copy; {new Date().getFullYear()} Mayank Digital Labs. All rights reserved.</p>
+            <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              {footerLegalLinks.map((link) => (
+                <li key={link.label}>
+                  <Link className="text-slate-400 transition hover:text-brand-200" href={link.href}>
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </Container>
     </footer>
