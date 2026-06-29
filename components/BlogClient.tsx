@@ -25,21 +25,21 @@ const coverImages: Record<string, string> = {
   // Team celebrating success around conference table - Digital Marketing Agency Ghaziabad 2026
   "digital-marketing-agency-ghaziabad-2026":
     "https://images.pexels.com/photos/6476785/pexels-photo-6476785.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Person working at laptop with AI interface visible - Rank on ChatGPT Gemini Perplexity Delhi NCR
+  // Laptop showing ChatGPT homepage by window - Rank on ChatGPT Gemini Perplexity Delhi NCR
   "how-to-rank-on-chatgpt-gemini-perplexity-delhi-ncr":
-    "https://images.pexels.com/photos/17483907/pexels-photo-17483907.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Laptop screen with AI answer interface - AEO Answer Engine Optimization India
+    "https://images.pexels.com/photos/16037278/pexels-photo-16037278.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone with ChatGPT on Apple laptop in leafy environment - AEO Answer Engine Optimization India
   "aeo-answer-engine-optimization-india":
-    "https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Small business owner using laptop with AI tools - LLM SEO small business Delhi NCR
+    "https://images.pexels.com/photos/20870794/pexels-photo-20870794.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person wearing glasses using AI software on laptop - LLM SEO small business Delhi NCR
   "llm-seo-small-business-delhi-ncr":
-    "https://images.pexels.com/photos/17485707/pexels-photo-17485707.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/16094046/pexels-photo-16094046.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Digital marketing platforms comparison - Facebook vs Google Ads India ROI 2026
   "facebook-vs-google-ads-india-roi-2026":
     "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=800",
-  // Writer at desk drafting content with AI assistance - Write content cited by AI India
+  // Focused individual typing on laptop running AI software - Write content cited by AI India
   "write-content-cited-by-ai-india":
-    "https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/16094043/pexels-photo-16094043.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Robot arm assisting a professional with book and coffee - AI Automation Agency Delhi NCR
   "ai-automation-agency-delhi-ncr":
     "https://images.pexels.com/photos/8439069/pexels-photo-8439069.jpeg?auto=compress&cs=tinysrgb&w=800",

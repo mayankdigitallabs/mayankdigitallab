@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/20870794/pexels-photo-20870794.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Answer Engine Optimization India: laptop screen showing an AI-generated direct answer with citations",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     description:
       "Answer Engine Optimization (AEO) helps your business appear in direct AI answers on Google, ChatGPT, and Perplexity. Here is how it works for India in 2026.",
     images: [
-      "https://images.pexels.com/photos/18069697/pexels-photo-18069697.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/20870794/pexels-photo-20870794.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

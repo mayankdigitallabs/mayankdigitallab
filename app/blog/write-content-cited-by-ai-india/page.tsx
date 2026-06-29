@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/16094043/pexels-photo-16094043.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Write content cited by AI in India: writer at a desk drafting an article with ChatGPT open on a second screen",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description:
       "Write content ChatGPT, Gemini, Perplexity, and Claude actually cite. Six structural patterns, a quotable formula, and Indian outlets that move citations.",
     images: [
-      "https://images.pexels.com/photos/17483874/pexels-photo-17483874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16094043/pexels-photo-16094043.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/17483907/pexels-photo-17483907.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/16037278/pexels-photo-16037278.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Rank on ChatGPT, Gemini and Perplexity for Delhi NCR businesses, AI search results on a laptop screen",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     description:
       "Want your Delhi NCR business cited inside ChatGPT, Gemini, and Perplexity? Here is how GEO works, plus the 60-day playbook to rank in AI search in 2026.",
     images: [
-      "https://images.pexels.com/photos/17483907/pexels-photo-17483907.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16037278/pexels-photo-16037278.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
