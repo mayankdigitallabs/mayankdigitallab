@@ -782,8 +782,10 @@ export default async function HomePage() {
 
       {/* ═══════════════════════════════════════════════════════════
           INSTAGRAM CAROUSEL: latest posts, click to expand in lightbox
+          HIDDEN 2026-06-30 - uncomment the line below to restore.
+          Import + data fetch (getInstagramPosts) kept intact above.
          ═══════════════════════════════════════════════════════════ */}
-      <InstagramCarousel posts={instagramPosts} />
+      {/* <InstagramCarousel posts={instagramPosts} /> */}
     </div>
   );
 }
