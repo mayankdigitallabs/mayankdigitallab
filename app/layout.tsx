@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
 import { Inter } from "next/font/google";
@@ -186,15 +186,7 @@ const siteSchema = {
       name: siteConfig.brandName,
       url: siteConfig.domain,
       inLanguage: "en",
-      publisher: { "@id": `${siteConfig.domain}/#organization` },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: {
-          "@type": "EntryPoint",
-          urlTemplate: `${siteConfig.domain}/blog?search={search_term_string}`
-        },
-        "query-input": "required name=search_term_string"
-      }
+      publisher: { "@id": `${siteConfig.domain}/#organization` }
     }
   ]
 };
