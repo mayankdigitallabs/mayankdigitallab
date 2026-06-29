@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useMemo, useState, useEffect } from "react";
 import Link from "next/link";
@@ -416,6 +416,28 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/3184402/pexels-photo-3184402.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-bharuch-2026":
     "https://images.pexels.com/photos/3184403/pexels-photo-3184403.jpeg?auto=compress&cs=tinysrgb&w=800",
+
+  // ── West Bengal + Odisha city pages (Batch 12) ──
+  "digital-marketing-agency-asansol-2026":
+    "https://images.pexels.com/photos/3184444/pexels-photo-3184444.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-siliguri-2026":
+    "https://images.pexels.com/photos/3184445/pexels-photo-3184445.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-durgapur-2026":
+    "https://images.pexels.com/photos/3184446/pexels-photo-3184446.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-howrah-2026":
+    "https://images.pexels.com/photos/3184447/pexels-photo-3184447.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-bhubaneswar-2026":
+    "https://images.pexels.com/photos/3184448/pexels-photo-3184448.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-cuttack-2026":
+    "https://images.pexels.com/photos/3184449/pexels-photo-3184449.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-rourkela-2026":
+    "https://images.pexels.com/photos/3184450/pexels-photo-3184450.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-brahmapur-2026":
+    "https://images.pexels.com/photos/3184451/pexels-photo-3184451.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-sambalpur-2026":
+    "https://images.pexels.com/photos/3184452/pexels-photo-3184452.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-kharagpur-2026":
+    "https://images.pexels.com/photos/3184453/pexels-photo-3184453.jpeg?auto=compress&cs=tinysrgb&w=800",
 
   // ── Kerala city pages (Batch 11) ──
   "digital-marketing-agency-kochi-2026":

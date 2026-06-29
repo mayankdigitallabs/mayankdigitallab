@@ -1,0 +1,305 @@
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #faf6ee; color: #2a221a; font-family: 'Instrument Sans', sans-serif; }
+  .mdl-breadcrumb { max-width: 820px; margin: 20px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.5px; }
+  .mdl-breadcrumb a { color: #d4820a; text-decoration: none; }
+  .mdl-breadcrumb a:hover { text-decoration: underline; }
+  .mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+  .mdl-progress { position: fixed; top: 0; left: 0; height: 3px; background: #d4820a; z-index: 9999; width: 0%; transition: width 0.1s; }
+  .mdl-article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px; }
+  .mdl-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-article h1 { font-family: 'Fraunces', serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; color: #1a1208; margin-bottom: 24px; }
+  .mdl-article h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin: 48px 0 16px; }
+  .mdl-article h3 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin: 28px 0 10px; }
+  .mdl-article p { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 16px; }
+  .mdl-article ul { padding-left: 20px; margin-bottom: 16px; }
+  .mdl-article li { font-size: 16px; line-height: 1.8; color: #2a221a; margin-bottom: 8px; }
+  .mdl-article a { color: #d4820a; text-decoration: none; }
+  .mdl-article a:hover { text-decoration: underline; }
+  .mdl-hero { margin: 32px 0; border-radius: 8px; overflow: hidden; }
+  .mdl-hero img { width: 100%; height: auto; display: block; }
+  .mdl-hero figcaption { font-family: 'DM Mono', monospace; font-size: 11px; color: #72665a; padding: 8px 0; }
+  .mdl-meta-bar { font-family: 'DM Mono', monospace; font-size: 12px; color: #72665a; letter-spacing: 0.3px; margin: 12px 0 32px; }
+  .mdl-meta-bar a { color: #d4820a; text-decoration: none; font-weight: 500; }
+  .mdl-meta-bar time { color: #1a1208; font-weight: 500; }
+  .mdl-meta-bar .mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+  .mdl-toc { background: #fff8ee; border: 1px solid #e8d8b0; border-radius: 6px; padding: 20px 24px; margin: 32px 0; }
+  .mdl-toc h2 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #72665a; margin: 0 0 12px; }
+  .mdl-toc ol { padding-left: 18px; margin: 0; }
+  .mdl-toc li { font-size: 14px; line-height: 1.8; color: #2a221a; }
+  .mdl-toc a { color: #d4820a; text-decoration: none; }
+  .mdl-aeo-answer { background: #fff8ee; border-left: 4px solid #d4820a; padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: #2a221a; }
+  .mdl-services-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 15px; }
+  .mdl-services-table th { background: #1a1208; color: #faf6ee; padding: 12px 16px; text-align: left; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+  .mdl-services-table td { padding: 12px 16px; border-bottom: 1px solid #e8d8b0; color: #2a221a; vertical-align: top; }
+  .mdl-services-table tr:nth-child(even) td { background: #fff8ee; }
+  .mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+  .mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #d4820a; display: block; margin-bottom: 16px; }
+  .mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #faf6ee; margin-bottom: 16px; }
+  .mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+  .mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+  .mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+  .mdl-cta-btn { display: inline-block; background: #d4820a; color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+  .mdl-cta-btn:hover { background: #b86e08; }
+  .mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+  .mdl-faq { max-width: 820px; margin: 48px auto 0; padding: 0 0 48px; }
+  .mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); color: #1a1208; margin-bottom: 24px; }
+  .mdl-faq-item { border-bottom: 1px solid #e8d8b0; padding: 20px 0; }
+  .mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: #1a1208; margin-bottom: 10px; }
+  .mdl-faq-item p { font-size: 15px; line-height: 1.7; color: #2a221a; margin: 0; }
+  .mdl-refs { max-width: 820px; margin: 0 auto; padding: 0 0 48px; }
+  .mdl-refs h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: #1a1208; margin-bottom: 16px; }
+  .mdl-refs ul { padding-left: 20px; }
+  .mdl-refs li { font-size: 14px; line-height: 1.8; color: #72665a; margin-bottom: 6px; }
+  .mdl-refs a { color: #d4820a; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kharagpur-2026#article",
+      "headline": "Digital Marketing Agency in Kharagpur for IIT Coaching Institutes, Edtech Brands and Railway Suppliers",
+      "description": "Digital marketing for Kharagpur IIT coaching institutes, edtech brands, and railway suppliers. SEO and Google Ads to grow your Kharagpur business in 2026.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.pexels.com/photos/3184453/pexels-photo-3184453.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mayank Kumar Prajapati",
+        "url": "https://www.mayankdigitallabs.in/about",
+        "jobTitle": "Founder, Mayank Digital Labs",
+        "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mayank Digital Labs",
+        "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" }
+      },
+      "datePublished": "2026-06-29T08:00:00+00:00",
+      "dateModified": "2026-06-29T08:00:00+00:00",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kharagpur-2026" },
+      "inLanguage": "en",
+      "wordCount": 1560,
+      "timeRequired": "PT7M",
+      "articleSection": "Digital Marketing",
+      "keywords": ["digital marketing agency Kharagpur", "SEO Kharagpur", "Google Ads Kharagpur", "IIT Kharagpur coaching SEO", "edtech marketing JEE", "Haldia port logistics marketing"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Kharagpur Digital Marketing 2026", "item": "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-kharagpur-2026" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does digital marketing cost in Kharagpur?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Digital marketing in Kharagpur typically ranges from Rs 10,000 to Rs 55,000 per month in 2026. JEE and NEET coaching brands, edtech firms, and Haldia-linked logistics players spend Rs 20,000 to Rs 55,000 on SEO, Google Ads, and YouTube. Local clinics, restaurants, and real estate brokers around IIT Kharagpur usually invest Rs 10,000 to Rs 28,000 on Google Business Profile and Meta Ads." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which industries in Kharagpur benefit most from digital marketing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "JEE, NEET, and GATE coaching institutes serving the IIT Kharagpur aspirant pool, edtech brands building B2C funnels around IIT-linked credibility, Indian Railways suppliers around the Kharagpur Workshop, Haldia port logistics players, hospitals serving West Midnapore, and real estate builders near IIT and Hijli see the strongest returns in Kharagpur." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does SEO take to show results in Kharagpur?",
+          "acceptedAnswer": { "@type": "Answer", "text": "SEO in Kharagpur usually delivers visible results in 3 to 5 months. Coaching brands and clinics often rank within 8 to 12 weeks for Kharagpur-specific long-tail keywords. Edtech brands competing with Allen, Aakash, and Physics Wallah for national JEE and NEET traffic need 4 to 7 months of consistent content, YouTube authority, and link building." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire a digital marketing agency for Kharagpur instead of a Kolkata agency?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A Kharagpur-focused agency understands the IIT-driven aspirant ecosystem, the coaching belt around Inda and Kharida, Indian Railways procurement cycles for the Kharagpur Workshop, and Haldia port logistics dynamics. Kolkata agencies charge metro rates and rarely build campaigns that respect IIT-town and tier-2 town buying patterns." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Kharagpur edtech brand reach national JEE and NEET audiences?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. A national edtech strategy from Kharagpur uses SEO content around JEE Mains, JEE Advanced, NEET, and GATE preparation topics, YouTube long-form videos by IIT Kharagpur graduates and faculty, Meta Ads geo-targeted to tier-2 and tier-3 cities feeding JEE aspirants, and Google Ads bidding on commercial keywords such as 'best JEE coaching India online'." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<div id="mdl-progress" class="mdl-progress"></div>
+<script>
+  window.addEventListener('scroll', () => {
+    const el = document.getElementById('mdl-progress');
+    if (!el) return;
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    el.style.width = (st / sh * 100) + '%';
+  });
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Kharagpur Digital Marketing 2026</span>
+</nav>
+
+<article lang="en" class="mdl-article">
+  <span class="mdl-tag">Digital Marketing &middot; Kharagpur</span>
+  <h1>Digital Marketing Agency in Kharagpur for IIT Coaching Institutes, Edtech Brands and Railway Suppliers</h1>
+
+  <div class="mdl-meta-bar">
+    <span>By</span>
+    <a href="/about">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span>Last reviewed</span>
+    <time datetime="2026-06-29">June 29, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span>7 min read</span>
+  </div>
+
+  <figure class="mdl-hero">
+    <img
+      src="https://images.pexels.com/photos/3184453/pexels-photo-3184453.jpeg?auto=compress&cs=tinysrgb&w=800"
+      alt="digital marketing agency Kharagpur, education and engineering team West Bengal IIT town"
+      width="1200"
+      height="630"
+      loading="eager"
+    />
+    <figcaption>Kharagpur: West Bengal's IIT town and railway city, home to IIT Kharagpur (India's oldest IIT), one of the world's largest railway workshops, and a coaching belt feeding JEE and NEET aspirants nationwide</figcaption>
+  </figure>
+
+  <nav class="mdl-toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#what-is">What a digital marketing agency in Kharagpur does</a></li>
+      <li><a href="#services">Core services for Kharagpur businesses</a></li>
+      <li><a href="#industries">Kharagpur's key industries and search behaviour</a></li>
+      <li><a href="#edtech">Edtech and coaching funnels for IIT-town brands</a></li>
+      <li><a href="#why-us">Why Kharagpur businesses choose Mayank Digital Labs</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="what-is">What a digital marketing agency in Kharagpur does</h2>
+  <div class="mdl-aeo-answer">
+    <p><strong>A digital marketing agency in Kharagpur</strong> helps JEE, NEET, and GATE coaching institutes, edtech brands, Indian Railways suppliers, Haldia logistics players, hospitals, and real estate builders grow through SEO, Google Ads, YouTube, and content tuned to aspirant families and B2B procurement audiences. Kharagpur's IIT-driven credibility creates rare brand pull for edtech and education brands building national funnels.</p>
+  </div>
+  <p>Kharagpur is one of India's most quietly important small cities. Home to IIT Kharagpur, the oldest of the Indian Institutes of Technology, and the Kharagpur Railway Workshop, often counted among the largest railway workshops in the world, the city packs more institutional weight per square kilometre than almost any tier-3 town in India. Around these two anchors sits a coaching belt, an SME ecosystem, and a real estate market that orbit the steady gravity of IIT-linked demand.</p>
+  <p>For digital marketers, the central insight is that Kharagpur is far more national than its population suggests. A coaching institute here is not just chasing local students. Its credibility, often anchored by IIT Kharagpur alumni mentorship, lets it pitch to JEE and NEET aspirants in Bihar, Jharkhand, Odisha, and even smaller towns in West Bengal. An edtech brand built in Kharagpur can credibly run YouTube and Meta campaigns to tier-2 and tier-3 cities across India because IIT Kharagpur association carries weight nationwide.</p>
+  <p>At the same time, the local economy is real and growing. Indian Railways procurement, the Haldia port and petrochemical complex an hour away, and the IIT extension developments at Hijli and Salua have all driven a steady rise in local services, retail, and real estate. A Kharagpur agency that ignores either side of the city - national edtech reach or local services - is leaving money on the table.</p>
+
+  <h2 id="services">Core services for Kharagpur businesses</h2>
+  <table class="mdl-services-table">
+    <thead><tr><th>Service</th><th>What it does for Kharagpur businesses</th><th>Best for</th></tr></thead>
+    <tbody>
+      <tr><td>SEO</td><td>Ranks Kharagpur businesses for JEE and NEET coaching, edtech, and local service keywords across India</td><td>Coaching, edtech, hospitals, builders</td></tr>
+      <tr><td>Google Ads</td><td>Drives instant enquiries from aspirant families, procurement officers, and local buyers</td><td>Coaching, edtech, clinics, real estate</td></tr>
+      <tr><td>YouTube Marketing</td><td>Builds long-form authority for edtech and coaching brands with IIT Kharagpur faculty and alumni content</td><td>Edtech, coaching, premium services</td></tr>
+      <tr><td>Meta Ads</td><td>Runs aspirant-family campaigns and local consumer campaigns for real estate, retail, and clinics</td><td>Coaching, real estate, retail, clinics</td></tr>
+      <tr><td>Google Business Profile</td><td>Captures local map searches from Hijli, Inda, Kharida, IIT campus area, and Gole Bazaar</td><td>Showrooms, restaurants, clinics, coaching</td></tr>
+      <tr><td>LinkedIn Marketing</td><td>Generates Railways, Haldia logistics, and pan-India B2B pipeline for Kharagpur SMEs</td><td>Railway vendors, logistics, edtech B2B</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="industries">Kharagpur's key industries and search behaviour</h2>
+
+  <h3>JEE and NEET Coaching Institutes</h3>
+  <p>The coaching belt around Inda, Kharida, and the IIT campus periphery is dense with JEE, NEET, and Olympiad institutes that punch above their weight. Many bring in IIT Kharagpur alumni as visiting faculty and mentors. Parents and aspirants search "best JEE coaching Kharagpur", "NEET coaching with IIT mentors", and "Class 11 PCM coaching near IIT". A combination of Google Ads on these queries, Meta and YouTube creatives featuring topper interviews, and a strong Google Business Profile per branch consistently outperforms broad national edtech ad budgets in this micro-market.</p>
+
+  <h3>Edtech Brands with IIT Kharagpur Credibility</h3>
+  <p>Several edtech founders and faculty teams base themselves in or around IIT Kharagpur and build B2C funnels that reach the entire country. The credibility lever is the institutional association. SEO content around JEE Mains topic explanations, NEET biology mnemonics, and GATE problem walkthroughs, combined with long-form YouTube videos by IIT KGP graduates, and Meta Ads geo-targeted to tier-2 and tier-3 JEE-aspirant cities, is the standard playbook. The opportunity to compete with Physics Wallah, Vedantu, and Aakash in the second-tier slot is genuinely there.</p>
+
+  <h3>Indian Railways and Kharagpur Workshop Vendors</h3>
+  <p>Kharagpur is the headquarters of the South Eastern Railway, and the Kharagpur Railway Workshop is one of the largest of its kind globally. The vendor ecosystem around it covers coach refurbishment, electricals, traction parts, signalling components, and station hospitality. Buyers run procurement-driven searches: "railway approved vendor Kharagpur", "coach interior supplier SER", "GeM listed railway component manufacturer". SEO content addressing these queries plus LinkedIn outreach to RRB Kolkata and South Eastern Railway officers is the right combination.</p>
+
+  <h3>Haldia Port and Petrochemical Logistics</h3>
+  <p>Kharagpur sits about ninety minutes from the Haldia port and the IOCL Haldia refinery and petrochemical complex. The city has become a base for logistics aggregators, transport operators, and SMEs servicing the Haldia industrial belt. Digital marketing here is B2B and procurement-led. Google Ads targeting buyer hubs across India for Haldia-routed cargo, SEO content around port logistics, customs clearance, and ICD operations, and a tight LinkedIn presence for sales heads is the right shape of campaign.</p>
+
+  <h3>Real Estate around IIT and Hijli</h3>
+  <p>The areas around IIT Kharagpur, Hijli, and Salua have seen meaningful real estate growth driven by faculty housing demand, aspirant families relocating for coaching, and small business owners. Builders win the most enquiries through Meta Ads with high-quality video walkthroughs targeting IIT KGP staff and aspirant families, Google Ads bidding on "2 BHK flat near IIT Kharagpur" and "rental near IIT KGP", and Google Business Profile listings for each site office.</p>
+
+  <h2 id="edtech">Edtech and coaching funnels for IIT-town brands</h2>
+  <p>Kharagpur's biggest unfair advantage is brand association with IIT Kharagpur. Most coaching and edtech brands in the city undersell this. They list IIT alumni as faculty in a sidebar and call it a day. The campaigns that compound over years go much further. They build long-form video series with IIT Kharagpur graduates explaining concepts on the campus itself, run case study content on what an IIT KGP-style preparation looks like, and use the institute association as a credibility wedge across every piece of content.</p>
+  <p>Practical edtech and coaching funnel builds in 2026 include:</p>
+  <ul>
+    <li>YouTube long-form content with IIT Kharagpur faculty and graduates, optimised with keyword-rich titles like "JEE Advanced 2026 strategy by IIT KGP alumni"</li>
+    <li>SEO blog content explaining JEE Mains, JEE Advanced, NEET, and GATE syllabus chapters with IIT-grade depth, internally linked into course pages</li>
+    <li>Meta Ads geo-targeted to tier-2 and tier-3 cities (Patna, Ranchi, Bhubaneswar, Cuttack, Asansol, Durgapur) feeding the JEE and NEET aspirant pool</li>
+    <li>WhatsApp drip campaigns for aspirant parents in regional languages, with weekly performance updates and counsellor callbacks</li>
+  </ul>
+
+  <h2 id="why-us">Why Kharagpur businesses choose Mayank Digital Labs</h2>
+  <ul>
+    <li>Edtech and coaching funnel work for JEE, NEET, and GATE brands leveraging IIT Kharagpur credibility</li>
+    <li>Industrial B2B SEO experience for Indian Railways and Haldia logistics suppliers</li>
+    <li>Local SEO and Google Business Profile builds for hospitals, clinics, and showrooms across Hijli, Inda, Kharida, and Gole Bazaar</li>
+    <li>Real estate funnel work for builders around IIT Kharagpur and the Hijli corridor</li>
+    <li>Transparent reporting in INR with a single account manager who picks up the phone</li>
+  </ul>
+  <p>Read our <a href="/blog/complete-seo-guide-2026">complete SEO guide for 2026</a>, our <a href="/blog/what-is-ai-automation-small-business-2026">AI automation guide for small businesses</a>, or explore how we serve businesses in nearby <a href="/blog/digital-marketing-agency-howrah-2026">Howrah</a> and <a href="/blog/digital-marketing-agency-durgapur-2026">Durgapur</a>. For services, see our <a href="/ai-chatbot-crm-automation">AI chatbot and CRM automation</a> offering.</p>
+
+  <section class="mdl-company-cta">
+    <div class="mdl-cta-inner">
+      <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+      <h2>Grow Your Kharagpur Business with Digital Marketing</h2>
+      <p>At <strong>Mayank Digital Labs</strong>, we help Kharagpur JEE and NEET coaching institutes, edtech brands, Indian Railways suppliers, and IIT-corridor builders rank higher on Google, attract aspirant families nationwide, and scale through SEO, Google Ads, and AI automation. We build systems that get results.</p>
+      <div class="mdl-cta-services">
+        <span>SEO &amp; Content Marketing</span>
+        <span>Google Ads &amp; Meta Ads</span>
+        <span>AI Automation &amp; n8n</span>
+        <span>Website Design &amp; Dev</span>
+        <span>WhatsApp &amp; CRM Automation</span>
+        <span>Zoho CRM Setup</span>
+      </div>
+      <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call</a>
+      <p class="mdl-cta-sub">No commitment. Just a 30-minute call to map out your Kharagpur growth plan.</p>
+    </div>
+  </section>
+
+  <section class="mdl-faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="mdl-faq-item">
+      <h3>How much does digital marketing cost in Kharagpur?</h3>
+      <p>Digital marketing in Kharagpur typically ranges from Rs 10,000 to Rs 55,000 per month in 2026. JEE and NEET coaching brands, edtech firms, and Haldia-linked logistics players spend Rs 20,000 to Rs 55,000 on SEO, Google Ads, and YouTube. Local clinics, restaurants, and real estate brokers around IIT Kharagpur usually invest Rs 10,000 to Rs 28,000 on Google Business Profile and Meta Ads.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Which industries in Kharagpur benefit most from digital marketing?</h3>
+      <p>JEE, NEET, and GATE coaching institutes serving the IIT Kharagpur aspirant pool, edtech brands building B2C funnels around IIT-linked credibility, Indian Railways suppliers around the Kharagpur Workshop, Haldia port logistics players, hospitals serving West Midnapore, and real estate builders near IIT and Hijli see the strongest returns in Kharagpur.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>How long does SEO take to show results in Kharagpur?</h3>
+      <p>SEO in Kharagpur usually delivers visible results in 3 to 5 months. Coaching brands and clinics often rank within 8 to 12 weeks for Kharagpur-specific long-tail keywords. Edtech brands competing with Allen, Aakash, and Physics Wallah for national JEE and NEET traffic need 4 to 7 months of consistent content, YouTube authority, and link building.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Why hire a digital marketing agency for Kharagpur instead of a Kolkata agency?</h3>
+      <p>A Kharagpur-focused agency understands the IIT-driven aspirant ecosystem, the coaching belt around Inda and Kharida, Indian Railways procurement cycles for the Kharagpur Workshop, and Haldia port logistics dynamics. Kolkata agencies charge metro rates and rarely build campaigns that respect IIT-town and tier-2 town buying patterns.</p>
+    </div>
+    <div class="mdl-faq-item">
+      <h3>Can a Kharagpur edtech brand reach national JEE and NEET audiences?</h3>
+      <p>Yes. A national edtech strategy from Kharagpur uses SEO content around JEE Mains, JEE Advanced, NEET, and GATE preparation topics, YouTube long-form videos by IIT Kharagpur graduates and faculty, Meta Ads geo-targeted to tier-2 and tier-3 cities feeding JEE aspirants, and Google Ads bidding on commercial keywords such as 'best JEE coaching India online'.</p>
+    </div>
+  </section>
+
+  <div class="mdl-refs">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Kharagpur" target="_blank" rel="noopener">Wikipedia: Kharagpur, the IIT town and railway city of West Bengal</a></li>
+      <li><a href="https://www.iitkgp.ac.in/" target="_blank" rel="noopener">IIT Kharagpur, India's oldest IIT</a></li>
+      <li><a href="https://ser.indianrailways.gov.in/" target="_blank" rel="noopener">South Eastern Railway and Kharagpur Workshop</a></li>
+      <li><a href="https://moz.com/learn/seo/what-is-seo" target="_blank" rel="noopener">Moz, What is SEO?</a></li>
+    </ul>
+  </div>
+</article>
