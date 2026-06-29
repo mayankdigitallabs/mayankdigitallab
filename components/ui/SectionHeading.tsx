@@ -37,7 +37,7 @@ export function SectionHeading({
       ) : null}
       <h2
         className={cn(
-          "font-heading text-5xl font-bold leading-tight sm:text-6xl",
+          "font-heading text-4xl font-bold leading-tight break-words sm:text-5xl lg:text-6xl",
           dark ? "text-white" : "text-ink-900"
         )}
       >
