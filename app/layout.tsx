@@ -202,6 +202,11 @@ export default function RootLayout({
         <meta name="msvalidate.01" content="6143500606CEAE10B0723A4684D27EC2" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2463939277351685"
+          crossOrigin="anonymous"
+        />
       </head>
       <body className={`${inter.variable} font-body`}>
         <script
@@ -232,12 +237,6 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-9YYF3Z53X0');
         `}</Script>
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2463939277351685"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
       </body>
     </html>
   );
