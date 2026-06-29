@@ -13,6 +13,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "seo-agency-gurugram-guide",
+    title: "SEO Agency in Gurugram: How to Pick the Right One for Your Business",
+    description: "Looking for an SEO agency in Gurugram? This guide covers what real SEO includes, how long it takes, costs, and what separates good agencies from bad ones.",
+    date: "2026-06-29",
+    category: "Local SEO",
+    readTime: "8 min read",
+    keywords: ["seo agency gurugram", "seo company gurugram", "seo services gurugram", "best seo agency gurugram", "seo expert gurugram"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "social-media-marketing-agency-gurugram-guide",
     title: "Social Media Marketing Agency in Gurugram: Instagram & LinkedIn That Converts",
     description: "Looking for a social media marketing agency in Gurugram? Learn how Instagram and LinkedIn strategies build brand authority and generate real leads in 2026.",

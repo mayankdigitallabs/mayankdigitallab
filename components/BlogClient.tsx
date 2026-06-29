@@ -16,6 +16,9 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Laptop showing Google Analytics dashboard - SEO Agency in Gurugram guide
+  "seo-agency-gurugram-guide":
+    "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Smartphone showing Instagram and LinkedIn social media apps - Social Media Marketing Agency Gurugram
   "social-media-marketing-agency-gurugram-guide":
     "https://images.pexels.com/photos/15406294/pexels-photo-15406294.jpeg?auto=compress&cs=tinysrgb&w=800",
