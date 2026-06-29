@@ -232,6 +232,12 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-9YYF3Z53X0');
         `}</Script>
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2463939277351685"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
