@@ -16,6 +16,18 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Developer at multiple monitors - Best VS Code Extensions 2026
+  "best-vs-code-extensions-2026":
+    "https://images.pexels.com/photos/6804080/pexels-photo-6804080.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer typing intensely on laptop - Cursor vs VS Code vs Windsurf 2026
+  "cursor-vs-vs-code-vs-windsurf-2026":
+    "https://images.pexels.com/photos/12902862/pexels-photo-12902862.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Shipping containers on cargo vessel - Docker for Beginners guide
+  "docker-for-beginners-guide":
+    "https://images.pexels.com/photos/8555366/pexels-photo-8555366.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Data center server racks with blue illumination - Vercel vs Netlify vs Railway 2026
+  "vercel-vs-netlify-vs-railway-2026":
+    "https://images.pexels.com/photos/17323801/pexels-photo-17323801.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Developer at laptop with code on screen - Claude Console vs Claude Code 2026
   "claude-console-vs-claude-code-2026":
     "https://images.pexels.com/photos/12899149/pexels-photo-12899149.jpeg?auto=compress&cs=tinysrgb&w=800",
