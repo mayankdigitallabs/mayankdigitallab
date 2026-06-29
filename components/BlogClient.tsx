@@ -16,6 +16,18 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Indian small business shop owner - AI Tools for Small Business India 2026
+  "ai-tools-small-business-india-2026":
+    "https://images.pexels.com/photos/12495827/pexels-photo-12495827.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // WhatsApp logo on smartphone - Automate WhatsApp Marketing With AI
+  "automate-whatsapp-marketing-ai":
+    "https://images.pexels.com/photos/20716657/pexels-photo-20716657.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Modern control panel with switches - n8n Automation Workflows Examples
+  "n8n-automation-workflows-examples":
+    "https://images.pexels.com/photos/3582392/pexels-photo-3582392.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Abstract data visualisation with pie charts - Best AI Tools for Digital Marketing 2026
+  "best-ai-tools-digital-marketing-2026":
+    "https://images.pexels.com/photos/97080/pexels-photo-97080.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Developer at multiple monitors - Best VS Code Extensions 2026
   "best-vs-code-extensions-2026":
     "https://images.pexels.com/photos/6804080/pexels-photo-6804080.jpeg?auto=compress&cs=tinysrgb&w=800",
