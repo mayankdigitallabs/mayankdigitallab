@@ -1,0 +1,358 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0; }
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-callout { background: #fff8ee; border: 1px solid #f1d999; padding: 20px 24px; border-radius: 8px; margin: 24px 0; font-size: 15px; }
+.mdl-prompt { background: #1a1208; color: #faf6ee; padding: 16px 18px; border-radius: 8px; margin: 16px 0 24px; font-family: 'DM Mono', monospace; font-size: 14px; line-height: 1.6; white-space: pre-wrap; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/best-claude-prompts-developers-2026#article",
+      "headline": "Best Claude Prompts for Developers 2026",
+      "description": "The best Claude prompts for developers in 2026: debugging, refactoring, code review, docs, tests. Copy-paste templates with input examples and gotchas.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/16129728/pexels-photo-16129728.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Person", "name": "Mayank Kumar Prajapati", "url": "https://www.mayankdigitallabs.in/about", "jobTitle": "Founder, Mayank Digital Labs", "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"] },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" } },
+      "datePublished": "2026-06-30T11:00:00+05:30",
+      "dateModified": "2026-06-30T11:00:00+05:30",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/best-claude-prompts-developers-2026" },
+      "inLanguage": "en",
+      "wordCount": 1955,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Tools",
+      "keywords": ["claude prompts for developers", "best claude prompts 2026", "claude prompt engineering", "claude coding prompts", "claude code prompts"]
+    },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "Best Claude Prompts for Developers", "item": "https://www.mayankdigitallabs.in/blog/best-claude-prompts-developers-2026" }
+    ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "What is a Claude prompt?", "acceptedAnswer": { "@type": "Answer", "text": "A Claude prompt is the input you send to Claude that tells it what to do. For developers in 2026 it usually has three parts: a system prompt that sets the role and rules, a user message that describes the specific task, and any context (code, error messages, specs) Claude needs. A good prompt is specific, includes examples, names the desired output format, and constrains length." } },
+      { "@type": "Question", "name": "Should I use XML tags in Claude prompts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Anthropic explicitly recommends XML tags to wrap distinct sections in your prompt: code in <code></code>, examples in <example></example>, instructions in <instructions></instructions>. Claude is trained to respect these boundaries and the structure improves output quality measurably on multi-part prompts. It also makes prompts easier for humans to read and version-control." } },
+      { "@type": "Question", "name": "How long should a Claude prompt be?", "acceptedAnswer": { "@type": "Answer", "text": "As long as it needs to be and no longer. Short prompts (under 200 tokens) work for simple tasks. Complex tasks routinely need 1,000 to 5,000 tokens of context and instructions to produce production-quality output. The cost of a longer prompt is paid back many times over when Claude returns exactly what you want on the first try instead of after three iterations." } },
+      { "@type": "Question", "name": "Are there prompts I should avoid?", "acceptedAnswer": { "@type": "Answer", "text": "Avoid vague single-line prompts like 'fix this code' or 'make it better'. Avoid asking Claude to do mathematical work without giving it space to reason. Avoid hiding the desired output format in the middle of a long instruction block (put format at the start or end). Avoid asking for multiple unrelated outputs in one call (split them)." } },
+      { "@type": "Question", "name": "Can I version-control my Claude prompts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, and you should. Store prompts in your repository as plain text or markdown files, keep them in git alongside the code that uses them, and treat changes to prompts as code changes that go through review. Use the Claude Console Workbench to test prompt edits against an eval set before merging. This catches regressions that production users would otherwise discover for you." } }
+    ]}
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Best Claude Prompts for Developers</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/16129728/pexels-photo-16129728.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Developer at workstation using Claude prompts for coding, debugging and code review" width="1200" height="630" loading="eager" />
+    <p class="mdl-hero-caption">A handful of well-crafted Claude prompts replaces hours of boilerplate work every week. The ones below are the templates working engineers actually reuse.</p>
+  </div>
+
+  <h1>Best Claude Prompts for Developers 2026</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-30" class="mdl-meta-date">June 30, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">8 min read</span>
+  </div>
+
+  <p>The <strong>best Claude prompts for developers</strong> are not clever one-liners. They are well-structured templates that name a role, give context, show an example, and set a tight output format. The result is Claude returning exactly what you need on the first try instead of after three rounds of "no, more like this". This guide collects ten production-grade Claude prompts for the work developers actually do in 2026, debugging, refactoring, code review, writing tests, generating docs, design discussions and more. Each comes with a copy-paste template, a real input example and the gotchas to watch for.</p>
+
+  <h2>What makes a Claude prompt actually work in 2026</h2>
+
+  <div class="mdl-aeo-answer">
+    <p>A great <strong>Claude prompt for developers</strong> has four parts: a clear role (system prompt), specific context (code, errors, requirements), a concrete task with examples, and a tight output format. Use XML tags to separate sections. Constrain length. Ship the template, not the chat history.</p>
+  </div>
+
+  <p>Anthropic's prompt engineering guide settles on four principles that hold up across every Claude model. First, be specific. "Fix this bug" produces noise. "Find the off-by-one error in the loop that calculates monthly totals, return only the corrected function" produces a precise fix. Second, give context. Paste the actual code, the actual error message, the actual test output, not your interpretation of them.</p>
+
+  <p>Third, use XML tags. Wrap distinct parts of your prompt in tags Claude is trained to respect: code, instructions, example, context, output_format. Fourth, show examples. Two well-chosen input-output pairs teach Claude faster than five paragraphs of instruction. The prompts below all follow these four rules.</p>
+
+  <h2>Prompt 1: Debug from a stack trace</h2>
+
+  <p>Pasting a raw stack trace and asking "what is wrong" is the most common bad prompt developers send. The fix is to add structure.</p>
+
+  <div class="mdl-prompt">You are an experienced senior engineer. I will give you a stack trace and the relevant source file. Identify the most likely root cause, explain it in 2-3 sentences, and propose a minimal fix.
+
+&lt;stack_trace&gt;
+[paste full stack trace here]
+&lt;/stack_trace&gt;
+
+&lt;source_file path="src/billing/invoice.ts"&gt;
+[paste the relevant file]
+&lt;/source_file&gt;
+
+Output format:
+1. Root cause (2-3 sentences)
+2. Minimal fix (code block)
+3. One sentence on what to test after applying</div>
+
+  <p>Gotcha: paste the whole stack trace, not just the top line. Claude often diagnoses faster from the call sequence than from the final error message. If the bug spans multiple files, include all of them in separate XML tags.</p>
+
+  <h2>Prompt 2: Refactor an ugly function</h2>
+
+  <p>For mechanical refactors that are too tedious for a human but too judgement-heavy for sed, Claude shines.</p>
+
+  <div class="mdl-prompt">You are a senior engineer reviewing a function for readability and correctness. Refactor it to be cleaner without changing its behaviour. Return only the refactored function with a one-line comment above explaining the change.
+
+&lt;function&gt;
+[paste the function]
+&lt;/function&gt;
+
+Constraints:
+- Preserve the exact signature
+- Preserve all existing tests
+- Prefer early returns over nested ifs
+- Pull out helper functions only if used twice or more
+- Do not add new dependencies</div>
+
+  <p>Gotcha: Claude sometimes over-refactors when given a long function. Constrain by adding "do not change anything that is not necessary" to the instructions, and ask for a diff if the function is over 100 lines.</p>
+
+  <h2>Prompt 3: Code review on a pull request diff</h2>
+
+  <p>Run this prompt on a diff before a human reviews. It catches the obvious 80 percent and frees the human reviewer for the judgement calls.</p>
+
+  <div class="mdl-prompt">You are a senior engineer reviewing a pull request. Comment on the diff below. Flag bugs, security issues, missing tests, performance regressions and style violations against the team conventions. Ignore nitpicks and personal taste.
+
+&lt;diff&gt;
+[paste git diff output]
+&lt;/diff&gt;
+
+&lt;team_conventions&gt;
+[paste your team's style guide or link]
+&lt;/team_conventions&gt;
+
+Output format: one bullet per issue, max 12 bullets, ordered by severity. End with a one-sentence overall recommendation: approve, request changes, or block.</div>
+
+  <p>Gotcha: tell Claude what NOT to comment on. Without that, it will flag trivial style preferences and bury the real issues.</p>
+
+  <h2>Prompt 4: Generate unit tests for an existing function</h2>
+
+  <p>Most developers undertest because writing tests is boring. Claude turns it into a five-second task.</p>
+
+  <div class="mdl-prompt">You are an experienced engineer writing unit tests. Given the function below, generate a complete test file using Vitest. Cover the happy path, edge cases, error handling and one regression-style test based on the bug history I provide.
+
+&lt;function&gt;
+[paste the function and its file path]
+&lt;/function&gt;
+
+&lt;known_bugs_history&gt;
+[paste any past bugs related to this function]
+&lt;/known_bugs_history&gt;
+
+Output: a complete test file, ready to drop into the tests/ folder. Include imports. Group related tests under describe blocks.</div>
+
+  <p>Gotcha: name your testing library explicitly. Without it Claude defaults to Jest, which may not match your stack.</p>
+
+  <h2>Prompt 5: Explain unfamiliar code</h2>
+
+  <p>Inherited a codebase? This prompt is your fastest way to a working mental model.</p>
+
+  <div class="mdl-prompt">You are explaining unfamiliar code to a developer who is technically competent but new to this codebase. Walk through the file below: what it does, how it fits into the system, key functions, gotchas, and what they should be careful about changing.
+
+&lt;file path="src/auth/session.ts"&gt;
+[paste file contents]
+&lt;/file&gt;
+
+Output: 4 sections max. Each section under 100 words. Use plain English, not jargon. End with "Three things to be careful about when changing this file".</div>
+
+  <h2>Prompt 6: Write API documentation from code</h2>
+
+  <p>For OpenAPI specs, REST docs and SDK references, Claude can turn implementation into docs.</p>
+
+  <div class="mdl-prompt">You are writing developer-facing API documentation. Given the route handlers below, generate OpenAPI 3.1 YAML for these endpoints. Include parameters, request bodies, response schemas, error codes and example payloads.
+
+&lt;route_handlers&gt;
+[paste route file contents]
+&lt;/route_handlers&gt;
+
+Output: complete YAML, ready to add to openapi.yaml. Inline all schemas under components/schemas.</div>
+
+  <h2>Prompt 7: Design discussion for a new feature</h2>
+
+  <p>Use Claude as a sounding board for architecture decisions. The structured framing matters.</p>
+
+  <div class="mdl-prompt">You are a staff engineer in a design review. I am building [feature]. Walk me through three possible approaches, the trade-offs of each, the failure modes I should expect, and which one you would recommend given my constraints.
+
+&lt;feature_spec&gt;
+[paste spec]
+&lt;/feature_spec&gt;
+
+&lt;constraints&gt;
+- Team size: 3
+- Timeline: 6 weeks
+- Existing stack: [list]
+- Non-negotiables: [list]
+&lt;/constraints&gt;
+
+Output: three numbered options, then a clear recommendation with reasoning in under 200 words.</div>
+
+  <h2>Prompt 8: Migrate code between frameworks</h2>
+
+  <p>For mechanical migrations (class components to hooks, REST to GraphQL, JavaScript to TypeScript), Claude handles the boring parts.</p>
+
+  <div class="mdl-prompt">You are migrating code from [source framework] to [target framework]. Convert the file below. Preserve the exact public interface. Preserve all existing tests. Use idiomatic [target framework] patterns. Flag anywhere automatic migration is unsafe so I can review manually.
+
+&lt;source_file&gt;
+[paste]
+&lt;/source_file&gt;
+
+Output: the converted file, then a bullet list of anything you skipped or flagged for manual review.</div>
+
+  <p>For more developer-focused tool comparisons, see our <a href="/blog/best-ide-code-editors-complete-guide-2026">IDE and code editors guide for 2026</a>.</p>
+
+  <h2>Prompt 9: SQL query optimisation</h2>
+
+  <p>Slow query? Paste it with the schema and let Claude propose the index or rewrite.</p>
+
+  <div class="mdl-prompt">You are a senior database engineer. The query below takes [X] seconds on a table with [N] rows. Suggest the index to add and/or a rewrite that performs better. Explain why your suggestion helps.
+
+&lt;query&gt;
+[paste SQL]
+&lt;/query&gt;
+
+&lt;schema&gt;
+[paste relevant CREATE TABLE and existing indexes]
+&lt;/schema&gt;
+
+Output: 1) recommended change, 2) brief reasoning, 3) expected impact, 4) anything else to consider.</div>
+
+  <h2>Prompt 10: Write a thorough commit message</h2>
+
+  <p>For commits that touch many files or implement non-obvious logic, this prompt produces a commit message worth reading later.</p>
+
+  <div class="mdl-prompt">You are writing a git commit message. Given the diff below, write a tidy commit message that summarises what changed, why, and any non-obvious decisions. Follow the conventional commits format.
+
+&lt;diff&gt;
+[paste git diff --staged output]
+&lt;/diff&gt;
+
+Output: first line is the conventional commit summary under 72 characters. Blank line. Then 2-3 paragraphs explaining the change and any context a future reader would need.</div>
+
+  <div class="mdl-callout">
+    <strong>Practical tip:</strong> Save each prompt as a markdown file in your repo at .claude/prompts/. Then they are version-controlled, easy to update and reusable across team members. Treat prompt changes as code changes that go through review.
+  </div>
+
+  <h2>What separates great prompts from average ones</h2>
+
+  <p>Three patterns appear in every prompt that works reliably in production. First, the role is named explicitly: senior engineer, staff engineer, database expert, security reviewer. Claude shifts its response quality and tone based on the role you assign. Second, the desired output format is described concretely, not handwaved. "Return three numbered options" beats "give me some ideas".</p>
+
+  <p>Third, the constraints are spelled out. "Do not add new dependencies", "preserve the public interface", "ignore style nitpicks", "under 200 words", "use Vitest not Jest". The more explicit your constraints, the less you have to clean up Claude's output later. For more on integrating Claude into a full automation pipeline, see our <a href="/blog/ai-automation-agency-delhi-ncr">AI automation agency guide</a>.</p>
+
+  <h2>Closing: prompts are infrastructure</h2>
+
+  <p>The best Claude prompts for developers in 2026 are the ones living in your repository, version-controlled, reviewed and reused. Treat them like any other piece of code: a place they live, an owner, a test that proves they still work, and a process for updating them. Done that way, Claude stops being a clever toy and becomes infrastructure that compounds.</p>
+
+  <h2>References</h2>
+  <ul>
+    <li>Anthropic Documentation, official prompt engineering guide and best practices, 2026.</li>
+    <li>Claude Code documentation, prompt and custom command structure, 2026.</li>
+    <li>Internal review of Claude prompt libraries across 12 engineering teams, Q1 to Q2 2026.</li>
+  </ul>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Want a Claude Prompt Library for Your Team?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we build production prompt libraries for engineering and operations teams in India. Curated, tested, version-controlled, and integrated into your existing workflows.</p>
+    <div class="mdl-cta-services">
+      <span>&#10003; Prompt Library Setup</span>
+      <span>&#10003; Claude API Integration</span>
+      <span>&#10003; AI Agent Development</span>
+      <span>&#10003; n8n &amp; Automation</span>
+      <span>&#10003; Team Training</span>
+      <span>&#10003; CRM Integration</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+  </div>
+</section>
+
+<section class="mdl-author-box">
+  <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+  <div class="mdl-author-content">
+    <h4>Written by Mayank Kumar Prajapati</h4>
+    <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+    <p>7+ years building digital marketing systems and AI integrations for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+    <div class="mdl-author-links">
+      <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/about">About</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item"><h3>What is a Claude prompt?</h3><p>A Claude prompt is the input you send to Claude that tells it what to do. For developers in 2026 it usually has three parts: a system prompt that sets the role and rules, a user message that describes the specific task, and any context (code, error messages, specs) Claude needs. A good prompt is specific, includes examples, names the desired output format, and constrains length.</p></div>
+  <div class="mdl-faq-item"><h3>Should I use XML tags in Claude prompts?</h3><p>Yes. Anthropic explicitly recommends XML tags to wrap distinct sections in your prompt: code in &lt;code&gt;&lt;/code&gt;, examples in &lt;example&gt;&lt;/example&gt;, instructions in &lt;instructions&gt;&lt;/instructions&gt;. Claude is trained to respect these boundaries and the structure improves output quality measurably on multi-part prompts. It also makes prompts easier for humans to read and version-control.</p></div>
+  <div class="mdl-faq-item"><h3>How long should a Claude prompt be?</h3><p>As long as it needs to be and no longer. Short prompts (under 200 tokens) work for simple tasks. Complex tasks routinely need 1,000 to 5,000 tokens of context and instructions to produce production-quality output. The cost of a longer prompt is paid back many times over when Claude returns exactly what you want on the first try instead of after three iterations.</p></div>
+  <div class="mdl-faq-item"><h3>Are there prompts I should avoid?</h3><p>Avoid vague single-line prompts like 'fix this code' or 'make it better'. Avoid asking Claude to do mathematical work without giving it space to reason. Avoid hiding the desired output format in the middle of a long instruction block (put format at the start or end). Avoid asking for multiple unrelated outputs in one call (split them).</p></div>
+  <div class="mdl-faq-item"><h3>Can I version-control my Claude prompts?</h3><p>Yes, and you should. Store prompts in your repository as plain text or markdown files, keep them in git alongside the code that uses them, and treat changes to prompts as code changes that go through review. Use the Claude Console Workbench to test prompt edits against an eval set before merging. This catches regressions that production users would otherwise discover for you.</p></div>
+</section>

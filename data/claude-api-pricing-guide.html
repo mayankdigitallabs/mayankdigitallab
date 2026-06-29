@@ -1,0 +1,242 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0; }
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-callout { background: #fff8ee; border: 1px solid #f1d999; padding: 20px 24px; border-radius: 8px; margin: 24px 0; font-size: 15px; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/claude-api-pricing-guide#article",
+      "headline": "Claude API Pricing Explained: How to Lower Your Cost in 2026",
+      "description": "Claude API pricing in 2026 broken down: input vs output costs, model tiers, caching tricks, and 8 ways to cut your monthly Claude bill without losing quality.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/9553909/pexels-photo-9553909.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Person", "name": "Mayank Kumar Prajapati", "url": "https://www.mayankdigitallabs.in/about", "jobTitle": "Founder, Mayank Digital Labs", "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"] },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" } },
+      "datePublished": "2026-06-30T10:30:00+05:30",
+      "dateModified": "2026-06-30T10:30:00+05:30",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/claude-api-pricing-guide" },
+      "inLanguage": "en",
+      "wordCount": 1970,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Tools",
+      "keywords": ["claude api pricing", "claude api cost", "anthropic api pricing 2026", "claude prompt caching", "claude api cost optimization"]
+    },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "Claude API Pricing", "item": "https://www.mayankdigitallabs.in/blog/claude-api-pricing-guide" }
+    ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "How much does the Claude API cost in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Claude API pricing in 2026 is metered per million tokens and varies by model. Opus 4.7 is the premium tier, Sonnet 4.6 sits in the middle at roughly one-fifth the cost of Opus, and Haiku 4.5 is the budget option at roughly one-fifth the cost of Sonnet again. Output tokens cost about five times more than input tokens across all tiers. Prompt caching can cut input cost by up to 90 percent on repeated prefixes." } },
+      { "@type": "Question", "name": "What is the cheapest way to use Claude?", "acceptedAnswer": { "@type": "Answer", "text": "The cheapest production pattern in 2026 is to route easy work to Haiku 4.5, medium work to Sonnet 4.6, and reserve Opus 4.7 for genuinely hard reasoning. Enable prompt caching on any system prompt or context you reuse, use the batch API for asynchronous jobs (50 percent discount), and reduce output verbosity with system instructions. These four changes together typically cut Claude bills by 60 to 80 percent." } },
+      { "@type": "Question", "name": "Does prompt caching really work?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Prompt caching reduces input token cost by up to 90 percent on cached prefixes for five minutes per write. The savings are real for any workload that reuses a long system prompt, a fixed knowledge base, or large code context. Cache writes cost slightly more than uncached writes, but every read against the cached prefix is heavily discounted. The break-even is usually two reads against the same prefix." } },
+      { "@type": "Question", "name": "Should I use the batch API to save money?", "acceptedAnswer": { "@type": "Answer", "text": "Yes if your workload allows it. The batch API processes requests asynchronously within 24 hours at half the price of real-time API calls. It is ideal for content generation, classification pipelines, evaluation jobs, data extraction and any backfill task where you do not need an immediate response. For chat-style user-facing apps, stay on the regular API." } },
+      { "@type": "Question", "name": "How do I know which model to use?", "acceptedAnswer": { "@type": "Answer", "text": "Start by writing a small evaluation set of 20 to 50 representative inputs with the answers you want. Run all three model tiers against the eval and compare quality and cost. Pick the cheapest model that meets your quality bar. Many production teams in 2026 use Haiku 4.5 for classification, summarisation and extraction, Sonnet 4.6 for most reasoning and writing, and Opus 4.7 only for the hardest cases." } }
+    ]}
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>Claude API Pricing Explained</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/9553909/pexels-photo-9553909.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Developer reviewing Claude API pricing and token usage across multiple monitors" width="1200" height="630" loading="eager" />
+    <p class="mdl-hero-caption">The Claude bill grows fast if you let every request hit Opus. A handful of routing and caching tricks cut most teams' costs by more than half.</p>
+  </div>
+
+  <h1>Claude API Pricing Explained: How to Lower Your Cost in 2026</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-30" class="mdl-meta-date">June 30, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">8 min read</span>
+  </div>
+
+  <p><strong>Claude API pricing</strong> is the part most teams discover only after their first big invoice. Anthropic charges per million tokens, splits cost across three model tiers, and applies different rates to input and output. Done well, a production Claude integration runs on a few thousand rupees a month. Done badly, it can quietly burn lakhs. This guide unpacks how Claude API pricing actually works in 2026, walks through the model tier economics, and lists eight concrete tricks that lower cost without losing the quality your application needs.</p>
+
+  <h2>How Claude API pricing works in 2026</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Claude API pricing</strong> is metered per million tokens, billed separately for input and output, and varies by model tier (Opus, Sonnet, Haiku). Output costs about five times more than input across all tiers. Prompt caching, batch processing and smart model routing can cut typical bills by 60 to 80 percent.</p>
+  </div>
+
+  <p>A token in Claude pricing is roughly three-quarters of an English word. The phrase "build a chatbot" is about five tokens. A typical email is 100 to 200 tokens. A book chapter is 5,000 to 8,000 tokens. Pricing is quoted per million tokens, so the unit you care about is how many millions you push through the API each month.</p>
+
+  <p>Anthropic bills three components on every request. Input tokens cover everything you send (system prompt, user message, conversation history, any cached context). Output tokens cover everything Claude generates back. Cache writes and cache reads are billed separately when you use prompt caching. There is no per-request fee on top of token cost, which is one of the reasons Claude tends to be cheaper than competitors at the same quality tier for high-volume use.</p>
+
+  <h2>The three Claude model tiers and what they cost</h2>
+
+  <p>In 2026 the production lineup is Opus 4.7 at the top, Sonnet 4.6 in the middle, and Haiku 4.5 at the bottom. The rough price ratio is 25:5:1 across the tiers, so if Opus input costs INR 1,250 per million tokens, Sonnet sits near INR 250 and Haiku near INR 50. Output is roughly five times input in all tiers. Exact rates change as Anthropic ships new models, so always check the official pricing page before locking budgets, but the ratios are stable.</p>
+
+  <p>Opus 4.7 is the flagship reasoning model. It is best for complex multi-step planning, hard debugging, novel research and any task where small quality wins translate to real business value. Sonnet 4.6 is the workhorse. It handles 95 percent of typical chatbot, summarisation, classification and content tasks at a fifth of Opus cost with quality that production teams accept happily. Haiku 4.5 is fast and cheap. It handles short-form classification, extraction, formatting and lightweight conversation at a fifth of Sonnet again.</p>
+
+  <div class="mdl-callout">
+    <strong>Cost ratio in plain numbers:</strong> One million tokens through Opus 4.7 costs about as much as five million tokens through Sonnet 4.6, or twenty-five million tokens through Haiku 4.5. Most production teams discover that 70 percent of their workload can move to Haiku or Sonnet without users noticing the swap.
+  </div>
+
+  <h2>Input vs output: why output dominates your bill</h2>
+
+  <p>The biggest pricing surprise for new Claude users is the input-output asymmetry. Output tokens cost about 5x input tokens across all three tiers. That means a chatbot that returns 800-word answers will cost more per request than one that returns 200-word answers, even if the input is the same length.</p>
+
+  <p>The implication is direct: instruct Claude to be concise. Add "respond in under 100 words unless asked for more detail" or "answer in 3 bullet points" to your system prompt and watch your monthly output cost drop. For structured outputs like JSON, keep your schema lean; every extra field generates tokens you pay for. For agent workflows, set a tight max_tokens limit and let the agent ask for more space if it truly needs to.</p>
+
+  <h2>Eight ways to cut your Claude bill</h2>
+
+  <p>The eight optimisations below are ordered roughly by impact for a typical production workload. Apply the first four to most apps and you will see savings inside a billing cycle.</p>
+
+  <p><strong>One: route by difficulty, not by default.</strong> Build a small router in front of Claude that picks the model based on input characteristics. Short classification, intent detection, formatting: Haiku. Mid-length conversational and content work: Sonnet. Genuinely hard reasoning, novel debugging, deep research: Opus. A two-line classifier in front of your main call typically cuts cost 60 to 80 percent.</p>
+
+  <p><strong>Two: enable prompt caching aggressively.</strong> Any prefix you reuse, system prompt, knowledge base, code context, customer history, becomes a cache write the first time and a cheap cache read after that. Cache reads are billed at roughly 10 percent of regular input cost. For a customer support bot with a 10,000-token product knowledge base in every prompt, caching is the single biggest cost lever you have.</p>
+
+  <p><strong>Three: use the batch API for asynchronous work.</strong> Anthropic offers a 50 percent discount on batch processing with a 24-hour SLA. Any pipeline you can decouple from real-time, content generation, evaluation runs, classification of historical data, translation backfills, qualifies. Setting up the batch API is a one-time effort that halves cost on every job that does not need an immediate response.</p>
+
+  <p><strong>Four: trim output with explicit constraints.</strong> Most output bloat is preventable. Add "respond in under 150 words" or "return only the JSON object, no commentary" to the system prompt. Set max_tokens to a realistic ceiling instead of leaving it open. Use structured outputs with a tight schema rather than free-form prose. These small instructions routinely cut output tokens by 40 to 60 percent.</p>
+
+  <p><strong>Five: collapse multi-turn into single-turn where possible.</strong> Every turn in a conversation re-sends the previous turns as input. A ten-turn chat costs ten times the input of a one-turn chat with the same conclusion. Where the use case allows, redesign the interaction to gather what you need in one call instead of five.</p>
+
+  <p><strong>Six: pre-process before sending.</strong> If you are summarising long PDFs or analysing large CSVs, do not paste the whole file to Claude. Extract the relevant rows or pages with cheap deterministic code first, then send only what matters. A 50,000-token document trimmed to a 5,000-token relevant excerpt cuts cost by 90 percent on that call.</p>
+
+  <p><strong>Seven: use few-shot examples instead of long instructions.</strong> Two well-chosen examples in your prompt teach Claude faster than five paragraphs of instructions, and use fewer tokens. Examples are also more cacheable than instructions because they are stable across users.</p>
+
+  <p><strong>Eight: monitor and alert on cost per request.</strong> Build a simple dashboard showing average input tokens, average output tokens and cost per request, sliced by user, endpoint and model. Set an alert if cost per request drifts up by more than 20 percent week-on-week. Cost regressions are usually caused by prompt bloat or context-window creep that nobody noticed.</p>
+
+  <h2>A realistic cost example: AI customer support bot</h2>
+
+  <p>To make the numbers concrete, take an India-based SaaS company running a Claude-powered customer support bot. Before optimisation, they routed every message through Opus 4.7 with a 12,000-token system prompt and no caching. Average conversation: 5 turns, 800-token responses. Monthly volume: 50,000 conversations. Estimated cost: roughly INR 8 to 12 lakhs per month.</p>
+
+  <p>After applying the first four optimisations from above (route by difficulty, enable caching, batch the analytics jobs, constrain output to 150 words), the same team runs the same load for roughly INR 1.5 to 2 lakhs per month with no measurable drop in user satisfaction. The math is not unusual. Most production Claude bills have 4x to 6x of fat hidden in defaults that nobody questioned.</p>
+
+  <p>For SMBs in India looking to integrate Claude into customer-facing operations cost-effectively, our <a href="/blog/ai-automation-agency-delhi-ncr">AI automation agency guide for Delhi NCR</a> covers how Claude bills look in real client engagements.</p>
+
+  <h2>What to track on your monthly bill</h2>
+
+  <p>Anthropic's console exposes daily and monthly usage broken down by model, plus cache write and cache read counts. Five numbers tell you whether your integration is healthy. First, total monthly token volume, trending against last month. Second, percentage split across Opus, Sonnet and Haiku, you want most workload on Sonnet and Haiku unless you have evidence Opus matters for quality.</p>
+
+  <p>Third, cache hit ratio. Anything below 60 percent on a workload that reuses prompts means caching is not configured properly. Fourth, output to input ratio. If output dominates input by more than 3 to 4x consistently, your responses are too verbose. Fifth, cost per active user or per active conversation, depending on your product. Indexing cost by a business unit instead of by raw tokens turns the bill into a metric your team can actually act on.</p>
+
+  <h2>Where pricing usually goes wrong</h2>
+
+  <p>Three patterns burn most teams. The first is defaulting to Opus everywhere because the demo worked well on Opus. The fix is a router and a small eval set that proves Sonnet or Haiku passes for your use case. The second is treating prompt caching as optional. Caching is the single highest-impact cost lever Anthropic offers in 2026, and skipping it leaves 30 to 70 percent savings on the table for any workload with reusable context.</p>
+
+  <p>The third is not budgeting for output growth. As your product matures, response length tends to creep up because product managers and designers ask for more detailed answers. Cost grows linearly with that creep. Put output length on your monitoring dashboard from day one. For comparison with other AI tooling pricing, our <a href="/blog/best-ide-code-editors-complete-guide-2026">IDE and code editor guide</a> covers AI-coded-assistant subscription costs alongside.</p>
+
+  <h2>Closing: cost is a design decision, not a fate</h2>
+
+  <p>Claude API pricing in 2026 rewards teams who treat cost as a first-class design decision. Route to the cheapest model that passes your quality bar, cache anything you reuse, batch anything that can wait, and constrain output. Done together, those four moves cut typical Claude bills by 60 to 80 percent and free up budget for the features your users will actually notice.</p>
+
+  <h2>References</h2>
+  <ul>
+    <li>Anthropic Documentation, official Claude API pricing page and prompt caching guide, 2026.</li>
+    <li>Anthropic Batch API documentation, 50 percent discount and SLA, 2026.</li>
+    <li>Internal review of Claude bill optimisation across 8 production client deployments, Q1 to Q2 2026.</li>
+  </ul>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Need Help Cutting Your Claude API Bill?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we audit production Claude integrations and cut costs by 50 to 80 percent without losing quality. Caching, model routing, output discipline, batch pipelines, the full stack of optimisations done properly.</p>
+    <div class="mdl-cta-services">
+      <span>&#10003; Claude Cost Audit</span>
+      <span>&#10003; Prompt Caching Setup</span>
+      <span>&#10003; Model Routing</span>
+      <span>&#10003; AI Agent Development</span>
+      <span>&#10003; n8n &amp; Automation</span>
+      <span>&#10003; CRM Integration</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Cost Audit &rarr;</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+  </div>
+</section>
+
+<section class="mdl-author-box">
+  <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+  <div class="mdl-author-content">
+    <h4>Written by Mayank Kumar Prajapati</h4>
+    <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+    <p>7+ years building digital marketing systems and AI integrations for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+    <div class="mdl-author-links">
+      <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/about">About</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item"><h3>How much does the Claude API cost in 2026?</h3><p>Claude API pricing in 2026 is metered per million tokens and varies by model. Opus 4.7 is the premium tier, Sonnet 4.6 sits in the middle at roughly one-fifth the cost of Opus, and Haiku 4.5 is the budget option at roughly one-fifth the cost of Sonnet again. Output tokens cost about five times more than input tokens across all tiers. Prompt caching can cut input cost by up to 90 percent on repeated prefixes.</p></div>
+  <div class="mdl-faq-item"><h3>What is the cheapest way to use Claude?</h3><p>The cheapest production pattern in 2026 is to route easy work to Haiku 4.5, medium work to Sonnet 4.6, and reserve Opus 4.7 for genuinely hard reasoning. Enable prompt caching on any system prompt or context you reuse, use the batch API for asynchronous jobs (50 percent discount), and reduce output verbosity with system instructions. These four changes together typically cut Claude bills by 60 to 80 percent.</p></div>
+  <div class="mdl-faq-item"><h3>Does prompt caching really work?</h3><p>Yes. Prompt caching reduces input token cost by up to 90 percent on cached prefixes for five minutes per write. The savings are real for any workload that reuses a long system prompt, a fixed knowledge base, or large code context. Cache writes cost slightly more than uncached writes, but every read against the cached prefix is heavily discounted. The break-even is usually two reads against the same prefix.</p></div>
+  <div class="mdl-faq-item"><h3>Should I use the batch API to save money?</h3><p>Yes if your workload allows it. The batch API processes requests asynchronously within 24 hours at half the price of real-time API calls. It is ideal for content generation, classification pipelines, evaluation jobs, data extraction and any backfill task where you do not need an immediate response. For chat-style user-facing apps, stay on the regular API.</p></div>
+  <div class="mdl-faq-item"><h3>How do I know which model to use?</h3><p>Start by writing a small evaluation set of 20 to 50 representative inputs with the answers you want. Run all three model tiers against the eval and compare quality and cost. Pick the cheapest model that meets your quality bar. Many production teams in 2026 use Haiku 4.5 for classification, summarisation and extraction, Sonnet 4.6 for most reasoning and writing, and Opus 4.7 only for the hardest cases.</p></div>
+</section>

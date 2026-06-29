@@ -16,6 +16,21 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Developer at laptop with code on screen - Claude Console vs Claude Code 2026
+  "claude-console-vs-claude-code-2026":
+    "https://images.pexels.com/photos/12899149/pexels-photo-12899149.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Programmer with multiple monitors - Claude API Pricing guide
+  "claude-api-pricing-guide":
+    "https://images.pexels.com/photos/9553909/pexels-photo-9553909.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Developer focused on coding workspace - Best Claude Prompts for Developers
+  "best-claude-prompts-developers-2026":
+    "https://images.pexels.com/photos/16129728/pexels-photo-16129728.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Laptop with AI chatbot interface in dark mode - Claude vs ChatGPT vs Gemini 2026
+  "claude-vs-chatgpt-vs-gemini-2026":
+    "https://images.pexels.com/photos/30530412/pexels-photo-30530412.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Smartphone with AI chat interface - Build a Chatbot with Claude API
+  "build-chatbot-claude-api-guide":
+    "https://images.pexels.com/photos/31466991/pexels-photo-31466991.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Laptop showing Google Analytics dashboard - SEO Agency in Gurugram guide
   "seo-agency-gurugram-guide":
     "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg?auto=compress&cs=tinysrgb&w=800",
