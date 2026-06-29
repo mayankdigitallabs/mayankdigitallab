@@ -13,6 +13,28 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "social-media-marketing-agency-gurugram-guide",
+    title: "Social Media Marketing Agency in Gurugram: Instagram & LinkedIn That Converts",
+    description: "Looking for a social media marketing agency in Gurugram? Learn how Instagram and LinkedIn strategies build brand authority and generate real leads in 2026.",
+    date: "2026-06-29",
+    category: "Social Media Marketing",
+    readTime: "8 min read",
+    keywords: ["social media marketing agency gurugram", "instagram marketing gurugram", "linkedin marketing gurugram", "social media company gurugram", "social media management gurugram"],
+    featured: true,
+    published: true,
+  },
+  {
+    slug: "digital-marketing-agency-ghaziabad-2026",
+    title: "Digital Marketing Agency in Ghaziabad: Full Service Guide for 2026",
+    description: "Looking for a digital marketing agency in Ghaziabad? Compare services, pricing, channels, and what results local businesses can realistically expect in 2026.",
+    date: "2026-06-29",
+    category: "Local SEO",
+    readTime: "8 min read",
+    keywords: ["digital marketing agency ghaziabad", "digital marketing company ghaziabad", "best digital marketing ghaziabad", "online marketing ghaziabad", "digital marketing services ghaziabad"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "digital-marketing-agency-asansol-2026",
     title: "Digital Marketing Agency Asansol 2026",
     description: "Digital marketing for Asansol steel plants, coal mining firms, and tier-2 healthcare brands. SEO and Google Ads to grow your Asansol business in 2026.",

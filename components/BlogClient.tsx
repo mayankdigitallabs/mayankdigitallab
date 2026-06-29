@@ -16,6 +16,12 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Smartphone showing Instagram and LinkedIn social media apps - Social Media Marketing Agency Gurugram
+  "social-media-marketing-agency-gurugram-guide":
+    "https://images.pexels.com/photos/15406294/pexels-photo-15406294.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Team celebrating success around conference table - Digital Marketing Agency Ghaziabad 2026
+  "digital-marketing-agency-ghaziabad-2026":
+    "https://images.pexels.com/photos/6476785/pexels-photo-6476785.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Person working at laptop with AI interface visible - Rank on ChatGPT Gemini Perplexity Delhi NCR
   "how-to-rank-on-chatgpt-gemini-perplexity-delhi-ncr":
     "https://images.pexels.com/photos/17483907/pexels-photo-17483907.jpeg?auto=compress&cs=tinysrgb&w=800",
