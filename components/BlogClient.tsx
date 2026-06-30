@@ -474,6 +474,28 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-bharuch-2026":
     "https://images.pexels.com/photos/3184403/pexels-photo-3184403.jpeg?auto=compress&cs=tinysrgb&w=800",
 
+  // ── Uttarakhand + HP city pages (Batch 14) ──
+  "digital-marketing-agency-nainital-2026":
+    "https://images.pexels.com/photos/3184464/pexels-photo-3184464.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-haldwani-2026":
+    "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-roorkee-2026":
+    "https://images.pexels.com/photos/3184466/pexels-photo-3184466.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-rudrapur-2026":
+    "https://images.pexels.com/photos/3184467/pexels-photo-3184467.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-mussoorie-2026":
+    "https://images.pexels.com/photos/3184468/pexels-photo-3184468.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-almora-2026":
+    "https://images.pexels.com/photos/3184469/pexels-photo-3184469.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-dharamsala-2026":
+    "https://images.pexels.com/photos/3184470/pexels-photo-3184470.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-kullu-2026":
+    "https://images.pexels.com/photos/3184471/pexels-photo-3184471.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-mandi-2026":
+    "https://images.pexels.com/photos/3184472/pexels-photo-3184472.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "digital-marketing-agency-solan-2026":
+    "https://images.pexels.com/photos/3184473/pexels-photo-3184473.jpeg?auto=compress&cs=tinysrgb&w=800",
+
   // ── Bihar + Jharkhand city pages (Batch 13) ──
   "digital-marketing-agency-muzaffarpur-2026":
     "https://images.pexels.com/photos/3184454/pexels-photo-3184454.jpeg?auto=compress&cs=tinysrgb&w=800",
