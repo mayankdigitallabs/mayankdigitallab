@@ -16,6 +16,15 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Beginner workspace with laptop - How to Use Claude AI Beginner Guide
+  "how-to-use-claude-ai-beginners-guide":
+    "https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Person on laptop in cozy interior - How to Start Freelancing 2026
+  "how-to-start-freelancing-2026-beginner-guide":
+    "https://images.pexels.com/photos/9052803/pexels-photo-9052803.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Currency notes on laptop with charts - How to Make Money With AI 2026
+  "how-to-make-money-with-ai-2026":
+    "https://images.pexels.com/photos/5980800/pexels-photo-5980800.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Indian small business shop owner - AI Tools for Small Business India 2026
   "ai-tools-small-business-india-2026":
     "https://images.pexels.com/photos/12495827/pexels-photo-12495827.jpeg?auto=compress&cs=tinysrgb&w=800",

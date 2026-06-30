@@ -1,0 +1,264 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --orange: #d4820a; --brown-dark: #1a1208; --cream: #faf6ee; --body-text: #2a221a; --muted: #72665a; --accent-light: #fdf4e3; --border: #e8ddd0; }
+body { background: var(--cream); color: var(--body-text); }
+.mdl-breadcrumb { max-width: 920px; margin: 28px auto 0; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.5px; }
+.mdl-breadcrumb a { color: var(--orange); text-decoration: none; }
+.mdl-breadcrumb a:hover { text-decoration: underline; }
+.mdl-breadcrumb span[aria-hidden] { margin: 0 6px; opacity: 0.5; }
+article.mdl-blog { max-width: 920px; margin: 0 auto; padding: 0 24px 80px; font-family: 'Instrument Sans', sans-serif; font-size: 17px; line-height: 1.8; color: var(--body-text); }
+.mdl-hero { margin: 32px 0 24px; border-radius: 12px; overflow: hidden; }
+.mdl-hero img { width: 100%; height: auto; display: block; }
+.mdl-hero-caption { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); text-align: center; margin-top: 8px; }
+h1 { font-family: 'Fraunces', serif; font-weight: 800; font-size: clamp(2rem,5vw,3rem); line-height: 1.2; color: var(--brown-dark); margin-bottom: 12px; }
+h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.4rem,3.5vw,1.9rem); color: var(--brown-dark); margin: 52px 0 16px; line-height: 1.3; }
+h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.1rem,2.5vw,1.35rem); color: var(--brown-dark); margin: 32px 0 12px; }
+p { margin-bottom: 20px; }
+ul, ol { margin: 0 0 20px 24px; }
+li { margin-bottom: 8px; }
+strong { color: var(--brown-dark); font-weight: 600; }
+a { color: var(--orange); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.mdl-meta-bar { max-width: 920px; margin: 12px auto 32px; padding: 0 24px; font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 0.3px; }
+.mdl-meta-author { color: var(--orange); text-decoration: none; font-weight: 500; }
+.mdl-meta-date { color: var(--brown-dark); font-weight: 500; }
+.mdl-meta-sep { margin: 0 8px; opacity: 0.5; }
+.mdl-aeo-answer { background: #fff8ee; border-left: 4px solid var(--orange); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; font-size: 16px; line-height: 1.7; color: var(--body-text); }
+.mdl-callout { background: #fff8ee; border: 1px solid #f1d999; padding: 20px 24px; border-radius: 8px; margin: 24px 0; font-size: 15px; }
+.mdl-company-cta { background: #1a1208; color: #faf6ee; padding: 60px 24px; margin: 60px 0 0; }
+.mdl-cta-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+.mdl-cta-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 16px; }
+.mdl-cta-inner h2 { font-family: 'Fraunces', serif; font-size: clamp(1.6rem,4vw,2.4rem); color: #faf6ee; margin-bottom: 16px; }
+.mdl-cta-inner p { color: #b5a89a; font-size: 16px; line-height: 1.7; margin-bottom: 24px; }
+.mdl-cta-services { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.mdl-cta-services span { background: rgba(212,130,10,0.15); border: 1px solid rgba(212,130,10,0.3); color: #f5c97a; font-size: 13px; padding: 6px 14px; border-radius: 4px; font-family: 'DM Mono', monospace; }
+.mdl-cta-btn { display: inline-block; background: var(--orange); color: #fff !important; font-weight: 700; padding: 14px 32px; border-radius: 6px; text-decoration: none !important; font-size: 15px; margin-bottom: 14px; }
+.mdl-cta-btn:hover { background: #b86e08; }
+.mdl-cta-sub { font-size: 13px; color: #72665a; margin: 0; }
+.mdl-author-box { display: flex; gap: 20px; align-items: flex-start; max-width: 920px; margin: 48px auto 32px; padding: 24px; background: var(--cream); border: 1px solid var(--border); border-radius: 8px; }
+.mdl-author-box img { border-radius: 50%; flex-shrink: 0; }
+.mdl-author-content h4 { font-family: 'Fraunces', serif; font-size: 17px; color: var(--brown-dark); margin: 0 0 4px; }
+.mdl-author-title { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 12px; }
+.mdl-author-content p { font-size: 14px; line-height: 1.6; color: var(--body-text); margin: 0 0 12px; }
+.mdl-author-links { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); }
+.mdl-author-links a { color: var(--orange); text-decoration: none; }
+.mdl-author-links span { margin: 0 8px; opacity: 0.5; }
+.mdl-faq { max-width: 920px; margin: 60px 0 0; }
+.mdl-faq h2 { font-family: 'Fraunces', serif; font-size: clamp(1.4rem,3vw,1.8rem); margin-bottom: 32px; }
+.mdl-faq-item { border-bottom: 1px solid var(--border); padding: 24px 0; }
+.mdl-faq-item h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; color: var(--brown-dark); margin-bottom: 10px; }
+.mdl-faq-item p { margin: 0; color: #3d3028; font-size: 16px; line-height: 1.7; }
+@media (max-width: 600px) { .mdl-author-box { flex-direction: column; align-items: center; text-align: center; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.mayankdigitallabs.in/blog/how-to-use-claude-ai-beginners-guide#article",
+      "headline": "How to Use Claude AI: Complete Beginner's Guide",
+      "description": "How to use Claude AI in 2026: account setup, chat basics, prompt patterns, projects, file uploads, image input. Beginner's guide for non-technical users.",
+      "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?auto=compress&cs=tinysrgb&w=1200", "width": 1200, "height": 630 },
+      "author": { "@type": "Person", "name": "Mayank Kumar Prajapati", "url": "https://www.mayankdigitallabs.in/about", "jobTitle": "Founder, Mayank Digital Labs", "sameAs": ["https://www.linkedin.com/company/mayankdigital-lab-6847b6401/"] },
+      "publisher": { "@type": "Organization", "name": "Mayank Digital Labs", "logo": { "@type": "ImageObject", "url": "https://www.mayankdigitallabs.in/mayank-digital-labs-logo.svg" } },
+      "datePublished": "2026-06-30T17:00:00+05:30",
+      "dateModified": "2026-06-30T17:00:00+05:30",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.mayankdigitallabs.in/blog/how-to-use-claude-ai-beginners-guide" },
+      "inLanguage": "en",
+      "wordCount": 1925,
+      "timeRequired": "PT8M",
+      "articleSection": "AI Tools",
+      "keywords": ["how to use claude ai", "claude ai beginner guide", "claude ai tutorial", "claude.ai how to use", "claude for beginners"]
+    },
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mayankdigitallabs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mayankdigitallabs.in/blog" },
+      { "@type": "ListItem", "position": 3, "name": "How to Use Claude AI", "item": "https://www.mayankdigitallabs.in/blog/how-to-use-claude-ai-beginners-guide" }
+    ]},
+    { "@type": "FAQPage", "mainEntity": [
+      { "@type": "Question", "name": "Is Claude AI free to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Claude has a free tier at claude.ai that lets anyone with an email sign up and chat with Sonnet, the workhorse model. The free tier resets every few hours and uses smaller models during peak time. For longer chats, the Opus model, and Projects (saved context across sessions), upgrade to Claude Pro at roughly INR 1,800 per month. Free tier is enough to learn what Claude can do for you." } },
+      { "@type": "Question", "name": "Do I need a credit card to sign up for Claude?", "acceptedAnswer": { "@type": "Answer", "text": "No. You can sign up at claude.ai with just an email and phone number. A credit card is required only when you upgrade to Claude Pro or use the API directly. Indian users can sign up freely and use the free tier with no payment information. SMS verification works on Indian numbers without needing a VPN or workaround." } },
+      { "@type": "Question", "name": "What is the difference between claude.ai and the Claude API?", "acceptedAnswer": { "@type": "Answer", "text": "claude.ai is the chat interface for people, the same way chat.openai.com works. You log in, type messages, get responses. The Claude API is for developers who want to call Claude from their own apps or scripts. Same models behind both, completely different audiences. Beginners should always start at claude.ai; the API is for once you know what you want to build." } },
+      { "@type": "Question", "name": "Can Claude read PDFs and images?", "acceptedAnswer": { "@type": "Answer", "text": "Yes to both. You can upload PDFs, Word documents, Excel sheets, CSVs, and images directly into a Claude chat. Claude reads the text, summarises long documents, extracts data from tables, and describes images. The free tier limits file sizes; Pro lets you upload bigger files. For an Indian small business owner, uploading your last quarter's invoice PDF and asking Claude to summarise spend by category is one of the most useful starter tasks." } },
+      { "@type": "Question", "name": "Does Claude work in Hindi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Claude handles Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati and most Indian languages well in 2026. Output is best in English, then Hindi, with regional languages slightly behind but still production-usable. You can mix languages freely (ask in Hinglish, get a Hindi answer in Roman script) and Claude follows along without trouble." } }
+    ]}
+  ]
+}
+</script>
+
+<nav class="mdl-breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <a href="/blog">Blog</a>
+  <span aria-hidden="true"> &rsaquo; </span>
+  <span>How to Use Claude AI</span>
+</nav>
+
+<article lang="en" class="mdl-blog">
+  <div class="mdl-hero">
+    <img src="https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Beginner workspace with open laptop, learning how to use Claude AI" width="1200" height="630" loading="eager" />
+    <p class="mdl-hero-caption">Claude is built to be useful from the first message. The setup takes 5 minutes. The first 10 useful things you can ask it take another 30.</p>
+  </div>
+
+  <h1>How to Use Claude AI: Complete Beginner's Guide</h1>
+
+  <div class="mdl-meta-bar">
+    <span class="mdl-meta-label">By</span>
+    <a href="/about" class="mdl-meta-author">Mayank Kumar Prajapati</a>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-label">Last reviewed</span>
+    <time datetime="2026-06-30" class="mdl-meta-date">June 30, 2026</time>
+    <span class="mdl-meta-sep">&middot;</span>
+    <span class="mdl-meta-readtime">8 min read</span>
+  </div>
+
+  <p>If you've heard about <strong>Claude AI</strong> but assumed it was for developers or tech people only, this guide is for you. Claude is the AI assistant made by Anthropic. It works in your browser, no coding required, and in 2026 it's one of the two most useful AI tools any Indian small business owner, student, marketer or freelancer can start using today. This is the actual beginner walkthrough: how to sign up, how to ask Claude useful questions, the prompt patterns that work, what Projects do, and the first 10 things to try once you're logged in.</p>
+
+  <h2>What Claude AI actually is</h2>
+
+  <div class="mdl-aeo-answer">
+    <p><strong>Claude AI</strong> is an AI chat assistant built by Anthropic, accessible at claude.ai in any web browser. You sign up with an email, type messages, and Claude responds with text, code, summaries or analysis. No coding skill required. Free tier available. Indian users can sign up freely with an Indian phone number.</p>
+  </div>
+
+  <p>Claude was first released in early 2023 by Anthropic, a company founded by ex-OpenAI researchers focused on AI safety. By 2026 the product has grown into a chat interface (claude.ai), a desktop app, a mobile app, and a developer API. For a non-technical beginner in India, the chat interface is the only one that matters at the start. Everything below uses claude.ai in your browser.</p>
+
+  <h2>Step 1: Sign up (under 3 minutes)</h2>
+
+  <p>Open <strong>claude.ai</strong> in your browser. Click "Sign up". Enter your email. Verify with the code Anthropic sends. Add your phone number for SMS verification (Indian mobile numbers work). Accept the terms. You're in. No credit card needed for the free tier.</p>
+
+  <p>The screen you land on is a single empty chat box. Type a message at the bottom; Claude's reply appears above. That's the entire interface for now. Everything else (Projects, file uploads, image input, model selection) sits as small icons around the chat box. Ignore them until you've sent at least 10 messages and gotten comfortable with the basic conversation.</p>
+
+  <h2>Step 2: Your first useful conversation</h2>
+
+  <p>For a non-technical user, the fastest way to learn what Claude is good at is to ask it about something you already know about. Try one of these as your first message:</p>
+
+  <ul>
+    <li><strong>"Explain GST for a small Indian business in simple words."</strong> Tests Claude on India-specific knowledge.</li>
+    <li><strong>"Write a polite email asking a client to pay an overdue invoice of INR 45,000."</strong> Tests Claude on practical writing.</li>
+    <li><strong>"Help me plan a 3-day trip to Manali in November with my family."</strong> Tests Claude on planning and recommendations.</li>
+    <li><strong>"Summarise the difference between Razorpay and Stripe for an Indian SMB."</strong> Tests Claude on comparing tools.</li>
+  </ul>
+
+  <p>Read the reply carefully. Notice what Claude did well, where it could be more specific, what's missing. That first reaction is what you'll use to refine your prompts. The honest beginner mistake is asking one short question and judging Claude by that one reply. The good prompts are conversational, you ask, you push back, you ask again with more context.</p>
+
+  <h2>Step 3: The prompt patterns that actually work</h2>
+
+  <p>Four prompt patterns cover 80 percent of what beginners need from Claude. Once these become habit, you'll get usable output on the first try most of the time.</p>
+
+  <p><strong>The "role + task + context" pattern.</strong> Start by telling Claude who to be, what you want, and what context matters. Example: "You are a senior copywriter. Write a 100-word Instagram caption for my Sector 14 Gurugram salon's Diwali offer: 25 percent off colour services in October. Friendly tone, no emojis."</p>
+
+  <p><strong>The "show me three options" pattern.</strong> Instead of asking for one answer, ask for three variations. "Give me three subject lines for a cold email to a real estate developer in Sohna Road. Each under 8 words. Different angles."</p>
+
+  <p><strong>The "explain it like I'm new" pattern.</strong> Add "explain in plain English, like I'm not technical" to any complex question. Claude shifts tone immediately and skips the jargon. Works for legal, financial, medical, technical and educational topics.</p>
+
+  <p><strong>The "what would push back on this" pattern.</strong> Once Claude gives an answer, ask "what is the strongest argument against this approach?" This jolts Claude out of agreement mode and surfaces real trade-offs. Especially useful for business decisions.</p>
+
+  <h2>Step 4: File uploads and Projects</h2>
+
+  <p>Once basic chat feels natural, two features compound your usefulness. <strong>File uploads</strong> let you drop PDFs, Word docs, Excel sheets and images into the chat. Claude reads them, summarises, extracts tables, answers questions. For an Indian small business owner: upload your last quarter's bank statement, ask "what categories did I spend the most on, and which look unusual". Or upload a 50-page government tender PDF and ask "what are the eligibility requirements".</p>
+
+  <p><strong>Projects</strong> (available on Claude Pro at INR 1,800/month) let you save context across multiple chat sessions. Create a Project for your business, paste your pricing, services, brand voice and FAQs into the Project Knowledge. Every chat inside that Project automatically knows this context. You stop re-typing the same setup every time. For repeat users, Projects is the single biggest upgrade reason.</p>
+
+  <h2>Step 5: Image input (often missed by beginners)</h2>
+
+  <p>Claude reads images. Drop a screenshot, a photo, a diagram, an Excel chart into the chat box. Claude describes what it sees, extracts text, reads charts, identifies issues. Useful real cases: photograph a handwritten receipt and ask Claude to convert to a CSV row, take a screenshot of an error message and ask "what does this error mean and how do I fix it", upload a competitor's website screenshot and ask "what does this brand do well that I could borrow".</p>
+
+  <p>This feature is included in the free tier. Most beginners never try it because the interface doesn't draw attention to image uploads. Once you do, it becomes one of the most-used features. Indian SMB clients I've onboarded use the image-to-text feature for receipts, invoices and signboards almost daily.</p>
+
+  <div class="mdl-callout">
+    <strong>The single highest-impact upgrade:</strong> Go from free to Claude Pro at INR 1,800/month the moment you find yourself returning to Claude more than 3 times per day. Pro removes the rate limits, unlocks Projects, gives priority access during peak hours, and allows larger file uploads. It pays back in a week if you're using it daily.
+  </div>
+
+  <h2>The first 10 useful things to try</h2>
+
+  <p>Once your account is live, here are ten prompts that beginners across India have found genuinely useful in their first week with Claude. Pick three or four that match your work and try them today.</p>
+
+  <ol>
+    <li>"Summarise this 30-page PDF for me, focus on what's relevant to a small business owner." (Upload any document.)</li>
+    <li>"Write a polite WhatsApp message reminding my client about an overdue payment of INR X."</li>
+    <li>"Help me write an Instagram bio for my [business type] in [city]."</li>
+    <li>"Draft three Google Ads headlines for [keyword] under 30 characters each."</li>
+    <li>"Compare [Tool A] vs [Tool B] for my use case which is [describe]."</li>
+    <li>"Explain this term in plain English: [paste any legal, technical or financial jargon]."</li>
+    <li>"What questions would a customer likely ask before buying [your product]? Give me 12."</li>
+    <li>"Translate this English email into formal Hindi for a B2B client."</li>
+    <li>"Help me write a job description for hiring my first [role] in Gurugram."</li>
+    <li>"Review this contract clause and tell me if anything looks unfair." (Paste the clause.)</li>
+  </ol>
+
+  <p>Save the ones that work for you as bookmarks or in a Google Doc. Reuse them every week. The compounding from a handful of well-tuned prompts is more useful than memorising 100 prompts you'll never come back to.</p>
+
+  <h2>Common mistakes new Claude users make</h2>
+
+  <p>Three patterns trip up beginners. First, expecting Claude to know things it can't. Claude doesn't know what happened in the news yesterday unless you tell it. It doesn't know your client's specific situation unless you describe it. Always give Claude the context that matters; don't assume.</p>
+
+  <p>Second, asking everything in one giant question. "Help me write a website, design a logo, plan a marketing strategy, and pick a CRM for my new business" produces a vague non-answer. Break it into four separate conversations. Each gets a better, more specific answer.</p>
+
+  <p>Third, never refining the prompt. When the first reply isn't quite right, beginners give up. Instead, say "make it shorter", "more professional", "less salesy", "include INR pricing". Claude refines fast. The good replies come from the third or fourth round, not the first.</p>
+
+  <h2>Where Claude fits in your daily routine</h2>
+
+  <p>For most Indian SMB owners, freelancers and marketers who've adopted Claude in 2026, the daily pattern looks like this. Morning: open Claude, paste your day's task list, ask it to suggest the order. Throughout the day: draft emails, summarise long documents, write social media posts, brainstorm ideas. Evening: review the day, ask Claude to help write tomorrow's plan based on what's incomplete. Compared to working without it, the time saved is usually 1-3 hours per day. The mental load drop is bigger than the time saved.</p>
+
+  <p>For deeper coverage on building with Claude beyond the chat, see our <a href="/blog/claude-console-vs-claude-code-2026">Claude Console vs Claude Code guide</a> and <a href="/blog/build-chatbot-claude-api-guide">build a chatbot with Claude API guide</a>.</p>
+
+  <h2>Closing: just sign up and try one prompt today</h2>
+
+  <p>The hardest part of learning Claude is the first 24 hours when it feels unfamiliar. After that, the muscle memory builds fast. Sign up at claude.ai tonight, try two of the prompts from the list above, and notice what Claude does well versus what surprises you. By the end of the first week, you'll have a sense of what Claude saves you time on and where it isn't worth using. That sense is the only useful starting point.</p>
+
+  <h2>References</h2>
+  <ul>
+    <li>Anthropic Claude official documentation and user guides at claude.ai, 2026.</li>
+    <li>Anthropic Claude Pro pricing and feature comparison, 2026.</li>
+    <li>Internal observation of Claude adoption across SMB owners and freelancers in Delhi NCR, 2025-2026.</li>
+  </ul>
+</article>
+
+<section class="mdl-company-cta">
+  <div class="mdl-cta-inner">
+    <span class="mdl-cta-tag">MAYANK DIGITAL LABS</span>
+    <h2>Want Claude AI Set Up Properly for Your Business?</h2>
+    <p>At <strong>Mayank Digital Labs</strong>, we onboard small businesses, agencies and individual professionals onto Claude with the right Projects, prompts and integrations. Skip the trial-and-error and start with a working setup.</p>
+    <div class="mdl-cta-services">
+      <span>&#10003; Claude Onboarding</span>
+      <span>&#10003; Project &amp; Prompt Library</span>
+      <span>&#10003; Claude API Integration</span>
+      <span>&#10003; AI Workflow Setup</span>
+      <span>&#10003; Team Training</span>
+      <span>&#10003; CRM &amp; WhatsApp Integration</span>
+    </div>
+    <a href="/contact#lead-form" class="mdl-cta-btn">Get a Free Strategy Call &rarr;</a>
+    <p class="mdl-cta-sub">No commitment. Just a 30-minute call.</p>
+  </div>
+</section>
+
+<section class="mdl-author-box">
+  <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati, Founder of Mayank Digital Labs" width="80" height="80" loading="lazy" />
+  <div class="mdl-author-content">
+    <h4>Written by Mayank Kumar Prajapati</h4>
+    <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
+    <p>7+ years building digital marketing systems and AI integrations for businesses across India and 12+ countries. I write about SEO, AI automation, and growth strategy I have personally tested with real clients.</p>
+    <div class="mdl-author-links">
+      <a href="https://www.linkedin.com/company/mayankdigital-lab-6847b6401/" target="_blank" rel="noopener">LinkedIn</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/about">About</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="/contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="mdl-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="mdl-faq-item"><h3>Is Claude AI free to use?</h3><p>Yes, Claude has a free tier at claude.ai that lets anyone with an email sign up and chat with Sonnet, the workhorse model. The free tier resets every few hours and uses smaller models during peak time. For longer chats, the Opus model, and Projects (saved context across sessions), upgrade to Claude Pro at roughly INR 1,800 per month. Free tier is enough to learn what Claude can do for you.</p></div>
+  <div class="mdl-faq-item"><h3>Do I need a credit card to sign up for Claude?</h3><p>No. You can sign up at claude.ai with just an email and phone number. A credit card is required only when you upgrade to Claude Pro or use the API directly. Indian users can sign up freely and use the free tier with no payment information. SMS verification works on Indian numbers without needing a VPN or workaround.</p></div>
+  <div class="mdl-faq-item"><h3>What is the difference between claude.ai and the Claude API?</h3><p>claude.ai is the chat interface for people, the same way chat.openai.com works. You log in, type messages, get responses. The Claude API is for developers who want to call Claude from their own apps or scripts. Same models behind both, completely different audiences. Beginners should always start at claude.ai; the API is for once you know what you want to build.</p></div>
+  <div class="mdl-faq-item"><h3>Can Claude read PDFs and images?</h3><p>Yes to both. You can upload PDFs, Word documents, Excel sheets, CSVs, and images directly into a Claude chat. Claude reads the text, summarises long documents, extracts data from tables, and describes images. The free tier limits file sizes; Pro lets you upload bigger files. For an Indian small business owner, uploading your last quarter's invoice PDF and asking Claude to summarise spend by category is one of the most useful starter tasks.</p></div>
+  <div class="mdl-faq-item"><h3>Does Claude work in Hindi?</h3><p>Yes. Claude handles Hindi, Tamil, Telugu, Marathi, Bengali, Gujarati and most Indian languages well in 2026. Output is best in English, then Hindi, with regional languages slightly behind but still production-usable. You can mix languages freely (ask in Hinglish, get a Hindi answer in Roman script) and Claude follows along without trouble.</p></div>
+</section>
