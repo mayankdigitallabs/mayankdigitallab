@@ -90,7 +90,21 @@ const nextConfig: NextConfig = {
         source: "/blog/ai-nurse-assistant-documentation-2026",
         destination: "/blog",
         permanent: true
-      }
+      },
+      // Off-ICP blogs (healthcare / agriculture / surveillance) — 0 traffic → blog index
+      { source: "/blog/ai-precision-farming-drones-pesticides-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-blood-bank-management-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-infection-control-hospital-acquired-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-triage-system-emergency-medicine-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-mental-health-voice-depression-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-robotic-surgery-guide-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-icu-monitoring-critical-patients-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-pathology-blood-report-analysis-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-heart-attack-prediction-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-sleep-analysis-wearables-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-agriculture-india-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-cancer-detection-radiology-2026", destination: "/blog", permanent: true },
+      { source: "/blog/ai-behavioral-fingerprinting-2026", destination: "/blog", permanent: true }
     ];
   },
   images: {

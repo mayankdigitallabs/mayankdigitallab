@@ -812,7 +812,6 @@ export const blogPosts: BlogPost[] = [
     featured: true,
     published: true,
   },
-  // ── SCHEDULED: May 30 ─────────────────────────────────────────────
   {
     slug: "ai-scholarship-finder-students-2026",
     title: "AI Scholarship Finder India: Get Matched to the Right Funding in Seconds",
@@ -835,7 +834,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: May 31 ─────────────────────────────────────────────
   {
     slug: "ai-insurance-claims-automation-2026",
     title: "AI Insurance Claims: From Weeks to Minutes in India 2026",
@@ -858,7 +856,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 01 ─────────────────────────────────────────────
   {
     slug: "ai-scriptwriting-bollywood-2026",
     title: "AI Scriptwriting in Bollywood: How Indian Films Are Using AI for Story Development",
@@ -881,7 +878,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 02 ─────────────────────────────────────────────
   {
     slug: "ai-news-anchors-synthetic-journalists-2026",
     title: "AI News Anchors: Fully Synthetic Journalists on Indian TV in 2026",
@@ -904,7 +900,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 03 ─────────────────────────────────────────────
   {
     slug: "ai-aadhaar-biometric-fraud-detection-2026",
     title: "AI in Aadhaar: Biometric Fraud Detection at Billion-Person Scale",
@@ -927,7 +922,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 04 ─────────────────────────────────────────────
   {
     slug: "ai-smart-home-brain-automation-2026",
     title: "AI Smart Home Brain: One Algorithm Controlling Your Entire House",
@@ -950,7 +944,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 05 ─────────────────────────────────────────────
   {
     slug: "ai-sports-coaching-india-athletes-2026",
     title: "AI Sports Coaching: Algorithms Analysing Every Move of Indian Athletes",
@@ -973,7 +966,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 06 ─────────────────────────────────────────────
   {
     slug: "ai-legal-aid-poor-india-2026",
     title: "AI Legal Aid for Poor: Free Legal Advice Chatbots in Indian Languages",
@@ -996,7 +988,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 07 ─────────────────────────────────────────────
   {
     slug: "ai-campus-security-facial-recognition-2026",
     title: "AI Campus Security: Facial Recognition in Indian Schools",
@@ -1019,7 +1010,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── SCHEDULED: Jun 08 ─────────────────────────────────────────────
   {
     slug: "ai-urban-planning-smart-cities-india-2026",
     title: "AI Urban Planning: How Smart Cities Are Designed by Algorithms",
@@ -1031,7 +1021,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: false,
   },
-  // ── PUBLISHED TODAY (May 29) continued ────────────────────────────
   {
     slug: "ai-chatbot-crm-automation-2026",
     title: "AI Chatbot CRM Automation: How to Follow Up with Every Lead Automatically",
@@ -1151,7 +1140,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "10 min read",
     keywords: ["AI precision farming drones India", "agricultural drone spraying AI", "NDVI crop health drone", "IdeaForge drone India", "Kisan Drone scheme"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-mandi-price-predictor-farmers-2026",
@@ -1239,7 +1228,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min read",
     keywords: ["AI blood bank management", "AI blood demand prediction", "AI blood wastage reduction", "blood bank AI India", "predictive blood inventory"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-nurse-assistant-documentation-2026",
@@ -1261,7 +1250,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min read",
     keywords: ["AI infection control", "AI hospital-acquired infections", "HAI prediction AI", "AI MRSA prediction", "machine learning infection prevention"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-triage-system-emergency-medicine-2026",
@@ -1272,7 +1261,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "9 min read",
     keywords: ["AI triage system", "AI emergency medicine", "AI ER triage", "machine learning hospital triage", "AI patient prioritization"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-mental-health-voice-depression-2026",
@@ -1283,7 +1272,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     keywords: ["AI mental health detection", "AI depression voice analysis", "AI detect depression from voice", "vocal biomarkers", "AI psychiatric prediction"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-robotic-surgery-guide-2026",
@@ -1294,7 +1283,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     keywords: ["AI robotic surgery", "da Vinci robot surgery", "AI surgical system", "robotic surgery India", "autonomous surgery AI"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-icu-monitoring-critical-patients-2026",
@@ -1305,7 +1294,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     keywords: ["AI in ICU", "AI critical care monitoring", "ICU AI algorithms", "AI sepsis prediction", "machine learning critical patients"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-pathology-blood-report-analysis-2026",
@@ -1316,7 +1305,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     keywords: ["AI pathology", "AI blood report analysis", "machine learning diagnostics", "digital pathology AI", "AI lab reports"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-heart-attack-prediction-2026",
@@ -1327,7 +1316,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     keywords: ["ai heart attack prediction", "ai cardiac monitoring", "machine learning ECG analysis", "predictive cardiology 2026", "AI heart disease detection"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "top-digital-marketing-agencies-gurugram-2026",
@@ -1406,7 +1395,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── Jharkhand location blogs ──
   {
     slug: "digital-marketing-agency-ranchi-2026",
     title: "Digital Marketing Agency in Ranchi 2026: Grow Your Business Online",
@@ -1462,7 +1450,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── Bihar location blogs ──
   {
     slug: "digital-marketing-agency-patna-2026",
     title: "Digital Marketing Agency in Patna 2026: SEO, Google Ads & Web Services",
@@ -1496,7 +1483,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── Uttar Pradesh location blogs ──
   {
     slug: "digital-marketing-agency-gorakhpur-2026",
     title: "Digital Marketing Agency in Gorakhpur 2026: SEO & Web Services",
@@ -1552,7 +1538,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── UP Major Cities - Batch 2 ────────────────────────────────────────────
   {
     slug: "digital-marketing-agency-agra-2026",
     title: "Digital Marketing Agency in Agra 2026: Tourism, Leather & Hospitality SEO",
@@ -2054,126 +2039,6 @@ export const blogPosts: BlogPost[] = [
     showInListing: false,
   },
   {
-    slug: "digital-marketing-agency-agra-2026",
-    title: "Digital Marketing Agency in Agra: SEO, Google Ads and Web Development 2026",
-    description: "Digital marketing agency in Agra for Taj Mahal tourism, marble handicrafts, and leather exports. SEO and Google Ads to grow your Agra business in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Agra", "Agra SEO", "Agra Google Ads", "digital marketing Agra 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-kanpur-2026",
-    title: "Digital Marketing Agency in Kanpur: SEO, Google Ads and Web Development 2026",
-    description: "Digital marketing agency in Kanpur for leather exports, manufacturing, and IIT Kanpur startups. SEO and Google Ads to grow your Kanpur business in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Kanpur", "Kanpur SEO", "Kanpur Google Ads", "digital marketing Kanpur 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-meerut-2026",
-    title: "Digital Marketing Agency in Meerut: SEO, Google Ads and Web Development 2026",
-    description: "Digital marketing agency in Meerut for sports goods, musical instruments, and agriculture. SEO and Google Ads to grow your Meerut business in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Meerut", "Meerut SEO", "Meerut Google Ads", "digital marketing Meerut 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-bareilly-2026",
-    title: "Digital Marketing Agency in Bareilly: SEO, Google Ads and Web Development 2026",
-    description: "Digital marketing agency in Bareilly for furniture exports, floriculture, and bamboo products. SEO and Google Ads to grow your Bareilly business in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Bareilly", "Bareilly SEO", "Bareilly Google Ads", "digital marketing Bareilly 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-aligarh-2026",
-    title: "Digital Marketing Agency in Aligarh: SEO, Google Ads and Web Development 2026",
-    description: "Digital marketing agency in Aligarh for lock manufacturing, hardware exports, and AMU ecosystem. SEO and Google Ads to grow your Aligarh business in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Aligarh", "Aligarh SEO", "Aligarh Google Ads", "digital marketing Aligarh 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-moradabad-2026",
-    title: "Digital Marketing Agency in Moradabad: Brass City SEO and Google Ads 2026",
-    description: "Digital marketing agency in Moradabad for brass handicraft exports, metalware, and 140-country trade. SEO and Google Ads for Moradabad businesses in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Moradabad", "Moradabad SEO", "Moradabad Google Ads", "digital marketing Moradabad 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-saharanpur-2026",
-    title: "Digital Marketing Agency in Saharanpur: Wood Carving City SEO 2026",
-    description: "Digital marketing agency in Saharanpur for wood carving furniture, shisham crafts, and education. SEO and Google Ads for Saharanpur businesses in 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Saharanpur", "Saharanpur SEO", "Saharanpur Google Ads", "digital marketing Saharanpur 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-jhansi-2026",
-    title: "Digital Marketing Agency in Jhansi: Bundelkhand SEO and Ads 2026",
-    description: "Digital marketing agency in Jhansi for historical tourism, defence businesses, and Bundelkhand agri-exports. SEO and Google Ads for Jhansi businesses 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Jhansi", "Jhansi SEO", "Jhansi Google Ads", "digital marketing Jhansi 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-muzaffarnagar-2026",
-    title: "Digital Marketing Agency in Muzaffarnagar: Sugar Belt SEO 2026",
-    description: "Digital marketing agency in Muzaffarnagar for sugar industry, jaggery exports, and paper mills. SEO and Google Ads to grow your Muzaffarnagar business 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Muzaffarnagar", "Muzaffarnagar SEO", "Muzaffarnagar Google Ads", "digital marketing Muzaffarnagar 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
-    slug: "digital-marketing-agency-faridabad-2026",
-    title: "Digital Marketing Agency in Faridabad: NCR Industrial Hub SEO 2026",
-    description: "Digital marketing agency in Faridabad for auto parts manufacturing, NCR industrial exports, and real estate. SEO and Google Ads for Faridabad businesses 2026.",
-    date: "2026-06-05",
-    category: "Digital Marketing",
-    readTime: "4 min read",
-    keywords: ["digital marketing agency Faridabad", "Faridabad SEO", "Faridabad Google Ads", "digital marketing Faridabad 2026"],
-    featured: false,
-    published: true,
-    showInListing: false,
-  },
-  {
     slug: "ai-automation-agency-gurugram-2026",
     title: "AI Automation Agency in Gurugram 2026: n8n, WhatsApp Bots & AI Agents for Business",
     description:
@@ -2640,7 +2505,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // Delhi NCR Web Development Series
   {
     slug: "best-web-developer-delhi-ncr-2026",
     title: "Best Web Developer in Delhi NCR 2026 - How to Hire Right",
@@ -3253,7 +3117,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── Service landing blogs (not in sitemap previously) ──
   {
     slug: "seo-services-india-pricing-guide-2026",
     title: "SEO Services in India 2026: Pricing, Deliverables, and Timelines",
@@ -3807,7 +3670,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     keywords: ["ai sleep analysis 2026", "wearable ai health", "oura ring ai", "fitbit gemini", "ai dream analysis", "sleep tracking privacy"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "synthetic-data-ai-training-2026",
@@ -3855,7 +3718,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     keywords: ["ai agriculture india 2026", "whatsapp farming bot india", "plantix app", "kisan ai", "agristack india", "ai for farmers india", "crop disease ai"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "digital-twins-ai-guide-2026",
@@ -4012,7 +3875,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     keywords: ["AI cancer detection", "AI radiology", "breast cancer AI", "lung cancer AI detection"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "ai-therapist-mental-health-apps-2026",
@@ -4177,7 +4040,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     keywords: ["behavioral fingerprinting", "AI tracking", "mouse tracking", "typing biometrics", "browser fingerprinting"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "jailbreaking-ai-safety-bypass-2026",
@@ -4190,7 +4053,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── NEW: 2026-06-03 batch ─────────────────────────────────────────────
   {
     slug: "digital-marketing-cost-india-2026",
     title: "How Much Does Digital Marketing Cost in India 2026?",
@@ -4281,7 +4143,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── NEW: buyer-intent batch ──────────────────────────────────────────────
   {
     slug: "outsource-digital-marketing-india-2026",
     title: "Should You Outsource Digital Marketing in India? 2026 Guide",
@@ -4292,7 +4153,6 @@ export const blogPosts: BlogPost[] = [
     featured: false,
     published: true,
   },
-  // ── City Pages Batch 5 — Madhya Pradesh ──────────────────────────────
   {
     slug: "digital-marketing-agency-bhopal-2026",
     title: "Digital Marketing Agency in Bhopal 2026: Grow Your Business",
@@ -4413,7 +4273,6 @@ export const blogPosts: BlogPost[] = [
     published: true,
     showInListing: false,
   },
-  // ── City Pages Batch 6 — Maharashtra ────────────────────────────────
   {
     slug: "digital-marketing-agency-nagpur-2026",
     title: "Digital Marketing Agency in Nagpur 2026: MIHAN SEZ & Logistics",
