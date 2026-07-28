@@ -1085,6 +1085,36 @@ const coverImages: Record<string, string> = {
     "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
   "email-marketing-automation-services-india-2026":
     "https://images.pexels.com/photos/3153201/pexels-photo-3153201.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sri Ganganagar city landing page hero
+  "digital-marketing-agency-sri-ganganagar-2026":
+    "https://images.pexels.com/photos/20445181/pexels-photo-20445181.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Hanumangarh city landing page hero
+  "digital-marketing-agency-hanumangarh-2026":
+    "https://images.pexels.com/photos/32859146/pexels-photo-32859146.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Nagaur city landing page hero
+  "digital-marketing-agency-nagaur-2026":
+    "https://images.pexels.com/photos/32913713/pexels-photo-32913713.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Jhunjhunu city landing page hero
+  "digital-marketing-agency-jhunjhunu-2026":
+    "https://images.pexels.com/photos/32485754/pexels-photo-32485754.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Churu city landing page hero
+  "digital-marketing-agency-churu-2026":
+    "https://images.pexels.com/photos/36818394/pexels-photo-36818394.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Baran city landing page hero
+  "digital-marketing-agency-baran-2026":
+    "https://images.pexels.com/photos/20285204/pexels-photo-20285204.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Dholpur city landing page hero
+  "digital-marketing-agency-dholpur-2026":
+    "https://images.pexels.com/photos/36966878/pexels-photo-36966878.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Karauli city landing page hero
+  "digital-marketing-agency-karauli-2026":
+    "https://images.pexels.com/photos/35794871/pexels-photo-35794871.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Sawai Madhopur city landing page hero
+  "digital-marketing-agency-sawai-madhopur-2026":
+    "https://images.pexels.com/photos/27960753/pexels-photo-27960753.jpeg?auto=compress&cs=tinysrgb&w=800",
+  // Bundi city landing page hero
+  "digital-marketing-agency-bundi-2026":
+    "https://images.pexels.com/photos/29097522/pexels-photo-29097522.jpeg?auto=compress&cs=tinysrgb&w=800",
 };
 
 const DEFAULT_COVER =

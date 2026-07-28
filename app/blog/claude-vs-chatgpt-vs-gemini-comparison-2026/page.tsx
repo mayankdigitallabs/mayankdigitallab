@@ -8,7 +8,7 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("claude-vs-chatgpt-vs-gemini-comparison-2026")!;
   return {
-    title: "Claude vs ChatGPT vs Gemini 2026",
+    title: "Which AI Wins: Claude, GPT, Gemini?",
     description: post.description,
     keywords: post.keywords ?? [],
     authors: [{ name: "Mayank Digital Lab" }],
