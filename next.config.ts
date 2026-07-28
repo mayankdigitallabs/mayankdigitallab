@@ -68,10 +68,21 @@ const nextConfig: NextConfig = {
         destination: "https://www.mayankdigitallabs.in/:path*",
         permanent: true
       },
-      // Slug alias: missing -vs- before gemini → correct slug
+      // Slug alias: missing -vs- before gemini → canonical merged post directly (avoid double-hop)
       {
         source: "/blog/claude-vs-chatgpt-gemini-comparison-2026",
-        destination: "/blog/claude-vs-chatgpt-vs-gemini-comparison-2026",
+        destination: "/blog/claude-vs-chatgpt-vs-gemini-2026",
+        permanent: true
+      },
+      // Merged into claude-vs-chatgpt-vs-gemini-2026 (3 duplicate AI-comparison posts consolidated)
+      {
+        source: "/blog/claude-vs-chatgpt-vs-gemini-comparison-2026",
+        destination: "/blog/claude-vs-chatgpt-vs-gemini-2026",
+        permanent: true
+      },
+      {
+        source: "/blog/chatgpt-vs-claude-vs-gemini-comparison-2026",
+        destination: "/blog/claude-vs-chatgpt-vs-gemini-2026",
         permanent: true
       },
       // Removed off-ICP blogs → blog index

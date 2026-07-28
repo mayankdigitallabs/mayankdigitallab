@@ -2200,7 +2200,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "8 min read",
     keywords: ["ChatGPT vs Claude vs Gemini", "best AI chatbot 2026", "Claude vs ChatGPT", "Gemini vs ChatGPT", "AI chatbot comparison", "ChatGPT features 2026", "Claude 3.7 vs GPT-4o", "Gemini 2.5 Pro review", "best AI for coding", "best AI for writing", "AI tools comparison 2026"],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "agentic-ai-devops-guide-2026",
@@ -3035,7 +3035,7 @@ export const blogPosts: BlogPost[] = [
       "best AI assistant 2026",
     ],
     featured: false,
-    published: true,
+    published: false,
   },
   {
     slug: "n8n-aur-claude-connect-automation-guide-2026",
