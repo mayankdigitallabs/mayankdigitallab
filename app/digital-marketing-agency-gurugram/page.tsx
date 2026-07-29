@@ -150,6 +150,16 @@ const faqs: FAQItem[] = [
     question: "Do you serve businesses in Cyber City, Golf Course Road, and DLF Phases?",
     answer:
       "Yes. We have worked with businesses across Cyber City, Golf Course Road, DLF Phase 1 to 5, Sector 29, MG Road, and Sohna Road. Gurugram's commercial hubs each have distinct audiences: corporate decision-makers in Cyber City, premium retail and F&B in MG Road, and mixed residential-commercial along Sohna Road. We build campaigns specific to your location and customer profile."
+  },
+  {
+    question: "Which is the best digital marketing agency in Gurugram for small businesses?",
+    answer:
+      "The best fit is an agency that covers your full funnel, prices transparently, and reports on real leads rather than vanity metrics. Mayank Digital Labs runs SEO, Google Ads, Meta Ads, websites, and AI automation under one team, with published INR and USD pricing and weekly reporting. Book a free strategy call and we will give you an honest assessment of what will move the needle for your specific business."
+  },
+  {
+    question: "Do you offer digital marketing services near me in Gurugram?",
+    answer:
+      "Yes. We work with businesses across all of Gurugram, including Cyber City, Golf Course Road, Sohna Road, MG Road, Sector 14, Sector 29, Udyog Vihar, and the DLF Phases. Most of our delivery is remote-first with regular reporting calls, so you get senior-level execution without depending on a walk-in office."
   }
 ];
 
@@ -474,6 +484,39 @@ export default function DigitalMarketingAgencyGurugramPage() {
             <Link href="/contact#lead-form" className="text-brand-600 underline underline-offset-2 hover:text-brand-800">book a free strategy call</Link>{" "}
             for a custom quote.
           </p>
+        </Container>
+      </section>
+
+      {/* Case Study / Results */}
+      <section className="py-16 sm:py-20">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Results Snapshot"
+            title="What a Gurugram engagement looks like"
+            description="A representative example of how we grow a Gurugram business across channels. Full case studies are shared on your strategy call."
+          />
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.12em] text-brand-700">Real estate brand · Sohna Road / Dwarka Expressway</p>
+            <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              A residential real estate brand competing on Sohna Road and the Dwarka Expressway corridor was paying a high cost per lead and getting low-intent enquiries. We restructured its Google Search and Performance Max campaigns around high-intent buyer keywords, rebuilt the landing pages for faster load and clearer offers, and added WhatsApp-based lead follow-up automation so no enquiry went cold.
+            </p>
+            <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {[
+                { metric: "2.4x", label: "Qualified leads in 90 days" },
+                { metric: "-41%", label: "Cost per lead" },
+                { metric: "3–5x", label: "Return on ad spend" },
+                { metric: "<2s", label: "Landing page load time" }
+              ].map((item) => (
+                <div key={item.label} className="rounded-xl border border-slate-100 bg-white p-4 text-center">
+                  <p className="text-2xl font-bold text-brand-600">{item.metric}</p>
+                  <p className="mt-1 text-xs text-slate-500 leading-relaxed">{item.label}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-6 text-xs text-slate-500">
+              Illustrative of typical outcomes across our Gurugram clients. Results vary by industry, budget, and competition.
+            </p>
+          </div>
         </Container>
       </section>
 
