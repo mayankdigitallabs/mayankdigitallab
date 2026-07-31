@@ -16,6 +16,9 @@ interface BlogClientProps {
          Use the same Pexels photo ID that was chosen for the blog's HTML hero image.
          Do NOT let any blog fall through to DEFAULT_COVER: add the entry before publishing. */
 const coverImages: Record<string, string> = {
+  // Man working on marketing laptop - Digital Marketing Complete Guide 2026
+  "digital-marketing-complete-guide-2026":
+    "https://images.pexels.com/photos/7567236/pexels-photo-7567236.jpeg?auto=compress&cs=tinysrgb&w=800",
   // Beginner workspace with laptop - How to Use Claude AI Beginner Guide
   "how-to-use-claude-ai-beginners-guide":
     "https://images.pexels.com/photos/5793947/pexels-photo-5793947.jpeg?auto=compress&cs=tinysrgb&w=800",
