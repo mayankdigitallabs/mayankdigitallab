@@ -13,6 +13,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "digital-marketing-complete-guide-2026",
+    title: "Digital Marketing Complete Guide 2026: Strategy, Channels & Costs",
+    description: "Digital marketing complete guide 2026: what it is, core channels (SEO, social, ads, email), how to build a strategy, India budgets, and how to measure ROI.",
+    date: "2026-07-31",
+    category: "Digital Marketing",
+    readTime: "9 min read",
+    keywords: ["digital marketing guide 2026", "digital marketing india", "digital marketing strategy", "digital marketing channels", "digital marketing cost india"],
+    featured: true,
+    published: true,
+  },
+  {
     slug: "how-to-use-claude-ai-beginners-guide",
     title: "How to Use Claude AI: Complete Beginner's Guide",
     description: "How to use Claude AI in 2026: account setup, chat basics, prompt patterns, projects, file uploads, image input. Beginner's guide for non-technical users.",
