@@ -24,14 +24,6 @@ interface Props {
 export function BlogPostLayout({ post, html }: Props) {
   const allPosts = getAllBlogPosts();
 
-  /* Categories with counts */
-  const categoryCounts = Array.from(
-    allPosts.reduce((map, p) => {
-      map.set(p.category, (map.get(p.category) ?? 0) + 1);
-      return map;
-    }, new Map<string, number>())
-  ).sort((a, b) => b[1] - a[1]);
-
   /* Recent posts (exclude current, newest first) */
   const recentPosts = allPosts
     .filter((p) => p.slug !== post.slug)
@@ -449,21 +441,6 @@ export function BlogPostLayout({ post, html }: Props) {
         {/* ── Right Sidebar ── */}
         <aside className="bpl-sidebar" style={{ minWidth: 0 }}>
           <div className="bpl-sidebar-sticky">
-
-            {/* Categories */}
-            <div className="bpl-sidebar-card">
-              <span className="bpl-sidebar-title">Category</span>
-              {categoryCounts.map(([cat, count]) => (
-                <Link
-                  key={cat}
-                  href="/blog"
-                  className={`bpl-cat-link${cat === post.category ? " bpl-cat-active" : ""}`}
-                >
-                  <span>{cat}</span>
-                  <span className="bpl-cat-count">{count}</span>
-                </Link>
-              ))}
-            </div>
 
             {/* Recent Posts */}
             {recentPosts.length > 0 && (
