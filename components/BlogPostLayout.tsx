@@ -24,12 +24,6 @@ interface Props {
 export function BlogPostLayout({ post, html }: Props) {
   const allPosts = getAllBlogPosts();
 
-  /* Recent posts (exclude current, newest first) */
-  const recentPosts = allPosts
-    .filter((p) => p.slug !== post.slug)
-    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
-    .slice(0, 4);
-
   /* Related posts (same category first, then others) */
   const relatedPosts = [
     ...allPosts.filter(
@@ -441,29 +435,6 @@ export function BlogPostLayout({ post, html }: Props) {
         {/* ── Right Sidebar ── */}
         <aside className="bpl-sidebar" style={{ minWidth: 0 }}>
           <div className="bpl-sidebar-sticky">
-
-            {/* Recent Posts */}
-            {recentPosts.length > 0 && (
-              <div className="bpl-sidebar-card">
-                <span className="bpl-sidebar-title">Recent Posts</span>
-                {recentPosts.map((p) => (
-                  <Link key={p.slug} href={`/blog/${p.slug}`} className="bpl-recent-item">
-                    <img
-                      src={getCoverImage(p.slug, 400)}
-                      alt={p.title}
-                      width={64}
-                      height={64}
-                      className="bpl-recent-thumb"
-                      loading="lazy"
-                    />
-                    <div>
-                      <div className="bpl-recent-title">{p.title}</div>
-                      <div className="bpl-recent-date">{formatDate(p.date)}</div>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            )}
 
             {/* CTA box */}
             <div className="bpl-cta-card">
