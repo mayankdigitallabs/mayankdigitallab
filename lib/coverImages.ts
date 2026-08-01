@@ -4,7 +4,7 @@
 
 export const coverImages: Record<string, string> = {
   "digital-marketing-complete-guide-2026":
-    "https://images.pexels.com/photos/7567236/pexels-photo-7567236.jpeg?auto=compress&cs=tinysrgb",
+    "https://images.pexels.com/photos/7688439/pexels-photo-7688439.jpeg?auto=compress&cs=tinysrgb",
   "what-is-mcp-model-context-protocol":
     "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb",
   "ai-dealer-intelligence-system":
