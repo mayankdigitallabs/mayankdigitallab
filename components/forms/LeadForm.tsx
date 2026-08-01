@@ -1,6 +1,7 @@
 ﻿"use client";
 
 import { FormEvent, useMemo, useState, useRef } from "react";
+import { useRouter } from "next/navigation";
 import mixpanel from "mixpanel-browser";
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
@@ -13,6 +14,7 @@ type LeadFormProps = {
 const serviceOptions = ["Web Dev", "SEO", "Social Media", "Ads", "Email Marketing", "Branding", "Other"];
 
 export function LeadForm({ compact = false }: LeadFormProps) {
+  const router = useRouter();
   const [selectedServices, setSelectedServices] = useState<string[]>([]);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
@@ -93,6 +95,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
     form.reset();
     setSelectedServices([]);
     setErrors({});
+    router.push("/thank-you");
   }
 
   function toggleService(service: string) {
