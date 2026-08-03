@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184370/pexels-photo-3184370.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/792381/pexels-photo-792381.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Alwar Sariska tourism dairy auto parts Rajasthan",
+        alt: "Bengal tiger, the species that draws wildlife tourists to Sariska Tiger Reserve near Alwar",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Alwar for Sariska Tiger Reserve tourism, dairy supply chain, and auto parts manufacturing. SEO and Google Ads to grow your Alwar business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184370/pexels-photo-3184370.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/792381/pexels-photo-792381.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
