@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184469/pexels-photo-3184469.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Almora Uttarakhand" }],
+    images: [{ url: "https://images.pexels.com/photos/30967068/pexels-photo-30967068.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Himalayan snow peaks over a Kumaon hill town near Almora, Uttarakhand" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Almora 2026", description: "Digital marketing for Almora heritage homestays, Bal Mithai brands and Kumaon SMBs. SEO for 2026.", images: ["https://images.pexels.com/photos/3184469/pexels-photo-3184469.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Almora 2026", description: "Digital marketing for Almora heritage homestays, Bal Mithai brands and Kumaon SMBs. SEO for 2026.", images: ["https://images.pexels.com/photos/30967068/pexels-photo-30967068.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
