@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3597338/pexels-photo-3597338.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/10456959/pexels-photo-10456959.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Amritsar — Golden Temple tourism NRI market",
+        alt: "The Golden Temple in Amritsar illuminated at night, reflected in the sarovar",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Amritsar for Golden Temple tourism, NRI-focused brands, and textile businesses. SEO and Google Ads to reach international visitors in 2026.",
     images: [
-      "https://images.pexels.com/photos/3597338/pexels-photo-3597338.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/10456959/pexels-photo-10456959.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
