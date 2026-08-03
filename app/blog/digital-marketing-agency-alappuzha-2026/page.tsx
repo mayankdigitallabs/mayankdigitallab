@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184439/pexels-photo-3184439.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/35347829/pexels-photo-35347829.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Alappuzha houseboat operators Vembanad backwaters Kerala",
+      alt: "Houseboat cruising the Vembanad backwaters near Alappuzha, Kerala",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Alappuzha 2026",
     description: "Digital marketing for Alappuzha houseboat operators, beach hotels and coir exporters. SEO and Google Ads to grow your Alappuzha business fast in 2026.",
-    images: ["https://images.pexels.com/photos/3184439/pexels-photo-3184439.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/35347829/pexels-photo-35347829.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
