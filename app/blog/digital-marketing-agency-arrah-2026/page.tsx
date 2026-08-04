@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184459/pexels-photo-3184459.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Arrah Bihar" }],
+    images: [{ url: "https://images.pexels.com/photos/20217102/pexels-photo-20217102.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Workers drying rice grain at a mill in eastern India, representing Arrah's Bhojpur rice trade" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Arrah 2026", description: "Digital marketing for Arrah agri-traders, coaching and Bhojpur belt SMBs. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/3184459/pexels-photo-3184459.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Arrah 2026", description: "Digital marketing for Arrah agri-traders, coaching and Bhojpur belt SMBs. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/20217102/pexels-photo-20217102.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
