@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184369/pexels-photo-3184369.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8246743/pexels-photo-8246743.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Bhilwara synthetic textiles polyester yarn powerloom Rajasthan",
+        alt: "Textile production line with thread spools in an Indian factory, representing Bhilwara's textile industry",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Bhilwara for synthetic textiles, polyester yarn exports, and powerloom businesses. SEO and Google Ads to grow your Bhilwara business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184369/pexels-photo-3184369.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8246743/pexels-photo-8246743.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
