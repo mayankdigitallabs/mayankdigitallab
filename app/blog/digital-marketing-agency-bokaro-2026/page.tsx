@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3736110/pexels-photo-3736110.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Bokaro - Mayank Digital Labs",
+        alt: "Workers managing molten metal at a steel plant, representing Bokaro's SAIL Steel City economy",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Bokaro 2026",
     description: "Digital marketing agency in Bokaro Steel City. SEO, website development, Google Ads & AI automation for local businesses in Bokaro, Jharkhand. Call now.",
-    images: ["https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/3736110/pexels-photo-3736110.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
