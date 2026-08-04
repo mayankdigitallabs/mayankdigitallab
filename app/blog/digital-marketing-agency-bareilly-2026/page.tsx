@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/20317202/pexels-photo-20317202.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Bareilly furniture floriculture UP",
+      alt: "Farmers harvesting flowers in a rural Indian field, representing Bareilly's floriculture economy",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bareilly 2026 - Furniture City",
     description: "Digital marketing agency in Bareilly for furniture exports, floriculture, and bamboo products. SEO and Google Ads to grow your Bareilly business in 2026.",
-    images: ["https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/20317202/pexels-photo-20317202.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
