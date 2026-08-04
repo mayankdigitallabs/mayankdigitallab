@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184444/pexels-photo-3184444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/32325794/pexels-photo-32325794.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Asansol coal mining IISCO steel railway tier-2 healthcare West Bengal",
+      alt: "Aerial view of an open-pit coal mining operation, representing Asansol's Eastern Coalfields belt",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Asansol 2026",
     description: "Digital marketing for Asansol steel plants, coal mining firms, and tier-2 healthcare brands. SEO and Google Ads to grow your Asansol business in 2026.",
-    images: ["https://images.pexels.com/photos/3184444/pexels-photo-3184444.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/32325794/pexels-photo-32325794.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
