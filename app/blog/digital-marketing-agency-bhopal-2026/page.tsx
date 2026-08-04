@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184374/pexels-photo-3184374.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/37245905/pexels-photo-37245905.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Bhopal IT firms government contractors tourism",
+      alt: "Boats on Upper Lake, Bhopal, with the city skyline in the background",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bhopal 2026",
     description: "Digital marketing agency in Bhopal for IT firms, government contractors, and tourism businesses. SEO, Google Ads, and web development for Bhopal in 2026.",
-    images: ["https://images.pexels.com/photos/3184374/pexels-photo-3184374.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/37245905/pexels-photo-37245905.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
