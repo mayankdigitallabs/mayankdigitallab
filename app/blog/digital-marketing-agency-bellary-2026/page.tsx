@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184410/pexels-photo-3184410.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/31721779/pexels-photo-31721779.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Bellary, iron ore mining Karnataka",
+        alt: "Open-pit iron ore mine with haul trucks, representing Bellary's mining economy",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing for Bellary iron ore, mining supply chain, and steel businesses. SEO, Google Ads, and lead generation for Ballari companies in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184410/pexels-photo-3184410.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/31721779/pexels-photo-31721779.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
