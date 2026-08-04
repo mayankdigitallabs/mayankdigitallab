@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184408/pexels-photo-3184408.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8956313/pexels-photo-8956313.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Belgaum Belagavi Karnataka, auto components and sugar industry hub",
+        alt: "CNC milling machine cutting metal, representing Belgaum's auto component manufacturing cluster",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Belgaum for auto part makers, sugar mills, and growing IT firms. SEO and Google Ads to grow your Belagavi business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184408/pexels-photo-3184408.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8956313/pexels-photo-8956313.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
