@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184366/pexels-photo-3184366.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/9965706/pexels-photo-9965706.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Bikaner bhujia namkeen brands camel wool Rajasthan",
+        alt: "Junagarh Fort facade in Bikaner, Rajasthan under a clear blue sky",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Bikaner for Bikaner bhujia brands, camel wool textiles, and salt production. SEO and Google Ads to grow your Bikaner business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184366/pexels-photo-3184366.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/9965706/pexels-photo-9965706.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
