@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184386/pexels-photo-3184386.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/9455189/pexels-photo-9455189.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Aurangabad Ajanta Ellora tourism Bajaj Auto DMIC",
+      alt: "The rock-cut Kailasa Temple at Ellora Caves near Aurangabad, a UNESCO World Heritage Site",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Aurangabad 2026: SEO & Ads",
     description: "Digital marketing agency in Aurangabad for Ajanta-Ellora tourism, Bajaj Auto suppliers and DMIC firms. SEO, Google Ads and marketing automation in 2026.",
-    images: ["https://images.pexels.com/photos/3184386/pexels-photo-3184386.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/9455189/pexels-photo-9455189.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
