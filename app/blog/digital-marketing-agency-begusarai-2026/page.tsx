@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184458/pexels-photo-3184458.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Begusarai Bihar" }],
+    images: [{ url: "https://images.pexels.com/photos/4883682/pexels-photo-4883682.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Industrial refinery with pipes and towers, representing Begusarai's Barauni Refinery economy" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Begusarai 2026", description: "Digital marketing for Begusarai refinery vendors, fertilizer suppliers and traders. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/3184458/pexels-photo-3184458.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Begusarai 2026", description: "Digital marketing for Begusarai refinery vendors, fertilizer suppliers and traders. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/4883682/pexels-photo-4883682.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
