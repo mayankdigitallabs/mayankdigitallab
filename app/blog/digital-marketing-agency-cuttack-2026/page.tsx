@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184449/pexels-photo-3184449.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/15955332/pexels-photo-15955332.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Cuttack Tarakasi silver filigree textile mills food processors Odisha",
+      alt: "Artisan working with silver and flame to craft handmade filigree jewelry, representing Cuttack's Tarakasi silver craft",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Cuttack 2026",
     description: "Digital marketing for Cuttack silver filigree showrooms, textile mills, food processors, and government suppliers. SEO and Google Ads for 2026 growth.",
-    images: ["https://images.pexels.com/photos/3184449/pexels-photo-3184449.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/15955332/pexels-photo-15955332.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
