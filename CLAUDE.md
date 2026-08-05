@@ -331,7 +331,7 @@ Max 60 words. Plain English. Directly answers the main keyword query.
 
 ```html
 <section class="mdl-author-box">
-  <img src="/mayank-headshot.jpg" alt="Mayank Kumar Prajapati — Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
+  <img src="/mayank-digital-labs-logo.svg" alt="Mayank Kumar Prajapati — Founder, Mayank Digital Labs" width="80" height="80" loading="lazy" />
   <div class="mdl-author-content">
     <h4>Written by Mayank Kumar Prajapati</h4>
     <p class="mdl-author-title">Founder, Mayank Digital Labs</p>
@@ -609,7 +609,7 @@ git push origin main
 ```
 
 ```bash
-node -e "require('fs').copyFileSync('data/[slug].html', 'C:/Users/Lenovo/Music/[slug].html')"
+node -e "require('fs').copyFileSync('data/[slug].html', 'C:/Users/Mayank/Music/[slug].html')"
 ```
 
 ---
@@ -669,8 +669,6 @@ Drop confirmed? Check in order:
 | City T3 + T4 | 2–3 per week |
 | City T2 | 1 per week (service page format) |
 | City T1 | Skip |
-
-**Stop rule:** If a category has 50+ blogs and <5 driving traffic, stop creating new ones in that category.
 
 ---
 
