@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184470/pexels-photo-3184470.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Dharamsala Himachal Pradesh" }],
+    images: [{ url: "https://images.pexels.com/photos/37248324/pexels-photo-37248324.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Scenic view of snow-capped Himalayan mountains in Dharamshala, Himachal Pradesh" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Dharamsala 2026", description: "Digital marketing for Dharamsala McLeodganj hotels, Tibetan tourism and yoga retreats. SEO for 2026.", images: ["https://images.pexels.com/photos/3184470/pexels-photo-3184470.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Dharamsala 2026", description: "Digital marketing for Dharamsala McLeodganj hotels, Tibetan tourism and yoga retreats. SEO for 2026.", images: ["https://images.pexels.com/photos/37248324/pexels-photo-37248324.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
