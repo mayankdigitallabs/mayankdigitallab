@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Salesforce vs Zoho CRM for Small Business 2026",
     description: "Salesforce vs Zoho CRM for small business 2026: compare pricing, features, and automation. Find which CRM saves you money and helps you close more deals fast.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-small-business-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
