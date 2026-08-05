@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Best Website Development Company in Delhi NCR 2026",
     description: "Find the best website development company in Delhi NCR. What to check, top services, and how to get results in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/website-development-company-delhi-ncr-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
