@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3182795/pexels-photo-3182795.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/35097920/pexels-photo-35097920.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Gorakhpur - Mayank Digital Labs",
+        alt: "Ancient North Indian temple architecture with a tall shikhara tower, reflecting the temple heritage central to Gorakhpur's pilgrimage economy",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Gorakhpur 2026",
     description: "Best digital marketing agency in Gorakhpur for SEO, Google Ads, website development & AI automation. Grow your Gorakhpur business online in 2026. Call now.",
-    images: ["https://images.pexels.com/photos/3182795/pexels-photo-3182795.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/35097920/pexels-photo-35097920.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
