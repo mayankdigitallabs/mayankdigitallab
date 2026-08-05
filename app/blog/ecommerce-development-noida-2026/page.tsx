@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "E-Commerce Development Noida 2026: Launch Fast",
     description: "E-commerce development in Noida 2026: compare platforms, real costs, and must-have features to get a clear plan and launch your online store successfully.",
     url: "https://www.mayankdigitallabs.in/blog/ecommerce-development-noida-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
