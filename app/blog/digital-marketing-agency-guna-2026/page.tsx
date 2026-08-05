@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184382/pexels-photo-3184382.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/38740387/pexels-photo-38740387.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Guna MP agri traders and pharma",
+      alt: "Vast green soybean field under a cloudy sky, representing Guna's soybean and wheat trading economy",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Guna MP 2026",
     description: "Digital marketing agency in Guna MP for agricultural traders, pharma firms, and local businesses. SEO and Google Ads to grow your Guna business in 2026.",
-    images: ["https://images.pexels.com/photos/3184382/pexels-photo-3184382.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/38740387/pexels-photo-38740387.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
