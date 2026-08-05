@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184391/pexels-photo-3184391.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/33374893/pexels-photo-33374893.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Dhule textile hosiery dal mill NH3 trade",
+      alt: "Variety of grains and pulses displayed in a market, representing Dhule's dal and pulse processing trade",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Dhule 2026",
     description: "Digital marketing agency in Dhule for textile, hosiery, dal mill, and NH3 trade corridor businesses. SEO, Google Ads, and web development for Dhule in 2026.",
-    images: ["https://images.pexels.com/photos/3184391/pexels-photo-3184391.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/33374893/pexels-photo-33374893.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
