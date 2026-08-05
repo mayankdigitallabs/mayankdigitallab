@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites: no fluff, just honest numbers.",
     url: "https://www.mayankdigitallabs.in/blog/website-cost-gurugram-2025",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

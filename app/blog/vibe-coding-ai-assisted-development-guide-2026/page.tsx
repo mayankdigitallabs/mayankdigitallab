@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "What is Vibe Coding? AI-Assisted Development Guide 2026",
     description: "Vibe coding lets you build real software in plain English - no coding needed. Learn how it works, the best AI tools, and who should start using it 2026.",
     url: "https://www.mayankdigitallabs.in/blog/vibe-coding-ai-assisted-development-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

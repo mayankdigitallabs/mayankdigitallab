@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "What is CRM Automation? Time-Saving Guide 2026",
     description: "CRM automation explained - how it works, what tasks it automates & which tools save 10+ hours/week.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-crm-automation-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

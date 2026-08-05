@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description:
       "Discover the best free SEO tools for beginners in 2026. Simple tools to check rankings, fix your website, and get more Google traffic - no paid subscription needed.",
     url: "https://www.mayankdigitallabs.in/blog/best-free-seo-tools-beginners-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

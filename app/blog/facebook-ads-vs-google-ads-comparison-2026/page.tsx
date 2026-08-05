@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Facebook Ads vs Google Ads: Complete Comparison Guide 2026",
     description: "Facebook Ads vs Google Ads: which delivers better ROI in 2026? Full cost, targeting, and results comparison to help you choose the right platform fast.",
     url: "https://www.mayankdigitallabs.in/blog/facebook-ads-vs-google-ads-comparison-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

@@ -19,7 +19,7 @@ export function generateMetadata(): Metadata {
       title: "What is MCP (Model Context Protocol)? 2026 Guide",
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab",
+      siteName: "Mayank Digital Labs",
       locale: "en_US",
       images: [
         {

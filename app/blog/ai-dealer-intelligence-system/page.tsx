@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "AI Dealer Intelligence System: B2B Guide 2026",
     description: "Build an AI dealer intelligence system: dealer scoring, WhatsApp automation, Google Sheets pipeline for global B2B manufacturers. Complete guide 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ai-dealer-intelligence-system",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI dealer intelligence system: business team building automation pipeline" }],

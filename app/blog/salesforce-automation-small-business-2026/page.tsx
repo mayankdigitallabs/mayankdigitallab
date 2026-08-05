@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Salesforce Automation for Small Business 2026",
     description: "Salesforce automation for small business in 2026: what it does, real costs, top features, and whether it beats cheaper CRM alternatives. Honest review here.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-automation-small-business-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

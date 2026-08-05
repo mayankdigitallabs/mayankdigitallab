@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Salesforce to Zoho CRM Migration: Cost & Guide 2026",
     description: "Salesforce vs Zoho CRM 2026: honest comparison of features, pricing, automation, and support. Find the right CRM for your business size and budget quickly.",
     url: "https://www.mayankdigitallabs.in/blog/salesforce-vs-zoho-crm-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

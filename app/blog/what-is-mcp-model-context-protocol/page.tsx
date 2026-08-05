@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "What is MCP (Model Context Protocol)? Complete Guide 2026",
     description: "Learn what MCP (Model Context Protocol) is, how it works, and 20 real-world use cases. Step-by-step setup guide with code examples for developers in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "What is MCP Model Context Protocol: AI circuit board illustration" }],

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Zoho Automation for Business: Save 15+ Hours/Week 2026",
     description: "Zoho automation business guide 2026: automate emails, invoices, and leads step by step. Save 15 plus hours per week starting today with real-world examples.",
     url: "https://www.mayankdigitallabs.in/blog/zoho-automation-business-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

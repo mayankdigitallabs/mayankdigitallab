@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Zoho CRM Automation for Small Business 2026",
     description: "Zoho CRM automation for small business 2026: set up workflows, auto-follow-ups, and save 10 plus hours per week. Step-by-step guide for absolute beginners.",
     url: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
