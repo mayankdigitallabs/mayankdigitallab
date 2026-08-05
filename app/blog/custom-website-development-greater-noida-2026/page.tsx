@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Custom Website Dev Greater Noida 2026 - Guide",
     description: "Custom website development in Greater Noida: what it means, why it beats templates, real costs, and how to hire the right developer for your project in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/custom-website-development-greater-noida-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

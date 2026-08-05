@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Web Developer South Delhi 2026 - Hiring Guide",
     description: "Web developer in South Delhi: this 2026 guide covers pricing, tech stacks, red flags, and how to hire the right developer for your project fast and smart.",
     url: "https://www.mayankdigitallabs.in/blog/web-developer-south-delhi-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
