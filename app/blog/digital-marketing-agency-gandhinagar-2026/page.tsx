@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184400/pexels-photo-3184400.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/19570444/pexels-photo-19570444.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Gandhinagar — GIFT City fintech and Gujarat capital business hub",
+        alt: "Modern glass office towers in an urban downtown district, representing the institutional business environment of Gandhinagar's GIFT City",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing in Gandhinagar for GIFT City fintechs, IT firms, and government suppliers. SEO and Google Ads to grow your Gandhinagar business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184400/pexels-photo-3184400.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/19570444/pexels-photo-19570444.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
