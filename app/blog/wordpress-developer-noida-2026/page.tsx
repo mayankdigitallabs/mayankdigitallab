@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "WordPress Developer in Noida 2026 - Hire Guide & Costs",
     description: "Find the best WordPress developer in Noida. Learn what to check, how much to pay, and get your site built right in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/wordpress-developer-noida-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
