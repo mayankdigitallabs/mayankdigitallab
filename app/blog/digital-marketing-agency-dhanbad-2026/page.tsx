@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184460/pexels-photo-3184460.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Dhanbad Jharkhand" }],
+    images: [{ url: "https://images.pexels.com/photos/2892618/pexels-photo-2892618.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Aerial view of a large open-pit coal mine with terraced excavation, representing Dhanbad's BCCL coal mining economy" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Dhanbad 2026", description: "Digital marketing for Dhanbad BCCL vendors, IIT-ISM coaching and Coal Capital businesses. SEO for 2026.", images: ["https://images.pexels.com/photos/3184460/pexels-photo-3184460.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Dhanbad 2026", description: "Digital marketing for Dhanbad BCCL vendors, IIT-ISM coaching and Coal Capital businesses. SEO for 2026.", images: ["https://images.pexels.com/photos/2892618/pexels-photo-2892618.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
