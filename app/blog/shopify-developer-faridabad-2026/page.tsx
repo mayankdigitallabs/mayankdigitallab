@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Shopify Developer in Faridabad 2026 - Launch Your Store Fast",
     description: "Shopify developer in Faridabad: what they build, how much they charge, and how to launch your successful online store fast and smart in 2026. Full guide.",
     url: "https://www.mayankdigitallabs.in/blog/shopify-developer-faridabad-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
