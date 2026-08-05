@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "Claude Mythos: Anthropic's most powerful AI - it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/what-is-claude-mythos-ai-security-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

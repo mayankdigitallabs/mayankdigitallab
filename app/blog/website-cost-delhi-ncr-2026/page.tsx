@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Website Cost in Delhi NCR 2026 - Complete Price Breakdown",
     description: "What does a website cost in Delhi NCR in 2026? Full price breakdown for basic sites, e-commerce, and custom apps. Know exactly what to budget before hiring.",
     url: "https://www.mayankdigitallabs.in/blog/website-cost-delhi-ncr-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

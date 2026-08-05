@@ -23,10 +23,10 @@ export async function generateMetadata({ params }: { params: Promise<BlogPagePar
   }
 
   return {
-    title: `${post.title} | Mayank Digital Lab`,
+    title: post.title,
     description: post.description,
-    keywords: post.keywords ?? [post.title, "Mayank Digital Lab", "AI blog"],
-    authors: [{ name: "Mayank Digital Lab" }],
+    keywords: post.keywords ?? [post.title, "Mayank Digital Labs", "AI blog"],
+    authors: [{ name: "Mayank Kumar Prajapati" }],
     alternates: {
       canonical: `${siteConfig.domain}/blog/${post.slug}`
     },
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<BlogPagePar
       title: post.title,
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab"
+      siteName: "Mayank Digital Labs"
     },
     twitter: {
       card: "summary_large_image",

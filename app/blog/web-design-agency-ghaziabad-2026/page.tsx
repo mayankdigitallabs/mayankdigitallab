@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Web Design Agency in Ghaziabad 2026 - Complete Hiring Guide",
     description: "Find the best web design agency in Ghaziabad. Services, costs, and tips for hiring right in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/web-design-agency-ghaziabad-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

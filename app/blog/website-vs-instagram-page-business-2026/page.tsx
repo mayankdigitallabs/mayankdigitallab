@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Website vs Instagram: Which Is Better? (2026)",
     description: "Website vs Instagram page for your business in 2026: compare ownership, SEO, sales, and reach. See which platform grows your business faster - choose wisely.",
     url: "https://www.mayankdigitallabs.in/blog/website-vs-instagram-page-business-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "Best AI tools for developers in 2026: compare GitHub Copilot, Cursor, Tabnine, and more. Practical guide to choose the right coding assistant.",
     url: "https://www.mayankdigitallabs.in/blog/best-ai-tools-for-developers-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

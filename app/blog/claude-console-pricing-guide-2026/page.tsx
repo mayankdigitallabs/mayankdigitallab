@@ -19,7 +19,7 @@ export function generateMetadata(): Metadata {
       title: post.title,
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Lab",
+      siteName: "Mayank Digital Labs",
       locale: "en_US",
       images: [
         {

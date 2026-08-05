@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Gurugram Business SEO Guide 2026: Top 5 Reasons",
     description: "Top 5 reasons your Gurugram business needs SEO in 2026. Local SEO drives real customers, beats top competitors, and grows your revenue fast - start now.",
     url: "https://www.mayankdigitallabs.in/blog/gurugram-business-seo-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [

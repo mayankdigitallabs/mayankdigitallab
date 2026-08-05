@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Complete SEO Guide 2026: Rank #1 on Google",
     description: "Master SEO in 2026 with this complete step-by-step guide covering keyword research, on-page, technical, and off-page SEO strategies.",
     url: "https://www.mayankdigitallabs.in/blog/complete-seo-guide-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Complete SEO guide 2026: analytics dashboard showing ranking data" }],
