@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181517/pexels-photo-1181517.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/18852964/pexels-photo-18852964.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Gaya Bihar - Mayank Digital Labs",
+        alt: "Woman performing Chhath Puja riverside ritual offerings, a Bihar tradition reflecting Gaya's pilgrimage economy",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Gaya 2026",
     description: "Digital marketing agency in Gaya, Bihar. SEO, website development, Google Ads & social media marketing for local businesses in Gaya. Free consultation.",
-    images: ["https://images.pexels.com/photos/1181517/pexels-photo-1181517.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/18852964/pexels-photo-18852964.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
