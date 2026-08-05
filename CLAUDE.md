@@ -228,6 +228,8 @@ Must contain:
 
 `timeRequired` mapping: 250 words = 1 min (PT5M, PT8M, PT12M, etc.)
 
+**JSON-LD must live inside `data/[slug].html`** as a `<script type="application/ld+json">` block, per the FILE 1 structure order below — not generated inside `page.tsx` via a `jsonLd` object + `dangerouslySetInnerHTML`. A few older blogs (found: `seo-services-india-pricing-guide-2026`, since fixed) built it in `page.tsx` instead; move it into the HTML file when you touch one of these for consistency and so the standard grep-based audits (author schema, logo path, etc.) actually find it.
+
 ---
 
 ## BREADCRUMB
@@ -652,6 +654,8 @@ Refresh any blog where impressions >= 200 and CTR < 0.5%:
 | /blog/n8n-mcp-guide-2026 | 🟡 0.19% CTR, 1,066 imp |
 | /blog/claude-mcp-shopify-wordpress-connector-guide-2026 | 🟡 0.27% CTR, 751 imp |
 | /blog/deploy-wordpress-vercel-guide-2026 | 🟡 0.67% CTR, 748 imp |
+
+**Second signal — internal read counter (not GSC):** the site tracks real pageviews independently of Search Console, via `/api/views/[slug]` backed by Upstash Redis (see [lib/views.ts](../lib/views.ts), key `blog:views:{slug}`). This is what renders as the "N reads" eye-icon badge on `/blog` cards and on each post ([components/ViewCounter.tsx](../components/ViewCounter.tsx)). It measures actual visits, not search impressions, so it catches blogs GSC data might not flag (e.g. thin/stub content nobody reads even if it gets a few impressions). To pull current counts for every blog and sort by lowest-read: `POST https://www.mayankdigitallabs.in/api/views` with `{"slugs": [...]}` (public endpoint, no auth) returns `{"counts": {slug: n}}`. Cross-reference against `data/blogs.ts` `showInListing !== false` (excludes hidden city pages) and `date` (skip anything published in the last ~15 days — too new to have earned traffic yet) before treating a low count as a real problem.
 
 ---
 
