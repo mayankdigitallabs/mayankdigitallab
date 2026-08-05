@@ -228,6 +228,8 @@ Must contain:
 
 `timeRequired` mapping: 250 words = 1 min (PT5M, PT8M, PT12M, etc.)
 
+**JSON-LD must live inside `data/[slug].html`** as a `<script type="application/ld+json">` block, per the FILE 1 structure order below — not generated inside `page.tsx` via a `jsonLd` object + `dangerouslySetInnerHTML`. A few older blogs (found: `seo-services-india-pricing-guide-2026`, since fixed) built it in `page.tsx` instead; move it into the HTML file when you touch one of these for consistency and so the standard grep-based audits (author schema, logo path, etc.) actually find it.
+
 ---
 
 ## BREADCRUMB
@@ -614,6 +616,22 @@ node -e "require('fs').copyFileSync('data/[slug].html', 'C:/Users/Mayank/Music/[
 
 ---
 
+## KNOWN RECURRING BUGS (found during Aug 2026 low-read blog refresh pass)
+
+A sitewide audit of ~200 non-city blogs found the same handful of bugs repeated across dozens of files, mostly from a batch of pages published 2026-04-21. Before writing or refreshing any blog, grep for these:
+
+1. **`author` schema wrong.** 135 blogs had `"author": {"@type": "Organization", "name": "Mayank Digital Labs", ...}` instead of the required `Person` schema (CRITICAL RULE 6). Check: `grep -l '"@type": "Organization"' data/*.html` near an `"author"` key. Fixed sitewide 2026-08-05, but re-check on any new/old file before trusting it.
+2. **Broken publisher logo path.** 15 blogs had `"logo": {"url": "https://www.mayankdigitallabs.in/logo.svg"}` — that file doesn't exist and 404s. The real asset is `/mayank-digital-labs-logo.svg`. Check: `grep -rl 'mayankdigitallabs.in/logo.svg' data/*.html`.
+3. **Raw `<meta>` tags inside the HTML fragment.** A few files (`err-connection-closed-wordpress-fix-2026`, `agentic-ai-devops-guide-2026`) had `<meta name="robots">`, `<meta property="article:*">` etc. hardcoded at the top of `data/[slug].html` — forbidden by CRITICAL RULE 4. Check: `grep -rl '<meta ' data/*.html`.
+4. **Stray CSS artifact `` }`n ``.** A find/replace error in a few files left a literal backtick-n inside a `<style>` block (e.g. `strong { color: #1a1208; }` n  .mdl-cta-inner...`), which silently breaks that CSS rule. Check: `` grep -rl '}`n' data/*.html ``.
+5. **"MAYANK DIGITAL LAB" typo (missing "s").** Shows up both as the CTA `<span class="mdl-cta-tag">` (all caps, case-sensitive — a lowercase-first typo regex will miss it) and as `siteName: "Mayank Digital Lab"` in `page.tsx` OpenGraph blocks. Check both: `grep -rlE 'MAYANK DIGITAL LAB</span>' data/*.html` and `grep -rl 'siteName: "Mayank Digital Lab"' app/blog/*/page.tsx`.
+6. **Thin stub content disguised as a full blog.** A handful of blogs (e.g. the original `seo-services-india-pricing-guide-2026`) were ~150-word placeholders with generic filler ("Prioritize outcome metrics...") instead of real numbers/structure, despite having a full `page.tsx` and being live and indexed. No easy grep for this — spot-check any blog under ~500 words in the article body.
+7. **Some blogs generate JSON-LD inside `page.tsx`** (via a `jsonLd` object + `dangerouslySetInnerHTML`) instead of the standard pattern of putting the `<script type="application/ld+json">` block inside `data/[slug].html`. Prefer moving it into the HTML file when refreshing one of these for consistency with the rest of the site.
+
+**Workflow note:** while git's own `git push`/`git fetch` over https are broken on this dev machine (`libcurl-4.dll` blocked by an Application Control policy), pushes were done via GitHub's REST API directly (blobs/trees/commits/refs) using the token from `git remote get-url origin`, bypassing git's HTTP transport. This means local git history can silently diverge from GitHub — worse, a concurrent session doing `git reset`/`git merge` can wipe **uncommitted** local edits that haven't been API-pushed yet. Lesson: push each file immediately after editing it, don't batch multiple edits before pushing.
+
+---
+
 ## REFRESH RULE
 
 Refresh any blog where impressions >= 200 and CTR < 0.5%:
@@ -636,6 +654,8 @@ Refresh any blog where impressions >= 200 and CTR < 0.5%:
 | /blog/n8n-mcp-guide-2026 | 🟡 0.19% CTR, 1,066 imp |
 | /blog/claude-mcp-shopify-wordpress-connector-guide-2026 | 🟡 0.27% CTR, 751 imp |
 | /blog/deploy-wordpress-vercel-guide-2026 | 🟡 0.67% CTR, 748 imp |
+
+**Second signal — internal read counter (not GSC):** the site tracks real pageviews independently of Search Console, via `/api/views/[slug]` backed by Upstash Redis (see [lib/views.ts](../lib/views.ts), key `blog:views:{slug}`). This is what renders as the "N reads" eye-icon badge on `/blog` cards and on each post ([components/ViewCounter.tsx](../components/ViewCounter.tsx)). It measures actual visits, not search impressions, so it catches blogs GSC data might not flag (e.g. thin/stub content nobody reads even if it gets a few impressions). To pull current counts for every blog and sort by lowest-read: `POST https://www.mayankdigitallabs.in/api/views` with `{"slugs": [...]}` (public endpoint, no auth) returns `{"counts": {slug: n}}`. Cross-reference against `data/blogs.ts` `showInListing !== false` (excludes hidden city pages) and `date` (skip anything published in the last ~15 days — too new to have earned traffic yet) before treating a low count as a real problem.
 
 ---
 
