@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184406/pexels-photo-3184406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/38524183/pexels-photo-38524183.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Dharwad Karnataka, education city with Karnataka University and Dharwad pedha",
+        alt: "Assorted traditional Indian sweets on display in a shop, representing Dharwad's GI-tagged pedha confectionery trade",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Dharwad for educational institutions, Dharwad pedha businesses, and agri firms. SEO and Google Ads to grow your business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184406/pexels-photo-3184406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/38524183/pexels-photo-38524183.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
