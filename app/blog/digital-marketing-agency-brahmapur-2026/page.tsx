@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184451/pexels-photo-3184451.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/10317113/pexels-photo-10317113.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Brahmapur Berhampur Berhampuri silk Phoda Kumbha cashew Ganjam Odisha",
+      alt: "Close-up of a traditional silk saree with intricate woven patterns, representing Brahmapur's Berhampuri silk industry",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Brahmapur 2026",
     description: "Digital marketing for Brahmapur Berhampuri silk weavers, cashew processors, handloom exporters, and Ganjam retailers. SEO and Google Ads for 2026 growth.",
-    images: ["https://images.pexels.com/photos/3184451/pexels-photo-3184451.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/10317113/pexels-photo-10317113.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
