@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184409/pexels-photo-3184409.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/32399719/pexels-photo-32399719.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Davangere, business team central Karnataka",
+        alt: "Textile factory workers operating a power loom machine, representing Davangere's power loom and cotton trade economy",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing for Davangere textile mills, power loom units, and cotton traders. SEO, Google Ads, social media to grow your Davangere business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184409/pexels-photo-3184409.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32399719/pexels-photo-32399719.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
