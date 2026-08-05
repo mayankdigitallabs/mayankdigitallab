@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Best Web Developer in Delhi NCR 2026 - How to Hire Right",
     description: "Looking for the best web developer in Delhi NCR? Learn what skills to check, how to hire right, and what results a top web developer delivers in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/best-web-developer-delhi-ncr-2026",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
     images: [
