@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184456/pexels-photo-3184456.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Darbhanga Bihar" }],
+    images: [{ url: "https://images.pexels.com/photos/10653309/pexels-photo-10653309.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Colorful traditional Mithila folk art painting with animal and nature motifs, representing Darbhanga's GI-tagged craft tradition" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Darbhanga 2026", description: "Digital marketing for Darbhanga Mithila artists, AIIMS healthcare and coaching brands. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/3184456/pexels-photo-3184456.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Darbhanga 2026", description: "Digital marketing for Darbhanga Mithila artists, AIIMS healthcare and coaching brands. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/10653309/pexels-photo-10653309.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
