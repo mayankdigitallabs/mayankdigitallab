@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184446/pexels-photo-3184446.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/32845683/pexels-photo-32845683.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Durgapur DSP steel engineering SMEs NIT coaching ADDA West Bengal",
+      alt: "Industrial workers in safety gear at a steel factory, representing Durgapur's DSP steel plant and engineering economy",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Durgapur 2026",
     description: "Digital marketing for Durgapur steel plants, engineering SMEs, NIT coaching, and SMB brands. SEO and Google Ads to grow your Durgapur business in 2026.",
-    images: ["https://images.pexels.com/photos/3184446/pexels-photo-3184446.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/32845683/pexels-photo-32845683.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
