@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184462/pexels-photo-3184462.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Deoghar Jharkhand" }],
+    images: [{ url: "https://images.pexels.com/photos/33437390/pexels-photo-33437390.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Devotees walking together during a Hindu pilgrimage procession, representing Deoghar's Baidyanath Dham pilgrim economy" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Deoghar 2026", description: "Digital marketing for Deoghar Baidyanath Dham hotels, AIIMS healthcare and religious tourism. SEO for 2026.", images: ["https://images.pexels.com/photos/3184462/pexels-photo-3184462.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Deoghar 2026", description: "Digital marketing for Deoghar Baidyanath Dham hotels, AIIMS healthcare and religious tourism. SEO for 2026.", images: ["https://images.pexels.com/photos/33437390/pexels-photo-33437390.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
