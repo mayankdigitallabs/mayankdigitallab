@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3760093/pexels-photo-3760093.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/35157026/pexels-photo-35157026.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "Digital marketing agency in Gumla - Mayank Digital Labs",
+        alt: "Tranquil rural Jharkhand landscape with green fields and trees, reflecting Gumla's agricultural district character",
       },
     ],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Gumla 2026",
     description: "Digital marketing agency for Gumla businesses. SEO, website design, Google Ads & social media to help small businesses in Gumla, Jharkhand grow online.",
-    images: ["https://images.pexels.com/photos/3760093/pexels-photo-3760093.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/35157026/pexels-photo-35157026.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
