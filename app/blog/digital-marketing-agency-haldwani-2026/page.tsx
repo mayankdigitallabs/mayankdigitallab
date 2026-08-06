@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Haldwani Uttarakhand" }],
+    images: [{ url: "https://images.pexels.com/photos/8046151/pexels-photo-8046151.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Terraced croplands on the hills around Haldwani, Uttarakhand, in autumn" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Haldwani 2026", description: "Digital marketing for Haldwani Kumaon-gateway trade, coaching and SMBs. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Haldwani 2026", description: "Digital marketing for Haldwani Kumaon-gateway trade, coaching and SMBs. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/8046151/pexels-photo-8046151.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
