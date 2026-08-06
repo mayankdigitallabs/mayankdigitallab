@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184447/pexels-photo-3184447.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/29484335/pexels-photo-29484335.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Howrah light engineering foundries jute mills real estate Hooghly West Bengal",
+      alt: "Howrah Bridge over the Hooghly River at sunrise, connecting Howrah and Kolkata",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Howrah 2026",
     description: "Digital marketing for Howrah light engineering SMEs, foundries, jute mills, and real estate brands. SEO and Google Ads to grow Howrah businesses in 2026.",
-    images: ["https://images.pexels.com/photos/3184447/pexels-photo-3184447.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/29484335/pexels-photo-29484335.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
