@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184423/pexels-photo-3184423.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/2628105/pexels-photo-2628105.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "Hosur digital marketing agency electronics manufacturing Tamil Nadu",
+      alt: "Technician soldering a printed circuit board, representing Hosur's electronics manufacturing industry",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Hosur 2026",
     description: "Digital marketing agency in Hosur for electronics manufacturers and auto parts makers. SEO and Google Ads to grow your Hosur business in Tamil Nadu 2026.",
-    images: ["https://images.pexels.com/photos/3184423/pexels-photo-3184423.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/2628105/pexels-photo-2628105.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
