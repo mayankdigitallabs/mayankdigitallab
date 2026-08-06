@@ -16,17 +16,17 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184376/pexels-photo-3184376.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/19085839/pexels-photo-19085839.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
-      alt: "digital marketing agency Jabalpur defense suppliers marble exporters Bhedaghat",
+      alt: "Dhuandhar Falls at Bhedaghat, Jabalpur, a major tourism draw for the city",
     }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Jabalpur 2026",
     description: "Digital marketing agency in Jabalpur for defense suppliers, marble exporters, and tourism operators. SEO and Google Ads for Jabalpur businesses in 2026.",
-    images: ["https://images.pexels.com/photos/3184376/pexels-photo-3184376.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/19085839/pexels-photo-19085839.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 
