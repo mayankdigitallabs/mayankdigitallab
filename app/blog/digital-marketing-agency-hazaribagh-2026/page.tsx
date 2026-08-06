@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/3184461/pexels-photo-3184461.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Hazaribagh Jharkhand" }],
+    images: [{ url: "https://images.pexels.com/photos/34121475/pexels-photo-34121475.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Serene dense forest landscape in the Indian countryside, reflecting Hazaribagh's Chota Nagpur Plateau setting" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Hazaribagh 2026", description: "Digital marketing for Hazaribagh CCL vendors, coaching and agri-trade businesses. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/3184461/pexels-photo-3184461.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Hazaribagh 2026", description: "Digital marketing for Hazaribagh CCL vendors, coaching and agri-trade businesses. SEO and Google Ads for 2026.", images: ["https://images.pexels.com/photos/34121475/pexels-photo-34121475.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {
