@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/218717/pexels-photo-218717.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "local seo checklist small business - business owner checking google maps ranking",
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Local SEO Checklist for Small Business 2026: 25 Steps",
-    description: "25 actionable local SEO steps to rank on Google Maps and get more local customers in 2026.",
-    images: ["https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors - free guide.",
+    images: ["https://images.pexels.com/photos/218717/pexels-photo-218717.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

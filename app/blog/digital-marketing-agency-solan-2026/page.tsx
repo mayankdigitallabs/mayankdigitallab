@@ -4,12 +4,12 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Solan 2026",
-  description: "Digital marketing for Solan mushroom growers, pharma manufacturers, education institutes and breweries. SEO and Google Ads to grow your Solan business in 2026.",
+  description: "Digital marketing for Solan mushroom growers, pharma manufacturers, education institutes and breweries. SEO and Ads to grow your Solan business in 2026.",
   keywords: ["digital marketing agency Solan", "Solan mushroom city marketing", "Solan pharma B2B", "Solan brewery SEO", "SEO Himachal Pradesh"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-solan-2026" },
   openGraph: {
     title: "Digital Marketing Agency in Solan 2026: Mushroom City, Pharma and Education",
-    description: "Digital marketing for Solan mushroom growers, pharma manufacturers, education institutes and breweries. SEO and Google Ads to grow your Solan business in 2026.",
+    description: "Digital marketing for Solan mushroom growers, pharma manufacturers, education institutes and breweries. SEO and Ads to grow your Solan business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-solan-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

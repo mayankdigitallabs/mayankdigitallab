@@ -898,7 +898,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "10 min read",
     keywords: ["AI news anchor India", "synthetic journalist", "Aaj Tak AI anchor Sana", "Odisha TV AI anchor Lisa", "AI presenter Indian TV"],
     featured: false,
-    published: false,
+    published: true,
   },
   {
     slug: "ai-phishing-detection-email-security-2026",

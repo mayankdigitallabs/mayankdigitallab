@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/13628541/pexels-photo-13628541.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Google sitelinks analytics dashboard on a laptop screen",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Google sitelinks boost branded CTR up to 50%. Apply 8 proven SEO steps for internal links, sitemap, schema, and brand authority. India 2026 guide inside.",
     images: [
-      "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/13628541/pexels-photo-13628541.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

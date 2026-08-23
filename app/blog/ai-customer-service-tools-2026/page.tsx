@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Customer Service Tools 2026: Top 6 Compared",
     description:
-      "Top 6 AI customer service platforms compared with USD pricing, features, and best use cases for SMBs.",
+      "AI customer service tools 2026 - top 6 platforms compared for SMBs and startups. USD pricing, key features, free plans, and how to pick the right tool fast.",
     images: [
       "https://images.pexels.com/photos/5439155/pexels-photo-5439155.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

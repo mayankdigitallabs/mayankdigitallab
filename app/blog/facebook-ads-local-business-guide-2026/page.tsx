@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8475172/pexels-photo-8475172.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "facebook ads local business - smartphone showing social media ad for local shop",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Facebook Ads for Local Business 2026: Full Guide",
     description: "Run Facebook Ads for your local business in 2026. Step-by-step guide to targeting, budgets, and ad types that actually bring real customers - not just likes.",
-    images: ["https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/8475172/pexels-photo-8475172.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

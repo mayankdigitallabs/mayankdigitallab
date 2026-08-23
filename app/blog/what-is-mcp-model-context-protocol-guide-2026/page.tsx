@@ -23,7 +23,7 @@ export function generateMetadata(): Metadata {
       locale: "en_US",
       images: [
         {
-          url: "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200",
+          url: "https://images.pexels.com/photos/34804007/pexels-photo-34804007.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
           alt: "What is MCP Model Context Protocol - Claude connecting to real tools and APIs diagram",
@@ -35,7 +35,7 @@ export function generateMetadata(): Metadata {
       title: "What is MCP (Model Context Protocol)? 2026 Guide",
       description: post.description,
       images: [
-        "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/34804007/pexels-photo-34804007.jpeg?auto=compress&cs=tinysrgb&w=1200",
       ],
     },
   };

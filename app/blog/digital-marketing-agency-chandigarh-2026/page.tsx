@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Chandigarh 2026",
   description:
-    "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
+    "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO and Google Ads for Chandigarh business growth in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chandigarh-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Chandigarh 2026 - IT & Education",
     description:
-      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
+      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO and Google Ads for Chandigarh business growth in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-chandigarh-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Chandigarh 2026 - IT & Education",
     description:
-      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO, Google Ads, and social media marketing for Chandigarh businesses in 2026.",
+      "Digital marketing agency in Chandigarh for IT firms, education institutes, and healthcare brands. SEO and Google Ads for Chandigarh business growth in 2026.",
     images: [
       "https://images.pexels.com/photos/4386338/pexels-photo-4386338.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

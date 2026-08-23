@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Web Design Agency in Ghaziabad 2026 - Complete Hiring Guide",
-    description: "Find the best web design agency in Ghaziabad. Services, costs, and tips for hiring right in 2026.",
+    description: "Looking for a web design agency in Ghaziabad? Discover what top agencies offer, how much they cost, and how to pick the right one for your business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/web-design-agency-ghaziabad-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Web Design Agency Ghaziabad 2026 - Complete Hiring Guide",
-    description: "Find the best web design agency in Ghaziabad. Services and costs for 2026.",
+    description: "Looking for a web design agency in Ghaziabad? Discover what top agencies offer, how much they cost, and how to pick the right one for your business in 2026.",
     images: ["https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

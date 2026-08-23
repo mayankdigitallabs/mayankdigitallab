@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/6672290/pexels-photo-6672290.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "What is CRM automation - complete guide 2026",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "What is CRM Automation? Complete Guide 2026",
     description: "CRM automation explained - what it does and how it saves 10+ hours/week for businesses.",
-    images: ["https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/6672290/pexels-photo-6672290.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8849282/pexels-photo-8849282.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "multimodal ai 2026 - AI system processing images, text and audio simultaneously",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "What multimodal AI is, how it works, top models compared, and how to start using vision + text AI in your projects in 2026.",
     images: [
-      "https://images.pexels.com/photos/7567443/pexels-photo-7567443.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8849282/pexels-photo-8849282.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

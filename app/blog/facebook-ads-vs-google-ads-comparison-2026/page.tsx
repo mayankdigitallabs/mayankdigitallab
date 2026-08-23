@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/4048095/pexels-photo-4048095.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Facebook Ads vs Google Ads comparison guide 2026",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     description:
       "Facebook Ads vs Google Ads: which delivers better ROI in 2026? Full cost, targeting, and results comparison to help you choose the right platform fast.",
     images: [
-      "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/4048095/pexels-photo-4048095.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

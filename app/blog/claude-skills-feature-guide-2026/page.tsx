@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Claude Skills Feature 2026: Build & Use Guide",
     description:
-      "What Claude Skills are, how to build them, and how Skills differ from Projects and Agents.",
+      "Claude Skills feature 2026 - what they are, how to build and use them, real examples, and how Skills compare to Projects and Agents. Beginner-friendly guide.",
     images: [
       "https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

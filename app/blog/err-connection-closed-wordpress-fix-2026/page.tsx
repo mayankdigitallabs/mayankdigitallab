@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/17489158/pexels-photo-17489158.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "ERR_CONNECTION_CLOSED WordPress fix 2026 - developer troubleshooting DNS and hosting connection error on laptop",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ERR_CONNECTION_CLOSED WordPress: 10 Causes Fixed (2026)",
     description: "ERR_CONNECTION_CLOSED on WordPress? Fix 10 causes fast: DNS conflicts, CNAME loops, SSL errors, GoDaddy and Hostinger issues. Step-by-step 2026.",
-    images: ["https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/17489158/pexels-photo-17489158.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

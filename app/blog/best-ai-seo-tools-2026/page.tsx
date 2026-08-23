@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8217472/pexels-photo-8217472.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "best ai seo tools 2026 - laptop showing SEO ranking dashboard and keyword data",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Top 10 AI SEO tools for 2026 - rank tracking, content optimisation, audits, and keyword research. USD pricing and free plan details.",
     images: [
-      "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8217472/pexels-photo-8217472.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

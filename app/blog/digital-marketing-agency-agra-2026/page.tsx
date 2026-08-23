@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184354/pexels-photo-3184354.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/18722577/pexels-photo-18722577.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
       alt: "digital marketing agency Agra Taj Mahal tourism marble handicrafts",

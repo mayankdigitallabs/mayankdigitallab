@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Prompt Injection Attacks Guide 2026",
-  description: "Hackers hide malicious instructions in documents and websites - AI reads them and executes the attack. Prompt injection is the new cyber threat most businesses have never heard of.",
+  description: "Hackers hide malicious instructions inside documents and websites, and AI reads and executes the attack. A cyber threat most businesses have never heard of.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/prompt-injection-attacks-guide-2026" },
   openGraph: {
     title: "Prompt Injection: New AI Cyber Threat in 2026",
-    description: "Hackers hide malicious instructions in documents and websites - AI reads them and executes the attack. Prompt injection is the new cyber threat most businesses have never heard of.",
+    description: "Hackers hide malicious instructions inside documents and websites, and AI reads and executes the attack. A cyber threat most businesses have never heard of.",
     url: "https://www.mayankdigitallabs.in/blog/prompt-injection-attacks-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Prompt Injection: New AI Cyber Threat in 2026",
-    description: "Hackers hide malicious instructions in documents and websites - AI reads them and executes the attack. Prompt injection is the new cyber threat most businesses have never heard of.",
+    description: "Hackers hide malicious instructions inside documents and websites, and AI reads and executes the attack. A cyber threat most businesses have never heard of.",
     images: ["https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

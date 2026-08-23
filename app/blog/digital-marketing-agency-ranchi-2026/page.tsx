@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/8217428/pexels-photo-8217428.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Digital marketing agency in Ranchi - Mayank Digital Labs",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Ranchi 2026",
     description: "Top digital marketing agency in Ranchi for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Ranchi businesses grow online in 2026.",
-    images: ["https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/8217428/pexels-photo-8217428.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

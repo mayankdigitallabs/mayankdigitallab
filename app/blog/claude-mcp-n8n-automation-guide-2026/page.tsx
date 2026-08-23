@@ -23,7 +23,7 @@ export function generateMetadata(): Metadata {
       locale: "en_US",
       images: [
         {
-          url: "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200",
+          url: "https://images.pexels.com/photos/15406292/pexels-photo-15406292.jpeg?auto=compress&cs=tinysrgb&w=1200",
           width: 1200,
           height: 630,
           alt: "Claude MCP with n8n automation guide - AI agent workflow architecture",
@@ -35,7 +35,7 @@ export function generateMetadata(): Metadata {
       title: post.title,
       description: post.description,
       images: [
-        "https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://images.pexels.com/photos/15406292/pexels-photo-15406292.jpeg?auto=compress&cs=tinysrgb&w=1200",
       ],
     },
   };

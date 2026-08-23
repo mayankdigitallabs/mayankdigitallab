@@ -740,4 +740,15 @@ Must use correct domain in: canonical, og:url, JSON-LD `@id`, breadcrumb items, 
 
 ---
 
-*V7 — 2026-06-06 | www.mayankdigitallabs.in*
+## FULL SITE AUDIT STANDARD (added 2026-08-22, standing rule — apply every session)
+
+Whenever asked to audit or fix "the blog" / "all posts": pull the latest Search Console Pages export, skip posts that are already ranking well (top ~10 position with real clicks) or clearly trending toward page 1 (improving position, meaningful impressions) — don't touch those. For every other post, check all of:
+
+- **Thin/weak content** — word count vs the 1800-2200 target, does it actually cover the topic with specifics (numbers, steps, examples) or is it generic filler
+- **On-page SEO** — `metadata.title` (≤38 chars, no brand), meta description (150-158 chars, first 120 complete a thought), canonical tag matches slug, OG/Twitter tags present and correct
+- **Internal linking** — 2-3 blog links + 1 service page link present and relevant (see INTERNAL LINKING section)
+- **AEO** — `mdl-aeo-answer` block present after first H2, ≤60 words, directly answers the main keyword
+- **GEO / structured data** — JSON-LD Article + BreadcrumbList + FAQPage present and valid, author is `Person` (not `Organization`), publisher logo path correct (`/mayank-digital-labs-logo.svg`), dates in ISO 8601
+- **Images** — hero (and any inline images) must actually match the post's topic. Never drop in a random/generic stock photo just to fill the slot — pick or verify an image that's topically relevant, unique (no reuse — check `components/BlogClient.tsx` registry), and confirmed loading before using it
+
+Fix what's found, keep the site's existing standards (rest of this file) while doing it, and don't skip the image-relevance check even when it's not the specific bug being hunted for.

@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Amritsar 2026",
   description:
-    "Digital marketing agency in Amritsar for Golden Temple tourism, NRI-focused brands, and textile businesses. SEO and Google Ads to reach international visitors in 2026.",
+    "Digital marketing agency in Amritsar for Golden Temple tourism, NRI brands, and textile firms. SEO and Google Ads to reach international visitors in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-amritsar-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Amritsar 2026 - Tourism & NRI",
     description:
-      "Digital marketing agency in Amritsar for Golden Temple tourism, NRI-focused brands, and textile businesses. SEO and Google Ads to reach international visitors in 2026.",
+      "Digital marketing agency in Amritsar for Golden Temple tourism, NRI brands, and textile firms. SEO and Google Ads to reach international visitors in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-amritsar-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Amritsar 2026 - Tourism & NRI",
     description:
-      "Digital marketing agency in Amritsar for Golden Temple tourism, NRI-focused brands, and textile businesses. SEO and Google Ads to reach international visitors in 2026.",
+      "Digital marketing agency in Amritsar for Golden Temple tourism, NRI brands, and textile firms. SEO and Google Ads to reach international visitors in 2026.",
     images: [
       "https://images.pexels.com/photos/10456959/pexels-photo-10456959.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

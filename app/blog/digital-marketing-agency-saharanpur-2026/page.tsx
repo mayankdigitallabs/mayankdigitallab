@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/14000470/pexels-photo-14000470.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
       alt: "digital marketing agency Saharanpur wood carving furniture UP",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Saharanpur 2026 - Wood Carving City",
     description: "Digital marketing agency in Saharanpur for wood carving furniture, shisham crafts, and education. SEO and Google Ads for Saharanpur businesses in 2026.",
-    images: ["https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/14000470/pexels-photo-14000470.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

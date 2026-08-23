@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/14066351/pexels-photo-14066351.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Claude Mythos AI cybersecurity: Anthropic's most powerful AI model",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Claude Mythos: Anthropic's most powerful AI - it rattled cybersecurity. Learn what it does, why it was pulled, and what every business must do now in 2026.",
     images: [
-      "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14066351/pexels-photo-14066351.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

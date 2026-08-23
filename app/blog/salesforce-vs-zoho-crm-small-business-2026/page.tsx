@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/4623078/pexels-photo-4623078.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Salesforce vs Zoho CRM comparison for small business",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Salesforce vs Zoho CRM for Small Business 2026",
     description: "Salesforce vs Zoho CRM for small business 2026: compare pricing, features, and automation. Find which CRM saves you money and helps you close more deals fast.",
-    images: ["https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/4623078/pexels-photo-4623078.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

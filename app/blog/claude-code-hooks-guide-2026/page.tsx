@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Claude Code Hooks Guide 2026: Automate Your Workflow",
     description:
-      "What Claude Code hooks are, how to set them up, and 8 ways to automate your dev workflow.",
+      "Claude Code Hooks guide 2026 - what hooks are, how to set them up, 8 powerful examples, and how to automate your dev workflow with Claude Code in minutes.",
     images: [
       "https://images.pexels.com/photos/4974914/pexels-photo-4974914.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

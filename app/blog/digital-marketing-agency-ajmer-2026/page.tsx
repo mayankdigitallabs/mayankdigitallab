@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184367/pexels-photo-3184367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/16738847/pexels-photo-16738847.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Ajmer Dargah Sharif pilgrimage tourism marble Rajasthan",
+        alt: "Pushkar Lake ghats near Ajmer - the pilgrimage site that anchors the region's tourism economy",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Ajmer for Dargah Sharif tourism, marble mining, and oilseed trade. SEO and Google Ads to grow your Ajmer business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184367/pexels-photo-3184367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/16738847/pexels-photo-16738847.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

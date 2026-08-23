@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Sikar 2026",
   description:
-    "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business in 2026.",
+    "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-sikar-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Sikar 2026 - Shekhawati Region",
     description:
-      "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business in 2026.",
+      "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-sikar-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Sikar 2026 - Shekhawati Region",
     description:
-      "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business in 2026.",
+      "Digital marketing agency in Sikar for Shekhawati haveli tourism, coaching institutes, and jewellery trading. SEO and Google Ads to grow your Sikar business.",
     images: [
       "https://images.pexels.com/photos/3184371/pexels-photo-3184371.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

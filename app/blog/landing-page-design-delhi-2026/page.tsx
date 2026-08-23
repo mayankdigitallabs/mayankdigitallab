@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/3945363/pexels-photo-3945363.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Landing page design Delhi - team reviewing conversion page on laptop",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Landing Page Design Delhi 2026 - High-Converting Guide",
     description: "Need landing page design in Delhi? Learn what makes a high-converting landing page, how much it costs, and how to get one built fast in 2026. Get started.",
-    images: ["https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/3945363/pexels-photo-3945363.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

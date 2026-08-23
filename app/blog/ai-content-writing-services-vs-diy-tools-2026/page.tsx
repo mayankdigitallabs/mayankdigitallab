@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Content Writing Services vs DIY Tools 2026",
     description:
-      "Hiring an AI writing service vs using DIY AI tools - real cost, quality, and time comparison in 2026.",
+      "AI content writing services vs DIY AI tools 2026 - cost, quality, speed, and time compared. Find which option saves you the most for your business in 2026.",
     images: [
       "https://images.pexels.com/photos/4974915/pexels-photo-4974915.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

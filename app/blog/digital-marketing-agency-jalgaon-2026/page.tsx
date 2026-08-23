@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Jalgaon 2026",
-  description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO, Google Ads, and web development in 2026.",
+  description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO and Google Ads for growth in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-jalgaon-2026",
   },
   openGraph: {
     title: "Digital Marketing Agency Jalgaon 2026",
-    description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO, Google Ads, and web development in 2026.",
+    description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO and Google Ads for growth in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-jalgaon-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency Jalgaon 2026",
-    description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO, Google Ads, and web development in 2026.",
+    description: "Digital marketing agency in Jalgaon for banana exporters, gold traders, Ajanta Caves tourism and agri businesses. SEO and Google Ads for growth in 2026.",
     images: ["https://images.pexels.com/photos/15876349/pexels-photo-15876349.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

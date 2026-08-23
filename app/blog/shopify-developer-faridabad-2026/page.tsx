@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/38441990/pexels-photo-38441990.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Shopify developer Faridabad - online store product page on laptop",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shopify Developer Faridabad 2026 - Launch Your Store Fast",
     description: "Shopify developer in Faridabad: what they build, how much they charge, and how to launch your successful online store fast and smart in 2026. Full guide.",
-    images: ["https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/38441990/pexels-photo-38441990.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

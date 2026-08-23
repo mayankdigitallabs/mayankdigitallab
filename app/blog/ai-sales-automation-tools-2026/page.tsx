@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/38984817/pexels-photo-38984817.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "ai sales automation tools - sales team reviewing AI-powered pipeline forecasts",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Top 6 AI sales automation tools 2026 - close 3x more deals with USD pricing breakdown.",
     images: [
-      "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/38984817/pexels-photo-38984817.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

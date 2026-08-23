@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Bhilwara 2026",
   description:
-    "Digital marketing agency in Bhilwara for synthetic textiles, polyester yarn exports, and powerloom businesses. SEO and Google Ads to grow your Bhilwara business in 2026.",
+    "Digital marketing agency in Bhilwara for textile mills, yarn exports, and powerloom manufacturing units. SEO and Google Ads to grow your business in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bhilwara-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Bhilwara 2026 - Textile City",
     description:
-      "Digital marketing agency in Bhilwara for synthetic textiles, polyester yarn exports, and powerloom businesses. SEO and Google Ads to grow your Bhilwara business in 2026.",
+      "Digital marketing agency in Bhilwara for textile mills, yarn exports, and powerloom manufacturing units. SEO and Google Ads to grow your business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bhilwara-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bhilwara 2026 - Textile City",
     description:
-      "Digital marketing agency in Bhilwara for synthetic textiles, polyester yarn exports, and powerloom businesses. SEO and Google Ads to grow your Bhilwara business in 2026.",
+      "Digital marketing agency in Bhilwara for textile mills, yarn exports, and powerloom manufacturing units. SEO and Google Ads to grow your business in 2026.",
     images: [
       "https://images.pexels.com/photos/8246743/pexels-photo-8246743.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

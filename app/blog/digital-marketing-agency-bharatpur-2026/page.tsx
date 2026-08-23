@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Bharatpur 2026",
   description:
-    "Digital marketing agency in Bharatpur for Keoladeo Bird Sanctuary tourism, Agra gateway travel, and glass industry. SEO and Google Ads to grow your Bharatpur business in 2026.",
+    "Digital marketing agency in Bharatpur for bird sanctuary tourism, Agra gateway travel, and glass units. SEO and Google Ads for Bharatpur business growth 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bharatpur-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Bharatpur 2026 - Keoladeo Tourism",
     description:
-      "Digital marketing agency in Bharatpur for Keoladeo Bird Sanctuary tourism, Agra gateway travel, and glass industry. SEO and Google Ads to grow your Bharatpur business in 2026.",
+      "Digital marketing agency in Bharatpur for bird sanctuary tourism, Agra gateway travel, and glass units. SEO and Google Ads for Bharatpur business growth 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bharatpur-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bharatpur 2026 - Keoladeo Tourism",
     description:
-      "Digital marketing agency in Bharatpur for Keoladeo Bird Sanctuary tourism, Agra gateway travel, and glass industry. SEO and Google Ads to grow your Bharatpur business in 2026.",
+      "Digital marketing agency in Bharatpur for bird sanctuary tourism, Agra gateway travel, and glass units. SEO and Google Ads for Bharatpur business growth 2026.",
     images: [
       "https://images.pexels.com/photos/38426197/pexels-photo-38426197.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

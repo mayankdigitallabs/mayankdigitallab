@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Pali 2026",
   description:
-    "Digital marketing agency in Pali for textile dyeing units, cotton weaving exports, and Ranakpur Jain temple tourism. SEO and Google Ads to grow your Pali business in 2026.",
+    "Digital marketing agency in Pali for textile dyeing units, cotton exports, and Ranakpur temple tourism. SEO and Google Ads for Pali business growth in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-pali-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Pali 2026 - Textile Dyeing Hub",
     description:
-      "Digital marketing agency in Pali for textile dyeing units, cotton weaving exports, and Ranakpur Jain temple tourism. SEO and Google Ads to grow your Pali business in 2026.",
+      "Digital marketing agency in Pali for textile dyeing units, cotton exports, and Ranakpur temple tourism. SEO and Google Ads for Pali business growth in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-pali-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Pali 2026 - Textile Dyeing Hub",
     description:
-      "Digital marketing agency in Pali for textile dyeing units, cotton weaving exports, and Ranakpur Jain temple tourism. SEO and Google Ads to grow your Pali business in 2026.",
+      "Digital marketing agency in Pali for textile dyeing units, cotton exports, and Ranakpur temple tourism. SEO and Google Ads for Pali business growth in 2026.",
     images: [
       "https://images.pexels.com/photos/3184373/pexels-photo-3184373.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

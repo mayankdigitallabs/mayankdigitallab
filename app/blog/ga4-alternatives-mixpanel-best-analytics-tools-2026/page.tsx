@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/14314636/pexels-photo-14314636.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Best GA4 alternatives 2026 - Mixpanel and other analytics tools",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Tired of GA4? Discover Mixpanel, Amplitude, PostHog, Plausible & Matomo - the best GA4 alternatives in 2026.",
     images: [
-      "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/14314636/pexels-photo-14314636.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };
