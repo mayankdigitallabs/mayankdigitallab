@@ -5,7 +5,7 @@ import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-rea
 import { locationPages, getLocationPage, locations, locationServices } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
 
-// ─── Static params: pre-render all 50 pages at build time ─────────────────────
+// ─── Static params: pre-render all location pages at build time ─────────────────────
 export async function generateStaticParams() {
   return locationPages.map(p => ({ "location-service": p.slug }));
 }

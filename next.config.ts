@@ -115,7 +115,10 @@ const nextConfig: NextConfig = {
       { source: "/blog/ai-sleep-analysis-wearables-2026", destination: "/blog", permanent: true },
       { source: "/blog/ai-agriculture-india-2026", destination: "/blog", permanent: true },
       { source: "/blog/ai-cancer-detection-radiology-2026", destination: "/blog", permanent: true },
-      { source: "/blog/ai-behavioral-fingerprinting-2026", destination: "/blog", permanent: true }
+      { source: "/blog/ai-behavioral-fingerprinting-2026", destination: "/blog", permanent: true },
+      // Gurugram template slugs that duplicate dedicated landing pages
+      { source: "/digital-marketing-gurugram", destination: "/digital-marketing-agency-gurugram", permanent: true },
+      { source: "/google-ads-gurugram", destination: "/google-ads-agency-gurugram", permanent: true }
     ];
   },
   images: {

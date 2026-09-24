@@ -1,6 +1,7 @@
 ﻿/**
  * Location Landing Pages - Data
- * 50 pages: 10 Delhi NCR locations × 5 services
+ * 11 Delhi NCR locations × 5 services, minus slugs that already have a
+ * dedicated page (see DEDICATED_PAGE_SLUGS)
  * Used by: app/[location-service]/page.tsx
  */
 
@@ -111,6 +112,13 @@ export const locations: LocationData[] = [
     marketContext: "one of Delhi's most iconic and highest-footfall commercial markets, now rapidly going digital",
     competitionNote: "Lajpat Nagar's mix of wholesale and retail trade is shifting to hybrid online-offline models - and early movers are winning"
   },
+  {
+    city: "Gurugram", citySlug: "gurugram", state: "Haryana",
+    localRef1: "Cyber City corporate hub", localRef2: "Golf Course Road business corridor", localRef3: "Sohna Road commercial belt",
+    businessProfile: "MNCs, funded startups, real estate developers, and premium D2C brands",
+    marketContext: "NCR's corporate and startup capital, home to hundreds of Fortune 500 offices and high-growth tech companies",
+    competitionNote: "Gurugram's corporate buyers compare several vendors online before shortlisting anyone, so ranking and ad visibility decide who gets the call"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
@@ -157,13 +165,23 @@ export const locationServices: ServiceData[] = [
   },
 ];
 
-// ─── Build all 50 page configs ────────────────────────────────────────────────
+// ─── Build all page configs ───────────────────────────────────────────────────
 const SITE_URL = "https://www.mayankdigitallabs.in";
 
+// Slugs covered by a dedicated page, so the template must not generate them
+// (avoids two pages competing for the same keyword). The two non-matching
+// slugs are 301-redirected in next.config.ts.
+const DEDICATED_PAGE_SLUGS = new Set([
+  "seo-agency-gurugram",        // app/seo-agency-gurugram
+  "digital-marketing-gurugram", // → /digital-marketing-agency-gurugram
+  "google-ads-gurugram",        // → /google-ads-agency-gurugram
+]);
+
 export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
-  locationServices.map(svc => {
+  locationServices.flatMap(svc => {
     const slug = `${svc.slug}-${loc.citySlug}`;
-    return {
+    if (DEDICATED_PAGE_SLUGS.has(slug)) return [];
+    return [{
       slug,
       metaTitle:   `${svc.titleKeyword} in ${loc.city}`,
       metaDesc:    buildMetaDesc(loc, svc),
@@ -172,7 +190,7 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
       canonicalUrl: `${SITE_URL}/${slug}`,
       location:    loc,
       service:     svc,
-    };
+    }];
   })
 );
 
