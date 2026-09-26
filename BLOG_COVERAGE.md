@@ -1,14 +1,93 @@
 # City/District Landing Page Coverage Tracker
 
 **Last updated:** 2026-09-26
-**Purpose:** Tracks which Indian states/UTs and districts have a
+**Purpose:** Tracks which Indian states/UTs and districts have (a) a
 `digital-marketing-agency-[city]-2026` hidden blog (`showInListing: false`
-in `data/blogs.ts`), so future sessions don't re-derive this from scratch.
+in `data/blogs.ts`) and/or (b) a conversion-focused landing page (via
+`app/[location-service]/page.tsx`, driven by `data/location-pages.ts`),
+so future sessions don't re-derive this from scratch.
 
-**Total unique city blogs live: 205** (out of ~779 official districts
-nationally across 28 states + 8 UTs → **~26% district-level coverage**).
+**Totals:**
+- **205 unique city blogs** live (out of ~779 official districts
+  nationally across 28 states + 8 UTs → **~26% district-level coverage**).
+  All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
+- **147 landing pages** live via the `[location-service]` template
+  (25 NCR-region cities × up to 5 services each — see **NCR landing page
+  coverage** below).
 
-All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
+## Blog vs. landing page — which to build next, and when
+
+Decided 2026-09-26: **the goal is client acquisition (leads), not raw
+traffic.** For city + service searches ("digital marketing agency in
+X"), the query is transactional — the searcher wants to hire someone,
+not read an article — so a landing page (Call/WhatsApp button above the
+fold, service list, CTA) converts meaningfully better than a blog, whose
+CTA sits at the bottom after 1800 words. A blog wins on *reach* (broader
+keyword net, FAQ/AEO schema, more AI-answer-engine pickup, backlink
+bait) but loses on *conversion*.
+
+Rule of thumb going forward:
+- **T1 metros (Mumbai, Bangalore, Delhi, etc.)** — skip. CLAUDE.md's own
+  publishing cadence already says stop writing T1 city blogs; competition
+  is too high to win with a single page either format.
+- **T2 (solid mid-size cities)** — build a **landing page** (`[location-service]`
+  template), not a blog. This is genuinely low-marginal-cost once a
+  city's `LocationData` entry is added — the template auto-generates all
+  5 service pages from one data-table entry, unlike a blog which needs
+  ~1800 words of bespoke content per city.
+- **T3/T4 (smaller/remote districts)** — a **blog** is fine and is what
+  the 205 already-built pages mostly are. Lower competition, blog format
+  captures both informational and commercial intent reasonably well
+  there.
+- **NCR is the home market** — regardless of tier, NCR districts get the
+  full 5-service landing-page treatment (see below), since this is where
+  real client acquisition actually happens.
+
+---
+
+## NCR landing page coverage (2026-09-26)
+
+All 25 NCR Planning Board districts now have a full 5-service landing
+page set (SEO, web development, digital marketing, Google Ads, social
+media) via `data/location-pages.ts`'s `locations` array — **125 of the
+147 total landing pages are NCR** (25 cities × 5 services), the
+remaining 22 are Gurugram's 3 dedicated non-template pages
+(`seo-agency-gurugram`, `digital-marketing-agency-gurugram`,
+`google-ads-agency-gurugram`) plus `website-development-company-delhi-ncr`
+and `digital-marketing-agency-saket`.
+
+| District | Landing page (5 services) | Notes |
+|---|---|---|
+| Delhi | ✅ | + Dwarka, Rohini, Saket, Lajpat Nagar, Indirapuram sub-areas |
+| Noida | ✅ | |
+| Ghaziabad | ✅ | |
+| Greater Noida | ✅ | |
+| Faridabad | ✅ | |
+| Gurugram | ✅ (mixed: template + 3 dedicated pages) | SEO/digital-marketing/Google Ads use dedicated pages, not the template, to avoid duplicate content — see `DEDICATED_PAGE_SLUGS` in `data/location-pages.ts` |
+| Meerut | ✅ | also has a hidden blog |
+| Muzaffarnagar | ✅ | also has a hidden blog |
+| Rohtak | ✅ | also has a hidden blog |
+| Panipat | ✅ | also has a hidden blog |
+| Karnal | ✅ | also has a hidden blog |
+| Alwar | ✅ | also has a hidden blog |
+| Bharatpur | ✅ | also has a hidden blog |
+| Sonipat | ✅ | landing page only, no blog |
+| Hapur | ✅ | landing page only, no blog |
+| Bulandshahr | ✅ | landing page only, no blog |
+| Baghpat | ✅ | landing page only, no blog |
+| Shamli | ✅ | landing page only, no blog |
+| Jhajjar | ✅ | landing page only, no blog |
+| Rewari | ✅ | landing page only, no blog |
+| Palwal | ✅ | landing page only, no blog |
+| Nuh (Mewat) | ✅ | landing page only, no blog |
+| Bhiwani | ✅ | landing page only, no blog |
+| Charkhi Dadri | ✅ | landing page only, no blog |
+| Mahendragarh | ✅ | landing page only, no blog |
+
+**NCR is now fully covered** at the landing-page level. No further NCR
+work needed unless the user asks for sub-area pages beyond Delhi's
+existing 5 (e.g. Gurugram sectors, Noida sectors) or a service the
+template doesn't yet offer.
 
 ---
 
@@ -18,9 +97,9 @@ Sorted by total district count (biggest gaps first).
 
 | State/UT | Covered | Total Districts | Cities already covered |
 |---|---|---|---|
-| Uttar Pradesh | 9 | 75 | Agra, Kanpur, Meerut, Bareilly, Aligarh, Moradabad, Saharanpur, Jhansi, Muzaffarnagar |
+| Uttar Pradesh | 9 | 75 | Agra, Kanpur, Meerut*, Bareilly, Aligarh, Moradabad, Saharanpur, Jhansi, Muzaffarnagar* (*also has NCR landing page; Hapur, Bulandshahr, Baghpat, Shamli covered by landing page only, not counted here) |
 | Madhya Pradesh | 10 | 55 | Bhopal, Indore, Jabalpur, Gwalior, Ujjain, Sagar, Ratlam, Rewa, Guna, Shivpuri |
-| Rajasthan | 11 | 50 | Jodhpur, Kota, Bikaner, Ajmer, Udaipur, Bhilwara, Alwar, Sikar, Bharatpur, Pali, Jaipur |
+| Rajasthan | 11 | 50 | Jodhpur, Kota, Bikaner, Ajmer, Udaipur, Bhilwara, Alwar*, Sikar, Bharatpur*, Pali, Jaipur (*also has NCR landing page) |
 | Bihar | 6 | 38 | Muzaffarpur, Bhagalpur, Darbhanga, Purnia, Begusarai, Arrah |
 | Tamil Nadu | 11 | 38 | Chennai, Coimbatore, Madurai, Salem, Trichy, Tirunelveli, Tiruppur, Erode, Vellore, Thanjavur, Hosur |
 | Assam | 5 | 35 | Guwahati, Silchar, Dibrugarh, Jorhat, Tezpur |
@@ -35,7 +114,7 @@ Sorted by total district count (biggest gaps first).
 | Jharkhand | 4 | 24 | Dhanbad, Hazaribagh, Deoghar, Giridih |
 | West Bengal | 6 | 23 | Asansol, Siliguri, Durgapur, Howrah, Kharagpur, Kolkata |
 | Punjab | 8 | 23 | Chandigarh, Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda, Mohali, Pathankot |
-| Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal |
+| Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal — plus 10 more Haryana districts now have an NCR landing page only (Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram, Faridabad already counted) |
 | Jammu and Kashmir | 5 | 20 | Srinagar, Jammu, Katra, Gulmarg, Pahalgam |
 | Manipur | 5 | 16 | Imphal, Thoubal, Bishnupur, Kakching, Ukhrul |
 | Nagaland | 5 | 16 | Kohima, Dimapur, Mokokchung, Wokha, Tuensang |
@@ -104,3 +183,15 @@ By absolute number of uncovered districts:
   `claude/zealous-goldberg-7d24hf`, PR #3 on
   `mayankdigitallab-pixel/mayankdigitallab` (still open as of this
   writing — merge it before starting a fresh batch to avoid one giant PR).
+- **Landing page template:** `data/location-pages.ts` exports a
+  `locations` array (city + local context) and a fixed `locationServices`
+  array (5 services). `app/[location-service]/page.tsx` cross-products
+  them automatically via `generateStaticParams` — adding a city is just
+  adding one `LocationData` object with real local context (industry,
+  landmarks, business profile), not writing bespoke per-page content.
+  Use `DEDICATED_PAGE_SLUGS` in that same file to exclude a
+  city+service combo when a standalone dedicated page already exists for
+  it (see the Gurugram SEO/digital-marketing/Google Ads exception).
+  Always grep `app/` for an existing directory matching
+  `[service]-[city-slug]` before adding a city, to avoid a build-time
+  route collision.
