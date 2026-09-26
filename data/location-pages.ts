@@ -119,6 +119,139 @@ export const locations: LocationData[] = [
     marketContext: "NCR's corporate and startup capital, home to hundreds of Fortune 500 offices and high-growth tech companies",
     competitionNote: "Gurugram's corporate buyers compare several vendors online before shortlisting anyone, so ranking and ad visibility decide who gets the call"
   },
+  {
+    city: "Meerut", citySlug: "meerut", state: "Uttar Pradesh",
+    localRef1: "Sadar Bazar sports goods market", localRef2: "Delhi Road commercial belt", localRef3: "Shastri Nagar trade zone",
+    businessProfile: "sports goods manufacturers and exporters, scissors and cutlery makers, educational institutes, and retail traders",
+    marketContext: "India's sports goods manufacturing capital, exporting cricket bats and sporting equipment worldwide, at NCR's northeastern edge",
+    competitionNote: "Meerut's manufacturers and exporters increasingly compete for B2B buyers who now source online instead of only through trade fairs"
+  },
+  {
+    city: "Muzaffarnagar", citySlug: "muzaffarnagar", state: "Uttar Pradesh",
+    localRef1: "New Mandi trading zone", localRef2: "Bhagat Singh Road market", localRef3: "Meenakshi Chowk commercial belt",
+    businessProfile: "sugar mill operators, paper industry units, agricultural traders, and retail businesses",
+    marketContext: "a major sugar and agricultural trading hub on NCR's UP frontier, with a fast-growing consumer retail base",
+    competitionNote: "Muzaffarnagar traders who build even a basic online presence stand out against a field of competitors still relying purely on local reputation"
+  },
+  {
+    city: "Rohtak", citySlug: "rohtak", state: "Haryana",
+    localRef1: "Model Town commercial hub", localRef2: "Delhi Road business corridor", localRef3: "Sonipat Road trade zone",
+    businessProfile: "education institutes, sports academies, healthcare providers, and local retailers",
+    marketContext: "a Haryana education and sports hub anchored by Maharshi Dayanand University, with a young, digitally active population",
+    competitionNote: "Rohtak's students and families increasingly research every institute and clinic online before making a decision"
+  },
+  {
+    city: "Panipat", citySlug: "panipat", state: "Haryana",
+    localRef1: "Textile Hub industrial belt", localRef2: "G.T. Road commercial corridor", localRef3: "Model Town trade zone",
+    businessProfile: "textile and handloom exporters, blanket manufacturers, traders, and retail businesses",
+    marketContext: "India's \"City of Weavers\", a major textile and handloom export hub on the Grand Trunk Road",
+    competitionNote: "Panipat's textile exporters who build a credible online presence reach buyers well beyond their existing trade-fair network"
+  },
+  {
+    city: "Karnal", citySlug: "karnal", state: "Haryana",
+    localRef1: "Kunjpura Road commercial belt", localRef2: "Railway Road market", localRef3: "Model Town trade zone",
+    businessProfile: "basmati rice traders, agricultural research-adjacent businesses, healthcare providers, and retailers",
+    marketContext: "the \"Rice Bowl of India\", a major basmati rice trading hub and home to the National Dairy Research Institute",
+    competitionNote: "Karnal's rice traders and local businesses face a market where digital presence remains thin, leaving real room for an early mover"
+  },
+  {
+    city: "Alwar", citySlug: "alwar", state: "Rajasthan",
+    localRef1: "Bhiwadi industrial corridor", localRef2: "Company Bagh commercial zone", localRef3: "Manu Marg trade belt",
+    businessProfile: "industrial manufacturers around Bhiwadi, retailers, healthcare providers, and tourism-adjacent businesses",
+    marketContext: "NCR's Rajasthan gateway, anchored by the fast-growing Bhiwadi industrial belt and Sariska tourism nearby",
+    competitionNote: "Alwar's industrial and retail businesses increasingly compete for buyers who research vendors online before making contact"
+  },
+  {
+    city: "Bharatpur", citySlug: "bharatpur", state: "Rajasthan",
+    localRef1: "Keoladeo National Park tourism belt", localRef2: "Anah Road commercial zone", localRef3: "Mathura Gate trade district",
+    businessProfile: "tourism and hospitality businesses near Keoladeo, agricultural traders, retailers, and healthcare providers",
+    marketContext: "a heritage and wildlife tourism destination anchored by Keoladeo National Park, alongside a genuine agricultural trading economy",
+    competitionNote: "Bharatpur's tourism and trade businesses face minimal local digital competition relative to genuine visitor and buyer demand"
+  },
+  {
+    city: "Sonipat", citySlug: "sonipat", state: "Haryana",
+    localRef1: "Kundli industrial area", localRef2: "Model Town commercial belt", localRef3: "Delhi Road trade zone",
+    businessProfile: "private university-adjacent businesses, foundry and manufacturing units, healthcare providers, and retailers",
+    marketContext: "a fast-growing NCR education and industrial hub, home to several private universities and the Kundli industrial belt",
+    competitionNote: "Sonipat's growing student and industrial population increasingly researches every service provider online before choosing"
+  },
+  {
+    city: "Hapur", citySlug: "hapur", state: "Uttar Pradesh",
+    localRef1: "Pilkhuwa textile belt", localRef2: "Railway Road market", localRef3: "Garhmukteshwar trade corridor",
+    businessProfile: "scrap metal and recycling traders, foundry units, agricultural traders, and retailers",
+    marketContext: "a genuine NCR trading and light-manufacturing hub, close to both Ghaziabad and Meerut",
+    competitionNote: "Hapur's traders and manufacturers stand out sharply online in a market where most competitors have no searchable presence"
+  },
+  {
+    city: "Bulandshahr", citySlug: "bulandshahr", state: "Uttar Pradesh",
+    localRef1: "Khurja ceramics belt", localRef2: "GT Road commercial corridor", localRef3: "Civil Lines trade zone",
+    businessProfile: "ceramics and pottery manufacturers around Khurja, agricultural traders, retailers, and healthcare providers",
+    marketContext: "home to Khurja, India's genuine ceramics and pottery manufacturing hub, alongside a wider agricultural trading economy",
+    competitionNote: "Bulandshahr's ceramics exporters and local traders reach far more buyers once they build a credible online presence"
+  },
+  {
+    city: "Baghpat", citySlug: "baghpat", state: "Uttar Pradesh",
+    localRef1: "Baraut market belt", localRef2: "Delhi Road commercial corridor", localRef3: "Chhaprauli trade zone",
+    businessProfile: "sugarcane and agricultural traders, retailers, and healthcare providers",
+    marketContext: "one of NCR's smallest UP districts, with an agricultural economy close to both Delhi and Meerut",
+    competitionNote: "Baghpat's traders and retailers face almost no local digital competition, a real opportunity for an early mover"
+  },
+  {
+    city: "Shamli", citySlug: "shamli", state: "Uttar Pradesh",
+    localRef1: "Kandhla market belt", localRef2: "Karnal Road commercial corridor", localRef3: "Thana Bhawan trade zone",
+    businessProfile: "sugar mill operators, agricultural traders, retailers, and healthcare providers",
+    marketContext: "a compact agricultural and sugar-trading district at NCR's western UP edge",
+    competitionNote: "Shamli's traders and local businesses stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Jhajjar", citySlug: "jhajjar", state: "Haryana",
+    localRef1: "Bahadurgarh industrial area", localRef2: "Rohtak Road commercial belt", localRef3: "Model Town trade zone",
+    businessProfile: "manufacturing units around Bahadurgarh, retailers, healthcare providers, and educational institutes",
+    marketContext: "a fast-growing NCR industrial belt anchored by Bahadurgarh, sitting directly between Delhi and Rohtak",
+    competitionNote: "Jhajjar's manufacturers and retailers increasingly compete for buyers and customers who now search online first"
+  },
+  {
+    city: "Rewari", citySlug: "rewari", state: "Haryana",
+    localRef1: "Dharuhera industrial belt", localRef2: "Model Town commercial zone", localRef3: "Circular Road trade district",
+    businessProfile: "brass and metal utensil makers, industrial manufacturers around Dharuhera, retailers, and healthcare providers",
+    marketContext: "a historic brassware manufacturing town now anchoring a genuine industrial growth corridor on NCR's southern edge",
+    competitionNote: "Rewari's manufacturers and traders reach new buyer relationships once they build a credible, searchable online presence"
+  },
+  {
+    city: "Palwal", citySlug: "palwal", state: "Haryana",
+    localRef1: "KMP Expressway junction", localRef2: "Hodal Road commercial belt", localRef3: "Agra Chowk trade zone",
+    businessProfile: "logistics and transport businesses near the KMP Expressway junction, agricultural traders, retailers, and healthcare providers",
+    marketContext: "a genuine logistics and trade gateway where the KMP Expressway meets NCR's southern Haryana districts",
+    competitionNote: "Palwal's logistics, trade and retail businesses face minimal local digital competition relative to real demand"
+  },
+  {
+    city: "Nuh", citySlug: "nuh", state: "Haryana",
+    localRef1: "Sohna Road corridor", localRef2: "Tauru commercial belt", localRef3: "Ferozepur Jhirka trade zone",
+    businessProfile: "agricultural traders, local retailers, and healthcare providers serving a developing NCR district",
+    marketContext: "a developing NCR district near the Sohna Road corridor, with a growing local trade and services economy",
+    competitionNote: "Nuh's local businesses stand out sharply online in a market where digital marketing investment remains genuinely rare"
+  },
+  {
+    city: "Bhiwani", citySlug: "bhiwani", state: "Haryana",
+    localRef1: "Bhiwani Boxing Club belt", localRef2: "Hansi Road commercial corridor", localRef3: "Civil Lines trade zone",
+    businessProfile: "cotton and textile traders, sports academies, retailers, and healthcare providers",
+    marketContext: "known as \"Mini Cuba\" for its genuine national boxing training reputation, alongside a cotton and textile trading economy",
+    competitionNote: "Bhiwani's traders and sports-adjacent businesses reach far more customers once they build a credible online presence"
+  },
+  {
+    city: "Charkhi Dadri", citySlug: "charkhi-dadri", state: "Haryana",
+    localRef1: "Dadri Grain Market belt", localRef2: "Bhiwani Road commercial corridor", localRef3: "Badhra trade zone",
+    businessProfile: "grain and agricultural traders, retailers, and healthcare providers",
+    marketContext: "a newer Haryana district built around Dadri's genuine grain trading economy",
+    competitionNote: "Charkhi Dadri's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Mahendragarh", citySlug: "mahendragarh", state: "Haryana",
+    localRef1: "Narnaul market belt", localRef2: "Kanina Road commercial corridor", localRef3: "Civil Lines trade zone",
+    businessProfile: "agricultural traders, education-adjacent businesses near Central University of Haryana, retailers, and healthcare providers",
+    marketContext: "a genuine agricultural trading district anchored by Narnaul, home to the Central University of Haryana",
+    competitionNote: "Mahendragarh's traders and local businesses face minimal local digital competition relative to real underlying demand"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
