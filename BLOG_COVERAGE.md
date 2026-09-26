@@ -26,15 +26,27 @@ CTA sits at the bottom after 1800 words. A blog wins on *reach* (broader
 keyword net, FAQ/AEO schema, more AI-answer-engine pickup, backlink
 bait) but loses on *conversion*.
 
+**Revised 2026-09-26 (corrected):** CLAUDE.md's "stop writing T1 city
+pages" rule is about **blog format specifically** — it doesn't apply to
+landing pages, and applying it there was inconsistent (Delhi, a T1 city,
+already has full NCR landing-page coverage). A landing page is cheap to
+produce (one data-table entry auto-generates all 5 service pages) and
+still earns its keep in a T1 metro even without a page-1 organic rank:
+Google Maps/Local Pack competition is less brutal than organic, it's
+required infrastructure for running Google Ads in that city, and T1
+metros hold the largest pool of potential clients. A **blog** genuinely
+isn't worth it in a T1 metro (a new article realistically can't outrank
+years-old competitor content), but a **landing page** still is.
+
 Rule of thumb going forward:
-- **T1 metros (Mumbai, Bangalore, Delhi, etc.)** — skip. CLAUDE.md's own
-  publishing cadence already says stop writing T1 city blogs; competition
-  is too high to win with a single page either format.
-- **T2 (solid mid-size cities)** — build a **landing page** (`[location-service]`
-  template), not a blog. This is genuinely low-marginal-cost once a
-  city's `LocationData` entry is added — the template auto-generates all
-  5 service pages from one data-table entry, unlike a blog which needs
-  ~1800 words of bespoke content per city.
+- **T1 metros (Mumbai, Bangalore, Chennai, Kolkata, Hyderabad, Pune,
+  Ahmedabad, Lucknow, Jaipur, Indore, Patna, etc.)** — build a
+  **landing page**, skip the blog.
+- **T2 (solid mid-size cities)** — build a **landing page**
+  (`[location-service]` template), not a blog. This is genuinely
+  low-marginal-cost once a city's `LocationData` entry is added — the
+  template auto-generates all 5 service pages from one data-table entry,
+  unlike a blog which needs ~1800 words of bespoke content per city.
 - **T3/T4 (smaller/remote districts)** — a **blog** is fine and is what
   the 205 already-built pages mostly are. Lower competition, blog format
   captures both informational and commercial intent reasonably well
@@ -42,6 +54,10 @@ Rule of thumb going forward:
 - **NCR is the home market** — regardless of tier, NCR districts get the
   full 5-service landing-page treatment (see below), since this is where
   real client acquisition actually happens.
+- **In short: landing page is now the default for every city, T1 through
+  T4. Blog is an *addition* layered on top only for T3/T4 towns where
+  it can realistically rank and where the extra reach is worth the
+  bespoke-content cost.**
 
 ---
 
