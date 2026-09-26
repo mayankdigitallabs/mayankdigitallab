@@ -737,6 +737,12 @@ export default async function HomePage() {
               { city: "Noida", href: "/digital-marketing-noida", desc: "IT corridor startups, BPOs and e-commerce brands." },
               { city: "Faridabad", href: "/digital-marketing-faridabad", desc: "Manufacturing firms and local retail businesses." },
               { city: "Greater Noida", href: "/digital-marketing-greater-noida", desc: "Smart city growth corridor and tech companies." },
+              { city: "Ghaziabad", href: "/digital-marketing-ghaziabad", desc: "Industrial units, traders and growing local brands." },
+              { city: "Dwarka", href: "/digital-marketing-dwarka", desc: "Sub-city businesses, education and healthcare providers." },
+              { city: "Rohini", href: "/digital-marketing-rohini", desc: "North Delhi retail, healthcare and local service businesses." },
+              { city: "Saket", href: "/digital-marketing-saket", desc: "South Delhi retail, hospitality and professional services." },
+              { city: "Indirapuram", href: "/digital-marketing-indirapuram", desc: "Ghaziabad's residential and commercial growth corridor." },
+              { city: "Lajpat Nagar", href: "/digital-marketing-lajpat-nagar", desc: "South Delhi's dense retail and wholesale market hub." },
             ].map((item) => (
               <Link
                 key={item.city}
