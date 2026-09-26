@@ -532,6 +532,146 @@ export const locations: LocationData[] = [
     marketContext: "an agricultural trading district with a genuine local retail economy",
     competitionNote: "Mainpuri's traders and retailers stand out clearly online in a market with limited local digital competition"
   },
+  {
+    city: "Khandwa", citySlug: "khandwa", state: "Madhya Pradesh",
+    localRef1: "Cotton ginning and textile belt", localRef2: "Civil Lines commercial market", localRef3: "Omkareshwar pilgrimage corridor",
+    businessProfile: "cotton ginning and textile units, hotels serving Omkareshwar pilgrimage tourism, and agricultural traders",
+    marketContext: "a Nimar-region cotton and textile hub, also home to the significant Omkareshwar Jyotirlinga pilgrimage site",
+    competitionNote: "Khandwa's textile units and pilgrim-hospitality businesses reach more buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Khargone", citySlug: "khargone", state: "Madhya Pradesh",
+    localRef1: "Cotton and chilli agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Maheshwar heritage corridor",
+    businessProfile: "cotton and chilli agricultural traders, Maheshwari saree weavers, and hotels serving Maheshwar heritage tourism",
+    marketContext: "a Nimar-region agricultural hub also home to the historic Maheshwar riverfront and its Maheshwari saree weaving tradition",
+    competitionNote: "Khargone's weavers and traders reach far more national buyers once they build a credible online and e-commerce presence"
+  },
+  {
+    city: "Dewas", citySlug: "dewas", state: "Madhya Pradesh",
+    localRef1: "Dewas industrial area (pharma and auto ancillary)", localRef2: "Civil Lines commercial belt", localRef3: "Security Printing Press corridor",
+    businessProfile: "pharmaceutical and auto ancillary manufacturers, industrial vendors, and retailers",
+    marketContext: "an Indore-adjacent industrial town with a genuine pharmaceutical and auto-ancillary manufacturing base",
+    competitionNote: "Dewas's industrial vendors reach new procurement relationships once they build a credibility-focused online presence"
+  },
+  {
+    city: "Dhar", citySlug: "dhar", state: "Madhya Pradesh",
+    localRef1: "Pithampur industrial belt (auto and pharma)", localRef2: "Civil Lines trade market", localRef3: "Mandu heritage tourism corridor",
+    businessProfile: "auto and pharma ancillary manufacturers around Pithampur, hotels serving Mandu heritage tourism, and retailers",
+    marketContext: "home to the Pithampur industrial belt, one of central India's major auto-ancillary and pharma manufacturing hubs, plus the historic city of Mandu",
+    competitionNote: "Dhar's industrial vendors and heritage-tourism hotels reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Chhindwara", citySlug: "chhindwara", state: "Madhya Pradesh",
+    localRef1: "Coal mining and industrial belt", localRef2: "Civil Lines trade market", localRef3: "Pench National Park tourism corridor",
+    businessProfile: "coal and industrial ancillary vendors, hotels serving Pench National Park wildlife tourism, and agricultural traders",
+    marketContext: "a coal-mining and industrial district also bordering Pench National Park's wildlife tourism circuit",
+    competitionNote: "Chhindwara's industrial vendors and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Betul", citySlug: "betul", state: "Madhya Pradesh",
+    localRef1: "Forest produce and agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Multai corridor",
+    businessProfile: "forest-produce traders, agricultural traders, and retailers",
+    marketContext: "a Satpura-region district with a genuine forest-produce and agricultural trading economy",
+    competitionNote: "Betul's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Narmadapuram", citySlug: "narmadapuram", state: "Madhya Pradesh",
+    localRef1: "Narmada riverfront belt", localRef2: "Civil Lines trade market", localRef3: "Itarsi railway junction corridor",
+    businessProfile: "agricultural traders, retailers serving the Itarsi railway junction economy, and healthcare providers",
+    marketContext: "a district anchored by the Narmada riverfront and the major Itarsi railway junction",
+    competitionNote: "Narmadapuram's traders and retailers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Vidisha", citySlug: "vidisha", state: "Madhya Pradesh",
+    localRef1: "Sanchi Buddhist heritage belt", localRef2: "Civil Lines trade market", localRef3: "Ganjbasoda corridor",
+    businessProfile: "hotels serving Sanchi Buddhist heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to Sanchi, a UNESCO World Heritage Buddhist stupa site, alongside a local agricultural economy",
+    competitionNote: "Vidisha's heritage-tourism hotels reach more international and domestic visitors once they build credible, specific online content"
+  },
+  {
+    city: "Damoh", citySlug: "damoh", state: "Madhya Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Sagar Road trade market", localRef3: "Hatta corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Bundelkhand-adjacent agricultural trading district with a genuine local retail economy",
+    competitionNote: "Damoh's traders and retailers stand out clearly online in a market with limited local digital competition"
+  },
+  {
+    city: "Satna", citySlug: "satna", state: "Madhya Pradesh",
+    localRef1: "Cement manufacturing belt", localRef2: "Civil Lines trade market", localRef3: "Chitrakoot pilgrimage corridor",
+    businessProfile: "cement and limestone industrial ancillary vendors, hotels serving Chitrakoot pilgrimage tourism, and retailers",
+    marketContext: "a major cement manufacturing hub anchored by large limestone reserves, also bordering the Chitrakoot pilgrimage site",
+    competitionNote: "Satna's industrial vendors and pilgrim-hospitality businesses reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Singrauli", citySlug: "singrauli", state: "Madhya Pradesh",
+    localRef1: "Coal and power industrial belt", localRef2: "Civil Lines trade market", localRef3: "Waidhan corridor",
+    businessProfile: "coal mining and thermal power industrial ancillary vendors, and retailers",
+    marketContext: "one of India's major coal-mining and thermal power generation hubs",
+    competitionNote: "Singrauli's industrial ancillary vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Shahdol", citySlug: "shahdol", state: "Madhya Pradesh",
+    localRef1: "Coal mining belt", localRef2: "Civil Lines trade market", localRef3: "Amarkantak pilgrimage corridor",
+    businessProfile: "coal industrial ancillary vendors, hotels serving Amarkantak pilgrimage tourism, and agricultural traders",
+    marketContext: "a tribal-belt coal mining district bordering Amarkantak, the source of the Narmada river and a significant pilgrimage site",
+    competitionNote: "Shahdol's industrial vendors and pilgrim-hospitality businesses reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Chhatarpur", citySlug: "chhatarpur", state: "Madhya Pradesh",
+    localRef1: "Khajuraho temple heritage belt", localRef2: "Civil Lines trade market", localRef3: "Bijawar corridor",
+    businessProfile: "hotels and tour operators serving Khajuraho's UNESCO World Heritage temple tourism, and retailers",
+    marketContext: "home to Khajuraho, a UNESCO World Heritage temple complex and major international tourism destination",
+    competitionNote: "Chhatarpur's tourism businesses reach far more international travellers once they build a credible, specific online presence"
+  },
+  {
+    city: "Panna", citySlug: "panna", state: "Madhya Pradesh",
+    localRef1: "Diamond mining belt", localRef2: "Civil Lines trade market", localRef3: "Panna National Park tourism corridor",
+    businessProfile: "diamond trading businesses, hotels serving Panna National Park wildlife tourism, and retailers",
+    marketContext: "India's only diamond-mining district, also home to Panna National Park's tiger reserve tourism",
+    competitionNote: "Panna's diamond traders and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Mandsaur", citySlug: "mandsaur", state: "Madhya Pradesh",
+    localRef1: "Opium and mint cultivation belt", localRef2: "Civil Lines trade market", localRef3: "Pashupatinath temple corridor",
+    businessProfile: "opium and mint (menthol) agricultural traders, retailers, and healthcare providers",
+    marketContext: "one of India's licensed opium poppy and mint cultivation hubs",
+    competitionNote: "Mandsaur's agricultural traders reach new buyers once they build a credible online presence beyond existing local relationships"
+  },
+  {
+    city: "Neemuch", citySlug: "neemuch", state: "Madhya Pradesh",
+    localRef1: "Opium and spice cultivation belt", localRef2: "Civil Lines trade market", localRef3: "Cantonment corridor",
+    businessProfile: "opium and spice agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Malwa-region district with licensed opium cultivation and a significant spice trading economy",
+    competitionNote: "Neemuch's agricultural traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Morena", citySlug: "morena", state: "Madhya Pradesh",
+    localRef1: "Chambal agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Mustard oil milling corridor",
+    businessProfile: "mustard oil milling units, agricultural traders, and retailers",
+    marketContext: "a Chambal-region agricultural district known for mustard cultivation and oil milling",
+    competitionNote: "Morena's oil millers and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Sehore", citySlug: "sehore", state: "Madhya Pradesh",
+    localRef1: "Soybean agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Ashta corridor",
+    businessProfile: "soybean traders and processors, agricultural traders, and retailers",
+    marketContext: "a Bhopal-adjacent district known as a major soybean cultivation and processing hub",
+    competitionNote: "Sehore's soybean traders reach new buyers once they build a credible online presence beyond existing local relationships"
+  },
+  {
+    city: "Balaghat", citySlug: "balaghat", state: "Madhya Pradesh",
+    localRef1: "Manganese mining belt", localRef2: "Civil Lines trade market", localRef3: "Kanha National Park tourism corridor",
+    businessProfile: "manganese mining ancillary vendors, hotels serving Kanha National Park wildlife tourism, and agricultural traders",
+    marketContext: "a manganese-mining district bordering Kanha National Park's globally recognised tiger tourism circuit",
+    competitionNote: "Balaghat's industrial vendors and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Katni", citySlug: "katni", state: "Madhya Pradesh",
+    localRef1: "Cement and limestone manufacturing belt", localRef2: "Civil Lines trade market", localRef3: "Bahoriband corridor",
+    businessProfile: "cement and limestone industrial ancillary vendors, retailers, and healthcare providers",
+    marketContext: "a major cement manufacturing hub with substantial limestone reserves",
+    competitionNote: "Katni's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
