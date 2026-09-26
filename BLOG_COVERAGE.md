@@ -11,12 +11,13 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **547 landing pages** live via the `[location-service]` template
+- **602 landing pages** live via the `[location-service]` template
   (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
-  20 Madhya Pradesh cities + 20 Rajasthan cities, up to 5 services each
-  — see **NCR landing page coverage**, **Uttar Pradesh landing page
-  coverage**, **Madhya Pradesh landing page coverage**, and
-  **Rajasthan landing page coverage** below).
+  20 Madhya Pradesh cities + 20 Rajasthan cities + 11 Nagaland districts,
+  up to 5 services each — see **NCR landing page coverage**, **Uttar
+  Pradesh landing page coverage**, **Madhya Pradesh landing page
+  coverage**, **Rajasthan landing page coverage**, and **Nagaland
+  landing page coverage** below).
 
 ## Blog vs. landing page — which to build next, and when
 
@@ -208,6 +209,27 @@ may not need individual pages yet) — next in the priority queue.
 
 ---
 
+## Nagaland landing page coverage (2026-09-26)
+
+Requested directly: "Nagaland pe karo". 5 of Nagaland's 16 districts
+already had a blog (Kohima, Dimapur, Mokokchung, Wokha, Tuensang); this
+batch added full 5-service landing pages for the remaining 11 (post-2021
+reorganisation): Zunheboto, Phek, Kiphire, Longleng, Peren, Mon, Noklak,
+Chumukedima, Niuland, Shamator, Tseminyu (55 pages total).
+
+**Nagaland is now the first state with 100% district coverage (16/16)**
+between its 5 blogs and 11 landing pages.
+
+Content stays strictly to business, tribal-craft, agriculture, and
+tourism context, matching this session's established handling for
+sensitive North-East districts (see the Manipur/J&K/Ladakh notes
+earlier in this session's history) — e.g. Mon references Longwa's
+India-Myanmar border trade and Konyak tribal craft tourism, not the
+district's headhunting history; no district mentions insurgency,
+AFSPA, or ethnic-conflict topics.
+
+---
+
 ## State-wise coverage (cities covered / total districts)
 
 Sorted by total district count (biggest gaps first).
@@ -234,7 +256,7 @@ Sorted by total district count (biggest gaps first).
 | Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal — plus 10 more Haryana districts now have an NCR landing page only (Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram, Faridabad already counted) |
 | Jammu and Kashmir | 5 | 20 | Srinagar, Jammu, Katra, Gulmarg, Pahalgam |
 | Manipur | 5 | 16 | Imphal, Thoubal, Bishnupur, Kakching, Ukhrul |
-| Nagaland | 5 | 16 | Kohima, Dimapur, Mokokchung, Wokha, Tuensang |
+| Nagaland | 5 blogs + 11 landing-page-only | 16 | ✅ **100% covered.** Blogs: Kohima, Dimapur, Mokokchung, Wokha, Tuensang. Landing-page-only: Zunheboto, Phek, Kiphire, Longleng, Peren, Mon, Noklak, Chumukedima, Niuland, Shamator, Tseminyu (2026-09-26 batch). |
 | Uttarakhand | 6 | 13 | Nainital, Haldwani, Roorkee, Rudrapur, Mussoorie, Almora |
 | Kerala | 10 | 14 | Kochi, Thiruvananthapuram, Kozhikode, Thrissur, Kollam, Alappuzha, Palakkad, Malappuram, Kannur, Kasaragod |
 | Himachal Pradesh | 4 | 12 | Dharamsala, Kullu, Mandi, Solan |
