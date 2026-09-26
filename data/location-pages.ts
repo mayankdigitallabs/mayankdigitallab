@@ -812,6 +812,83 @@ export const locations: LocationData[] = [
     marketContext: "a Jaipur-adjacent agricultural trading district with a genuine local retail economy",
     competitionNote: "Tonk's traders and retailers stand out clearly online in a market with limited local digital competition"
   },
+  {
+    city: "Zunheboto", citySlug: "zunheboto", state: "Nagaland",
+    localRef1: "Sumi tribal handicraft and weaving belt", localRef2: "Civil Lines commercial market", localRef3: "Aghunato corridor",
+    businessProfile: "tribal handicraft and weaving businesses, agricultural traders, and retailers",
+    marketContext: "home to the Sumi Naga community, with a genuine handicraft and weaving tradition alongside local agriculture",
+    competitionNote: "Zunheboto's handicraft businesses and traders reach far more buyers once they build a credible online presence"
+  },
+  {
+    city: "Phek", citySlug: "phek", state: "Nagaland",
+    localRef1: "Shilloi Lake tourism belt", localRef2: "Civil Lines trade market", localRef3: "Pfutsero corridor",
+    businessProfile: "hotels and homestays serving Shilloi Lake and hill tourism, agricultural traders, and retailers",
+    marketContext: "known for Shilloi Lake and terraced hill agriculture, with growing local tourism interest",
+    competitionNote: "Phek's tourism businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Kiphire", citySlug: "kiphire", state: "Nagaland",
+    localRef1: "Mount Saramati trekking belt", localRef2: "Civil Lines trade market", localRef3: "Pungro corridor",
+    businessProfile: "homestays and trekking operators serving Mount Saramati tourism, tribal handicraft businesses, and retailers",
+    marketContext: "home to Mount Saramati, Nagaland's highest peak, and a growing trekking tourism interest",
+    competitionNote: "Kiphire's trekking operators and homestays reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Longleng", citySlug: "longleng", state: "Nagaland",
+    localRef1: "Phom tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Yachem corridor",
+    businessProfile: "tribal handicraft businesses, agricultural traders, and retailers",
+    marketContext: "home to the Phom Naga community, with a genuine handicraft and agricultural trading economy",
+    competitionNote: "Longleng's handicraft businesses and traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Peren", citySlug: "peren", state: "Nagaland",
+    localRef1: "Naga chilli (Raja Mircha) cultivation belt", localRef2: "Ntangki National Park tourism corridor", localRef3: "Jalukie trade market",
+    businessProfile: "Naga chilli growers and traders, hotels serving Ntangki National Park wildlife tourism, and retailers",
+    marketContext: "known for Naga chilli (Raja Mircha) cultivation and bordering Ntangki National Park's wildlife tourism circuit",
+    competitionNote: "Peren's growers and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Mon", citySlug: "mon", state: "Nagaland",
+    localRef1: "Longwa border trade belt", localRef2: "Konyak tribal craft corridor", localRef3: "Civil Lines trade market",
+    businessProfile: "border trade businesses around Longwa, Konyak tribal handicraft artisans, and retailers",
+    marketContext: "home to the Konyak Naga community and Longwa, a distinctive India-Myanmar border village drawing growing tourism interest",
+    competitionNote: "Mon's craft artisans and border-trade businesses reach far more buyers once they build a credible online presence"
+  },
+  {
+    city: "Noklak", citySlug: "noklak", state: "Nagaland",
+    localRef1: "India-Myanmar border trade belt", localRef2: "Civil Lines trade market", localRef3: "Pongching corridor",
+    businessProfile: "border trade businesses, agricultural traders, and retailers",
+    marketContext: "Nagaland's newest border district, with a growing India-Myanmar cross-border trade economy",
+    competitionNote: "Noklak's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Chumukedima", citySlug: "chumukedima", state: "Nagaland",
+    localRef1: "Dimapur-adjacent industrial belt", localRef2: "Civil Lines commercial market", localRef3: "Chumukedima Road corridor",
+    businessProfile: "industrial ancillary vendors, retailers, and healthcare providers",
+    marketContext: "a fast-growing district carved from Dimapur, benefiting from its proximity to Nagaland's main commercial and transport hub",
+    competitionNote: "Chumukedima's industrial vendors and retailers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Niuland", citySlug: "niuland", state: "Nagaland",
+    localRef1: "Agricultural belt near Dimapur", localRef2: "Civil Lines trade market", localRef3: "Niuland Road corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Dimapur-adjacent agricultural district with growing local commerce",
+    competitionNote: "Niuland's traders and retailers stand out clearly online in a market with limited local digital competition"
+  },
+  {
+    city: "Shamator", citySlug: "shamator", state: "Nagaland",
+    localRef1: "Civil Lines commercial belt", localRef2: "Chen trade market", localRef3: "Tuensang Road corridor",
+    businessProfile: "agricultural traders, tribal handicraft businesses, and retailers",
+    marketContext: "a district carved from Tuensang, with a genuine agricultural and handicraft trading economy",
+    competitionNote: "Shamator's traders and handicraft businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Tseminyu", citySlug: "tseminyu", state: "Nagaland",
+    localRef1: "Rengma tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Kohima Road corridor",
+    businessProfile: "tribal handicraft businesses, agricultural traders, and retailers",
+    marketContext: "home to the Rengma Naga community, a district carved from Kohima with a local agricultural economy",
+    competitionNote: "Tseminyu's handicraft businesses and traders stand out clearly online given how little local digital competition currently exists"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
