@@ -252,6 +252,146 @@ export const locations: LocationData[] = [
     marketContext: "a genuine agricultural trading district anchored by Narnaul, home to the Central University of Haryana",
     competitionNote: "Mahendragarh's traders and local businesses face minimal local digital competition relative to real underlying demand"
   },
+  {
+    city: "Lucknow", citySlug: "lucknow", state: "Uttar Pradesh",
+    localRef1: "Hazratganj commercial district", localRef2: "Gomti Nagar business corridor", localRef3: "Aminabad trade market",
+    businessProfile: "government-adjacent businesses, healthcare providers, education institutes, chikankari and handicraft exporters, and organised retail",
+    marketContext: "Uttar Pradesh's capital and largest commercial, healthcare and education centre, serving the whole state",
+    competitionNote: "Lucknow's businesses increasingly compete for a state-wide customer base that now researches every provider online before choosing"
+  },
+  {
+    city: "Varanasi", citySlug: "varanasi", state: "Uttar Pradesh",
+    localRef1: "Dashashwamedh Ghat pilgrimage belt", localRef2: "Godowlia commercial market", localRef3: "Sigra business corridor",
+    businessProfile: "hotels and homestays serving pilgrim and heritage tourism, Banarasi silk sari weavers and exporters, retailers, and healthcare providers",
+    marketContext: "one of India's most significant pilgrimage and heritage tourism destinations, and home to the globally recognised Banarasi silk weaving tradition",
+    competitionNote: "Varanasi's tourism and silk export businesses reach far more pilgrims and national buyers once they build a credible, specific online presence"
+  },
+  {
+    city: "Prayagraj", citySlug: "prayagraj", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial district", localRef2: "Sangam pilgrimage belt", localRef3: "Katra trade market",
+    businessProfile: "hotels and travel operators serving Kumbh Mela and Sangam pilgrimage tourism, education institutes, legal and judicial-adjacent businesses, and retailers",
+    marketContext: "home to the Sangam and the world's largest religious gathering, the Kumbh Mela, alongside Uttar Pradesh's High Court and a major education hub",
+    competitionNote: "Prayagraj's tourism and education businesses face a market where most competitors haven't built a real online presence outside peak Kumbh years"
+  },
+  {
+    city: "Gorakhpur", citySlug: "gorakhpur", state: "Uttar Pradesh",
+    localRef1: "Golghar commercial district", localRef2: "Gorakhnath Temple pilgrimage belt", localRef3: "Civil Lines trade market",
+    businessProfile: "hotels serving Gorakhnath Temple pilgrims, healthcare providers, education institutes, and retailers",
+    marketContext: "eastern Uttar Pradesh's largest commercial and healthcare hub, anchored by the historic Gorakhnath Temple",
+    competitionNote: "Gorakhpur's healthcare and hospitality businesses increasingly compete for patients and pilgrims from across eastern UP who research options online"
+  },
+  {
+    city: "Mathura", citySlug: "mathura", state: "Uttar Pradesh",
+    localRef1: "Krishna Janmabhoomi pilgrimage belt", localRef2: "Vrindavan temple corridor", localRef3: "Chowk Bazar trade market",
+    businessProfile: "hotels and homestays serving Krishna Janmabhoomi and Vrindavan pilgrimage tourism, retailers, and healthcare providers",
+    marketContext: "one of India's most significant Hindu pilgrimage destinations, anchored by Krishna Janmabhoomi and neighbouring Vrindavan",
+    competitionNote: "Mathura's pilgrim hospitality businesses stand out sharply online when they publish specific, practical visit information devotees actually search for"
+  },
+  {
+    city: "Ayodhya", citySlug: "ayodhya", state: "Uttar Pradesh",
+    localRef1: "Ram Mandir pilgrimage belt", localRef2: "Saryu Ghat corridor", localRef3: "Ayodhya Bazar trade market",
+    businessProfile: "hotels and homestays serving Ram Mandir pilgrimage tourism, retailers, and hospitality businesses",
+    marketContext: "the site of the Ram Mandir, now one of India's fastest-growing pilgrimage tourism destinations following the temple's consecration",
+    competitionNote: "Ayodhya's tourism demand has grown far faster than most local hotels' digital marketing, a genuine early-mover opportunity"
+  },
+  {
+    city: "Firozabad", citySlug: "firozabad", state: "Uttar Pradesh",
+    localRef1: "Glass Bangle manufacturing belt", localRef2: "Suhag Nagar industrial zone", localRef3: "Station Road trade market",
+    businessProfile: "glass bangle and glassware manufacturers and exporters, retailers, and healthcare providers",
+    marketContext: "India's \"Glass City\", the country's dominant glass bangle manufacturing and export hub",
+    competitionNote: "Firozabad's glass manufacturers reach far more national and export buyers once they build a credible e-commerce and B2B presence"
+  },
+  {
+    city: "Kannauj", citySlug: "kannauj", state: "Uttar Pradesh",
+    localRef1: "Ittar (perfume) manufacturing belt", localRef2: "Makrand Nagar trade market", localRef3: "Tirwa Road commercial corridor",
+    businessProfile: "traditional ittar (perfume) manufacturers and exporters, retailers, and agricultural traders",
+    marketContext: "India's \"Perfume City\", home to a centuries-old ittar and traditional perfume manufacturing tradition",
+    competitionNote: "Kannauj's ittar makers reach a genuinely large national buyer base once they build direct e-commerce presence beyond local trade"
+  },
+  {
+    city: "Bhadohi", citySlug: "bhadohi", state: "Uttar Pradesh",
+    localRef1: "Carpet weaving manufacturing belt", localRef2: "GT Road industrial corridor", localRef3: "Gyanpur trade market",
+    businessProfile: "hand-knotted carpet manufacturers and exporters, retailers, and healthcare providers",
+    marketContext: "India's carpet weaving capital, with a GI-tagged hand-knotted carpet tradition exported worldwide",
+    competitionNote: "Bhadohi's carpet exporters reach new international and national buyers once they build a credible, certification-backed online presence"
+  },
+  {
+    city: "Mirzapur", citySlug: "mirzapur", state: "Uttar Pradesh",
+    localRef1: "Brassware and carpet manufacturing belt", localRef2: "Vindhyachal pilgrimage corridor", localRef3: "Station Road trade market",
+    businessProfile: "brassware and carpet manufacturers, hotels serving Vindhyachal pilgrimage tourism, and retailers",
+    marketContext: "a genuine brassware and carpet manufacturing hub, also home to the significant Vindhyachal temple pilgrimage site",
+    competitionNote: "Mirzapur's manufacturers and pilgrim-hospitality businesses reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Jaunpur", citySlug: "jaunpur", state: "Uttar Pradesh",
+    localRef1: "Shahi Bridge commercial belt", localRef2: "Olandganj trade market", localRef3: "Civil Lines corridor",
+    businessProfile: "retailers, agricultural traders, education institutes, and healthcare providers",
+    marketContext: "a historic eastern Uttar Pradesh trading town with a genuine agricultural and retail economy",
+    competitionNote: "Jaunpur's traders and retailers stand out clearly online in a market where most competitors have no searchable presence"
+  },
+  {
+    city: "Azamgarh", citySlug: "azamgarh", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Rani Ki Sarai trade market", localRef3: "Mubarakpur handloom corridor",
+    businessProfile: "handloom and textile weavers around Mubarakpur, retailers, and healthcare providers",
+    marketContext: "eastern Uttar Pradesh's genuine handloom weaving hub, alongside a substantial local retail economy",
+    competitionNote: "Azamgarh's handloom weavers reach far more national buyers once they build direct e-commerce presence"
+  },
+  {
+    city: "Basti", citySlug: "basti", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Station Road trade market", localRef3: "Gandhi Nagar corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "an eastern Uttar Pradesh agricultural trading district with a genuine local retail economy",
+    competitionNote: "Basti's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Ballia", citySlug: "ballia", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Station Road trade market", localRef3: "Ganga Ghat corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "an eastern Uttar Pradesh agricultural trading district along the Ganga",
+    competitionNote: "Ballia's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Deoria", citySlug: "deoria", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Station Road trade market", localRef3: "Salempur corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "an eastern Uttar Pradesh agricultural trading district near Gorakhpur",
+    competitionNote: "Deoria's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kushinagar", citySlug: "kushinagar", state: "Uttar Pradesh",
+    localRef1: "Mahaparinirvana Temple pilgrimage belt", localRef2: "Kasia trade market", localRef3: "Padrauna commercial corridor",
+    businessProfile: "hotels and homestays serving Buddhist pilgrimage tourism, retailers, and healthcare providers",
+    marketContext: "one of Buddhism's most significant pilgrimage sites, marking the Buddha's Mahaparinirvana, drawing international Buddhist tourism",
+    competitionNote: "Kushinagar's tourism businesses reach more international Buddhist pilgrims once they build credible, specific online content"
+  },
+  {
+    city: "Sonbhadra", citySlug: "sonbhadra", state: "Uttar Pradesh",
+    localRef1: "Renukoot industrial belt", localRef2: "Robertsganj trade market", localRef3: "Obra power corridor",
+    businessProfile: "industrial ancillary vendors serving power and mining operations, retailers, and healthcare providers",
+    marketContext: "Uttar Pradesh's genuine industrial and mining belt, anchored by power plants and mineral-based industries around Renukoot and Obra",
+    competitionNote: "Sonbhadra's industrial ancillary vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Barabanki", citySlug: "barabanki", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Nawabganj trade market", localRef3: "Devi Patan corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers serving Lucknow-adjacent demand",
+    marketContext: "a Lucknow-adjacent agricultural trading district with growing suburban development",
+    competitionNote: "Barabanki's traders and retailers stand out clearly online in a market with limited local digital competition"
+  },
+  {
+    city: "Rae Bareli", citySlug: "rae-bareli", state: "Uttar Pradesh",
+    localRef1: "Civil Lines commercial belt", localRef2: "Dalmau Road trade market", localRef3: "Indira Nagar industrial corridor",
+    businessProfile: "industrial ancillary vendors, retailers, and healthcare providers",
+    marketContext: "a genuine industrial and administrative town with a growing manufacturing ancillary economy",
+    competitionNote: "Rae Bareli's traders and industrial vendors stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Unnao", citySlug: "unnao", state: "Uttar Pradesh",
+    localRef1: "Leather and textile industrial belt", localRef2: "Civil Lines commercial market", localRef3: "Kanpur Road corridor",
+    businessProfile: "leather and textile manufacturers, retailers, and healthcare providers",
+    marketContext: "a Kanpur-adjacent leather and textile manufacturing town with growing industrial activity",
+    competitionNote: "Unnao's manufacturers and retailers reach new buyers once they build a credible online presence beyond existing local relationships"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
