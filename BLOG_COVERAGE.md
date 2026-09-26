@@ -311,4 +311,24 @@ By absolute number of uncovered districts:
   it (see the Gurugram SEO/digital-marketing/Google Ads exception).
   Always grep `app/` for an existing directory matching
   `[service]-[city-slug]` before adding a city, to avoid a build-time
-  route collision.
+  route collision. Also grep `data/location-pages.ts` itself for the
+  citySlug — India has same-named districts across states (e.g.
+  Pratapgarh in both UP and Rajasthan); use a disambiguated slug like
+  `pratapgarh-rajasthan` when this happens.
+- **⚠️ Known bug fixed 2026-09-26 (thin content + Delhi NCR claims):**
+  the shared `app/[location-service]/page.tsx` template only wrote 3
+  short, mostly generic body paragraphs per service (city name and
+  localRef1/2 swapped in) and hardcoded "Delhi NCR" into the hero badge,
+  JSON-LD `areaServed`, metadata keywords, and two FAQ answers on every
+  page — correct for the original 30 NCR cities but wrong for the 200+
+  pages added since for UP/MP/Rajasthan (e.g. Jaisalmer is nowhere near
+  Delhi NCR). Fixed by (1) adding a 4th body paragraph per service that
+  draws on `businessProfile`/`marketContext`/`localRef3` for real
+  city-specific substance, and (2) an `NCR_CITY_SLUGS` set in page.tsx
+  so "Delhi NCR" only shows for the original NCR batch — every other
+  city now correctly shows its own `state`. **When adding new cities,
+  keep `LocationData` entries genuinely distinctive** (real local
+  industries/landmarks in localRef1-3, not generic "Civil Lines
+  commercial belt" filler) since that content feeds directly into the
+  page body — thin or repetitive `LocationData` produces thin pages
+  even with the template fix.
