@@ -11,11 +11,12 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **447 landing pages** live via the `[location-service]` template
+- **547 landing pages** live via the `[location-service]` template
   (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
-  20 Madhya Pradesh cities, up to 5 services each — see **NCR landing
-  page coverage**, **Uttar Pradesh landing page coverage**, and
-  **Madhya Pradesh landing page coverage** below).
+  20 Madhya Pradesh cities + 20 Rajasthan cities, up to 5 services each
+  — see **NCR landing page coverage**, **Uttar Pradesh landing page
+  coverage**, **Madhya Pradesh landing page coverage**, and
+  **Rajasthan landing page coverage** below).
 
 ## Blog vs. landing page — which to build next, and when
 
@@ -165,8 +166,45 @@ districts covered. 25 districts still remain uncovered** (e.g. Ashoknagar,
 Agar Malwa, Alirajpur, Anuppur, Ashoknagar, Barwani, Burhanpur, Datia,
 Dindori, Harda, Jhabua, Mandla, Narsinghpur, Niwari, Raisen, Rajgarh,
 Seoni, Shajapur, Sidhi, Tikamgarh, Umaria, Bhind) — next in the priority
-queue, or move to the next-biggest gap (Rajasthan, 39 uncovered) if MP
-is deprioritized.
+queue.
+
+---
+
+## Rajasthan landing page coverage (2026-09-26)
+
+First Rajasthan batch, Rajasthan being the biggest remaining gap after
+UP and MP's batches (39 districts uncovered, only 11/50 done via blog).
+20 districts added to `data/location-pages.ts`: Jaisalmer, Chittorgarh,
+Sawai Madhopur, Barmer, Nagaur, Bundi, Dholpur, Karauli, Dausa, Churu,
+Jhunjhunu, Sirohi, Banswara, Dungarpur, Pratapgarh, Rajsamand, Jalore,
+Sri Ganganagar, Hanumangarh, Tonk — each with full 5-service landing
+pages (100 pages total).
+
+Mix covers major heritage/wildlife tourism (Jaisalmer desert forts,
+Chittorgarh Fort, Sawai Madhopur/Ranthambore, Bundi, Sirohi/Mount Abu,
+Churu and Jhunjhunu/Shekhawati havelis, Karauli and Dausa pilgrimage),
+mining/industrial belts (Dholpur sandstone, Rajsamand and Banswara/
+Dungarpur marble, Jalore granite, Barmer oil and gas), a distinctive
+craft (Pratapgarh's Thewa jewellery art), and agricultural trading
+districts (Sri Ganganagar, Hanumangarh, Nagaur, Tonk). None of these
+20 previously had a blog or landing page.
+
+**Note:** Rajasthan's Pratapgarh uses `citySlug: "pratapgarh-rajasthan"`
+(not plain `"pratapgarh"`) because Uttar Pradesh already has a
+Pratapgarh entry with that slug — same city name, different state.
+Watch for this collision class going forward (India has several
+same-named districts across states).
+
+**Coverage now: 11 blog-only + 20 landing-page batch = 31 of 50
+Rajasthan districts covered. 19 districts still remain uncovered**
+(e.g. Baran, Bhilwara*, Bikaner*, Dausa done, Hanumangarh done, Jaipur*,
+Jhalawar, Pratapgarh done, Rajsamand done — remaining ones include
+Baran, Jhalawar, Pali*, Sikar*, and smaller districts formed from
+recent splits like Anupgarh, Balotra, Beawar, Deeg, Didwana-Kuchaman,
+Dudu, Gangapur City, Kekri, Khairthal-Tijara, Kotputli-Behror,
+Neem Ka Thana, Phalodi, Salumbar, Sanchore, Shahpura — Rajasthan's
+2023 district reorganisation added several new small districts that
+may not need individual pages yet) — next in the priority queue.
 
 ---
 
@@ -178,7 +216,7 @@ Sorted by total district count (biggest gaps first).
 |---|---|---|---|
 | Uttar Pradesh | 9 blogs + 44 landing-page-only | 75 | Blogs: Agra, Kanpur, Meerut*, Bareilly, Aligarh, Moradabad, Saharanpur, Jhansi, Muzaffarnagar* (*also NCR landing page). Landing-page-only: Hapur, Bulandshahr, Baghpat, Shamli (NCR) + Lucknow, Varanasi, Prayagraj, Gorakhpur, Mathura, Ayodhya, Firozabad, Kannauj, Bhadohi, Mirzapur, Jaunpur, Azamgarh, Basti, Ballia, Deoria, Kushinagar, Sonbhadra, Barabanki, Rae Bareli, Unnao, Mau, Ghazipur, Ambedkar Nagar, Amethi, Sultanpur, Pratapgarh, Fatehpur, Banda, Chitrakoot, Lalitpur, Hardoi, Sitapur, Lakhimpur Kheri, Shahjahanpur, Budaun, Bijnor, Rampur, Etah, Hathras, Mainpuri (two 2026-09-26 batches). **22 districts still uncovered.** |
 | Madhya Pradesh | 10 blogs + 20 landing-page-only | 55 | Blogs: Bhopal, Indore, Jabalpur, Gwalior, Ujjain, Sagar, Ratlam, Rewa, Guna, Shivpuri. Landing-page-only: Khandwa, Khargone, Dewas, Dhar, Chhindwara, Betul, Narmadapuram, Vidisha, Damoh, Satna, Singrauli, Shahdol, Chhatarpur, Panna, Mandsaur, Neemuch, Morena, Sehore, Balaghat, Katni (2026-09-26 batch). **25 districts still uncovered.** |
-| Rajasthan | 11 | 50 | Jodhpur, Kota, Bikaner, Ajmer, Udaipur, Bhilwara, Alwar*, Sikar, Bharatpur*, Pali, Jaipur (*also has NCR landing page) |
+| Rajasthan | 11 blogs + 20 landing-page-only | 50 | Blogs: Jodhpur, Kota, Bikaner, Ajmer, Udaipur, Bhilwara, Alwar*, Sikar, Bharatpur*, Pali, Jaipur (*also NCR landing page). Landing-page-only: Jaisalmer, Chittorgarh, Sawai Madhopur, Barmer, Nagaur, Bundi, Dholpur, Karauli, Dausa, Churu, Jhunjhunu, Sirohi, Banswara, Dungarpur, Pratapgarh, Rajsamand, Jalore, Sri Ganganagar, Hanumangarh, Tonk (2026-09-26 batch). **19 districts still uncovered.** |
 | Bihar | 6 | 38 | Muzaffarpur, Bhagalpur, Darbhanga, Purnia, Begusarai, Arrah |
 | Tamil Nadu | 11 | 38 | Chennai, Coimbatore, Madurai, Salem, Trichy, Tirunelveli, Tiruppur, Erode, Vellore, Thanjavur, Hosur |
 | Assam | 5 | 35 | Guwahati, Silchar, Dibrugarh, Jorhat, Tezpur |
@@ -217,16 +255,16 @@ Sorted by total district count (biggest gaps first).
 
 By absolute number of uncovered districts:
 
-1. **Rajasthan** — 39 districts still uncovered (only 11/50 done)
-2. **Bihar** — 32 districts still uncovered (only 6/38 done)
-3. **Assam** — 30 districts still uncovered (only 5/35 done)
-4. **Chhattisgarh** — 28 districts still uncovered (only 5/33 done)
-5. **Tamil Nadu** — 27 districts still uncovered (only 11/38 done)
-6. **Madhya Pradesh** — 25 districts still uncovered (30/55 done, after the 2026-09-26 landing-page batch — see **Madhya Pradesh landing page coverage** above)
-7. **Maharashtra** — 24 districts still uncovered (only 12/36 done)
-8. **Gujarat** — 22 districts still uncovered (only 11/33 done)
-9. **Uttar Pradesh** — 22 districts still uncovered (53/75 done, after two 2026-09-26 landing-page batches — see **Uttar Pradesh landing page coverage** above for exact remaining list)
-10. **Karnataka** — 20 districts still uncovered (only 11/31 done)
+1. **Bihar** — 32 districts still uncovered (only 6/38 done)
+2. **Assam** — 30 districts still uncovered (only 5/35 done)
+3. **Chhattisgarh** — 28 districts still uncovered (only 5/33 done)
+4. **Tamil Nadu** — 27 districts still uncovered (only 11/38 done)
+5. **Madhya Pradesh** — 25 districts still uncovered (30/55 done, after the 2026-09-26 landing-page batch — see **Madhya Pradesh landing page coverage** above)
+6. **Maharashtra** — 24 districts still uncovered (only 12/36 done)
+7. **Gujarat** — 22 districts still uncovered (only 11/33 done)
+8. **Uttar Pradesh** — 22 districts still uncovered (53/75 done, after two 2026-09-26 landing-page batches — see **Uttar Pradesh landing page coverage** above for exact remaining list)
+9. **Karnataka** — 20 districts still uncovered (only 11/31 done)
+10. **Rajasthan** — 19 districts still uncovered (31/50 done, after the 2026-09-26 landing-page batch — see **Rajasthan landing page coverage** above)
 
 ---
 
