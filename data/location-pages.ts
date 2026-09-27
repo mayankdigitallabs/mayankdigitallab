@@ -1309,6 +1309,174 @@ export const locations: LocationData[] = [
     marketContext: "a genuine agricultural and forest-produce trading district in northern Chhattisgarh",
     competitionNote: "Surajpur's traders stand out clearly online given how little local digital competition currently exists"
   },
+  {
+    city: "Araria", citySlug: "araria", state: "Bihar",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Forbesganj corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Kosi-region agricultural trading district in northeastern Bihar bordering Nepal",
+    competitionNote: "Araria's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Arwal", citySlug: "arwal", state: "Bihar",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Sone riverfront corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a genuine agricultural trading district on the Sone river",
+    competitionNote: "Arwal's traders and retailers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Gopalganj", citySlug: "gopalganj", state: "Bihar",
+    localRef1: "Thawe Temple pilgrimage belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Thawe Temple pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "home to the historic Thawe Durga Temple, a significant regional pilgrimage site",
+    competitionNote: "Gopalganj's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Jehanabad", citySlug: "jehanabad", state: "Bihar",
+    localRef1: "Barabar Caves heritage belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Barabar Caves heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to the Barabar Caves, among the oldest surviving rock-cut caves in India",
+    competitionNote: "Jehanabad's heritage-tourism hotels reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Kaimur", citySlug: "kaimur", state: "Bihar",
+    localRef1: "Mundeshwari Temple heritage belt", localRef2: "Civil Lines trade market", localRef3: "Kaimur Wildlife Sanctuary corridor",
+    businessProfile: "hotels serving Mundeshwari Temple and Kaimur Wildlife Sanctuary tourism, agricultural traders, and retailers",
+    marketContext: "home to the Mundeshwari Temple, among India's oldest functioning temples, and the Kaimur Wildlife Sanctuary",
+    competitionNote: "Kaimur's pilgrim and wildlife-tourism hotels reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Lakhisarai", citySlug: "lakhisarai", state: "Bihar",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Ganga riverfront corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Ganga-riverfront agricultural trading district in central Bihar",
+    competitionNote: "Lakhisarai's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Nawada", citySlug: "nawada", state: "Bihar",
+    localRef1: "Kakolat Falls tourism belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Kakolat Falls tourism, agricultural traders, and retailers",
+    marketContext: "home to Kakolat Falls, a genuine regional tourism draw, alongside a local agricultural economy",
+    competitionNote: "Nawada's tourism businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Sheikhpura", citySlug: "sheikhpura", state: "Bihar",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Industrial ancillary corridor",
+    businessProfile: "agricultural traders, industrial ancillary vendors, and retailers",
+    marketContext: "a small but genuine agricultural and light-industrial trading district in central Bihar",
+    competitionNote: "Sheikhpura's traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Sheohar", citySlug: "sheohar", state: "Bihar",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Bagmati riverfront corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "Bihar's smallest district, a Bagmati-riverfront agricultural trading area",
+    competitionNote: "Sheohar's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Chatra", citySlug: "chatra", state: "Jharkhand",
+    localRef1: "Forest produce and tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Coal mining corridor",
+    businessProfile: "forest-produce traders, coal mining ancillary vendors, and agricultural traders",
+    marketContext: "a forested, coal-belt district in Jharkhand's Chotanagpur plateau region",
+    competitionNote: "Chatra's traders and vendors stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Dumka", citySlug: "dumka", state: "Jharkhand",
+    localRef1: "Santhal Pargana tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Massanjore Dam tourism corridor",
+    businessProfile: "tribal handicraft businesses, hotels serving Massanjore Dam tourism, and agricultural traders",
+    marketContext: "the divisional headquarters of the Santhal Pargana region, home to Massanjore Dam's regional tourism",
+    competitionNote: "Dumka's handicraft businesses and hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Garhwa", citySlug: "garhwa", state: "Jharkhand",
+    localRef1: "Forest produce and agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Palamu Tiger Reserve corridor",
+    businessProfile: "forest-produce traders, hotels serving Palamu Tiger Reserve tourism, and agricultural traders",
+    marketContext: "bordering the Palamu Tiger Reserve, one of India's earliest designated tiger reserves",
+    competitionNote: "Garhwa's traders and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Godda", citySlug: "godda", state: "Jharkhand",
+    localRef1: "Coal and power industrial belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "coal and thermal power industrial ancillary vendors, agricultural traders, and retailers",
+    marketContext: "home to a major thermal power plant project, alongside a genuine agricultural economy",
+    competitionNote: "Godda's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jamtara", citySlug: "jamtara", state: "Jharkhand",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Santhal Pargana corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Santhal Pargana-region agricultural trading district",
+    competitionNote: "Jamtara's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Khunti", citySlug: "khunti", state: "Jharkhand",
+    localRef1: "Tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Birsa Munda heritage corridor",
+    businessProfile: "tribal handicraft businesses, hotels serving Birsa Munda heritage tourism, and agricultural traders",
+    marketContext: "the birthplace of tribal freedom fighter Birsa Munda, with a genuine tribal handicraft economy",
+    competitionNote: "Khunti's handicraft businesses reach far more national buyers once they build a credible online presence"
+  },
+  {
+    city: "Koderma", citySlug: "koderma", state: "Jharkhand",
+    localRef1: "Mica mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Tilaiya Dam tourism corridor",
+    businessProfile: "mica mining industrial ancillary vendors, hotels serving Tilaiya Dam tourism, and retailers",
+    marketContext: "historically India's largest mica mining hub, alongside the Tilaiya Dam's regional tourism",
+    competitionNote: "Koderma's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Latehar", citySlug: "latehar", state: "Jharkhand",
+    localRef1: "Betla National Park tourism belt", localRef2: "Civil Lines trade market", localRef3: "Forest produce corridor",
+    businessProfile: "hotels serving Betla National Park wildlife tourism, forest-produce traders, and agricultural traders",
+    marketContext: "home to Betla National Park, part of the Palamu Tiger Reserve, a genuine wildlife tourism destination",
+    competitionNote: "Latehar's wildlife-tourism hotels reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Pakur", citySlug: "pakur", state: "Jharkhand",
+    localRef1: "Stone mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Santhal Pargana corridor",
+    businessProfile: "stone mining industrial ancillary vendors, agricultural traders, and retailers",
+    marketContext: "a Santhal Pargana-region district with a genuine stone mining and quarrying economy",
+    competitionNote: "Pakur's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Palamu", citySlug: "palamu", state: "Jharkhand",
+    localRef1: "Palamu Tiger Reserve tourism belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Palamu Tiger Reserve wildlife tourism, agricultural traders, and retailers",
+    marketContext: "home to the historic Palamu Fort and part of the Palamu Tiger Reserve",
+    competitionNote: "Palamu's wildlife-tourism hotels reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Ramgarh", citySlug: "ramgarh", state: "Jharkhand",
+    localRef1: "Coal mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Patratu Valley tourism corridor",
+    businessProfile: "coal mining industrial ancillary vendors, hotels serving Patratu Valley tourism, and retailers",
+    marketContext: "a coal-mining district home to the scenic Patratu Valley, a growing regional tourism draw",
+    competitionNote: "Ramgarh's industrial vendors and tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Sahebganj", citySlug: "sahebganj", state: "Jharkhand",
+    localRef1: "Ganga riverfront trade belt", localRef2: "Civil Lines trade market", localRef3: "Rajmahal Hills heritage corridor",
+    businessProfile: "riverine trade businesses, hotels serving Rajmahal Hills heritage tourism, and agricultural traders",
+    marketContext: "home to the historic Rajmahal Hills, once a Mughal-era provincial capital, on the Ganga",
+    competitionNote: "Sahebganj's traders and heritage-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Seraikela-Kharsawan", citySlug: "seraikela-kharsawan", state: "Jharkhand",
+    localRef1: "Chhau dance heritage belt", localRef2: "Civil Lines trade market", localRef3: "Industrial ancillary corridor",
+    businessProfile: "industrial ancillary vendors serving the Jamshedpur steel belt, Chhau dance and craft businesses, and retailers",
+    marketContext: "the birthplace of Seraikela Chhau, a globally recognised masked dance form, and a Jamshedpur-adjacent industrial ancillary hub",
+    competitionNote: "Seraikela-Kharsawan's industrial vendors and craft businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Simdega", citySlug: "simdega", state: "Jharkhand",
+    localRef1: "Forest produce and tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "forest-produce and tribal handicraft businesses, agricultural traders, and retailers",
+    marketContext: "a forested, tribal-majority district with a genuine handicraft and agricultural economy",
+    competitionNote: "Simdega's handicraft businesses and traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "West Singhbhum", citySlug: "west-singhbhum", state: "Jharkhand",
+    localRef1: "Iron ore mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Saranda forest tourism corridor",
+    businessProfile: "iron ore mining industrial ancillary vendors, hotels serving Saranda forest tourism, and retailers",
+    marketContext: "home to major iron ore mining operations and the Saranda forest, one of Asia's largest sal forests",
+    competitionNote: "West Singhbhum's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
