@@ -1169,6 +1169,146 @@ export const locations: LocationData[] = [
     marketContext: "home to Manas National Park, a UNESCO World Heritage tiger reserve and biosphere in the Bodoland region",
     competitionNote: "Baksa's wildlife-tourism hotels reach far more international travellers once they build credible, specific online content"
   },
+  {
+    city: "Rajnandgaon", citySlug: "rajnandgaon", state: "Chhattisgarh",
+    localRef1: "Rice milling industrial belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "rice milling and processing units, agricultural traders, and retailers",
+    marketContext: "a major rice milling and agricultural trading hub in Chhattisgarh's rice bowl region",
+    competitionNote: "Rajnandgaon's rice millers and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Jagdalpur", citySlug: "jagdalpur", state: "Chhattisgarh",
+    localRef1: "Bastar tribal handicraft belt", localRef2: "Chitrakote Falls tourism corridor", localRef3: "Civil Lines trade market",
+    businessProfile: "hotels serving Chitrakote Falls tourism, Bastar tribal handicraft artisans and exporters, and retailers",
+    marketContext: "the cultural capital of the Bastar region, home to Chitrakote Falls, India's widest waterfall, and a rich tribal handicraft tradition",
+    competitionNote: "Jagdalpur's tourism businesses and artisans reach far more visitors and buyers once they build credible online content"
+  },
+  {
+    city: "Ambikapur", citySlug: "ambikapur", state: "Chhattisgarh",
+    localRef1: "Tea and forest produce belt", localRef2: "Civil Lines trade market", localRef3: "Mainpat hill tourism corridor",
+    businessProfile: "tea and forest-produce traders, hotels serving Mainpat hill tourism, and retailers",
+    marketContext: "a Surguja-region hub with a genuine tea cultivation tradition and the Mainpat hill tourism circuit, known as Chhattisgarh's \"mini Tibet\"",
+    competitionNote: "Ambikapur's traders and tourism businesses reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Dhamtari", citySlug: "dhamtari", state: "Chhattisgarh",
+    localRef1: "Mahanadi canal irrigation belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a major agricultural hub anchored by the Mahanadi canal irrigation system, one of Asia's oldest",
+    competitionNote: "Dhamtari's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Mahasamund", citySlug: "mahasamund", state: "Chhattisgarh",
+    localRef1: "Rice agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Industrial ancillary corridor",
+    businessProfile: "rice traders, agricultural traders, industrial ancillary vendors, and retailers",
+    marketContext: "a genuine rice-growing agricultural trading district bordering Odisha",
+    competitionNote: "Mahasamund's traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Janjgir-Champa", citySlug: "janjgir-champa", state: "Chhattisgarh",
+    localRef1: "Thermal power plant industrial belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "thermal power plant industrial ancillary vendors, agricultural traders, and retailers",
+    marketContext: "home to a cluster of major thermal power plants, one of India's densest power generation belts",
+    competitionNote: "Janjgir-Champa's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Kabirdham", citySlug: "kabirdham", state: "Chhattisgarh",
+    localRef1: "Bhoramdeo Temple heritage belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Bhoramdeo Temple heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to the Bhoramdeo Temple, often called the \"Khajuraho of Chhattisgarh\" for its intricate carvings",
+    competitionNote: "Kabirdham's heritage-tourism hotels reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Korea", citySlug: "korea", state: "Chhattisgarh",
+    localRef1: "Coal mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Guru Ghasidas National Park tourism corridor",
+    businessProfile: "coal mining industrial ancillary vendors, hotels serving Guru Ghasidas National Park tourism, and retailers",
+    marketContext: "a genuine coal-mining district bordering Guru Ghasidas National Park's forest tourism circuit",
+    competitionNote: "Korea's industrial vendors and tourism businesses reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Balrampur", citySlug: "balrampur-chhattisgarh", state: "Chhattisgarh",
+    localRef1: "Forest produce and tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Tatapani hot spring tourism corridor",
+    businessProfile: "forest-produce and tribal handicraft businesses, hotels serving Tatapani hot spring tourism, and agricultural traders",
+    marketContext: "a forested district home to the Tatapani hot springs, a genuine regional tourism draw",
+    competitionNote: "Balrampur's handicraft businesses and hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Raigarh", citySlug: "raigarh", state: "Chhattisgarh",
+    localRef1: "Steel and power industrial belt", localRef2: "Civil Lines trade market", localRef3: "Coal mining corridor",
+    businessProfile: "steel and power plant industrial ancillary vendors, coal mining ancillary vendors, and retailers",
+    marketContext: "a major steel, power, and coal-mining industrial hub in eastern Chhattisgarh",
+    competitionNote: "Raigarh's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jashpur", citySlug: "jashpur", state: "Chhattisgarh",
+    localRef1: "Tea garden and hill tourism belt", localRef2: "Civil Lines trade market", localRef3: "Forest produce corridor",
+    businessProfile: "tea garden ancillary vendors, hotels serving hill tourism, and forest-produce traders",
+    marketContext: "a hilly, forested district with a genuine tea cultivation tradition and growing eco-tourism interest",
+    competitionNote: "Jashpur's tea vendors and tourism businesses reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Mungeli", citySlug: "mungeli", state: "Chhattisgarh",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Kabirdham Road corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a genuine agricultural trading district in central Chhattisgarh",
+    competitionNote: "Mungeli's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Dantewada", citySlug: "dantewada", state: "Chhattisgarh",
+    localRef1: "Iron ore mining industrial belt", localRef2: "Civil Lines trade market", localRef3: "Bailadila hills corridor",
+    businessProfile: "iron ore mining industrial ancillary vendors, retailers, and healthcare providers",
+    marketContext: "home to the Bailadila hills, one of India's largest iron ore mining regions, anchored by NMDC operations",
+    competitionNote: "Dantewada's industrial ancillary vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Gariaband", citySlug: "gariaband", state: "Chhattisgarh",
+    localRef1: "Forest produce and tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Udanti Wildlife Sanctuary tourism corridor",
+    businessProfile: "forest-produce and tribal handicraft businesses, hotels serving Udanti Wildlife Sanctuary tourism, and agricultural traders",
+    marketContext: "a forested district home to Udanti Wildlife Sanctuary and a genuine tribal handicraft economy",
+    competitionNote: "Gariaband's handicraft businesses and hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Balod", citySlug: "balod", state: "Chhattisgarh",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Rice milling corridor",
+    businessProfile: "rice milling units, agricultural traders, and retailers",
+    marketContext: "a genuine rice-growing and milling agricultural district",
+    competitionNote: "Balod's rice millers and traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Bemetara", citySlug: "bemetara", state: "Chhattisgarh",
+    localRef1: "Rice milling industrial belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "rice milling and processing units, agricultural traders, and retailers",
+    marketContext: "a major rice milling hub in Chhattisgarh's agricultural belt",
+    competitionNote: "Bemetara's rice millers and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Baloda Bazar", citySlug: "baloda-bazar", state: "Chhattisgarh",
+    localRef1: "Cement manufacturing belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "cement industrial ancillary vendors, agricultural traders, and retailers",
+    marketContext: "home to a cluster of major cement manufacturing plants alongside a substantial agricultural economy",
+    competitionNote: "Baloda Bazar's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Kanker", citySlug: "kanker", state: "Chhattisgarh",
+    localRef1: "Forest produce and tribal handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Kanker Palace heritage corridor",
+    businessProfile: "forest-produce and tribal handicraft businesses, hotels serving Kanker Palace heritage tourism, and agricultural traders",
+    marketContext: "a forested gateway district to the Bastar region, home to the historic Kanker Palace",
+    competitionNote: "Kanker's handicraft businesses and hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Kondagaon", citySlug: "kondagaon", state: "Chhattisgarh",
+    localRef1: "Bastar handicraft and Dhokra art belt", localRef2: "Civil Lines trade market", localRef3: "Wrought iron craft corridor",
+    businessProfile: "Bastar handicraft and Dhokra metal-craft artisans and exporters, and retailers",
+    marketContext: "a genuine centre of Bastar's globally recognised Dhokra metal-craft and wrought iron art tradition",
+    competitionNote: "Kondagaon's craft artisans reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Surajpur", citySlug: "surajpur", state: "Chhattisgarh",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural traders, forest-produce traders, and retailers",
+    marketContext: "a genuine agricultural and forest-produce trading district in northern Chhattisgarh",
+    competitionNote: "Surajpur's traders stand out clearly online given how little local digital competition currently exists"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
