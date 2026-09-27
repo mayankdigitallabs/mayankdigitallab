@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Hostinger Affiliate: 60% Per Sale 2026",
-  description: "Hostinger pays up to 60% commission per sale. Learn how to set up your link, get traffic, and earn $100+ monthly with Hostinger affiliate marketing in 2026.",
+  title: "Hostinger Affiliate: Earn 60% in 2026",
+  description: "Hostinger affiliate program pays up to 60% commission per sale in 2026. Follow this step-by-step setup to get your link live and start earning within a week.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
   },
   openGraph: {
-    title: "Hostinger Affiliate Marketing 2026: Earn Up to 60%",
-    description: "Hostinger pays up to 60% commission per sale. Learn how to set up your link, get traffic, and earn $100+ monthly with Hostinger affiliate marketing in 2026.",
+    title: "Hostinger Affiliate Program 2026: Earn Up to 60%",
+    description: "Hostinger affiliate program pays up to 60% commission per sale in 2026. Follow this step-by-step setup to get your link live and start earning within a week.",
     url: "https://www.mayankdigitallabs.in/blog/how-to-do-affiliate-marketing-with-hostinger-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hostinger Affiliate Marketing 2026: Earn Up to 60%",
-    description: "Hostinger pays up to 60% commission per sale. Learn how to set up your link, get traffic, and earn $100+ monthly with Hostinger affiliate marketing in 2026.",
+    title: "Hostinger Affiliate Program 2026: Earn Up to 60%",
+    description: "Hostinger affiliate program pays up to 60% commission per sale in 2026. Follow this step-by-step setup to get your link live and start earning within a week.",
     images: ["https://images.pexels.com/photos/6476808/pexels-photo-6476808.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

@@ -8,10 +8,10 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("claude-console-vs-api-difference-2026")!;
   return {
-    title: "Claude Console vs API 2026",
+    title: "Claude Console vs API: Key Differences",
     description: post.description,
     keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
+    authors: [{ name: "Mayank Digital Labs" }],
     alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
     robots: { index: true, follow: true },
     openGraph: {

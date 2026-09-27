@@ -13,7 +13,7 @@ export function generateMetadata(): Metadata {
     title: "Cloud Misconfiguration Cost 2026",
     description: desc,
     keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
+    authors: [{ name: "Mayank Digital Labs" }],
     alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
     robots: { index: true, follow: true },
     openGraph: {

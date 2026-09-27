@@ -3,16 +3,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Vercel Free Hosting 2026",
+  title: "Vercel Free Hosting: Why Switch 2026",
   description:
-    "Vercel offers free hosting with no expiry, free SSL, and global CDN - beating Hostinger and GoDaddy on speed and cost. Here's why developers are switching in 2026.",
+    "Vercel free hosting includes no expiry, free SSL and a global CDN in 2026, beating Hostinger and GoDaddy on speed. See why developers are switching this year.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/vercel-free-hosting-why-developers-switch-2026",
   },
   openGraph: {
-    title: "Vercel Free Hosting: Why Developers Are Switching 2026",
+    title: "Vercel Free Hosting 2026: Is It Really Worth It?",
     description:
-      "Vercel offers free hosting with no expiry, free SSL, and global CDN - beating Hostinger and GoDaddy on speed and cost. Here's why developers are switching in 2026.",
+      "Vercel free hosting includes no expiry, free SSL and a global CDN in 2026, beating Hostinger and GoDaddy on speed. See why developers are switching this year.",
     url: "https://www.mayankdigitallabs.in/blog/vercel-free-hosting-why-developers-switch-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vercel Free Hosting: Why Developers Are Switching 2026",
+    title: "Vercel Free Hosting 2026: Is It Really Worth It?",
     description:
-      "Vercel free hosting - no expiry, free SSL, global CDN. Here's why it beats Hostinger and GoDaddy in 2026.",
+      "Vercel free hosting includes no expiry, free SSL and a global CDN in 2026, beating Hostinger and GoDaddy on speed. See why developers are switching this year.",
     images: [
       "https://images.pexels.com/photos/1181316/pexels-photo-1181316.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

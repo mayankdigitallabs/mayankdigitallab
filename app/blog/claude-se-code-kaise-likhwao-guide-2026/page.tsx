@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Claude se Code Guide 2026",
     description: post.description,
     keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
+    authors: [{ name: "Mayank Digital Labs" }],
     alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
     robots: { index: true, follow: true },
     openGraph: {
