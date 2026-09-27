@@ -2219,6 +2219,181 @@ export const locations: LocationData[] = [
     marketContext: "a southern Odisha agricultural district around the Balimela reservoir",
     competitionNote: "Malkangiri's traders and retailers stand out clearly online given how little local digital competition currently exists"
   },
+  {
+    city: "Aurangabad", citySlug: "aurangabad-bihar", state: "Bihar",
+    localRef1: "Deo Surya Mandir pilgrimage belt", localRef2: "Nabinagar power plant corridor", localRef3: "Aurangabad town market",
+    businessProfile: "hotels serving Deo Sun Temple and Chhath pilgrims, power plant ancillary vendors, agricultural traders, and retailers",
+    marketContext: "home to the ancient Deo Surya Mandir, a major Chhath Puja pilgrimage site, and the NTPC Nabinagar power projects",
+    competitionNote: "Aurangabad's pilgrim-hospitality businesses and industrial vendors reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Thane", citySlug: "thane", state: "Maharashtra",
+    localRef1: "Ghodbunder Road business corridor", localRef2: "Wagle Estate industrial and IT zone", localRef3: "Kalyan-Dombivli commercial belt",
+    businessProfile: "IT and service companies, real estate developers, manufacturers, hospitals, schools, and retail chains",
+    marketContext: "Mumbai's largest neighbouring metro district, covering Thane city, Kalyan-Dombivli and Bhiwandi's logistics hub",
+    competitionNote: "Thane's businesses compete with Mumbai firms for the same buyers, so local search visibility decides who gets the enquiry"
+  },
+  {
+    city: "Raigad", citySlug: "raigad", state: "Maharashtra",
+    localRef1: "Panvel and Taloja industrial belt", localRef2: "Alibaug beach tourism coast", localRef3: "JNPT port logistics corridor",
+    businessProfile: "chemical and industrial manufacturers, port logistics firms, beach resorts and villas, and real estate developers",
+    marketContext: "a fast-growing district with the Panvel-Taloja industrial belt, JNPT port logistics, the new Navi Mumbai airport region and Alibaug's weekend tourism",
+    competitionNote: "Raigad's resorts and industrial firms reach far more Mumbai buyers and travellers once they rank for specific searches"
+  },
+  {
+    city: "Palghar", citySlug: "palghar", state: "Maharashtra",
+    localRef1: "Tarapur MIDC industrial belt", localRef2: "Vasai-Virar residential corridor", localRef3: "Dahanu chikoo orchard coast",
+    businessProfile: "chemical and pharma manufacturers, real estate developers, chikoo growers, and retailers",
+    marketContext: "home to the Tarapur industrial area, the fast-growing Vasai-Virar suburbs and Dahanu's chikoo orchards",
+    competitionNote: "Palghar's manufacturers and developers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Ahmednagar", citySlug: "ahmednagar", state: "Maharashtra",
+    localRef1: "Shirdi Sai Baba pilgrimage belt", localRef2: "Shani Shingnapur temple corridor", localRef3: "Sugar cooperative belt",
+    businessProfile: "hotels and travel operators serving Shirdi pilgrims, sugar cooperative ancillary vendors, dairy businesses, and retailers",
+    marketContext: "officially renamed Ahilyanagar, and home to Shirdi, one of India's most visited pilgrimage towns, plus a large sugar cooperative economy",
+    competitionNote: "Ahmednagar's Shirdi hotels reach far more direct bookings once they rank for specific searches instead of relying only on booking platforms"
+  },
+  {
+    city: "Satara", citySlug: "satara", state: "Maharashtra",
+    localRef1: "Mahabaleshwar and Panchgani hill station belt", localRef2: "Kaas Plateau tourism corridor", localRef3: "Satara MIDC industrial area",
+    businessProfile: "resorts, hotels and homestays serving Mahabaleshwar-Panchgani tourism, strawberry growers, and industrial vendors",
+    marketContext: "home to Mahabaleshwar and Panchgani, two of Maharashtra's most popular hill stations, and the UNESCO-listed Kaas Plateau",
+    competitionNote: "Satara's resorts and homestays reach far more direct bookings from Pune and Mumbai once they build credible online content"
+  },
+  {
+    city: "Sangli", citySlug: "sangli", state: "Maharashtra",
+    localRef1: "Turmeric trading market", localRef2: "Sugar and grape belt", localRef3: "Miraj musical instrument corridor",
+    businessProfile: "turmeric traders, sugar cooperatives, grape and raisin producers, and sitar makers",
+    marketContext: "one of Asia's largest turmeric trading markets, with major sugar, grape and raisin production and Miraj's sitar-making tradition",
+    competitionNote: "Sangli's traders and producers reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Ratnagiri", citySlug: "ratnagiri", state: "Maharashtra",
+    localRef1: "Alphonso mango orchard belt", localRef2: "Ganpatipule beach tourism coast", localRef3: "Ratnagiri fishing harbour",
+    businessProfile: "Alphonso mango growers and exporters, beach resorts and homestays, seafood traders, and retailers",
+    marketContext: "home of the GI-tagged Ratnagiri Alphonso mango, and a Konkan coast beach tourism destination",
+    competitionNote: "Ratnagiri's mango growers reach far more direct buyers once they sell online instead of only through middlemen"
+  },
+  {
+    city: "Sindhudurg", citySlug: "sindhudurg", state: "Maharashtra",
+    localRef1: "Tarkarli beach and scuba tourism belt", localRef2: "Malvan coastal market", localRef3: "Sindhudurg Fort heritage corridor",
+    businessProfile: "beach resorts, homestays and scuba operators, cashew and kokum producers, and seafood restaurants",
+    marketContext: "home to Tarkarli and Malvan, Maharashtra's top scuba diving and beach tourism destination, and the sea fort of Sindhudurg",
+    competitionNote: "Sindhudurg's homestays and scuba operators reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Nanded", citySlug: "nanded", state: "Maharashtra",
+    localRef1: "Hazur Sahib Gurudwara pilgrimage belt", localRef2: "Nanded city market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Hazur Sahib pilgrims, education institutes, hospitals, and agricultural traders",
+    marketContext: "home to Takht Sachkhand Sri Hazur Sahib, one of Sikhism's five Takhts, drawing pilgrims from across India and abroad",
+    competitionNote: "Nanded's pilgrim hotels reach far more devotees once they publish specific, practical visit information online"
+  },
+  {
+    city: "Latur", citySlug: "latur", state: "Maharashtra",
+    localRef1: "Education and coaching hub", localRef2: "Latur dal and soybean market", localRef3: "Latur MIDC area",
+    businessProfile: "coaching institutes and schools, pulse and soybean traders, dal mills, and hospitals",
+    marketContext: "known across Maharashtra for its \"Latur pattern\" education and coaching institutes, and a major pulses and soybean market",
+    competitionNote: "Latur's coaching institutes compete for students state-wide, so a strong online presence decides enrolments"
+  },
+  {
+    city: "Osmanabad", citySlug: "osmanabad", state: "Maharashtra",
+    localRef1: "Tuljapur Bhavani Temple pilgrimage belt", localRef2: "Osmanabad town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Tuljapur pilgrims, agricultural traders, and retailers",
+    marketContext: "officially renamed Dharashiv, and home to the Tulja Bhavani Temple at Tuljapur, a major Shakti Peetha",
+    competitionNote: "Osmanabad's pilgrim-hospitality businesses reach more devotees once they build credible, specific online content"
+  },
+  {
+    city: "Beed", citySlug: "beed", state: "Maharashtra",
+    localRef1: "Parli Vaidyanath Jyotirlinga pilgrimage belt", localRef2: "Parli thermal power corridor", localRef3: "Beed town market",
+    businessProfile: "hotels serving Parli Vaijnath pilgrims, power plant ancillary vendors, cotton and sugar traders, and retailers",
+    marketContext: "home to the Parli Vaijnath Jyotirlinga and the Parli thermal power station, alongside a cotton and sugarcane economy",
+    competitionNote: "Beed's traders and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Jalna", citySlug: "jalna", state: "Maharashtra",
+    localRef1: "Seed industry hub", localRef2: "Steel rolling mill corridor", localRef3: "Jalna market yard",
+    businessProfile: "hybrid seed companies, steel re-rolling mills, agricultural traders, and retailers",
+    marketContext: "known as India's \"seed capital\" for its hybrid seed companies, and a major steel re-rolling centre",
+    competitionNote: "Jalna's seed and steel businesses reach far more B2B buyers once they build credibility-focused online presence"
+  },
+  {
+    city: "Parbhani", citySlug: "parbhani", state: "Maharashtra",
+    localRef1: "Cotton and agricultural trading belt", localRef2: "Agricultural university corridor", localRef3: "Parbhani town market",
+    businessProfile: "cotton and agricultural traders, education institutes, and retailers",
+    marketContext: "a Marathwada cotton-trading district home to the state's agricultural university",
+    competitionNote: "Parbhani's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Hingoli", citySlug: "hingoli", state: "Maharashtra",
+    localRef1: "Aundha Nagnath Jyotirlinga pilgrimage belt", localRef2: "Hingoli town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Aundha Nagnath pilgrims, turmeric and agricultural traders, and retailers",
+    marketContext: "home to the Aundha Nagnath Jyotirlinga and a growing turmeric market",
+    competitionNote: "Hingoli's traders and pilgrim-hospitality businesses stand out clearly online given how little local digital competition exists"
+  },
+  {
+    city: "Buldhana", citySlug: "buldhana", state: "Maharashtra",
+    localRef1: "Lonar crater lake tourism belt", localRef2: "Shegaon Gajanan Maharaj pilgrimage corridor", localRef3: "Buldhana town market",
+    businessProfile: "hotels serving Shegaon pilgrims and Lonar crater tourism, cotton and soybean traders, and retailers",
+    marketContext: "home to the Lonar meteor crater lake and Shegaon, one of Vidarbha's most visited pilgrimage towns",
+    competitionNote: "Buldhana's pilgrim and tourism businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Washim", citySlug: "washim", state: "Maharashtra",
+    localRef1: "Soybean and cotton trading belt", localRef2: "Washim town market", localRef3: "Karanja Jain pilgrimage corridor",
+    businessProfile: "soybean and cotton traders, and retailers",
+    marketContext: "a Vidarbha agricultural district with soybean and cotton trading",
+    competitionNote: "Washim's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Yavatmal", citySlug: "yavatmal", state: "Maharashtra",
+    localRef1: "Cotton ginning and trading belt", localRef2: "Wani coal mining corridor", localRef3: "Yavatmal town market",
+    businessProfile: "cotton ginners and traders, coal mining ancillary vendors, and retailers",
+    marketContext: "one of Maharashtra's biggest cotton-producing districts, with coal mining around Wani",
+    competitionNote: "Yavatmal's cotton traders and industrial vendors reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Wardha", citySlug: "wardha", state: "Maharashtra",
+    localRef1: "Sevagram Gandhi Ashram heritage belt", localRef2: "Cotton and textile corridor", localRef3: "Wardha town market",
+    businessProfile: "cotton and textile businesses, hotels serving Sevagram visitors, education institutes, and retailers",
+    marketContext: "home to Gandhi's Sevagram Ashram and a cotton and textile economy close to Nagpur",
+    competitionNote: "Wardha's textile businesses and institutes reach new buyers and students once they build a credible online presence"
+  },
+  {
+    city: "Chandrapur", citySlug: "chandrapur", state: "Maharashtra",
+    localRef1: "Tadoba-Andhari Tiger Reserve tourism belt", localRef2: "Chandrapur thermal power and coal corridor", localRef3: "Cement plant belt",
+    businessProfile: "resorts and safari operators serving Tadoba tourism, coal, power and cement ancillary vendors, and retailers",
+    marketContext: "home to the Tadoba-Andhari Tiger Reserve, Maharashtra's most famous tiger safari destination, and a major coal, power and cement belt",
+    competitionNote: "Chandrapur's Tadoba resorts reach far more direct bookings once they rank for specific safari searches"
+  },
+  {
+    city: "Gadchiroli", citySlug: "gadchiroli", state: "Maharashtra",
+    localRef1: "Forest produce and bamboo belt", localRef2: "Gadchiroli town market", localRef3: "Surjagad iron ore corridor",
+    businessProfile: "forest-produce and bamboo businesses, mining ancillary vendors, and retailers",
+    marketContext: "Maharashtra's most forested district, with a forest-produce economy and developing iron ore mining",
+    competitionNote: "Gadchiroli's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Gondia", citySlug: "gondia", state: "Maharashtra",
+    localRef1: "Rice milling belt", localRef2: "Nagzira-Navegaon wildlife corridor", localRef3: "Gondia railway junction market",
+    businessProfile: "rice millers and traders, resorts serving Nagzira-Navegaon wildlife tourism, and retailers",
+    marketContext: "known as Maharashtra's rice city, with a large rice milling industry and the Nagzira-Navegaon tiger reserve",
+    competitionNote: "Gondia's rice millers and wildlife resorts reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Bhandara", citySlug: "bhandara", state: "Maharashtra",
+    localRef1: "Rice and agricultural belt", localRef2: "Ordnance factory industrial corridor", localRef3: "Bhandara town market",
+    businessProfile: "rice millers and traders, industrial ancillary vendors, and retailers",
+    marketContext: "a rice-growing district near Nagpur, known as the district of lakes",
+    competitionNote: "Bhandara's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Nandurbar", citySlug: "nandurbar", state: "Maharashtra",
+    localRef1: "Toranmal hill station belt", localRef2: "Chilli trading market", localRef3: "Nandurbar town market",
+    businessProfile: "chilli traders, tribal craft businesses, homestays serving Toranmal tourism, and retailers",
+    marketContext: "a tribal-majority district with a large red chilli market and the Toranmal hill station",
+    competitionNote: "Nandurbar's traders stand out clearly online given how little local digital competition currently exists"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
