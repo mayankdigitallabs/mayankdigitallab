@@ -2044,6 +2044,181 @@ export const locations: LocationData[] = [
     marketContext: "home to the Bhadrachalam temple, one of Telangana's most visited pilgrimage sites, and a major coal, power and paper industrial belt",
     competitionNote: "Bhadradri Kothagudem's pilgrim hotels and industrial vendors reach new buyers and travellers once they build credible online presence"
   },
+  {
+    city: "Puri", citySlug: "puri", state: "Odisha",
+    localRef1: "Jagannath Temple pilgrimage belt", localRef2: "Puri beach and Swargadwar coast", localRef3: "Konark Sun Temple heritage corridor",
+    businessProfile: "hotels, lodges and tour operators serving Jagannath Temple and beach tourism, Pipili appliqué artisans, and restaurants",
+    marketContext: "home to the Jagannath Temple, one of Hinduism's Char Dham sites, the annual Rath Yatra, and the UNESCO-listed Konark Sun Temple",
+    competitionNote: "Puri's hotels and tour operators reach far more direct bookings once they rank for specific searches instead of relying only on booking platforms"
+  },
+  {
+    city: "Balasore", citySlug: "balasore", state: "Odisha",
+    localRef1: "Chandipur beach tourism belt", localRef2: "Balasore industrial estate", localRef3: "Remuna Khirachora Gopinath Temple corridor",
+    businessProfile: "hotels serving Chandipur beach tourism, industrial ancillary vendors, seafood traders, and retailers",
+    marketContext: "home to Chandipur's disappearing-sea beach and a growing industrial estate in northern coastal Odisha",
+    competitionNote: "Balasore's hotels and industrial vendors reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Angul", citySlug: "angul", state: "Odisha",
+    localRef1: "Talcher coalfield and power belt", localRef2: "NALCO aluminium smelter corridor", localRef3: "Angul town market",
+    businessProfile: "coal, power and aluminium plant ancillary vendors, industrial contractors, and retailers",
+    marketContext: "one of India's densest heavy-industry belts, with the Talcher coalfields, NALCO's aluminium smelter and major power plants",
+    competitionNote: "Angul's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jharsuguda", citySlug: "jharsuguda", state: "Odisha",
+    localRef1: "Aluminium smelter industrial belt", localRef2: "Ib Valley coalfield corridor", localRef3: "Veer Surendra Sai airport zone",
+    businessProfile: "aluminium, power and coal ancillary vendors, logistics firms, and retailers",
+    marketContext: "a major aluminium and power industrial hub in western Odisha, with its own airport",
+    competitionNote: "Jharsuguda's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jajpur", citySlug: "jajpur", state: "Odisha",
+    localRef1: "Kalinganagar steel industrial hub", localRef2: "Sukinda chromite mining belt", localRef3: "Jajpur temple town corridor",
+    businessProfile: "steel plant ancillary vendors, mining contractors, logistics firms, and retailers",
+    marketContext: "home to the Kalinganagar steel hub and India's largest chromite deposits at Sukinda",
+    competitionNote: "Jajpur's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jagatsinghpur", citySlug: "jagatsinghpur", state: "Odisha",
+    localRef1: "Paradip Port trade zone", localRef2: "Paradip refinery and fertiliser belt", localRef3: "Jagatsinghpur town market",
+    businessProfile: "port logistics and shipping firms, refinery and fertiliser plant ancillary vendors, and retailers",
+    marketContext: "home to Paradip, one of India's largest major ports, along with a large oil refinery and fertiliser plants",
+    competitionNote: "Jagatsinghpur's logistics firms and industrial vendors reach new buyers once they build credibility-focused online presence"
+  },
+  {
+    city: "Keonjhar", citySlug: "keonjhar", state: "Odisha",
+    localRef1: "Joda-Barbil iron ore mining belt", localRef2: "Sanaghagara waterfall tourism corridor", localRef3: "Keonjhar town market",
+    businessProfile: "iron ore mining and steel ancillary vendors, transport operators, and retailers",
+    marketContext: "one of India's largest iron ore mining districts, centred on the Joda-Barbil belt",
+    competitionNote: "Keonjhar's mining vendors and transport operators reach new procurement relationships once they build credible online presence"
+  },
+  {
+    city: "Mayurbhanj", citySlug: "mayurbhanj", state: "Odisha",
+    localRef1: "Similipal National Park tourism belt", localRef2: "Baripada town market", localRef3: "Dokra and sabai grass craft corridor",
+    businessProfile: "resorts and eco-camps serving Similipal tourism, tribal craft artisans, and retailers",
+    marketContext: "home to the Similipal Tiger Reserve and biosphere, with a strong Dokra metal and sabai grass craft tradition",
+    competitionNote: "Mayurbhanj's eco-camps and craft artisans reach far more travellers and buyers once they build credible online content"
+  },
+  {
+    city: "Bhadrak", citySlug: "bhadrak", state: "Odisha",
+    localRef1: "Dhamra Port trade zone", localRef2: "Bhadrak town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "port logistics firms, agricultural and rice traders, and retailers",
+    marketContext: "a coastal district with the Dhamra deep-water port and a strong rice-growing economy",
+    competitionNote: "Bhadrak's traders and logistics firms reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Kendrapara", citySlug: "kendrapara", state: "Odisha",
+    localRef1: "Bhitarkanika mangrove national park belt", localRef2: "Kendrapara town market", localRef3: "Coastal fishing corridor",
+    businessProfile: "eco-resorts and boat operators serving Bhitarkanika tourism, seafood traders, and retailers",
+    marketContext: "home to Bhitarkanika, India's second-largest mangrove forest and a major saltwater crocodile habitat",
+    competitionNote: "Kendrapara's eco-tourism operators reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Dhenkanal", citySlug: "dhenkanal", state: "Odisha",
+    localRef1: "Joranda and Kapilash pilgrimage belt", localRef2: "Dhenkanal town market", localRef3: "Dokra craft corridor",
+    businessProfile: "hotels serving Kapilash and Joranda pilgrims, Dokra metal craft artisans, industrial ancillary vendors, and retailers",
+    marketContext: "known for the Kapilash temple, the Joranda Mahima Dharma centre and a Dokra metal craft tradition",
+    competitionNote: "Dhenkanal's craft artisans and hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Nayagarh", citySlug: "nayagarh", state: "Odisha",
+    localRef1: "Satkosia gorge tourism belt", localRef2: "Nayagarh town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "eco-camps serving Satkosia tourism, agricultural traders, and retailers",
+    marketContext: "a Bhubaneswar-adjacent agricultural district bordering the Satkosia gorge eco-tourism region",
+    competitionNote: "Nayagarh's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Bargarh", citySlug: "bargarh", state: "Odisha",
+    localRef1: "Sambalpuri handloom weaving belt", localRef2: "Bargarh rice milling corridor", localRef3: "Dhanu Jatra festival town",
+    businessProfile: "Sambalpuri handloom weavers and retailers, rice millers, and agricultural traders",
+    marketContext: "Odisha's rice bowl and a centre of GI-tagged Sambalpuri ikat weaving, famous for the Dhanu Jatra open-air theatre festival",
+    competitionNote: "Bargarh's Sambalpuri weavers reach far more national buyers once they build a credible e-commerce presence"
+  },
+  {
+    city: "Subarnapur", citySlug: "subarnapur", state: "Odisha",
+    localRef1: "Sonepur temple town heritage belt", localRef2: "Handloom weaving corridor", localRef3: "Mahanadi riverfront market",
+    businessProfile: "handloom weavers, hotels serving temple tourism, and agricultural traders",
+    marketContext: "the temple town of Sonepur on the Mahanadi, known as the \"Second Varanasi\" and for its handloom sarees",
+    competitionNote: "Subarnapur's handloom weavers reach far more buyers once they build a credible online presence"
+  },
+  {
+    city: "Balangir", citySlug: "balangir", state: "Odisha",
+    localRef1: "Agricultural trading belt", localRef2: "Balangir town market", localRef3: "Ranipur-Jharial heritage corridor",
+    businessProfile: "agricultural traders, handloom weavers, and retailers",
+    marketContext: "a western Odisha trading district with a handloom tradition and the Ranipur-Jharial temple complex",
+    competitionNote: "Balangir's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Deogarh", citySlug: "deogarh-odisha", state: "Odisha",
+    localRef1: "Pradhanpat waterfall tourism belt", localRef2: "Deogarh town market", localRef3: "Tasar silk corridor",
+    businessProfile: "tasar silk producers, agricultural traders, and retailers",
+    marketContext: "a small western Odisha district known for tasar silk and the Pradhanpat waterfall",
+    competitionNote: "Deogarh's traders and silk producers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Boudh", citySlug: "boudh", state: "Odisha",
+    localRef1: "Mahanadi riverfront belt", localRef2: "Boudh town market", localRef3: "Buddhist heritage corridor",
+    businessProfile: "agricultural traders, and retailers",
+    marketContext: "a Mahanadi riverfront agricultural district with Buddhist heritage sites",
+    competitionNote: "Boudh's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kalahandi", citySlug: "kalahandi", state: "Odisha",
+    localRef1: "Bhawanipatna town market", localRef2: "Rice and agricultural trading belt", localRef3: "Phurlijharan waterfall corridor",
+    businessProfile: "rice millers and agricultural traders, and retailers",
+    marketContext: "a western Odisha district that has become a major rice producer, with Bhawanipatna as its commercial centre",
+    competitionNote: "Kalahandi's rice millers and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Nuapada", citySlug: "nuapada", state: "Odisha",
+    localRef1: "Agricultural trading belt", localRef2: "Nuapada town market", localRef3: "Chhattisgarh border trade corridor",
+    businessProfile: "agricultural traders and retailers",
+    marketContext: "a western Odisha agricultural district on the Chhattisgarh border",
+    competitionNote: "Nuapada's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kandhamal", citySlug: "kandhamal", state: "Odisha",
+    localRef1: "Daringbadi hill station tourism belt", localRef2: "Turmeric cultivation corridor", localRef3: "Phulbani town market",
+    businessProfile: "homestays serving Daringbadi tourism, organic turmeric producers and traders, and retailers",
+    marketContext: "home to Daringbadi, the \"Kashmir of Odisha\", and the GI-tagged Kandhamal Haladi (turmeric)",
+    competitionNote: "Kandhamal's turmeric producers and homestays reach far more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Gajapati", citySlug: "gajapati", state: "Odisha",
+    localRef1: "Mahendragiri hills tourism belt", localRef2: "Paralakhemundi town market", localRef3: "Cashew and agricultural corridor",
+    businessProfile: "cashew and agricultural traders, and retailers",
+    marketContext: "a hilly southern Odisha district with a cashew and agricultural economy, bordering Andhra Pradesh",
+    competitionNote: "Gajapati's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Rayagada", citySlug: "rayagada", state: "Odisha",
+    localRef1: "Paper mill and aluminium refinery belt", localRef2: "Rayagada town market", localRef3: "Tribal craft corridor",
+    businessProfile: "paper and aluminium industry ancillary vendors, tribal craft businesses, and retailers",
+    marketContext: "a southern Odisha district with a major paper mill and aluminium refinery",
+    competitionNote: "Rayagada's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Koraput", citySlug: "koraput", state: "Odisha",
+    localRef1: "HAL and NALCO industrial belt", localRef2: "Araku-adjacent coffee corridor", localRef3: "Jeypore town market",
+    businessProfile: "HAL and NALCO ancillary vendors, coffee growers, tribal craft businesses, and retailers",
+    marketContext: "a southern Odisha district with HAL's engine division, NALCO's bauxite operations and a growing coffee industry",
+    competitionNote: "Koraput's industrial vendors and coffee growers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Nabarangpur", citySlug: "nabarangpur", state: "Odisha",
+    localRef1: "Maize cultivation belt", localRef2: "Nabarangpur town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "maize and agricultural traders, and retailers",
+    marketContext: "one of Odisha's largest maize-producing districts",
+    competitionNote: "Nabarangpur's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Malkangiri", citySlug: "malkangiri", state: "Odisha",
+    localRef1: "Balimela reservoir belt", localRef2: "Malkangiri town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "agricultural traders, fisheries, and retailers",
+    marketContext: "a southern Odisha agricultural district around the Balimela reservoir",
+    competitionNote: "Malkangiri's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
