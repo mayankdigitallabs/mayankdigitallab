@@ -1652,6 +1652,398 @@ export const locations: LocationData[] = [
     marketContext: "a genuine orange (santra) cultivation belt bordering Maharashtra's citrus region",
     competitionNote: "Pandhurna's orange growers and traders reach new buyers once they build a credible online presence"
   },
+  {
+    city: "Ariyalur", citySlug: "ariyalur", state: "Tamil Nadu",
+    localRef1: "Cement manufacturing belt", localRef2: "Gangaikonda Cholapuram heritage corridor", localRef3: "Ariyalur town market",
+    businessProfile: "cement industrial ancillary vendors, limestone traders, hotels serving Chola heritage tourism, and retailers",
+    marketContext: "one of Tamil Nadu's largest cement manufacturing hubs, anchored by vast limestone reserves, and home to the UNESCO-listed Gangaikonda Cholapuram temple",
+    competitionNote: "Ariyalur's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Chengalpattu", citySlug: "chengalpattu", state: "Tamil Nadu",
+    localRef1: "Mahindra World City industrial zone", localRef2: "Mahabalipuram heritage coast", localRef3: "GST Road commercial corridor",
+    businessProfile: "automotive and electronics manufacturers, IT and SEZ companies, hotels serving Mahabalipuram tourism, and real estate developers",
+    marketContext: "Chennai's fast-growing southern industrial and residential corridor, home to Mahindra World City and the UNESCO-listed Mahabalipuram monuments",
+    competitionNote: "Chengalpattu's businesses compete directly with Chennai firms for the same buyers, so search visibility decides who wins the enquiry"
+  },
+  {
+    city: "Cuddalore", citySlug: "cuddalore", state: "Tamil Nadu",
+    localRef1: "SIPCOT chemical industrial estate", localRef2: "Silver Beach coastal belt", localRef3: "Chidambaram Nataraja Temple corridor",
+    businessProfile: "chemical and pharmaceutical manufacturers, port-linked traders, hotels serving Chidambaram temple pilgrims, and retailers",
+    marketContext: "a coastal industrial district with a major SIPCOT chemical estate and the Chidambaram Nataraja Temple, one of Tamil Nadu's most important pilgrimage sites",
+    competitionNote: "Cuddalore's industrial vendors and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Dharmapuri", citySlug: "dharmapuri", state: "Tamil Nadu",
+    localRef1: "Hogenakkal Falls tourism belt", localRef2: "Dharmapuri town market", localRef3: "Mango and granite trading corridor",
+    businessProfile: "hotels and coracle operators serving Hogenakkal Falls tourism, granite quarry traders, mango growers, and retailers",
+    marketContext: "home to Hogenakkal Falls on the Kaveri, one of South India's most visited waterfalls, alongside a granite and mango economy",
+    competitionNote: "Dharmapuri's tourism operators reach far more weekend travellers from Bengaluru and Chennai once they build credible online content"
+  },
+  {
+    city: "Dindigul", citySlug: "dindigul", state: "Tamil Nadu",
+    localRef1: "Lock and leather manufacturing belt", localRef2: "Kodaikanal hill station corridor", localRef3: "Palani Murugan Temple pilgrimage belt",
+    businessProfile: "lock and leather manufacturers, hotels and resorts serving Kodaikanal tourism, hotels serving Palani pilgrims, and retailers",
+    marketContext: "famous for Dindigul locks and biryani, and home to both the Kodaikanal hill station and the Palani Murugan Temple",
+    competitionNote: "Dindigul's resorts, pilgrim hotels and manufacturers reach far more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Kallakurichi", citySlug: "kallakurichi", state: "Tamil Nadu",
+    localRef1: "Sugarcane and agricultural belt", localRef2: "Kallakurichi town market", localRef3: "Kalvarayan Hills eco-tourism corridor",
+    businessProfile: "sugar mill ancillary vendors, agricultural traders, homestays serving Kalvarayan Hills tourism, and retailers",
+    marketContext: "a sugarcane-growing agricultural district bordering the Kalvarayan Hills eco-tourism region",
+    competitionNote: "Kallakurichi's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kancheepuram", citySlug: "kancheepuram", state: "Tamil Nadu",
+    localRef1: "Kanchipuram silk weaving belt", localRef2: "Temple town pilgrimage corridor", localRef3: "Sriperumbudur automotive industrial zone",
+    businessProfile: "Kanchipuram silk saree weavers and retailers, automotive and electronics manufacturers, hotels serving temple tourism, and exporters",
+    marketContext: "the \"city of a thousand temples\" and home of GI-tagged Kanchipuram silk sarees, alongside the Sriperumbudur automotive manufacturing cluster",
+    competitionNote: "Kancheepuram's silk weavers and retailers reach far more national and NRI buyers once they build a credible e-commerce presence"
+  },
+  {
+    city: "Kanyakumari", citySlug: "kanyakumari", state: "Tamil Nadu",
+    localRef1: "Vivekananda Rock Memorial tourism belt", localRef2: "Nagercoil commercial market", localRef3: "Rubber and coconut plantation corridor",
+    businessProfile: "hotels and tour operators serving Kanyakumari tourism, rubber and coconut traders, and retailers",
+    marketContext: "India's southernmost tip, a major tourism destination for sunrise-sunset views and the Vivekananda Rock Memorial, with Nagercoil as its commercial hub",
+    competitionNote: "Kanyakumari's hotels and tour operators reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Karur", citySlug: "karur", state: "Tamil Nadu",
+    localRef1: "Home textile export belt", localRef2: "Bus body building industrial zone", localRef3: "Karur town market",
+    businessProfile: "home textile manufacturers and exporters, bus body builders, financial services firms, and retailers",
+    marketContext: "one of India's largest home textile export hubs and a major bus body building centre",
+    competitionNote: "Karur's textile exporters reach far more international buyers once they build a credible, export-focused online presence"
+  },
+  {
+    city: "Mayiladuthurai", citySlug: "mayiladuthurai", state: "Tamil Nadu",
+    localRef1: "Cauvery delta agricultural belt", localRef2: "Mayiladuthurai town market", localRef3: "Tranquebar heritage coast",
+    businessProfile: "agricultural traders, hotels serving temple and Tranquebar heritage tourism, and retailers",
+    marketContext: "a Cauvery delta rice-growing district with a dense temple circuit and the Danish-era Tranquebar heritage coast",
+    competitionNote: "Mayiladuthurai's traders and heritage-tourism hotels reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Nagapattinam", citySlug: "nagapattinam", state: "Tamil Nadu",
+    localRef1: "Velankanni Basilica pilgrimage belt", localRef2: "Fishing harbour trade zone", localRef3: "Cauvery delta agricultural corridor",
+    businessProfile: "hotels serving Velankanni pilgrimage tourism, seafood traders and exporters, agricultural traders, and retailers",
+    marketContext: "home to the Basilica of Our Lady of Good Health at Velankanni, one of India's most visited Christian pilgrimage sites, and a major fishing economy",
+    competitionNote: "Nagapattinam's pilgrim hotels and seafood exporters reach far more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Namakkal", citySlug: "namakkal", state: "Tamil Nadu",
+    localRef1: "Poultry and egg production belt", localRef2: "Lorry body building industrial zone", localRef3: "Namakkal town market",
+    businessProfile: "poultry farms and egg exporters, lorry body builders, transport operators, and education institutes",
+    marketContext: "India's egg capital, producing a large share of the country's eggs, and a major lorry body building and transport hub",
+    competitionNote: "Namakkal's poultry exporters and transport businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Nilgiris", citySlug: "nilgiris", state: "Tamil Nadu",
+    localRef1: "Ooty hill station tourism belt", localRef2: "Coonoor tea estate corridor", localRef3: "Nilgiri Mountain Railway belt",
+    businessProfile: "hotels, resorts and homestays serving Ooty and Coonoor tourism, tea estates and traders, and homemade chocolate makers",
+    marketContext: "home to Ooty and Coonoor, two of South India's most popular hill stations, and the famous Nilgiri tea estates",
+    competitionNote: "Nilgiris resorts and homestays reach far more direct bookings once they rank for specific searches instead of relying only on booking platforms"
+  },
+  {
+    city: "Perambalur", citySlug: "perambalur", state: "Tamil Nadu",
+    localRef1: "Agricultural trading belt", localRef2: "Perambalur town market", localRef3: "Fossil park heritage corridor",
+    businessProfile: "agricultural traders, small shoe and leather manufacturers, and retailers",
+    marketContext: "a central Tamil Nadu agricultural district with a growing footwear manufacturing presence",
+    competitionNote: "Perambalur's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Pudukkottai", citySlug: "pudukkottai", state: "Tamil Nadu",
+    localRef1: "Sittanavasal cave heritage belt", localRef2: "Pudukkottai town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Sittanavasal and Chettinad heritage tourism, agricultural traders, and retailers",
+    marketContext: "a former princely state with the Sittanavasal cave paintings and gateway access to the Chettinad heritage region",
+    competitionNote: "Pudukkottai's heritage-tourism businesses reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Ramanathapuram", citySlug: "ramanathapuram", state: "Tamil Nadu",
+    localRef1: "Rameswaram Ramanathaswamy Temple pilgrimage belt", localRef2: "Pamban Bridge corridor", localRef3: "Dhanushkodi coastal belt",
+    businessProfile: "hotels and lodges serving Rameswaram pilgrimage tourism, seafood traders, and retailers",
+    marketContext: "home to Rameswaram, one of Hinduism's Char Dham pilgrimage sites, with heavy year-round pilgrim footfall",
+    competitionNote: "Ramanathapuram's pilgrim hotels reach far more devotees once they publish specific, practical visit information online"
+  },
+  {
+    city: "Ranipet", citySlug: "ranipet", state: "Tamil Nadu",
+    localRef1: "SIPCOT leather and chemical industrial estate", localRef2: "BHEL industrial zone", localRef3: "Arcot town market",
+    businessProfile: "leather tanneries and exporters, chemical manufacturers, BHEL ancillary vendors, and retailers",
+    marketContext: "a major leather tanning and chemical manufacturing hub with a large BHEL industrial presence",
+    competitionNote: "Ranipet's leather exporters and industrial vendors reach new buyers once they build a credible, export-focused online presence"
+  },
+  {
+    city: "Sivaganga", citySlug: "sivaganga", state: "Tamil Nadu",
+    localRef1: "Karaikudi Chettinad heritage belt", localRef2: "Athangudi tile making corridor", localRef3: "Sivaganga town market",
+    businessProfile: "hotels and heritage homestays serving Chettinad tourism, Athangudi tile makers, antique dealers, and retailers",
+    marketContext: "the heart of the Chettinad region, famous for its grand mansions, Athangudi handmade tiles and Chettinad cuisine",
+    competitionNote: "Sivaganga's heritage homestays and tile makers reach far more national buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Tenkasi", citySlug: "tenkasi", state: "Tamil Nadu",
+    localRef1: "Courtallam waterfalls tourism belt", localRef2: "Tenkasi town market", localRef3: "Western Ghats plantation corridor",
+    businessProfile: "hotels and resorts serving Courtallam waterfall tourism, spice and plantation traders, and retailers",
+    marketContext: "home to Courtallam, the \"Spa of South India\", whose waterfalls draw heavy seasonal tourism",
+    competitionNote: "Tenkasi's resorts reach far more seasonal travellers once they build credible, specific online content"
+  },
+  {
+    city: "Theni", citySlug: "theni", state: "Tamil Nadu",
+    localRef1: "Cardamom and spice trading belt", localRef2: "Bodinayakanur spice market", localRef3: "Cumbum grape valley corridor",
+    businessProfile: "cardamom and spice traders, grape growers, hotels serving Western Ghats tourism, and retailers",
+    marketContext: "a Western Ghats district that is a major cardamom trading hub, with the Cumbum valley known for grape cultivation",
+    competitionNote: "Theni's spice traders reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Thoothukudi", citySlug: "thoothukudi", state: "Tamil Nadu",
+    localRef1: "V.O. Chidambaranar Port trade zone", localRef2: "Salt pan and pearl fishing coast", localRef3: "Tiruchendur Murugan Temple pilgrimage belt",
+    businessProfile: "port logistics and shipping firms, salt manufacturers, seafood exporters, and hotels serving Tiruchendur pilgrims",
+    marketContext: "a major port city and one of India's largest salt-producing centres, also home to the Tiruchendur Murugan Temple",
+    competitionNote: "Thoothukudi's logistics firms and exporters reach new international buyers once they build credibility-focused online presence"
+  },
+  {
+    city: "Tirupathur", citySlug: "tirupathur", state: "Tamil Nadu",
+    localRef1: "Vaniyambadi and Ambur leather belt", localRef2: "Yelagiri hill station corridor", localRef3: "Tirupathur town market",
+    businessProfile: "leather footwear manufacturers and exporters, resorts serving Yelagiri tourism, Ambur biryani restaurants, and retailers",
+    marketContext: "home to the Ambur-Vaniyambadi leather export cluster and the Yelagiri hill station",
+    competitionNote: "Tirupathur's leather exporters and Yelagiri resorts reach far more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Tiruvallur", citySlug: "tiruvallur", state: "Tamil Nadu",
+    localRef1: "Ennore port and power industrial belt", localRef2: "Gummidipoondi SIPCOT industrial estate", localRef3: "Avadi residential corridor",
+    businessProfile: "manufacturing and logistics firms, power sector ancillary vendors, real estate developers, and retailers",
+    marketContext: "Chennai's northern and western industrial belt, including the Ennore port and Gummidipoondi industrial estates",
+    competitionNote: "Tiruvallur's manufacturers compete with Chennai vendors for the same buyers, so a credible online presence decides who gets shortlisted"
+  },
+  {
+    city: "Tiruvannamalai", citySlug: "tiruvannamalai", state: "Tamil Nadu",
+    localRef1: "Arunachaleswarar Temple pilgrimage belt", localRef2: "Ramana Maharshi ashram corridor", localRef3: "Girivalam path commercial belt",
+    businessProfile: "hotels, guesthouses and ashrams serving pilgrimage and spiritual tourism, yoga retreats, and retailers",
+    marketContext: "home to the Arunachaleswarar Temple and the Ramana Maharshi ashram, drawing huge Karthigai Deepam crowds and international spiritual seekers",
+    competitionNote: "Tiruvannamalai's guesthouses and retreats reach far more international visitors once they build credible, specific online content"
+  },
+  {
+    city: "Tiruvarur", citySlug: "tiruvarur", state: "Tamil Nadu",
+    localRef1: "Cauvery delta rice belt", localRef2: "Thyagaraja Temple heritage corridor", localRef3: "Tiruvarur town market",
+    businessProfile: "rice traders and millers, agricultural traders, hotels serving temple tourism, and retailers",
+    marketContext: "the heart of the Cauvery delta rice bowl and home to the historic Thyagaraja Temple",
+    competitionNote: "Tiruvarur's rice millers and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Viluppuram", citySlug: "viluppuram", state: "Tamil Nadu",
+    localRef1: "Auroville international township corridor", localRef2: "Gingee Fort heritage belt", localRef3: "Viluppuram railway junction market",
+    businessProfile: "hospitality and wellness businesses around Auroville, hotels serving Gingee Fort tourism, agricultural traders, and retailers",
+    marketContext: "home to Auroville's international community and the historic Gingee Fort, next to Puducherry's tourism circuit",
+    competitionNote: "Viluppuram's hospitality and wellness businesses reach far more international travellers once they build credible online content"
+  },
+  {
+    city: "Virudhunagar", citySlug: "virudhunagar", state: "Tamil Nadu",
+    localRef1: "Sivakasi fireworks and printing belt", localRef2: "Rajapalayam textile corridor", localRef3: "Srivilliputhur temple town",
+    businessProfile: "fireworks and matchbox manufacturers, printing and packaging firms, textile mills, and retailers",
+    marketContext: "home to Sivakasi, which produces most of India's fireworks and matches and runs one of the country's largest printing clusters",
+    competitionNote: "Virudhunagar's manufacturers and printers reach far more national B2B buyers once they build a credible online presence"
+  },
+  {
+    city: "Rangareddy", citySlug: "rangareddy", state: "Telangana",
+    localRef1: "Gachibowli and Financial District IT corridor", localRef2: "Shamshabad airport zone", localRef3: "Kokapet and Narsingi real estate belt",
+    businessProfile: "IT and SaaS companies, startups, real estate developers, hospitals, and premium retail and hospitality brands",
+    marketContext: "the heart of Hyderabad's western IT corridor, covering the Financial District, Gachibowli and the airport region, one of India's fastest-growing tech and real estate markets",
+    competitionNote: "Rangareddy's businesses compete in one of India's most crowded tech markets, where buyers shortlist vendors almost entirely from search and ads"
+  },
+  {
+    city: "Medchal-Malkajgiri", citySlug: "medchal-malkajgiri", state: "Telangana",
+    localRef1: "Kompally and Medchal industrial corridor", localRef2: "Uppal and ECIL commercial belt", localRef3: "Malkajgiri residential market",
+    businessProfile: "manufacturers and pharma units, real estate developers, schools and coaching institutes, clinics, and retailers",
+    marketContext: "Hyderabad's northern and eastern metro district, home to industrial corridors, ECIL, Uppal and fast-growing residential suburbs",
+    competitionNote: "Medchal-Malkajgiri's businesses compete for the same Hyderabad buyers as city-centre firms, so local search visibility decides who gets the call"
+  },
+  {
+    city: "Sangareddy", citySlug: "sangareddy", state: "Telangana",
+    localRef1: "Patancheru and Pashamylaram pharma industrial belt", localRef2: "IIT Hyderabad and Kandi education corridor", localRef3: "Sangareddy town market",
+    businessProfile: "bulk drug and pharmaceutical manufacturers, industrial ancillary vendors, education institutes, and retailers",
+    marketContext: "Hyderabad's western pharmaceutical manufacturing belt around Patancheru, and home to IIT Hyderabad",
+    competitionNote: "Sangareddy's pharma vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Hanumakonda", citySlug: "hanumakonda", state: "Telangana",
+    localRef1: "Thousand Pillar Temple heritage belt", localRef2: "Kazipet railway junction corridor", localRef3: "NIT Warangal education zone",
+    businessProfile: "education institutes and coaching centres, hospitals, IT services firms, hotels serving Kakatiya heritage tourism, and retailers",
+    marketContext: "the core of the Warangal-Hanumakonda urban area, home to the Kakatiya-era Thousand Pillar Temple and NIT Warangal",
+    competitionNote: "Hanumakonda's institutes, clinics and retailers reach far more students and families once they build a credible online presence"
+  },
+  {
+    city: "Khammam", citySlug: "khammam", state: "Telangana",
+    localRef1: "Granite quarrying and processing belt", localRef2: "Khammam Fort heritage corridor", localRef3: "Wyra Road commercial market",
+    businessProfile: "granite quarry and export businesses, agricultural and chilli traders, hospitals, and retailers",
+    marketContext: "one of South India's major granite quarrying and export hubs, alongside a large chilli and agricultural trade",
+    competitionNote: "Khammam's granite exporters reach far more national and international buyers once they build a credible online presence"
+  },
+  {
+    city: "Nalgonda", citySlug: "nalgonda", state: "Telangana",
+    localRef1: "Nagarjuna Sagar dam tourism belt", localRef2: "Miryalaguda rice milling corridor", localRef3: "Nalgonda town market",
+    businessProfile: "rice millers and agricultural traders, hotels serving Nagarjuna Sagar tourism, and retailers",
+    marketContext: "a major rice milling district and home to Nagarjuna Sagar, one of the world's largest masonry dams and a Buddhist heritage site",
+    competitionNote: "Nalgonda's rice millers and tourism businesses reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Suryapet", citySlug: "suryapet", state: "Telangana",
+    localRef1: "Hyderabad-Vijayawada highway commercial belt", localRef2: "Rice and agricultural trading market", localRef3: "Suryapet town centre",
+    businessProfile: "agricultural traders, highway-linked hotels and logistics firms, hospitals, and retailers",
+    marketContext: "a fast-growing trading town on the Hyderabad-Vijayawada national highway",
+    competitionNote: "Suryapet's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Yadadri Bhuvanagiri", citySlug: "yadadri-bhuvanagiri", state: "Telangana",
+    localRef1: "Yadagirigutta temple pilgrimage belt", localRef2: "Pochampally ikat handloom corridor", localRef3: "Bhongir Fort heritage belt",
+    businessProfile: "hotels serving Yadagirigutta pilgrimage tourism, Pochampally ikat weavers and retailers, and agricultural traders",
+    marketContext: "home to the rebuilt Yadagirigutta Lakshmi Narasimha temple and the GI-tagged Pochampally ikat weaving village",
+    competitionNote: "Yadadri Bhuvanagiri's ikat weavers reach far more national buyers once they build a credible e-commerce presence"
+  },
+  {
+    city: "Siddipet", citySlug: "siddipet", state: "Telangana",
+    localRef1: "Gollabhama saree weaving belt", localRef2: "Kaleshwaram project irrigation corridor", localRef3: "Siddipet town market",
+    businessProfile: "handloom saree weavers, agricultural traders, hospitals, and retailers",
+    marketContext: "known for the GI-tagged Siddipet Gollabhama sarees and a fast-developing agricultural economy",
+    competitionNote: "Siddipet's handloom weavers reach far more buyers once they build a credible online presence"
+  },
+  {
+    city: "Medak", citySlug: "medak", state: "Telangana",
+    localRef1: "Medak Cathedral heritage belt", localRef2: "Medak Fort corridor", localRef3: "Agricultural trading market",
+    businessProfile: "hotels serving Medak Cathedral and fort tourism, agricultural traders, and retailers",
+    marketContext: "home to the Medak Cathedral, one of the largest churches in Asia, and the historic Medak Fort",
+    competitionNote: "Medak's heritage-tourism businesses reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Kamareddy", citySlug: "kamareddy", state: "Telangana",
+    localRef1: "Agricultural trading belt", localRef2: "Kamareddy town market", localRef3: "Hyderabad-Nagpur highway corridor",
+    businessProfile: "agricultural traders, highway-linked businesses, hospitals, and retailers",
+    marketContext: "an agricultural trading district on the Hyderabad-Nagpur highway",
+    competitionNote: "Kamareddy's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Vikarabad", citySlug: "vikarabad", state: "Telangana",
+    localRef1: "Ananthagiri Hills eco-tourism belt", localRef2: "Tandur limestone and stone corridor", localRef3: "Vikarabad town market",
+    businessProfile: "resorts serving Ananthagiri Hills weekend tourism, Tandur stone and cement businesses, and agricultural traders",
+    marketContext: "home to the Ananthagiri Hills, a popular Hyderabad weekend getaway, and the Tandur stone and cement belt",
+    competitionNote: "Vikarabad's resorts reach far more Hyderabad weekend travellers once they build credible, specific online content"
+  },
+  {
+    city: "Mahabubnagar", citySlug: "mahabubnagar", state: "Telangana",
+    localRef1: "Jadcherla industrial corridor", localRef2: "Pillalamarri heritage belt", localRef3: "Mahabubnagar town market",
+    businessProfile: "industrial and pharma units, agricultural traders, education institutes, and retailers",
+    marketContext: "a growing industrial district south of Hyderabad, home to the centuries-old Pillalamarri banyan tree",
+    competitionNote: "Mahabubnagar's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Nagarkurnool", citySlug: "nagarkurnool", state: "Telangana",
+    localRef1: "Srisailam and Nallamala forest corridor", localRef2: "Amrabad Tiger Reserve tourism belt", localRef3: "Nagarkurnool town market",
+    businessProfile: "hotels serving Srisailam pilgrims and Amrabad Tiger Reserve tourism, agricultural traders, and retailers",
+    marketContext: "home to the Amrabad Tiger Reserve in the Nallamala forest, on the route to the Srisailam pilgrimage",
+    competitionNote: "Nagarkurnool's tourism businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Wanaparthy", citySlug: "wanaparthy", state: "Telangana",
+    localRef1: "Agricultural trading belt", localRef2: "Wanaparthy Palace heritage corridor", localRef3: "Wanaparthy town market",
+    businessProfile: "agricultural traders, education institutes, and retailers",
+    marketContext: "an agricultural district in southern Telangana, known for the historic Wanaparthy Palace",
+    competitionNote: "Wanaparthy's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Jogulamba Gadwal", citySlug: "jogulamba-gadwal", state: "Telangana",
+    localRef1: "Gadwal handloom saree belt", localRef2: "Alampur Jogulamba Temple pilgrimage corridor", localRef3: "Gadwal town market",
+    businessProfile: "Gadwal saree weavers and retailers, hotels serving Alampur temple pilgrims, and agricultural traders",
+    marketContext: "home to the GI-tagged Gadwal handloom sarees and the Alampur Jogulamba Temple, one of the Shakti Peethas",
+    competitionNote: "Jogulamba Gadwal's saree weavers reach far more national buyers once they build a credible e-commerce presence"
+  },
+  {
+    city: "Narayanpet", citySlug: "narayanpet", state: "Telangana",
+    localRef1: "Narayanpet handloom saree belt", localRef2: "Narayanpet town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "Narayanpet saree weavers and retailers, agricultural traders, and retailers",
+    marketContext: "the home of the GI-tagged Narayanpet handloom sarees",
+    competitionNote: "Narayanpet's saree weavers reach far more national buyers once they build a credible e-commerce presence"
+  },
+  {
+    city: "Adilabad", citySlug: "adilabad", state: "Telangana",
+    localRef1: "Cotton ginning and trading belt", localRef2: "Kuntala and Pochera waterfalls tourism corridor", localRef3: "Adilabad town market",
+    businessProfile: "cotton ginning and trading businesses, hotels serving waterfall tourism, and retailers",
+    marketContext: "one of Telangana's major cotton markets, home to Kuntala, the state's highest waterfall",
+    competitionNote: "Adilabad's cotton traders and tourism businesses reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Nirmal", citySlug: "nirmal", state: "Telangana",
+    localRef1: "Nirmal toys and paintings craft belt", localRef2: "Basar Saraswati Temple pilgrimage corridor", localRef3: "Nirmal town market",
+    businessProfile: "Nirmal toy and painting artisans, hotels serving Basar temple pilgrims, and agricultural traders",
+    marketContext: "home to the GI-tagged Nirmal wooden toys and paintings, and near the Basar Saraswati Temple",
+    competitionNote: "Nirmal's craft artisans reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Mancherial", citySlug: "mancherial", state: "Telangana",
+    localRef1: "Singareni coal mining belt", localRef2: "Thermal power industrial corridor", localRef3: "Mancherial town market",
+    businessProfile: "coal mining and power plant ancillary vendors, cement industry suppliers, and retailers",
+    marketContext: "a major coal mining district in the Singareni belt, with thermal power and cement industries",
+    competitionNote: "Mancherial's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Kumuram Bheem Asifabad", citySlug: "kumuram-bheem-asifabad", state: "Telangana",
+    localRef1: "Sirpur paper mill industrial belt", localRef2: "Forest produce and tribal craft corridor", localRef3: "Asifabad town market",
+    businessProfile: "paper and industrial ancillary vendors, forest-produce and tribal craft businesses, and retailers",
+    marketContext: "a forested tribal district home to the Sirpur Kagaznagar paper mill",
+    competitionNote: "Kumuram Bheem Asifabad's traders and vendors stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Peddapalli", citySlug: "peddapalli", state: "Telangana",
+    localRef1: "Ramagundam NTPC power belt", localRef2: "Fertiliser and coal industrial corridor", localRef3: "Peddapalli town market",
+    businessProfile: "power plant and fertiliser plant ancillary vendors, coal mining suppliers, and retailers",
+    marketContext: "home to the Ramagundam NTPC super thermal power station and a fertiliser plant, a major Telangana industrial hub",
+    competitionNote: "Peddapalli's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Jagtial", citySlug: "jagtial", state: "Telangana",
+    localRef1: "Kondagattu Anjaneya Temple pilgrimage belt", localRef2: "Mango and agricultural trading corridor", localRef3: "Jagtial town market",
+    businessProfile: "hotels serving Kondagattu temple pilgrims, mango and agricultural traders, and retailers",
+    marketContext: "home to the Kondagattu Anjaneya Swamy Temple and a significant mango-growing belt",
+    competitionNote: "Jagtial's traders and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Rajanna Sircilla", citySlug: "rajanna-sircilla", state: "Telangana",
+    localRef1: "Sircilla powerloom textile belt", localRef2: "Vemulawada Raja Rajeshwara Temple pilgrimage corridor", localRef3: "Sircilla town market",
+    businessProfile: "powerloom textile units, hotels serving Vemulawada temple pilgrims, and retailers",
+    marketContext: "Telangana's powerloom textile hub, and home to the Vemulawada Raja Rajeshwara Temple",
+    competitionNote: "Rajanna Sircilla's textile units reach far more wholesale buyers once they build a credible online presence"
+  },
+  {
+    city: "Jangaon", citySlug: "jangaon", state: "Telangana",
+    localRef1: "Agricultural trading belt", localRef2: "Jangaon town market", localRef3: "Hyderabad-Warangal highway corridor",
+    businessProfile: "agricultural traders, highway-linked businesses, and retailers",
+    marketContext: "an agricultural trading district on the Hyderabad-Warangal highway",
+    competitionNote: "Jangaon's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Mahabubabad", citySlug: "mahabubabad", state: "Telangana",
+    localRef1: "Agricultural and cotton trading belt", localRef2: "Mahabubabad town market", localRef3: "Forest and tribal craft corridor",
+    businessProfile: "cotton and agricultural traders, tribal craft businesses, and retailers",
+    marketContext: "a cotton and agricultural trading district in eastern Telangana",
+    competitionNote: "Mahabubabad's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Mulugu", citySlug: "mulugu", state: "Telangana",
+    localRef1: "Ramappa Temple UNESCO heritage belt", localRef2: "Medaram Sammakka Saralamma Jatara corridor", localRef3: "Laknavaram Lake tourism belt",
+    businessProfile: "hotels and homestays serving Ramappa Temple, Medaram Jatara and Laknavaram Lake tourism, and retailers",
+    marketContext: "home to the UNESCO-listed Ramappa Temple and the Medaram Jatara, one of Asia's largest tribal festivals",
+    competitionNote: "Mulugu's tourism businesses reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Jayashankar Bhupalpally", citySlug: "jayashankar-bhupalpally", state: "Telangana",
+    localRef1: "Kaleshwaram temple and project corridor", localRef2: "Singareni coal mining belt", localRef3: "Bhupalpally town market",
+    businessProfile: "hotels serving Kaleshwaram temple pilgrims, coal mining ancillary vendors, and retailers",
+    marketContext: "home to the Kaleshwaram Mukteswara temple and a Singareni coal mining belt",
+    competitionNote: "Jayashankar Bhupalpally's pilgrim-hospitality businesses and vendors reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Bhadradri Kothagudem", citySlug: "bhadradri-kothagudem", state: "Telangana",
+    localRef1: "Bhadrachalam Sita Ramachandraswamy Temple pilgrimage belt", localRef2: "Kothagudem coal and power industrial corridor", localRef3: "Paloncha paper mill belt",
+    businessProfile: "hotels serving Bhadrachalam temple pilgrims, coal, power and paper industry ancillary vendors, and retailers",
+    marketContext: "home to the Bhadrachalam temple, one of Telangana's most visited pilgrimage sites, and a major coal, power and paper industrial belt",
+    competitionNote: "Bhadradri Kothagudem's pilgrim hotels and industrial vendors reach new buyers and travellers once they build credible online presence"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
