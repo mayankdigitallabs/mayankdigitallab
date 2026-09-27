@@ -1029,6 +1029,146 @@ export const locations: LocationData[] = [
     marketContext: "believed to be the birthplace of Sita, home to the Janaki Temple and Punaura Dham, a significant pilgrimage destination",
     competitionNote: "Sitamarhi's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
   },
+  {
+    city: "Tinsukia", citySlug: "tinsukia", state: "Assam",
+    localRef1: "Digboi oil industry belt", localRef2: "Civil Lines trade market", localRef3: "Dibru-Saikhowa National Park tourism corridor",
+    businessProfile: "oil industry ancillary vendors, hotels serving Dibru-Saikhowa wildlife tourism, tea traders, and retailers",
+    marketContext: "home to Digboi, Asia's oldest oil refinery town, and Dibru-Saikhowa National Park's wildlife tourism",
+    competitionNote: "Tinsukia's industrial vendors and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Nagaon", citySlug: "nagaon", state: "Assam",
+    localRef1: "Kaziranga National Park tourism belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels and safari operators serving Kaziranga National Park tourism, agricultural traders, and retailers",
+    marketContext: "home to part of Kaziranga National Park, a UNESCO World Heritage rhino sanctuary, alongside a substantial agricultural economy",
+    competitionNote: "Nagaon's wildlife-tourism hotels and traders reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Golaghat", citySlug: "golaghat", state: "Assam",
+    localRef1: "Kaziranga National Park tourism belt", localRef2: "Civil Lines trade market", localRef3: "Tea garden corridor",
+    businessProfile: "hotels and safari operators serving Kaziranga National Park tourism, tea garden ancillary vendors, and retailers",
+    marketContext: "the main gateway to Kaziranga National Park, a UNESCO World Heritage one-horned rhinoceros sanctuary, and a genuine tea-growing district",
+    competitionNote: "Golaghat's wildlife-tourism hotels reach far more international travellers once they build credible, specific online content"
+  },
+  {
+    city: "Sivasagar", citySlug: "sivasagar", state: "Assam",
+    localRef1: "Ahom kingdom heritage belt", localRef2: "Civil Lines trade market", localRef3: "Rang Ghar heritage corridor",
+    businessProfile: "hotels serving Ahom heritage tourism, tea garden ancillary vendors, and retailers",
+    marketContext: "the historic capital of the Ahom kingdom, home to landmark monuments like the Rang Ghar and Talatal Ghar",
+    competitionNote: "Sivasagar's heritage-tourism hotels reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Karimganj", citySlug: "karimganj", state: "Assam",
+    localRef1: "Barak Valley tea belt", localRef2: "Civil Lines trade market", localRef3: "India-Bangladesh border trade corridor",
+    businessProfile: "tea garden ancillary vendors, border trade businesses, agricultural traders, and retailers",
+    marketContext: "a Barak Valley tea-growing district bordering Bangladesh, with a genuine cross-border trade economy",
+    competitionNote: "Karimganj's tea and border-trade businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Kokrajhar", citySlug: "kokrajhar", state: "Assam",
+    localRef1: "Tea garden belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "tea garden ancillary vendors, agricultural traders, and retailers",
+    marketContext: "a genuine tea-growing and agricultural trading district in western Assam",
+    competitionNote: "Kokrajhar's traders and vendors stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Dhubri", citySlug: "dhubri", state: "Assam",
+    localRef1: "Brahmaputra riverine trade belt", localRef2: "Civil Lines trade market", localRef3: "Jute trading corridor",
+    businessProfile: "riverine trade businesses, jute traders, agricultural traders, and retailers",
+    marketContext: "a historic Brahmaputra riverine trading town bordering Bangladesh and West Bengal, with a genuine jute trading economy",
+    competitionNote: "Dhubri's traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Barpeta", citySlug: "barpeta", state: "Assam",
+    localRef1: "Barpeta Satra pilgrimage belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Barpeta Satra pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "home to Barpeta Satra, one of Assam's most significant Vaishnavite monastic institutions",
+    competitionNote: "Barpeta's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Nalbari", citySlug: "nalbari", state: "Assam",
+    localRef1: "Handloom and handicraft belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "handloom and handicraft businesses, agricultural traders, and retailers",
+    marketContext: "a genuine handloom weaving and agricultural trading district in lower Assam",
+    competitionNote: "Nalbari's handloom businesses and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Goalpara", citySlug: "goalpara", state: "Assam",
+    localRef1: "Brahmaputra riverine trade belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "riverine trade businesses, agricultural traders, and retailers",
+    marketContext: "a historic Brahmaputra trading town with a genuine agricultural economy",
+    competitionNote: "Goalpara's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Bongaigaon", citySlug: "bongaigaon", state: "Assam",
+    localRef1: "Bongaigaon Refinery industrial belt", localRef2: "Civil Lines trade market", localRef3: "Petrochemical ancillary corridor",
+    businessProfile: "petrochemical and refinery industrial ancillary vendors, retailers, and healthcare providers",
+    marketContext: "home to the Bongaigaon Refinery and Petrochemicals complex, a major industrial hub in western Assam",
+    competitionNote: "Bongaigaon's industrial vendors reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Lakhimpur", citySlug: "lakhimpur", state: "Assam",
+    localRef1: "Tea garden belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "tea garden ancillary vendors, agricultural traders, and retailers",
+    marketContext: "a genuine tea-growing and agricultural district in upper Assam's Brahmaputra plains",
+    competitionNote: "Lakhimpur's tea vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Dhemaji", citySlug: "dhemaji", state: "Assam",
+    localRef1: "Agricultural trading belt", localRef2: "Civil Lines trade market", localRef3: "Brahmaputra plains corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Brahmaputra-plains agricultural trading district in upper Assam",
+    competitionNote: "Dhemaji's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Morigaon", citySlug: "morigaon", state: "Assam",
+    localRef1: "Pobitora Wildlife Sanctuary tourism belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Pobitora Wildlife Sanctuary rhino tourism, agricultural traders, and retailers",
+    marketContext: "home to Pobitora Wildlife Sanctuary, known for having the highest density of one-horned rhinoceros in the world",
+    competitionNote: "Morigaon's wildlife-tourism hotels reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Majuli", citySlug: "majuli", state: "Assam",
+    localRef1: "Vaishnavite Satra culture belt", localRef2: "Civil Lines trade market", localRef3: "River island tourism corridor",
+    businessProfile: "hotels and homestays serving Majuli's river island and Satra culture tourism, handicraft businesses, and retailers",
+    marketContext: "the world's largest river island and a centre of Assam's Vaishnavite Satra monastic culture, a growing tourism destination",
+    competitionNote: "Majuli's tourism businesses reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Hailakandi", citySlug: "hailakandi", state: "Assam",
+    localRef1: "Barak Valley tea belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "tea garden ancillary vendors, agricultural traders, and retailers",
+    marketContext: "a Barak Valley tea-growing district with a genuine agricultural trading economy",
+    competitionNote: "Hailakandi's tea vendors and traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Biswanath", citySlug: "biswanath", state: "Assam",
+    localRef1: "Tea garden belt", localRef2: "Civil Lines trade market", localRef3: "Kaziranga-adjacent tourism corridor",
+    businessProfile: "tea garden ancillary vendors, hotels serving Kaziranga-adjacent wildlife tourism, and agricultural traders",
+    marketContext: "a tea-growing district on the north bank of the Brahmaputra, near Kaziranga National Park's northern range",
+    competitionNote: "Biswanath's tea vendors and wildlife-tourism hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Charaideo", citySlug: "charaideo", state: "Assam",
+    localRef1: "Ahom Maidams heritage belt", localRef2: "Civil Lines trade market", localRef3: "Tea garden corridor",
+    businessProfile: "hotels serving Charaideo Maidams heritage tourism, tea garden ancillary vendors, and retailers",
+    marketContext: "home to the Charaideo Maidams, the Ahom royal burial mounds recently inscribed as a UNESCO World Heritage Site",
+    competitionNote: "Charaideo's heritage-tourism hotels reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Udalguri", citySlug: "udalguri", state: "Assam",
+    localRef1: "Tea garden belt", localRef2: "Civil Lines trade market", localRef3: "Agricultural trading corridor",
+    businessProfile: "tea garden ancillary vendors, agricultural traders, and retailers",
+    marketContext: "a genuine tea-growing and agricultural trading district in the Bodoland region of Assam",
+    competitionNote: "Udalguri's tea vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Baksa", citySlug: "baksa", state: "Assam",
+    localRef1: "Manas National Park tourism belt", localRef2: "Civil Lines trade market", localRef3: "Tea garden corridor",
+    businessProfile: "hotels serving Manas National Park wildlife tourism, tea garden ancillary vendors, and agricultural traders",
+    marketContext: "home to Manas National Park, a UNESCO World Heritage tiger reserve and biosphere in the Bodoland region",
+    competitionNote: "Baksa's wildlife-tourism hotels reach far more international travellers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
