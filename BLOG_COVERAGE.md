@@ -1,6 +1,6 @@
 # City/District Landing Page Coverage Tracker
 
-**Last updated:** 2026-09-27 (Maharashtra fully covered, Bihar Aurangabad fix)
+**Last updated:** 2026-09-27 (Gujarat fully covered)
 **Purpose:** Tracks which Indian states/UTs and districts have (a) a
 `digital-marketing-agency-[city]-2026` hidden blog (`showInListing: false`
 in `data/blogs.ts`) and/or (b) a conversion-focused landing page (via
@@ -11,15 +11,15 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **1677 landing pages** live via the `[location-service]` template
+- **1787 landing pages** live via the `[location-service]` template
   (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
   45 Madhya Pradesh districts across two batches + 20 Rajasthan cities
   + 11 Nagaland districts + 29 Bihar districts across two batches + 20
   Assam districts + 20 Chhattisgarh districts + 15 Jharkhand districts
-  + 27 Tamil Nadu districts + 29 Telangana districts + 25 Odisha districts + 24 Maharashtra districts, up to 5 services each — see the
+  + 27 Tamil Nadu districts + 29 Telangana districts + 25 Odisha districts + 24 Maharashtra districts + 22 Gujarat districts, up to 5 services each — see the
   per-state "landing page coverage" sections below.
 - **Fully covered states (100% of districts):** Nagaland, Bihar,
-  Jharkhand, Madhya Pradesh, Tamil Nadu, Telangana, Odisha, Maharashtra.
+  Jharkhand, Madhya Pradesh, Tamil Nadu, Telangana, Odisha, Maharashtra, Gujarat.
 
 ## Blog vs. landing page — which to build next, and when
 
@@ -475,6 +475,23 @@ with no security framing.
 
 ---
 
+## Gujarat landing page coverage (2026-09-27)
+
+11 of 33 districts already had a blog (Ahmedabad, Surat, Vadodara,
+Rajkot, Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Anand, Morbi,
+Bharuch), each checked to confirm the content is about the Gujarat city.
+Added all 22 remaining in one batch (110 pages): Kutch, Mehsana,
+Banaskantha, Patan, Sabarkantha, Aravalli, Kheda, Panchmahal, Mahisagar,
+Dahod, Chhota Udaipur, Narmada, Navsari, Valsad, Tapi, Dang,
+Surendranagar, Botad, Amreli, Gir Somnath, Porbandar, Devbhoomi Dwarka.
+
+Devbhoomi Dwarka uses `citySlug: "devbhoomi-dwarka"` because `dwarka`
+is already taken by Delhi's Dwarka in the NCR batch.
+
+**✅ Gujarat is now 100% district-covered (33/33).**
+
+---
+
 ## State-wise coverage (cities covered / total districts)
 
 Sorted by total district count (biggest gaps first).
@@ -488,7 +505,7 @@ Sorted by total district count (biggest gaps first).
 | Tamil Nadu | 11 blogs + 27 landing-page-only | 38 | ✅ **100% covered.** Blogs: Chennai, Coimbatore, Madurai, Salem, Trichy, Tirunelveli, Tiruppur, Erode, Vellore, Thanjavur, Hosur (Krishnagiri). Landing-page-only: Ariyalur, Chengalpattu, Cuddalore, Dharmapuri, Dindigul, Kallakurichi, Kancheepuram, Kanyakumari, Karur, Mayiladuthurai, Nagapattinam, Namakkal, Nilgiris, Perambalur, Pudukkottai, Ramanathapuram, Ranipet, Sivaganga, Tenkasi, Theni, Thoothukudi, Tirupathur, Tiruvallur, Tiruvannamalai, Tiruvarur, Viluppuram, Virudhunagar (2026-09-27 batch). |
 | Assam | 5 blogs + 20 landing-page-only | 35 | Blogs: Guwahati, Silchar, Dibrugarh, Jorhat, Tezpur. Landing-page-only: Tinsukia, Nagaon, Golaghat, Sivasagar, Karimganj, Kokrajhar, Dhubri, Barpeta, Nalbari, Goalpara, Bongaigaon, Lakhimpur, Dhemaji, Morigaon, Majuli, Hailakandi, Biswanath, Charaideo, Udalguri, Baksa (2026-09-26 batch). **10 districts still uncovered.** |
 | Maharashtra | 11 blog districts + 24 landing-page-only | 36 | ✅ **100% covered.** Blogs: Mumbai (also covers Mumbai Suburban), Pune, Nagpur, Nashik, Aurangabad, Solapur, Amravati, Kolhapur, Akola, Dhule, Jalgaon (plus a Navi Mumbai city blog). Landing-page-only: all 24 other districts (2026-09-27 batch, see **Maharashtra landing page coverage**). |
-| Gujarat | 11 | 33 | Ahmedabad, Surat, Vadodara, Rajkot, Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Anand, Morbi, Bharuch |
+| Gujarat | 11 blogs + 22 landing-page-only | 33 | ✅ **100% covered.** Blogs: Ahmedabad, Surat, Vadodara, Rajkot, Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Anand, Morbi, Bharuch. Landing-page-only: all 22 other districts (2026-09-27 batch, see **Gujarat landing page coverage**). |
 | Chhattisgarh | 4 unique blog districts + 20 landing-page-only | 33 | Blogs: Raipur, Bilaspur, Durg (Bhilai is the same district), Korba. Landing-page-only: Rajnandgaon, Jagdalpur, Ambikapur, Dhamtari, Mahasamund, Janjgir-Champa, Kabirdham, Korea, Balrampur, Raigarh, Jashpur, Mungeli, Dantewada, Gariaband, Balod, Bemetara, Baloda Bazar, Kanker, Kondagaon, Surajpur (2026-09-26 batch). **9 districts still uncovered.** |
 | Telangana | 4 blogs + 29 landing-page-only | 33 | ✅ **100% covered.** Blogs: Hyderabad, Warangal, Karimnagar, Nizamabad. Landing-page-only: all 29 other districts (2026-09-27 batch, see **Telangana landing page coverage**). |
 | Karnataka | 11 | 31 | Bangalore, Mysore, Hubli, Dharwad, Mangalore, Belgaum, Davangere, Bellary, Shimoga, Tumkur, Udupi |
@@ -522,28 +539,27 @@ Sorted by total district count (biggest gaps first).
 
 By absolute number of uncovered districts (blog + landing page combined):
 
-1. **Gujarat** — 22 uncovered (11/33 done, blog only)
-2. **Uttar Pradesh** — 22 uncovered (53/75 done - see **Uttar Pradesh landing page coverage** above)
-3. **Arunachal Pradesh** — 21 uncovered (5/26 done, blog only)
-4. **Karnataka** — 20 uncovered (11/31 done, blog only)
-5. **Rajasthan** — 19 uncovered (31/50 done - see **Rajasthan landing page coverage** above)
-6. **Andhra Pradesh** — 19 uncovered (7/26 done, blog only)
-7. **West Bengal** — 17 uncovered (6/23 done, blog only)
-8. **Punjab** — 15 uncovered (8/23 done, blog only)
-9. **Jammu and Kashmir** — 15 uncovered (5/20 done, blog only)
-10. **Haryana** — ~7 uncovered (5 blog + 10 NCR landing-page districts of 22)
-11. **Manipur** — 11 uncovered (5/16 done, blog only)
-12. **Assam** — 10 uncovered (25/35 done - see **Assam landing page coverage** above)
-13. **Chhattisgarh** — 9 uncovered (24/33 done - see **Chhattisgarh landing page coverage** above)
-14. **Himachal Pradesh** — 8 uncovered (4/12 done, blog only)
-15. **Uttarakhand** — 7, **Meghalaya** — 7, **Mizoram** — 6, **Kerala** — 4, **Tripura** — 3, **Puducherry** — 3, **Ladakh** — 2, **Andaman & Nicobar** — 2, **Sikkim** — 1, **DNH & Daman Diu** — 1
+1. **Uttar Pradesh** — 22 uncovered (53/75 done - see **Uttar Pradesh landing page coverage** above)
+2. **Arunachal Pradesh** — 21 uncovered (5/26 done, blog only)
+3. **Karnataka** — 20 uncovered (11/31 done, blog only)
+4. **Rajasthan** — 19 uncovered (31/50 done - see **Rajasthan landing page coverage** above)
+5. **Andhra Pradesh** — 19 uncovered (7/26 done, blog only)
+6. **West Bengal** — 17 uncovered (6/23 done, blog only)
+7. **Punjab** — 15 uncovered (8/23 done, blog only)
+8. **Jammu and Kashmir** — 15 uncovered (5/20 done, blog only)
+9. **Haryana** — ~7 uncovered (5 blog + 10 NCR landing-page districts of 22)
+10. **Manipur** — 11 uncovered (5/16 done, blog only)
+11. **Assam** — 10 uncovered (25/35 done - see **Assam landing page coverage** above)
+12. **Chhattisgarh** — 9 uncovered (24/33 done - see **Chhattisgarh landing page coverage** above)
+13. **Himachal Pradesh** — 8 uncovered (4/12 done, blog only)
+14. **Uttarakhand** — 7, **Meghalaya** — 7, **Mizoram** — 6, **Kerala** — 4, **Tripura** — 3, **Puducherry** — 3, **Ladakh** — 2, **Andaman & Nicobar** — 2, **Sikkim** — 1, **DNH & Daman Diu** — 1
 
 Note: blog-only counts for states not yet given a landing-page batch come
 from this doc's state table and have been stale before (Bihar,
 Jharkhand). Re-verify against `data/blogs.ts` slugs before each batch.
 
 **Fully covered (100% of districts):** Nagaland (16/16), Bihar (38/38),
-Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36) — see their respective
+Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36), Gujarat (33/33) — see their respective
 sections above.
 
 ---
