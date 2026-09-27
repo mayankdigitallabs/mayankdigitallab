@@ -889,6 +889,146 @@ export const locations: LocationData[] = [
     marketContext: "home to the Rengma Naga community, a district carved from Kohima with a local agricultural economy",
     competitionNote: "Tseminyu's handicraft businesses and traders stand out clearly online given how little local digital competition currently exists"
   },
+  {
+    city: "Nalanda", citySlug: "nalanda", state: "Bihar",
+    localRef1: "Nalanda University ruins heritage belt", localRef2: "Bihar Sharif trade market", localRef3: "Rajgir pilgrimage corridor",
+    businessProfile: "hotels serving Nalanda University ruins and Rajgir heritage tourism, retailers, and healthcare providers",
+    marketContext: "home to the UNESCO World Heritage Nalanda University ruins and the Rajgir pilgrimage circuit, one of Bihar's most significant heritage tourism destinations",
+    competitionNote: "Nalanda's heritage-tourism hotels reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Munger", citySlug: "munger", state: "Bihar",
+    localRef1: "Bihar School of Yoga wellness tourism belt", localRef2: "Civil Lines trade market", localRef3: "Munger Fort heritage corridor",
+    businessProfile: "hotels and ashrams serving yoga and wellness tourism, retailers, and healthcare providers",
+    marketContext: "home to the internationally known Bihar School of Yoga and the historic Munger Fort on the Ganga",
+    competitionNote: "Munger's wellness-tourism hotels and ashrams reach more international visitors once they build credible online content"
+  },
+  {
+    city: "Rohtas", citySlug: "rohtas", state: "Bihar",
+    localRef1: "Sher Shah Suri Tomb heritage belt", localRef2: "Civil Lines trade market", localRef3: "Rohtasgarh Fort corridor",
+    businessProfile: "hotels serving Sher Shah Suri Tomb heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to the Sher Shah Suri Tomb, a significant Mughal-era heritage site, and the historic Rohtasgarh Fort",
+    competitionNote: "Rohtas's heritage-tourism hotels and traders reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Saran", citySlug: "saran", state: "Bihar",
+    localRef1: "Sonepur Cattle Fair trade belt", localRef2: "Civil Lines commercial market", localRef3: "Ganga riverfront corridor",
+    businessProfile: "agricultural traders, retailers serving the Sonepur Mela economy, and healthcare providers",
+    marketContext: "home to the Sonepur Cattle Fair, one of Asia's largest cattle fairs, alongside a genuine agricultural trading economy",
+    competitionNote: "Saran's traders and retailers reach new buyers once they build a credible online presence beyond the annual mela"
+  },
+  {
+    city: "Vaishali", citySlug: "vaishali", state: "Bihar",
+    localRef1: "Ashoka Pillar pilgrimage belt", localRef2: "Civil Lines trade market", localRef3: "Vaishali archaeological corridor",
+    businessProfile: "hotels serving Buddhist and Jain pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "an ancient republic and significant Buddhist and Jain pilgrimage site, home to a preserved Ashokan pillar",
+    competitionNote: "Vaishali's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "East Champaran", citySlug: "east-champaran", state: "Bihar",
+    localRef1: "Champaran Satyagraha heritage belt", localRef2: "Sugar mill industrial corridor", localRef3: "Civil Lines trade market",
+    businessProfile: "sugar mill ancillary vendors, agricultural traders, hotels serving Champaran Satyagraha historical tourism, and retailers",
+    marketContext: "the site of Gandhi's first Satyagraha movement in India, alongside a substantial sugar mill and agricultural economy",
+    competitionNote: "East Champaran's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "West Champaran", citySlug: "west-champaran", state: "Bihar",
+    localRef1: "Valmiki Tiger Reserve tourism belt", localRef2: "Sugar mill industrial corridor", localRef3: "Civil Lines trade market",
+    businessProfile: "hotels serving Valmiki Tiger Reserve wildlife tourism, sugar mill ancillary vendors, and agricultural traders",
+    marketContext: "home to the Valmiki Tiger Reserve, Bihar's only tiger reserve, alongside a substantial sugar mill economy",
+    competitionNote: "West Champaran's wildlife-tourism hotels and industrial vendors reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Madhubani", citySlug: "madhubani", state: "Bihar",
+    localRef1: "Madhubani painting art belt", localRef2: "Civil Lines trade market", localRef3: "Jitwarpur artisan corridor",
+    businessProfile: "Madhubani painting artisans and exporters, agricultural traders, and retailers",
+    marketContext: "the birthplace of Madhubani (Mithila) painting, a globally recognised folk art tradition",
+    competitionNote: "Madhubani's painting artisans reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Samastipur", citySlug: "samastipur", state: "Bihar",
+    localRef1: "Railway junction commercial belt", localRef2: "Civil Lines trade market", localRef3: "Dalsinghsarai corridor",
+    businessProfile: "agricultural traders, retailers serving the railway junction economy, and healthcare providers",
+    marketContext: "a major railway junction town with a genuine agricultural trading economy",
+    competitionNote: "Samastipur's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Katihar", citySlug: "katihar", state: "Bihar",
+    localRef1: "Railway junction commercial belt", localRef2: "Civil Lines trade market", localRef3: "Jute and agricultural corridor",
+    businessProfile: "jute and agricultural traders, retailers serving the railway junction economy, and healthcare providers",
+    marketContext: "a major railway junction and jute trading hub in northeastern Bihar",
+    competitionNote: "Katihar's traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Kishanganj", citySlug: "kishanganj", state: "Bihar",
+    localRef1: "Tea cultivation belt", localRef2: "Civil Lines trade market", localRef3: "Thakurganj corridor",
+    businessProfile: "tea growers and traders, agricultural traders, and retailers",
+    marketContext: "Bihar's tea cultivation hub, bordering West Bengal's tea-growing region",
+    competitionNote: "Kishanganj's tea growers and traders reach far more national buyers once they build a credible online presence"
+  },
+  {
+    city: "Saharsa", citySlug: "saharsa", state: "Bihar",
+    localRef1: "Kosi region agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Railway junction corridor",
+    businessProfile: "agricultural traders, retailers serving the railway junction economy, and healthcare providers",
+    marketContext: "a Kosi-region agricultural trading hub and railway junction",
+    competitionNote: "Saharsa's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Supaul", citySlug: "supaul", state: "Bihar",
+    localRef1: "Kosi Barrage belt", localRef2: "Civil Lines trade market", localRef3: "Kosi region agricultural corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "home to the Kosi Barrage, anchoring a substantial regional agricultural economy",
+    competitionNote: "Supaul's traders and retailers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Madhepura", citySlug: "madhepura", state: "Bihar",
+    localRef1: "Railway locomotive factory belt", localRef2: "Civil Lines trade market", localRef3: "Kosi region agricultural corridor",
+    businessProfile: "agricultural traders, industrial ancillary vendors serving the railway locomotive factory, and retailers",
+    marketContext: "home to a major railway electric locomotive factory alongside a genuine agricultural trading economy",
+    competitionNote: "Madhepura's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Khagaria", citySlug: "khagaria", state: "Bihar",
+    localRef1: "Kosi-Ganga confluence agricultural belt", localRef2: "Civil Lines trade market", localRef3: "Railway junction corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Kosi-Ganga confluence agricultural trading district",
+    competitionNote: "Khagaria's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Buxar", citySlug: "buxar", state: "Bihar",
+    localRef1: "Buxar Fort heritage belt", localRef2: "Civil Lines trade market", localRef3: "Ganga Ghat corridor",
+    businessProfile: "hotels serving Buxar's heritage and pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "a site of ancient Vedic and historical significance on the Ganga, including the Buxar Fort and pilgrimage ghats",
+    competitionNote: "Buxar's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Jamui", citySlug: "jamui", state: "Bihar",
+    localRef1: "Mining and forest produce belt", localRef2: "Civil Lines trade market", localRef3: "Jain heritage corridor",
+    businessProfile: "mining and forest-produce traders, retailers, and hotels serving local Jain heritage tourism",
+    marketContext: "a mineral-rich district with a genuine mining, forest-produce, and Jain heritage tourism economy",
+    competitionNote: "Jamui's traders and hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Banka", citySlug: "banka", state: "Bihar",
+    localRef1: "Mandar Hill pilgrimage belt", localRef2: "Civil Lines trade market", localRef3: "Sadar Bazar corridor",
+    businessProfile: "hotels serving Mandar Hill pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "home to Mandar Hill, a significant Hindu and Jain pilgrimage site, alongside a local agricultural economy",
+    competitionNote: "Banka's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Siwan", citySlug: "siwan", state: "Bihar",
+    localRef1: "Civil Lines commercial belt", localRef2: "Sadar Bazar trade market", localRef3: "Maharajganj corridor",
+    businessProfile: "agricultural traders, retailers, and healthcare providers",
+    marketContext: "a Saran-region agricultural trading district with a large diaspora-linked local economy",
+    competitionNote: "Siwan's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Sitamarhi", citySlug: "sitamarhi", state: "Bihar",
+    localRef1: "Janaki Temple pilgrimage belt", localRef2: "Civil Lines trade market", localRef3: "Punaura Dham corridor",
+    businessProfile: "hotels serving Janaki Temple and Punaura Dham pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "believed to be the birthplace of Sita, home to the Janaki Temple and Punaura Dham, a significant pilgrimage destination",
+    competitionNote: "Sitamarhi's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
