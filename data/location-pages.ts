@@ -2394,6 +2394,160 @@ export const locations: LocationData[] = [
     marketContext: "a tribal-majority district with a large red chilli market and the Toranmal hill station",
     competitionNote: "Nandurbar's traders stand out clearly online given how little local digital competition currently exists"
   },
+  {
+    city: "Kutch", citySlug: "kutch", state: "Gujarat",
+    localRef1: "Mundra and Kandla port logistics belt", localRef2: "Rann Utsav tourism corridor", localRef3: "Bhuj handicraft market",
+    businessProfile: "port logistics and shipping firms, salt and industrial manufacturers, resorts serving Rann Utsav tourism, and handicraft artisans",
+    marketContext: "India's largest district, home to the Mundra and Kandla (Deendayal) ports, the Rann of Kutch tourism festival and a rich embroidery and craft tradition",
+    competitionNote: "Kutch's logistics firms, resorts and artisans reach far more national and international buyers once they build a credible online presence"
+  },
+  {
+    city: "Mehsana", citySlug: "mehsana", state: "Gujarat",
+    localRef1: "Dudhsagar Dairy belt", localRef2: "Becharaji automotive industrial corridor", localRef3: "Modhera Sun Temple heritage belt",
+    businessProfile: "dairy cooperatives, automotive and industrial suppliers, hotels serving Modhera tourism, and retailers",
+    marketContext: "home to Dudhsagar Dairy, the Becharaji automotive cluster around Maruti Suzuki's plant and the Modhera Sun Temple",
+    competitionNote: "Mehsana's industrial suppliers reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Banaskantha", citySlug: "banaskantha", state: "Gujarat",
+    localRef1: "Banas Dairy belt", localRef2: "Ambaji temple pilgrimage corridor", localRef3: "Palanpur diamond and trading market",
+    businessProfile: "dairy cooperatives, hotels serving Ambaji pilgrims, diamond traders, potato and agricultural traders, and retailers",
+    marketContext: "home to Banas Dairy, one of Asia's largest dairy cooperatives, and the Ambaji Shakti Peetha pilgrimage site",
+    competitionNote: "Banaskantha's traders and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Patan", citySlug: "patan", state: "Gujarat",
+    localRef1: "Rani ki Vav heritage belt", localRef2: "Patola silk weaving corridor", localRef3: "Patan town market",
+    businessProfile: "hotels serving Rani ki Vav tourism, Patola silk weavers, and agricultural traders",
+    marketContext: "home to the UNESCO-listed Rani ki Vav stepwell and the famous double-ikat Patan Patola silk",
+    competitionNote: "Patan's Patola weavers reach far more premium national and NRI buyers once they build a credible online presence"
+  },
+  {
+    city: "Sabarkantha", citySlug: "sabarkantha", state: "Gujarat",
+    localRef1: "Himmatnagar ceramic and industrial belt", localRef2: "Polo Forest tourism corridor", localRef3: "Idar town market",
+    businessProfile: "ceramic tile and industrial manufacturers, resorts serving Polo Forest tourism, and agricultural traders",
+    marketContext: "a north Gujarat district with a growing ceramic and industrial base around Himmatnagar and the Polo Forest getaway",
+    competitionNote: "Sabarkantha's manufacturers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Aravalli", citySlug: "aravalli", state: "Gujarat",
+    localRef1: "Shamlaji temple pilgrimage belt", localRef2: "Modasa town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Shamlaji pilgrims, agricultural traders, and retailers",
+    marketContext: "a north-east Gujarat district home to the Shamlaji Vishnu temple",
+    competitionNote: "Aravalli's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kheda", citySlug: "kheda", state: "Gujarat",
+    localRef1: "Nadiad commercial market", localRef2: "Dakor Ranchhodraiji temple pilgrimage corridor", localRef3: "Tobacco and dairy belt",
+    businessProfile: "hotels serving Dakor pilgrims, dairy and tobacco businesses, education institutes, and retailers",
+    marketContext: "home to Nadiad and the Dakor temple, in Gujarat's dairy and tobacco-growing Charotar region",
+    competitionNote: "Kheda's businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Panchmahal", citySlug: "panchmahal", state: "Gujarat",
+    localRef1: "Champaner-Pavagadh heritage belt", localRef2: "Halol automotive industrial corridor", localRef3: "Godhra town market",
+    businessProfile: "automotive and industrial suppliers around Halol, hotels serving Pavagadh pilgrims and Champaner tourism, and retailers",
+    marketContext: "home to the UNESCO-listed Champaner-Pavagadh park and the Halol automotive and industrial belt",
+    competitionNote: "Panchmahal's industrial suppliers reach new procurement relationships once they build credibility-focused online presence"
+  },
+  {
+    city: "Mahisagar", citySlug: "mahisagar", state: "Gujarat",
+    localRef1: "Lunawada town market", localRef2: "Agricultural trading belt", localRef3: "Mahi river corridor",
+    businessProfile: "agricultural traders, and retailers",
+    marketContext: "an east Gujarat agricultural district along the Mahi river",
+    competitionNote: "Mahisagar's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Dahod", citySlug: "dahod", state: "Gujarat",
+    localRef1: "Railway locomotive factory corridor", localRef2: "Dahod town market", localRef3: "Agricultural trading belt",
+    businessProfile: "railway and industrial ancillary vendors, agricultural traders, and retailers",
+    marketContext: "an east Gujarat district on the Madhya Pradesh border, home to a railway electric locomotive factory",
+    competitionNote: "Dahod's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Chhota Udaipur", citySlug: "chhota-udaipur", state: "Gujarat",
+    localRef1: "Tribal craft and Pithora art belt", localRef2: "Chhota Udaipur town market", localRef3: "Dolomite mining corridor",
+    businessProfile: "tribal craft artisans, dolomite mining businesses, and retailers",
+    marketContext: "a tribal-majority district known for Rathwa Pithora painting and dolomite mining",
+    competitionNote: "Chhota Udaipur's artisans reach far more national buyers once they build a credible online presence"
+  },
+  {
+    city: "Narmada", citySlug: "narmada", state: "Gujarat",
+    localRef1: "Statue of Unity tourism belt", localRef2: "Kevadia Ekta Nagar hospitality corridor", localRef3: "Rajpipla town market",
+    businessProfile: "hotels, resorts and tour operators serving Statue of Unity tourism, and retailers",
+    marketContext: "home to the Statue of Unity, the world's tallest statue, and the Sardar Sarovar Dam, one of India's most visited tourism sites",
+    competitionNote: "Narmada's hotels and tour operators reach far more direct bookings once they rank for specific Statue of Unity searches"
+  },
+  {
+    city: "Navsari", citySlug: "navsari", state: "Gujarat",
+    localRef1: "Diamond cutting and polishing belt", localRef2: "Dandi Salt March heritage coast", localRef3: "Chikoo and mango orchard corridor",
+    businessProfile: "diamond cutting units, chikoo and mango growers, hotels serving Dandi heritage tourism, and retailers",
+    marketContext: "a south Gujarat district with diamond polishing units, chikoo orchards and Dandi, the end point of Gandhi's Salt March",
+    competitionNote: "Navsari's businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Valsad", citySlug: "valsad", state: "Gujarat",
+    localRef1: "Vapi and Umbergaon chemical industrial belt", localRef2: "Valsad Alphonso mango belt", localRef3: "Tithal beach tourism coast",
+    businessProfile: "chemical, pharma and paper manufacturers, mango growers and exporters, and beach resorts",
+    marketContext: "home to the Vapi industrial estate, one of Asia's largest chemical clusters, and the Valsad Alphonso mango belt",
+    competitionNote: "Valsad's manufacturers reach far more national and export buyers once they build credibility-focused online presence"
+  },
+  {
+    city: "Tapi", citySlug: "tapi", state: "Gujarat",
+    localRef1: "Ukai Dam tourism belt", localRef2: "Vyara town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "agricultural traders, homestays serving Ukai Dam tourism, and retailers",
+    marketContext: "a south Gujarat tribal-majority district around the Ukai Dam",
+    competitionNote: "Tapi's traders and retailers stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Dang", citySlug: "dang", state: "Gujarat",
+    localRef1: "Saputara hill station tourism belt", localRef2: "Ahwa town market", localRef3: "Forest produce and bamboo corridor",
+    businessProfile: "hotels and resorts serving Saputara tourism, forest-produce and bamboo businesses, and retailers",
+    marketContext: "home to Saputara, Gujarat's only hill station, in the forested Western Ghats",
+    competitionNote: "Dang's resorts reach far more weekend travellers from Surat and Mumbai once they build credible online content"
+  },
+  {
+    city: "Surendranagar", citySlug: "surendranagar", state: "Gujarat",
+    localRef1: "Wadhwan and Surendranagar textile and ceramic belt", localRef2: "Little Rann wild ass sanctuary corridor", localRef3: "Salt pan belt",
+    businessProfile: "cotton, textile and ceramic manufacturers, salt producers, and resorts serving wild ass sanctuary tourism",
+    marketContext: "a Saurashtra district with cotton, textile and ceramic industries and the Little Rann of Kutch wild ass sanctuary",
+    competitionNote: "Surendranagar's manufacturers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Botad", citySlug: "botad", state: "Gujarat",
+    localRef1: "Sarangpur Hanuman temple pilgrimage belt", localRef2: "Diamond polishing corridor", localRef3: "Botad cotton market",
+    businessProfile: "hotels serving Sarangpur pilgrims, diamond polishing units, cotton traders, and retailers",
+    marketContext: "home to the Sarangpur Kashtbhanjan Hanuman temple and a large cotton and diamond polishing economy",
+    competitionNote: "Botad's traders and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Amreli", citySlug: "amreli", state: "Gujarat",
+    localRef1: "Pipavav port logistics belt", localRef2: "Diamond polishing corridor", localRef3: "Amreli cotton market",
+    businessProfile: "port logistics firms, diamond polishing units, cotton and groundnut traders, and retailers",
+    marketContext: "a Saurashtra district with the Pipavav port, diamond polishing and cotton trading, bordering the Gir forest",
+    competitionNote: "Amreli's traders and logistics firms reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Gir Somnath", citySlug: "gir-somnath", state: "Gujarat",
+    localRef1: "Somnath Jyotirlinga temple pilgrimage belt", localRef2: "Sasan Gir lion safari corridor", localRef3: "Veraval fishing harbour",
+    businessProfile: "hotels and resorts serving Somnath pilgrims and Gir lion safaris, seafood exporters, and retailers",
+    marketContext: "home to the Somnath Jyotirlinga temple, the Sasan Gir lion safari and Veraval, one of India's largest fishing harbours",
+    competitionNote: "Gir Somnath's hotels and resorts reach far more direct bookings once they rank for specific Somnath and Gir safari searches"
+  },
+  {
+    city: "Porbandar", citySlug: "porbandar", state: "Gujarat",
+    localRef1: "Kirti Mandir Gandhi birthplace heritage belt", localRef2: "Porbandar port and fishing belt", localRef3: "Cement and soda ash corridor",
+    businessProfile: "hotels serving Gandhi heritage tourism, seafood traders, cement and chemical industry vendors, and retailers",
+    marketContext: "the birthplace of Mahatma Gandhi, with a port, fishing economy and cement and soda ash industries",
+    competitionNote: "Porbandar's hotels and traders reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Devbhoomi Dwarka", citySlug: "devbhoomi-dwarka", state: "Gujarat",
+    localRef1: "Dwarkadhish Temple pilgrimage belt", localRef2: "Bet Dwarka and Shivrajpur beach corridor", localRef3: "Okha port and salt belt",
+    businessProfile: "hotels and tour operators serving Dwarkadhish pilgrims and Shivrajpur beach tourism, salt and chemical businesses, and retailers",
+    marketContext: "home to the Dwarkadhish Temple, one of Hinduism's Char Dham sites, the Blue Flag Shivrajpur beach and the Okha port",
+    competitionNote: "Devbhoomi Dwarka's hotels reach far more devotees once they publish specific, practical visit information online"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
