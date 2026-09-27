@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "What is MCP? Complete Guide 2026",
   description: "Learn what MCP (Model Context Protocol) is, how it works, and 20 real-world use cases. Step-by-step setup guide with code examples for developers in 2026.",
   keywords: ["MCP", "Model Context Protocol", "MCP tutorial", "MCP guide", "MCP setup", "Claude MCP", "AI tools integration", "MCP server", "MCP client", "anthropic MCP", "AI protocol", "LLM tools", "AI integration 2026"],
-  authors: [{ name: "Mayank Digital Lab" }],
+  authors: [{ name: "Mayank Digital Labs" }],
   robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/what-is-mcp-model-context-protocol"

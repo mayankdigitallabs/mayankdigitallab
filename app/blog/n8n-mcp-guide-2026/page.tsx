@@ -8,10 +8,10 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("n8n-mcp-guide-2026")!;
   return {
-    title: "n8n MCP: Build AI Workflows 2026",
+    title: "n8n MCP Guide: Connect Claude in 2026",
     description: post.description,
     keywords: post.keywords ?? [],
-    authors: [{ name: "Mayank Digital Lab" }],
+    authors: [{ name: "Mayank Digital Labs" }],
     alternates: { canonical: `${siteConfig.domain}/blog/${post.slug}` },
     robots: { index: true, follow: true },
     openGraph: {

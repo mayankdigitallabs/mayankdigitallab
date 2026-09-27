@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     description:
       "Estimate tokens and API cost for Claude Haiku, Sonnet, and Opus instantly.",
     url: "https://www.mayankdigitallabs.in/tools/claude-token-estimator",
-    siteName: "Mayank Digital Lab",
+    siteName: "Mayank Digital Labs",
     type: "website",
     locale: "en_US",
   },

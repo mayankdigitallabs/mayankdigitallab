@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Notion for Beginners: 2026 Guide",
-  description: "New to Notion? This 2026 beginner guide shows you how to set up your workspace in 10 minutes, choose the right plan, and use Notion AI without wasting money.",
+  title: "Notion Guide 2026: Setup in 10 Minutes",
+  description: "New to Notion in 2026? This beginner guide gets your workspace running in 10 minutes, picks the right plan for you, and shows Notion AI without wasting money.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
   },
   openGraph: {
-    title: "Notion for Beginners 2026: Setup, Plans & Notion AI",
-    description: "New to Notion? This 2026 beginner guide shows you how to set up your workspace in 10 minutes, choose the right plan, and use Notion AI without wasting money.",
+    title: "Notion for Beginners 2026: Full Setup Guide",
+    description: "New to Notion in 2026? This beginner guide gets your workspace running in 10 minutes, picks the right plan for you, and shows Notion AI without wasting money.",
     url: "https://www.mayankdigitallabs.in/blog/notion-complete-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Notion for Beginners 2026: Setup, Plans & Notion AI",
-    description: "New to Notion? This 2026 beginner guide shows you how to set up your workspace in 10 minutes, choose the right plan, and use Notion AI without wasting money.",
+    title: "Notion for Beginners 2026: Full Setup Guide",
+    description: "New to Notion in 2026? This beginner guide gets your workspace running in 10 minutes, picks the right plan for you, and shows Notion AI without wasting money.",
     images: [
       "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

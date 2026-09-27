@@ -2153,7 +2153,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "n8n-mcp-guide-2026",
     title: "n8n MCP Server: Connect Claude to n8n - 2026 Guide",
-    description: "n8n MCP server 2026: connect Claude AI to your n8n workflows in 5 steps. Auto-generate nodes, debug faster, and build smarter automation with AI assistance.",
+    description: "n8n MCP server connects Claude AI to your n8n workflows in 5 steps for 2026. Auto-generate nodes, debug faster, and build smarter automation with AI help.",
     date: "2026-04-11",
     category: "AI",
     readTime: "8 min read",
@@ -2952,7 +2952,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "claude-console-vs-api-difference-2026",
     title: "Claude Console vs API - What's the Difference? (2026)",
-    description: "Claude Console vs API explained in 2026. Learn what each is, how they differ in cost and control, and which option fits your project or workflow best.",
+    description: "Claude Console vs API compared for 2026: pricing, control and setup time. See which one fits your project so you do not waste money on the wrong option.",
     date: "2026-05-03",
     category: "AI",
     readTime: "8 min read",
