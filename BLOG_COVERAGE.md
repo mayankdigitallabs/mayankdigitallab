@@ -11,7 +11,7 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **1887 landing pages** live via the `[location-service]` template
+- **1942 landing pages** live via the `[location-service]` template
   (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
   45 Madhya Pradesh districts across two batches + 20 Rajasthan cities
   + 11 Nagaland districts + 29 Bihar districts across two batches + 20
@@ -535,7 +535,7 @@ Sorted by total district count (biggest gaps first).
 | West Bengal | 6 | 23 | Asansol, Siliguri, Durgapur, Howrah, Kharagpur, Kolkata |
 | Punjab | 8 | 23 | Chandigarh, Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda, Mohali, Pathankot |
 | Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal — plus 10 more Haryana districts now have an NCR landing page only (Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram, Faridabad already counted) |
-| Delhi | 5 sub-areas (landing-page-only) | N/A — not tracked by district | Delhi, Dwarka, Rohini, Saket, Lajpat Nagar (NCR batch) + Indirapuram (Ghaziabad, listed under UP). Delhi has 11 official revenue districts (North, South, East, West, etc.) that this doc has never tracked — the NCR batch covered commercially meaningful sub-areas instead. This row exists so Delhi isn't silently missing; it was left out of every earlier version of this table by oversight, not by a deliberate decision. |
+| Delhi | 11 official districts + 5 commercial sub-areas (landing-page-only) | 11 | ✅ **100% covered (2026-09-28).** Official districts: Central, East, New Delhi, North, North East, North West, Shahdara, South, South East, South West, West - all added with distinct local landmarks from the sub-area pages to avoid overlap. Plus the original 5 commercial sub-areas from the NCR batch: Delhi (city), Dwarka, Rohini, Saket, Lajpat Nagar (+ Indirapuram, technically in Ghaziabad, listed under UP). |
 | Jammu and Kashmir | 5 | 20 | Srinagar, Jammu, Katra, Gulmarg, Pahalgam |
 | Manipur | 5 | 16 | Imphal, Thoubal, Bishnupur, Kakching, Ukhrul |
 | Nagaland | 5 blogs + 11 landing-page-only | 16 | ✅ **100% covered.** Blogs: Kohima, Dimapur, Mokokchung, Wokha, Tuensang. Landing-page-only: Zunheboto, Phek, Kiphire, Longleng, Peren, Mon, Noklak, Chumukedima, Niuland, Shamator, Tseminyu (2026-09-26 batch). |
