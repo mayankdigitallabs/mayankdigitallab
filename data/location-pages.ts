@@ -3059,6 +3059,76 @@ export const locations: LocationData[] = [
     marketContext: "home to Hampi, a UNESCO World Heritage Site and the ruins of the Vijayanagara Empire, one of India's most significant archaeological tourism destinations",
     competitionNote: "Vijayanagara's tourism businesses reach far more national and international travellers once they build credible, specific online content"
   },
+  {
+    city: "Beawar", citySlug: "beawar", state: "Rajasthan",
+    localRef1: "Beawar cloth and namkeen trading market", localRef2: "Ajmer-Beawar industrial corridor", localRef3: "Kesar Ganj grain mandi",
+    businessProfile: "textile and namkeen traders, cotton mills, and grain mandi merchants",
+    marketContext: "one of Rajasthan's oldest planted commercial towns, historically a major cotton and grain trading centre carved into its own district in 2023",
+    competitionNote: "Beawar's traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Didwana-Kuchaman", citySlug: "didwana-kuchaman", state: "Rajasthan",
+    localRef1: "Didwana salt lake industry", localRef2: "Kuchaman Fort tourism", localRef3: "Degana railway junction trade",
+    businessProfile: "salt industry traders, marble and stone dealers, and small manufacturers",
+    marketContext: "built around the historic Didwana salt lake industry and Kuchaman's hilltop fort, a Shekhawati-Marwar border trading belt",
+    competitionNote: "Didwana-Kuchaman businesses that build a real online presence stand out sharply in a market almost no one is targeting digitally"
+  },
+  {
+    city: "Deeg", citySlug: "deeg", state: "Rajasthan",
+    localRef1: "Deeg Palace and water gardens", localRef2: "Deeg agricultural mandi", localRef3: "Bharatpur-Deeg tourism corridor",
+    businessProfile: "hotels serving Deeg Palace heritage tourism, and agricultural traders",
+    marketContext: "home to the 18th-century Deeg Palace and its famed water gardens, a lesser-known but genuine heritage tourism stop near Bharatpur",
+    competitionNote: "Deeg's hotels and traders reach far more travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Khairthal-Tijara", citySlug: "khairthal-tijara", state: "Rajasthan",
+    localRef1: "Tijara Jain heritage sites", localRef2: "Khairthal industrial belt", localRef3: "Alwar-Bhiwadi industrial corridor",
+    businessProfile: "small manufacturers, industrial suppliers, and retailers serving the Bhiwadi-NCR industrial belt",
+    marketContext: "carved out of Alwar district, sitting on the edge of the Bhiwadi-NCR industrial corridor with genuine manufacturing activity",
+    competitionNote: "Khairthal-Tijara's manufacturers and suppliers can capture NCR-adjacent search demand with focused local content"
+  },
+  {
+    city: "Kotputli-Behror", citySlug: "kotputli-behror", state: "Rajasthan",
+    localRef1: "Behror NH-48 industrial belt", localRef2: "Kotputli stone and marble trade", localRef3: "Neemrana-Behror industrial corridor",
+    businessProfile: "stone and marble traders, industrial suppliers, and logistics businesses on the Delhi-Jaipur highway",
+    marketContext: "positioned directly on the Delhi-Jaipur NH-48 corridor near the Neemrana industrial belt, with real manufacturing and logistics demand",
+    competitionNote: "Kotputli-Behror's highway-corridor businesses can capture strong local search demand with almost no organised competition yet"
+  },
+  {
+    city: "Balotra", citySlug: "balotra", state: "Rajasthan",
+    localRef1: "Balotra textile printing and dyeing hub", localRef2: "Pachpadra salt works", localRef3: "Luni river textile belt",
+    businessProfile: "textile printing and dyeing units, and salt industry traders",
+    marketContext: "one of Rajasthan's largest textile printing and dyeing hubs, built along the Luni river, carved out of Barmer district in 2023",
+    competitionNote: "Balotra's textile units reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Phalodi", citySlug: "phalodi", state: "Rajasthan",
+    localRef1: "Phalodi salt industry", localRef2: "Khichan village demoiselle crane tourism", localRef3: "Thar desert trading belt",
+    businessProfile: "salt industry traders and hotels serving Khichan crane-watching tourism",
+    marketContext: "a Thar desert salt-trading town near Khichan village, famous among birdwatchers for its winter demoiselle crane migration",
+    competitionNote: "Phalodi's traders and hotels stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Baran", citySlug: "baran", state: "Rajasthan",
+    localRef1: "Shahbad Fort and Ramgarh Crater tourism", localRef2: "Baran agricultural mandi", localRef3: "Hadoti coriander trading belt",
+    businessProfile: "agricultural traders in the Hadoti coriander and soybean belt, and retailers",
+    marketContext: "part of the Hadoti region's coriander and soybean trading belt, home to Shahbad Fort and the Ramgarh meteorite crater",
+    competitionNote: "Baran's agricultural traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Jhalawar", citySlug: "jhalawar", state: "Rajasthan",
+    localRef1: "Jhalawar Fort and Garh Palace", localRef2: "Jhalawar orange and coriander trade", localRef3: "Gagron Fort UNESCO tourism",
+    businessProfile: "hotels serving Gagron Fort heritage tourism, and agricultural traders in the orange and coriander trade",
+    marketContext: "home to the UNESCO World Heritage Gagron Fort and Rajasthan's main orange-growing belt in the Hadoti region",
+    competitionNote: "Jhalawar's hotels and traders reach far more travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Salumbar", citySlug: "salumbar", state: "Rajasthan",
+    localRef1: "Salumbar Fort heritage site", localRef2: "Sajjangarh wildlife sanctuary belt", localRef3: "Udaipur-Salumbar trading corridor",
+    businessProfile: "small traders and retailers serving the Udaipur-Salumbar rural trading corridor",
+    marketContext: "carved out of Udaipur district in 2023, a rural trading corridor in the Mewar hills near Udaipur city",
+    competitionNote: "Salumbar's traders can capture local search demand with almost no organised digital competition yet"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
