@@ -2912,6 +2912,153 @@ export const locations: LocationData[] = [
     marketContext: "a newly formed district with a local agricultural and forest-produce economy",
     competitionNote: "Shi Yomi's traders stand out clearly online given how little local digital competition currently exists"
   },
+  {
+    city: "Bagalkot", citySlug: "bagalkot", state: "Karnataka",
+    localRef1: "Badami-Pattadakal-Aihole heritage belt", localRef2: "Bagalkot town market", localRef3: "Almatti Dam tourism corridor",
+    businessProfile: "hotels serving Badami-Pattadakal-Aihole Chalukya heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to the UNESCO World Heritage Pattadakal temple complex alongside the Badami cave temples and Aihole, the cradle of Indian temple architecture",
+    competitionNote: "Bagalkot's heritage-tourism hotels reach far more national and international travellers once they build credible, specific online content"
+  },
+  {
+    city: "Bengaluru Rural", citySlug: "bengaluru-rural", state: "Karnataka",
+    localRef1: "Nelamangala industrial belt", localRef2: "Devanahalli airport corridor", localRef3: "Doddaballapura textile hub",
+    businessProfile: "manufacturers and industrial suppliers, real estate developers, and agricultural traders",
+    marketContext: "the rural district ringing Bangalore, anchored by Kempegowda International Airport at Devanahalli and growing industrial estates",
+    competitionNote: "Bengaluru Rural's manufacturers and developers compete for the same Bangalore buyers, so local search visibility decides who gets the enquiry"
+  },
+  {
+    city: "Bidar", citySlug: "bidar", state: "Karnataka",
+    localRef1: "Bidriware metal craft belt", localRef2: "Bidar Fort heritage corridor", localRef3: "Agricultural trading market",
+    businessProfile: "Bidriware metal craft artisans and exporters, hotels serving Bidar Fort heritage tourism, and agricultural traders",
+    marketContext: "home to the GI-tagged Bidriware metal inlay craft and the historic Bidar Fort",
+    competitionNote: "Bidar's craft artisans reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Chamarajanagar", citySlug: "chamarajanagar", state: "Karnataka",
+    localRef1: "BR Hills wildlife tourism belt", localRef2: "Chamarajanagar town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "resorts serving BR Hills wildlife tourism, agricultural traders, and retailers",
+    marketContext: "home to the Biligiriranga Hills Tiger Reserve, a significant wildlife and eco-tourism destination bordering Tamil Nadu",
+    competitionNote: "Chamarajanagar's wildlife-tourism resorts reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Chikkaballapur", citySlug: "chikkaballapur", state: "Karnataka",
+    localRef1: "Nandi Hills tourism belt", localRef2: "Chikkaballapur town market", localRef3: "Grape and mango orchard corridor",
+    businessProfile: "resorts serving Nandi Hills weekend tourism, grape and mango growers, and agricultural traders",
+    marketContext: "home to Nandi Hills, one of Bengaluru's most popular weekend getaways, and a major grape and mango growing belt",
+    competitionNote: "Chikkaballapur's resorts and growers reach far more Bengaluru buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Chikkamagaluru", citySlug: "chikkamagaluru", state: "Karnataka",
+    localRef1: "Coffee plantation belt", localRef2: "Mullayanagiri hill tourism corridor", localRef3: "Chikmagalur town market",
+    businessProfile: "coffee estates and exporters, resorts serving hill station tourism, and retailers",
+    marketContext: "the birthplace of coffee cultivation in India, home to Mullayanagiri, Karnataka's highest peak",
+    competitionNote: "Chikkamagaluru's coffee estates and resorts reach far more national and export buyers once they build a credible online presence"
+  },
+  {
+    city: "Chitradurga", citySlug: "chitradurga", state: "Karnataka",
+    localRef1: "Chitradurga Fort heritage belt", localRef2: "Wind energy industrial corridor", localRef3: "Agricultural trading market",
+    businessProfile: "hotels serving Chitradurga Fort heritage tourism, wind energy ancillary vendors, and agricultural traders",
+    marketContext: "home to the historic Chitradurga Fort, a well-preserved hill fort, and a major wind energy generation belt",
+    competitionNote: "Chitradurga's heritage-tourism hotels and industrial vendors reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Gadag", citySlug: "gadag", state: "Karnataka",
+    localRef1: "Lakkundi stepwell heritage belt", localRef2: "Gadag cotton trading market", localRef3: "Betageri commercial corridor",
+    businessProfile: "hotels serving Lakkundi heritage tourism, cotton traders, and agricultural traders",
+    marketContext: "home to Lakkundi, known for its intricately carved stepwells and Chalukya-era temples",
+    competitionNote: "Gadag's traders and heritage-tourism hotels reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Hassan", citySlug: "hassan", state: "Karnataka",
+    localRef1: "Belur-Halebidu Hoysala temple belt", localRef2: "Shravanabelagola Jain pilgrimage corridor", localRef3: "Coffee plantation market",
+    businessProfile: "hotels serving Hoysala temple and Shravanabelagola pilgrimage tourism, coffee estates, and agricultural traders",
+    marketContext: "home to the Hoysala temples of Belur and Halebidu and the Jain pilgrimage site of Shravanabelagola, with the Gomateshwara statue",
+    competitionNote: "Hassan's heritage and pilgrim-hospitality businesses reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Haveri", citySlug: "haveri", state: "Karnataka",
+    localRef1: "Cotton and chilli trading belt", localRef2: "Ranebennur Wildlife Sanctuary corridor", localRef3: "Haveri town market",
+    businessProfile: "cotton and chilli traders, hotels serving Ranebennur wildlife tourism, and agricultural traders",
+    marketContext: "a genuine cotton and chilli trading hub bordering the Ranebennur Blackbuck Sanctuary",
+    competitionNote: "Haveri's traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Kalaburagi", citySlug: "kalaburagi", state: "Karnataka",
+    localRef1: "Tur dal (pulses) trading belt", localRef2: "Khwaja Bande Nawaz Dargah pilgrimage corridor", localRef3: "Gulbarga Fort heritage market",
+    businessProfile: "pulses and tur dal traders, hotels serving Bande Nawaz Dargah pilgrimage tourism, and agricultural traders",
+    marketContext: "one of India's largest tur dal (pigeon pea) trading hubs, home to the historic Gulbarga Fort and Khwaja Bande Nawaz Dargah",
+    competitionNote: "Kalaburagi's traders and pilgrim-hospitality businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Kodagu", citySlug: "kodagu", state: "Karnataka",
+    localRef1: "Coorg coffee and homestay tourism belt", localRef2: "Madikeri hill town market", localRef3: "Western Ghats plantation corridor",
+    businessProfile: "coffee and spice plantation owners, homestays and resorts serving Coorg tourism, and retailers",
+    marketContext: "Karnataka's premier hill tourism destination, known as the \"Scotland of India\" for its coffee plantations and misty hills",
+    competitionNote: "Kodagu's homestays and resorts reach far more direct bookings once they rank for specific searches instead of relying only on booking platforms"
+  },
+  {
+    city: "Kolar", citySlug: "kolar", state: "Karnataka",
+    localRef1: "Kolar Gold Fields heritage belt", localRef2: "Antaragange hills tourism corridor", localRef3: "Dairy and agricultural market",
+    businessProfile: "dairy cooperatives, agricultural traders, and hotels serving Antaragange tourism",
+    marketContext: "home to the historic Kolar Gold Fields, once among the world's deepest gold mines, and a major dairy production belt",
+    competitionNote: "Kolar's dairy cooperatives and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Koppal", citySlug: "koppal", state: "Karnataka",
+    localRef1: "Anegundi heritage belt (Hampi-adjacent)", localRef2: "Iron ore mining corridor", localRef3: "Koppal town market",
+    businessProfile: "hotels serving Anegundi and Hampi-adjacent heritage tourism, iron ore mining ancillary vendors, and agricultural traders",
+    marketContext: "bordering the UNESCO World Heritage Hampi site via Anegundi, alongside a genuine iron ore mining economy",
+    competitionNote: "Koppal's heritage-tourism hotels and industrial vendors reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Mandya", citySlug: "mandya", state: "Karnataka",
+    localRef1: "Sugarcane and jaggery trading belt", localRef2: "Krishna Raja Sagara Dam tourism corridor", localRef3: "Mandya town market",
+    businessProfile: "sugar mill and jaggery traders, hotels serving KRS Dam and Brindavan Gardens tourism, and agricultural traders",
+    marketContext: "known as Karnataka's \"sugar city\" for its sugarcane belt, and home to the Krishna Raja Sagara Dam and Brindavan Gardens",
+    competitionNote: "Mandya's traders and tourism businesses reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Raichur", citySlug: "raichur", state: "Karnataka",
+    localRef1: "Raichur thermal power industrial belt", localRef2: "Raichur Fort heritage corridor", localRef3: "Cotton trading market",
+    businessProfile: "thermal power plant ancillary vendors, cotton traders, and hotels serving heritage tourism",
+    marketContext: "home to a major thermal power station and the historic Raichur Fort",
+    competitionNote: "Raichur's industrial vendors and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Ramanagara", citySlug: "ramanagara", state: "Karnataka",
+    localRef1: "Silk cocoon trading market", localRef2: "Ramanagara rock climbing tourism belt", localRef3: "Bangalore-adjacent industrial corridor",
+    businessProfile: "silk cocoon traders, adventure tourism operators serving rock climbing tourism, and retailers",
+    marketContext: "home to Asia's largest silk cocoon market and the rocky hills made famous as a filming location, now a rock-climbing and rappelling destination",
+    competitionNote: "Ramanagara's traders and tourism operators reach new buyers and travellers once they build a credible online presence"
+  },
+  {
+    city: "Uttara Kannada", citySlug: "uttara-kannada", state: "Karnataka",
+    localRef1: "Gokarna beach tourism belt", localRef2: "Jog Falls tourism corridor", localRef3: "Karwar port and fishing belt",
+    businessProfile: "hotels and homestays serving Gokarna beach tourism, spice traders, and seafood traders and port logistics",
+    marketContext: "a Konkan coast district home to Gokarna's beaches and part of the Jog Falls circuit, India's second-highest waterfall",
+    competitionNote: "Uttara Kannada's homestays and traders reach far more direct bookings and buyers once they build credible online content"
+  },
+  {
+    city: "Vijayapura", citySlug: "vijayapura", state: "Karnataka",
+    localRef1: "Gol Gumbaz heritage belt", localRef2: "Vijayapura Adil Shahi monument corridor", localRef3: "Grape and cotton trading market",
+    businessProfile: "hotels serving Gol Gumbaz and Adil Shahi heritage tourism, grape and cotton traders, and agricultural traders",
+    marketContext: "home to the Gol Gumbaz, one of the world's largest domes, and a rich Adil Shahi dynasty heritage",
+    competitionNote: "Vijayapura's heritage-tourism hotels and traders reach new buyers and travellers once they build credible online presence"
+  },
+  {
+    city: "Yadgir", citySlug: "yadgir", state: "Karnataka",
+    localRef1: "Pulses and agricultural trading belt", localRef2: "Yadgir town market", localRef3: "Krishna riverfront corridor",
+    businessProfile: "pulses and agricultural traders, and retailers",
+    marketContext: "a genuine agricultural trading district on the Krishna river",
+    competitionNote: "Yadgir's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Vijayanagara", citySlug: "vijayanagara", state: "Karnataka",
+    localRef1: "Hampi UNESCO World Heritage tourism belt", localRef2: "Hosapete (Hospet) commercial market", localRef3: "Tungabhadra Dam corridor",
+    businessProfile: "hotels and tour operators serving Hampi heritage tourism, agricultural traders, and retailers",
+    marketContext: "home to Hampi, a UNESCO World Heritage Site and the ruins of the Vijayanagara Empire, one of India's most significant archaeological tourism destinations",
+    competitionNote: "Vijayanagara's tourism businesses reach far more national and international travellers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
