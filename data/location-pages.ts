@@ -3262,6 +3262,132 @@ export const locations: LocationData[] = [
     marketContext: "one of India's largest mango pulp export hubs, adjoining Tirupati, with a genuine agri-processing and export economy",
     competitionNote: "Chittoor's exporters and traders reach far more B2B buyers nationally once they build credible, specific online content"
   },
+  {
+    city: "Alipurduar", citySlug: "alipurduar", state: "West Bengal",
+    localRef1: "Jaldapara National Park tourism belt", localRef2: "Alipurduar tea garden estates", localRef3: "Buxa Tiger Reserve corridor",
+    businessProfile: "hotels and tour operators serving Jaldapara and Buxa wildlife tourism, and tea estate suppliers",
+    marketContext: "a Dooars district built around tea gardens, Jaldapara National Park's rhino habitat, and the Buxa Tiger Reserve",
+    competitionNote: "Alipurduar's hotels and tour operators reach far more national travellers once they build credible, specific online content"
+  },
+  {
+    city: "Bankura", citySlug: "bankura", state: "West Bengal",
+    localRef1: "Bishnupur terracotta temple heritage", localRef2: "Bankura horse (Dokra art) craft trade", localRef3: "Susunia Hill tourism corridor",
+    businessProfile: "terracotta and Dokra metal craft exporters, and hotels serving Bishnupur heritage tourism",
+    marketContext: "home to Bishnupur's UNESCO-tentative terracotta temples and the iconic Bankura horse Dokra craft, a genuine handicraft export economy",
+    competitionNote: "Bankura's craft exporters and hotels reach far more national and international buyers once they build credible, specific online content"
+  },
+  {
+    city: "Birbhum", citySlug: "birbhum", state: "West Bengal",
+    localRef1: "Shantiniketan Visva-Bharati tourism belt", localRef2: "Kenduli Baul mela and folk-craft trade", localRef3: "Tarapith temple pilgrimage",
+    businessProfile: "hotels serving Shantiniketan and Tarapith tourism, and Baul folk-craft and textile traders",
+    marketContext: "home to Rabindranath Tagore's Shantiniketan, the Baul folk music tradition, and Tarapith, one of Bengal's most visited Shakti Peeth temples",
+    competitionNote: "Birbhum's hotels and craft traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Cooch Behar", citySlug: "cooch-behar", state: "West Bengal",
+    localRef1: "Cooch Behar Palace heritage tourism", localRef2: "Cooch Behar jute and agricultural trade", localRef3: "Madan Mohan temple pilgrimage",
+    businessProfile: "jute and agricultural traders, and hotels serving Cooch Behar Palace heritage tourism",
+    marketContext: "the former princely state capital, home to the Italianate Cooch Behar Palace and a genuine jute-trading agricultural economy in North Bengal",
+    competitionNote: "Cooch Behar's traders and hotels can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Dakshin Dinajpur", citySlug: "dakshin-dinajpur", state: "West Bengal",
+    localRef1: "Balurghat rice and jute trading market", localRef2: "Banagarh archaeological heritage site", localRef3: "Kumarganj litchi orchard belt",
+    businessProfile: "rice and jute traders, and litchi orchard growers and exporters",
+    marketContext: "a genuine rice, jute, and litchi trading district on the North Bengal-Bangladesh border, headquartered at Balurghat",
+    competitionNote: "Dakshin Dinajpur's traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Hooghly", citySlug: "hooghly", state: "West Bengal",
+    localRef1: "Chandannagar French heritage tourism", localRef2: "Bandel Church and Hooghly Imambara heritage", localRef3: "Hooghly jute and engineering manufacturing belt",
+    businessProfile: "jute mill owners, engineering manufacturers, and hotels serving Chandannagar heritage tourism",
+    marketContext: "home to Chandannagar's French colonial heritage and a genuine jute-milling and engineering manufacturing economy along the Hooghly river",
+    competitionNote: "Hooghly's manufacturers and hotels reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Jalpaiguri", citySlug: "jalpaiguri", state: "West Bengal",
+    localRef1: "Jalpaiguri tea garden estates", localRef2: "Gorumara National Park tourism belt", localRef3: "Teesta river timber trade",
+    businessProfile: "tea estate suppliers, timber traders, and hotels serving Gorumara wildlife tourism",
+    marketContext: "a Dooars tea-garden district with genuine tea export and timber trading activity, gateway to Gorumara National Park",
+    competitionNote: "Jalpaiguri's tea suppliers and hotels can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Jhargram", citySlug: "jhargram", state: "West Bengal",
+    localRef1: "Jhargram Raj Palace heritage tourism", localRef2: "Jhargram tribal handicraft and Sal forest produce trade", localRef3: "Kanak Durga temple pilgrimage",
+    businessProfile: "tribal handicraft and forest-produce traders, and hotels serving Jhargram Raj Palace heritage tourism",
+    marketContext: "a tribal-belt forest district in the Chota Nagpur plateau fringe, home to the Jhargram Raj Palace, carved out of Paschim Medinipur in 2017",
+    competitionNote: "Jhargram's craft traders and hotels reach far more national buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Kalimpong", citySlug: "kalimpong", state: "West Bengal",
+    localRef1: "Kalimpong flower nursery and orchid export trade", localRef2: "Deolo Hill tourism corridor", localRef3: "Kalimpong cheese and handicraft market",
+    businessProfile: "flower nursery and orchid exporters, and hotels serving Kalimpong hill-station tourism",
+    marketContext: "a Himalayan hill-station district famous for its flower nurseries and orchid exports, carved out of Darjeeling district in 2017",
+    competitionNote: "Kalimpong's exporters and hotels reach far more national and international buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Malda", citySlug: "malda", state: "West Bengal",
+    localRef1: "Malda mango (Fazli, Himsagar) export trade", localRef2: "Gaur and Pandua archaeological heritage sites", localRef3: "Malda silk weaving belt",
+    businessProfile: "mango exporters, silk weavers, and hotels serving Gaur-Pandua heritage tourism",
+    marketContext: "famous nationally for Fazli and Himsagar mangoes, home to the medieval Gaur and Pandua archaeological ruins, and a genuine silk-weaving economy",
+    competitionNote: "Malda's exporters and weavers reach far more national buyers once they build credible, specific online content"
+  },
+  {
+    city: "Murshidabad", citySlug: "murshidabad", state: "West Bengal",
+    localRef1: "Murshidabad silk weaving and Hazarduari Palace heritage", localRef2: "Murshidabad mango and bidi trade", localRef3: "Katra Masjid heritage tourism",
+    businessProfile: "silk weavers, mango and bidi traders, and hotels serving Hazarduari Palace heritage tourism",
+    marketContext: "the former Nawabi capital of Bengal, home to the Hazarduari Palace and a genuine silk-weaving and mango-trading economy",
+    competitionNote: "Murshidabad's weavers and traders reach far more national buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Nadia", citySlug: "nadia", state: "West Bengal",
+    localRef1: "Krishnanagar clay doll and terracotta craft", localRef2: "Mayapur ISKCON temple pilgrimage tourism", localRef3: "Shantipur handloom weaving belt",
+    businessProfile: "clay-doll craft exporters, handloom weavers, and hotels serving Mayapur ISKCON pilgrimage tourism",
+    marketContext: "home to Krishnanagar's famous clay-doll craft, Shantipur's handloom weaving tradition, and Mayapur, a major international ISKCON pilgrimage destination",
+    competitionNote: "Nadia's craft exporters and hotels reach far more national and international buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "North 24 Parganas", citySlug: "north-24-parganas", state: "West Bengal",
+    localRef1: "Barasat-Barrackpore industrial and retail belt", localRef2: "Ichhapur ordnance factory corridor", localRef3: "Taki riverfront tourism",
+    businessProfile: "small manufacturers, industrial suppliers, and retailers in the Barasat-Barrackpore industrial belt",
+    marketContext: "one of India's most densely populated districts, with a genuine manufacturing and industrial-supply economy on Kolkata's northern fringe",
+    competitionNote: "North 24 Parganas' manufacturers and retailers can capture strong local search demand with focused, specific online content"
+  },
+  {
+    city: "Purba Bardhaman", citySlug: "purba-bardhaman", state: "West Bengal",
+    localRef1: "Bardhaman rice mill and grain trading belt", localRef2: "Kalna terracotta temple heritage", localRef3: "Nabadwip riverside pilgrimage tourism",
+    businessProfile: "rice millers, grain traders, and hotels serving Kalna and Nabadwip heritage tourism",
+    marketContext: "known as Bengal's rice bowl, with a genuine rice-milling and grain-trading economy and the terracotta temples of Kalna",
+    competitionNote: "Purba Bardhaman's millers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Purba Medinipur", citySlug: "purba-medinipur", state: "West Bengal",
+    localRef1: "Digha beach tourism belt", localRef2: "Purba Medinipur betel leaf (paan) trading market", localRef3: "Tamluk archaeological heritage site",
+    businessProfile: "hotels and resorts serving Digha beach tourism, and betel-leaf traders",
+    marketContext: "home to Digha, one of eastern India's most visited beach destinations, and a genuine betel-leaf trading economy",
+    competitionNote: "Purba Medinipur's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Purulia", citySlug: "purulia", state: "West Bengal",
+    localRef1: "Ayodhya Hills tourism belt", localRef2: "Purulia Chhau mask craft trade", localRef3: "Baranti and Garh Panchakot heritage tourism",
+    businessProfile: "Chhau mask and handicraft exporters, and hotels serving Ayodhya Hills tourism",
+    marketContext: "a Chota Nagpur plateau district famous for the UNESCO-recognised Purulia Chhau dance and mask craft, and the Ayodhya Hills tourist belt",
+    competitionNote: "Purulia's craft exporters and hotels reach far more national and international buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "South 24 Parganas", citySlug: "south-24-parganas", state: "West Bengal",
+    localRef1: "Sundarbans mangrove and tiger reserve tourism", localRef2: "Diamond Harbour riverine trade", localRef3: "Sagar Island Gangasagar Mela pilgrimage",
+    businessProfile: "hotels and tour operators serving Sundarbans wildlife tourism, and Diamond Harbour riverine traders",
+    marketContext: "home to the Sundarbans, a UNESCO World Heritage mangrove forest and Bengal tiger reserve, and the Gangasagar Mela pilgrimage on Sagar Island",
+    competitionNote: "South 24 Parganas' hotels and tour operators reach far more national and international travellers once they build credible, specific online content"
+  },
+  {
+    city: "Uttar Dinajpur", citySlug: "uttar-dinajpur", state: "West Bengal",
+    localRef1: "Raiganj rice and jute trading market", localRef2: "Kulik Bird Sanctuary tourism", localRef3: "Raiganj-Islampur agricultural belt",
+    businessProfile: "rice and jute traders, and agricultural exporters",
+    marketContext: "a North Bengal agricultural trading district headquartered at Raiganj, home to Kulik Bird Sanctuary, one of Asia's largest heronries",
+    competitionNote: "Uttar Dinajpur's traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
