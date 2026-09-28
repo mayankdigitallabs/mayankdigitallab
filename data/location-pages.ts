@@ -2688,6 +2688,83 @@ export const locations: LocationData[] = [
     marketContext: "home to the ruins of ancient Kapilvastu, believed to be Gautam Buddha's childhood home",
     competitionNote: "Siddharthnagar's heritage-tourism hotels reach far more international Buddhist travellers once they build credible online content"
   },
+  {
+    city: "Central Delhi", citySlug: "central-delhi", state: "Delhi",
+    localRef1: "Connaught Place business hub", localRef2: "Chandni Chowk wholesale market", localRef3: "Karol Bagh commercial belt",
+    businessProfile: "corporate offices, wholesale traders, hospitality businesses, and retail chains",
+    marketContext: "Delhi's historic commercial core, from Connaught Place's corporate offices to Chandni Chowk's century-old wholesale markets",
+    competitionNote: "Central Delhi's traders and offices compete in one of India's densest commercial zones, where online visibility decides who gets noticed"
+  },
+  {
+    city: "New Delhi", citySlug: "new-delhi", state: "Delhi",
+    localRef1: "Lutyens' Delhi government and diplomatic zone", localRef2: "Khan Market premium retail belt", localRef3: "Connaught Place-adjacent corporate corridor",
+    businessProfile: "law firms, consultancies, embassy-adjacent service providers, and premium retail and hospitality brands",
+    marketContext: "India's political and diplomatic capital, home to Khan Market, one of the world's most expensive retail streets",
+    competitionNote: "New Delhi's premium businesses reach India's most influential buyers once they build a credible, polished online presence"
+  },
+  {
+    city: "North Delhi", citySlug: "north-delhi", state: "Delhi",
+    localRef1: "Delhi University North Campus belt", localRef2: "Kamla Nagar student market", localRef3: "Civil Lines heritage corridor",
+    businessProfile: "coaching institutes, student housing and PG services, cafes and retail, and education-linked businesses",
+    marketContext: "home to Delhi University's North Campus, one of India's largest student markets",
+    competitionNote: "North Delhi's coaching institutes and student-facing businesses compete for a new intake every year, so search visibility during admission season matters most"
+  },
+  {
+    city: "North East Delhi", citySlug: "north-east-delhi", state: "Delhi",
+    localRef1: "Seelampur electronics and scrap market", localRef2: "Yamuna Vihar residential belt", localRef3: "Gokulpuri trading corridor",
+    businessProfile: "electronics traders, garment and textile wholesalers, and neighbourhood retailers",
+    marketContext: "one of Delhi's most densely populated districts, with major wholesale markets in electronics and garments",
+    competitionNote: "North East Delhi's traders reach far more buyers once they build a credible online presence beyond word-of-mouth"
+  },
+  {
+    city: "North West Delhi", citySlug: "north-west-delhi", state: "Delhi",
+    localRef1: "Narela industrial area", localRef2: "Pitampura and Shalimar Bagh commercial belt", localRef3: "Rohini institutional corridor",
+    businessProfile: "manufacturers and industrial suppliers, real estate developers, and retail chains",
+    marketContext: "Delhi's largest district by area, spanning the Narela industrial estate and the Pitampura-Shalimar Bagh commercial belt",
+    competitionNote: "North West Delhi's manufacturers and developers reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Shahdara", citySlug: "shahdara", state: "Delhi",
+    localRef1: "Gandhi Nagar garment wholesale market", localRef2: "Shahdara industrial belt", localRef3: "Vivek Vihar residential corridor",
+    businessProfile: "garment wholesalers and manufacturers, industrial suppliers, and neighbourhood retailers",
+    marketContext: "home to Gandhi Nagar, one of Asia's largest garment wholesale markets",
+    competitionNote: "Shahdara's garment wholesalers reach far more B2B buyers once they build a credible online and e-commerce presence"
+  },
+  {
+    city: "South Delhi", citySlug: "south-delhi", state: "Delhi",
+    localRef1: "Hauz Khas Village and Greater Kailash retail belt", localRef2: "Vasant Kunj mall corridor", localRef3: "Nehru Place IT market",
+    businessProfile: "boutique retail and hospitality brands, IT and electronics traders, and premium service businesses",
+    marketContext: "Delhi's most affluent commercial district, spanning Hauz Khas Village, Greater Kailash and Nehru Place's IT market",
+    competitionNote: "South Delhi's boutique businesses compete for the city's highest-spending customers, so a polished online presence decides who gets chosen"
+  },
+  {
+    city: "South East Delhi", citySlug: "south-east-delhi", state: "Delhi",
+    localRef1: "Okhla industrial area", localRef2: "Jamia Nagar commercial belt", localRef3: "Sarita Vihar residential corridor",
+    businessProfile: "manufacturers and export units, education institutes, and neighbourhood retailers",
+    marketContext: "home to the Okhla Industrial Area, one of Delhi's largest manufacturing and export hubs",
+    competitionNote: "South East Delhi's manufacturers reach far more B2B and export buyers once they build a credible online presence"
+  },
+  {
+    city: "South West Delhi", citySlug: "south-west-delhi", state: "Delhi",
+    localRef1: "IGI Airport cargo and hospitality belt", localRef2: "Najafgarh agricultural and trading corridor", localRef3: "Vasant Vihar diplomatic enclave",
+    businessProfile: "airport-linked logistics and hospitality businesses, agricultural traders, and premium retail",
+    marketContext: "home to Indira Gandhi International Airport, one of India's busiest, alongside the Vasant Vihar diplomatic enclave",
+    competitionNote: "South West Delhi's airport-linked businesses reach far more travellers and corporate buyers once they build a credible online presence"
+  },
+  {
+    city: "West Delhi", citySlug: "west-delhi", state: "Delhi",
+    localRef1: "Rajouri Garden retail and entertainment belt", localRef2: "Tilak Nagar wholesale market", localRef3: "Janakpuri commercial corridor",
+    businessProfile: "retail chains, wholesale traders, and neighbourhood service businesses",
+    marketContext: "one of Delhi's busiest retail and entertainment districts, anchored by Rajouri Garden and Janakpuri",
+    competitionNote: "West Delhi's retailers compete in one of the city's highest-footfall commercial belts, where online visibility decides who gets chosen"
+  },
+  {
+    city: "East Delhi", citySlug: "east-delhi", state: "Delhi",
+    localRef1: "Laxmi Nagar coaching and retail belt", localRef2: "Mayur Vihar residential corridor", localRef3: "Preet Vihar commercial market",
+    businessProfile: "coaching institutes, retail chains, and neighbourhood service businesses",
+    marketContext: "home to Laxmi Nagar, one of Delhi's largest coaching and student markets",
+    competitionNote: "East Delhi's coaching institutes and retailers reach far more buyers once they build a credible online presence"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
