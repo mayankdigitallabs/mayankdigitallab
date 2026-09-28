@@ -3129,6 +3129,139 @@ export const locations: LocationData[] = [
     marketContext: "carved out of Udaipur district in 2023, a rural trading corridor in the Mewar hills near Udaipur city",
     competitionNote: "Salumbar's traders can capture local search demand with almost no organised digital competition yet"
   },
+  {
+    city: "Srikakulam", citySlug: "srikakulam", state: "Andhra Pradesh",
+    localRef1: "Srikakulam textile and jute trading belt", localRef2: "Arasavalli Sun Temple tourism", localRef3: "Kalingapatnam port corridor",
+    businessProfile: "jute and textile traders, agricultural exporters, and hotels serving Arasavalli temple tourism",
+    marketContext: "a coastal Andhra district known for the ancient Arasavalli Sun Temple and a genuine jute and cashew trading economy near the Odisha border",
+    competitionNote: "Srikakulam's traders and hotels can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Parvathipuram Manyam", citySlug: "parvathipuram-manyam", state: "Andhra Pradesh",
+    localRef1: "Parvathipuram handloom weaving belt", localRef2: "Manyam tribal agarwood and forest produce trade", localRef3: "Seethampeta tribal handicraft market",
+    businessProfile: "handloom weavers, forest-produce traders, and small manufacturers",
+    marketContext: "a tribal-belt district in the Eastern Ghats known for handloom weaving and forest produce, carved out of Vizianagaram district in 2022",
+    competitionNote: "Parvathipuram Manyam's weavers and traders reach far more buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Vizianagaram", citySlug: "vizianagaram", state: "Andhra Pradesh",
+    localRef1: "Vizianagaram Fort heritage site", localRef2: "Pydithalli Ammavari temple tourism", localRef3: "Vizianagaram jute and rice mills belt",
+    businessProfile: "rice and jute mill owners, agricultural traders, and hotels serving Vizianagaram Fort and temple tourism",
+    marketContext: "home to the historic Vizianagaram Fort and a genuine rice-milling and jute trading economy in coastal north Andhra",
+    competitionNote: "Vizianagaram's mill owners and traders can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Anakapalli", citySlug: "anakapalli", state: "Andhra Pradesh",
+    localRef1: "Anakapalli jaggery (bellam) trading market", localRef2: "Thotlakonda Buddhist heritage site", localRef3: "Yeleru sugarcane belt",
+    businessProfile: "jaggery traders, sugarcane processors, and agricultural exporters",
+    marketContext: "India's largest jaggery (bellam) trading market, carved out of Visakhapatnam district in 2022, with a genuine sugarcane processing economy",
+    competitionNote: "Anakapalli's jaggery traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Alluri Sitharama Raju", citySlug: "alluri-sitharama-raju", state: "Andhra Pradesh",
+    localRef1: "Araku Valley coffee plantations", localRef2: "Borra Caves tourism corridor", localRef3: "Lambasingi hill-station tourism",
+    businessProfile: "hotels and tour operators serving Araku Valley coffee tourism, and coffee growers",
+    marketContext: "a hill-district in the Eastern Ghats built around Araku Valley's coffee plantations, the Borra Caves, and Lambasingi, known as 'Andhra's Kashmir' for its winter frost",
+    competitionNote: "Alluri Sitharama Raju's hotels and coffee growers reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Kakinada", citySlug: "kakinada", state: "Andhra Pradesh",
+    localRef1: "Kakinada port and petrochemical belt", localRef2: "Kakinada seafood export trade", localRef3: "Hope Island coastal tourism",
+    businessProfile: "seafood exporters, petrochemical and fertiliser plant suppliers, and port-logistics businesses",
+    marketContext: "a major east coast port city with a genuine petrochemical, fertiliser, and seafood export economy",
+    competitionNote: "Kakinada's exporters and logistics businesses can capture strong B2B search demand with focused local content"
+  },
+  {
+    city: "Konaseema", citySlug: "konaseema", state: "Andhra Pradesh",
+    localRef1: "Konaseema coconut and Godavari backwater tourism", localRef2: "Draksharamam temple heritage site", localRef3: "Antarvedi Sangamam pilgrimage tourism",
+    businessProfile: "hotels and tour operators serving Godavari backwater and temple tourism, and coconut traders",
+    marketContext: "known as the 'coconut land' for its dense coconut plantations along the Godavari backwaters, home to the Draksharamam temple, one of the Pancharama Kshetras",
+    competitionNote: "Konaseema's hotels and coconut traders reach far more travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "West Godavari", citySlug: "west-godavari", state: "Andhra Pradesh",
+    localRef1: "Eluru-Bhimavaram rice and aquaculture belt", localRef2: "Kovvur-Nidadavolu textile trade", localRef3: "Polavaram irrigation project corridor",
+    businessProfile: "aquaculture and rice millers, agricultural traders, and small manufacturers",
+    marketContext: "one of Andhra's most fertile Godavari delta districts, with a genuine rice-milling and aquaculture export economy",
+    competitionNote: "West Godavari's millers and exporters can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Eluru", citySlug: "eluru", state: "Andhra Pradesh",
+    localRef1: "Eluru carpet weaving and rice mills", localRef2: "Kolleru Lake bird sanctuary tourism", localRef3: "Denduluru aquaculture belt",
+    businessProfile: "carpet weavers, rice millers, and aquaculture traders",
+    marketContext: "historically known for hand-knotted carpet weaving and a genuine rice-milling economy on the edge of Kolleru Lake, India's largest freshwater lake",
+    competitionNote: "Eluru's weavers and millers reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Krishna", citySlug: "krishna", state: "Andhra Pradesh",
+    localRef1: "Machilipatnam Kalamkari craft belt", localRef2: "Krishna delta rice and aquaculture trade", localRef3: "Machilipatnam port heritage",
+    businessProfile: "Kalamkari craft exporters, rice millers, and aquaculture traders",
+    marketContext: "home to Machilipatnam's centuries-old Kalamkari hand-painted textile craft and a genuine Krishna delta rice-and-aquaculture economy",
+    competitionNote: "Krishna's craft exporters and millers can capture strong B2B search demand with focused local content"
+  },
+  {
+    city: "Palnadu", citySlug: "palnadu", state: "Andhra Pradesh",
+    localRef1: "Macherla cement and limestone belt", localRef2: "Nagarjunasagar Dam tourism corridor", localRef3: "Karampudi cotton trading market",
+    businessProfile: "cement and limestone plant suppliers, cotton traders, and hotels serving Nagarjunasagar Dam tourism",
+    marketContext: "home to a genuine cement and limestone manufacturing belt around Macherla, and the Nagarjunasagar Dam, one of the world's largest masonry dams",
+    competitionNote: "Palnadu's suppliers and traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Bapatla", citySlug: "bapatla", state: "Andhra Pradesh",
+    localRef1: "Bapatla aquaculture and prawn export belt", localRef2: "Chirala handloom weaving market", localRef3: "Suryalanka Beach tourism",
+    businessProfile: "prawn and aquaculture exporters, handloom weavers, and coastal retailers",
+    marketContext: "a coastal Andhra district with a genuine prawn aquaculture export economy and Chirala's traditional handloom weaving cluster",
+    competitionNote: "Bapatla's exporters and weavers can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Prakasam", citySlug: "prakasam", state: "Andhra Pradesh",
+    localRef1: "Ongole cattle breed and cotton trading market", localRef2: "Chirala-adjacent aquaculture belt", localRef3: "Darsi tobacco trading hub",
+    businessProfile: "cotton and tobacco traders, aquaculture businesses, and agricultural exporters",
+    marketContext: "home to Ongole, famous nationally for the Ongole cattle breed, with a genuine cotton and tobacco trading economy",
+    competitionNote: "Prakasam's traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Nandyal", citySlug: "nandyal", state: "Andhra Pradesh",
+    localRef1: "Nandyal cotton and cement trading belt", localRef2: "Ahobilam temple pilgrimage tourism", localRef3: "Srisailam-adjacent tourism corridor",
+    businessProfile: "cotton and cement traders, and hotels serving Ahobilam and Srisailam pilgrimage tourism",
+    marketContext: "a Rayalaseema district with a genuine cotton and cement manufacturing economy, adjoining the Ahobilam Narasimha temple complex",
+    competitionNote: "Nandyal's traders and hotels can capture strong local search demand with almost no organised digital competition yet"
+  },
+  {
+    city: "Anantapur", citySlug: "anantapur", state: "Andhra Pradesh",
+    localRef1: "Anantapur groundnut trading belt", localRef2: "Lepakshi temple heritage tourism", localRef3: "Hindupur textile and electronics manufacturing",
+    businessProfile: "groundnut traders, textile and electronics manufacturers, and hotels serving Lepakshi temple tourism",
+    marketContext: "one of India's largest groundnut-growing districts, home to the 16th-century Lepakshi temple and a growing Hindupur electronics manufacturing belt",
+    competitionNote: "Anantapur's traders and manufacturers reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Sri Sathya Sai", citySlug: "sri-sathya-sai", state: "Andhra Pradesh",
+    localRef1: "Puttaparthi ashram tourism belt", localRef2: "Sri Sathya Sai hospital medical tourism corridor", localRef3: "Penukonda Fort heritage site",
+    businessProfile: "hotels and tour operators serving Puttaparthi ashram and medical tourism, and local retailers",
+    marketContext: "carved out of Anantapur district in 2022, built around Puttaparthi, a genuine international pilgrimage and medical tourism destination",
+    competitionNote: "Sri Sathya Sai's hotels and tour operators reach far more national and international travellers once they build credible, specific online content"
+  },
+  {
+    city: "YSR Kadapa", citySlug: "ysr-kadapa", state: "Andhra Pradesh",
+    localRef1: "Kadapa cement and limestone manufacturing belt", localRef2: "Gandikota Grand Canyon tourism", localRef3: "Pushpagiri temple heritage site",
+    businessProfile: "cement and limestone plant suppliers, and hotels serving Gandikota canyon tourism",
+    marketContext: "a genuine cement manufacturing belt in Rayalaseema, home to Gandikota, often called the 'Grand Canyon of India'",
+    competitionNote: "YSR Kadapa's suppliers and hotels reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Annamayya", citySlug: "annamayya", state: "Andhra Pradesh",
+    localRef1: "Rayachoti tamarind and groundnut trading market", localRef2: "Horsley Hills tourism corridor", localRef3: "Talupula mango orchard belt",
+    businessProfile: "tamarind and groundnut traders, and hotels serving Horsley Hills hill-station tourism",
+    marketContext: "carved out of YSR Kadapa district in 2022, home to Horsley Hills, Andhra Pradesh's only hill station, and a genuine tamarind trading economy",
+    competitionNote: "Annamayya's traders and hotels can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Chittoor", citySlug: "chittoor", state: "Andhra Pradesh",
+    localRef1: "Chittoor mango pulp and export belt", localRef2: "Horsley Hills-adjacent tourism corridor", localRef3: "Kanipakam Vinayaka temple pilgrimage",
+    businessProfile: "mango pulp exporters, agricultural traders, and hotels serving Kanipakam temple pilgrimage tourism",
+    marketContext: "one of India's largest mango pulp export hubs, adjoining Tirupati, with a genuine agri-processing and export economy",
+    competitionNote: "Chittoor's exporters and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
