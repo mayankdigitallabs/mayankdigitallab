@@ -1,6 +1,6 @@
 # City/District Landing Page Coverage Tracker
 
-**Last updated:** 2026-09-28 (West Bengal fully covered)
+**Last updated:** 2026-09-28 (Punjab fully covered)
 **Purpose:** Tracks which Indian states/UTs and districts have (a) a
 `digital-marketing-agency-[city]-2026` hidden blog (`showInListing: false`
 in `data/blogs.ts`) and/or (b) a conversion-focused landing page (via
@@ -11,13 +11,13 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **2387 landing pages** live via the `[location-service]` template
+- **2467 landing pages** live via the `[location-service]` template
   (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
   45 Madhya Pradesh districts across two batches + 32 Rajasthan
   districts across two batches (41/41 fully covered)
   + 11 Nagaland districts + 29 Bihar districts across two batches + 20
   Assam districts + 20 Chhattisgarh districts + 15 Jharkhand districts
-  + 27 Tamil Nadu districts + 29 Telangana districts + 25 Odisha districts + 24 Maharashtra districts + 22 Gujarat districts + 20 final Uttar Pradesh districts + 11 Delhi districts + 21 Arunachal Pradesh districts + 21 Karnataka districts + 19 Andhra Pradesh districts + 18 West Bengal districts, up to 5 services each — see the
+  + 27 Tamil Nadu districts + 29 Telangana districts + 25 Odisha districts + 24 Maharashtra districts + 22 Gujarat districts + 20 final Uttar Pradesh districts + 11 Delhi districts + 21 Arunachal Pradesh districts + 21 Karnataka districts + 19 Andhra Pradesh districts + 18 West Bengal districts + 16 Punjab districts, up to 5 services each — see the
   per-state "landing page coverage" sections below.
 - **Fully covered states (100% of districts):** Nagaland, Bihar,
   Jharkhand, Madhya Pradesh, Tamil Nadu, Telangana, Odisha, Maharashtra, Gujarat, Uttar Pradesh, Arunachal Pradesh, Karnataka. Delhi's 11 official
@@ -318,6 +318,40 @@ had a blog or landing page.
 
 **West Bengal is now 100% covered against its current 23 official
 districts.** Total landing pages after this batch: 2387.
+
+---
+
+## Punjab landing page coverage — completed (2026-09-28)
+
+Requested directly: "Punjab pe karo", the next-biggest gap after West
+Bengal's completion. Verified actual blog coverage directly against
+`data/blogs.ts`: found **7 unique districts** covered, not the 8 the
+stale coverage table implied — that 8 wrongly counted a Chandigarh
+blog, but Chandigarh is a separate Union Territory, not a Punjab
+district. Also ruled out a substring false positive: an existing
+"shimoga" blog slug matches "moga" as a substring, but it's
+Karnataka's Shivamogga, not Punjab's Moga district. Confirmed
+blog-covered: Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda,
+Mohali (SAS Nagar), Pathankot.
+
+Added the remaining 16 districts to `data/location-pages.ts`:
+Barnala, Faridkot, Fatehgarh Sahib, Fazilka, Ferozepur, Gurdaspur,
+Hoshiarpur, Kapurthala, Malerkotla, Mansa, Moga, Rupnagar, Sangrur,
+Shaheed Bhagat Singh Nagar, Sri Muktsar Sahib, Tarn Taran — 80 new
+pages (16 districts x 5 services). Mix covers agricultural
+trading/cotton-ginning belts (Barnala, Fazilka, Ferozepur, Mansa,
+Sangrur), manufacturing (Gurdaspur sports goods, Hoshiarpur wood
+carving, Kapurthala rail coaches, Malerkotla hand tools, Moga dairy),
+and Sikh pilgrimage tourism (Fatehgarh Sahib, Rupnagar/Anandpur
+Sahib, Sri Muktsar Sahib, Tarn Taran). Border districts (Fazilka,
+Ferozepur, Gurdaspur, Tarn Taran) were kept strictly to business,
+agriculture, and pilgrimage-tourism content, per the standing
+sensitive-district content rule — no political, territorial, or
+security framing. None of these 16 previously had a blog or landing
+page.
+
+**Punjab is now 100% covered: all 23 districts have either a blog or
+a landing page.** Total landing pages after this batch: 2467.
 
 ---
 
@@ -642,7 +676,7 @@ Sorted by total district count (biggest gaps first).
 | Andhra Pradesh | 7 unique blog districts + 19 landing-page-only | 26 | Blogs: Visakhapatnam, NTR (Vijayawada), Guntur, SPSR Nellore, Kurnool, Tirupati, East Godavari (Rajahmundry). Landing-page-only: Srikakulam, Parvathipuram Manyam, Vizianagaram, Anakapalli, Alluri Sitharama Raju, Kakinada, Konaseema, West Godavari, Eluru, Krishna, Palnadu, Bapatla, Prakasam, Nandyal, Anantapur, Sri Sathya Sai, YSR Kadapa, Annamayya, Chittoor (2026-09-28 batch). ✅ **100% covered.** |
 | Jharkhand | 9 blogs + 15 landing-page-only | 24 | ✅ **100% covered.** Blogs: Dhanbad, Hazaribagh, Deoghar, Giridih, Ranchi, Jamshedpur, Bokaro, Gumla, Lohardaga. Landing-page-only: Chatra, Dumka, Garhwa, Godda, Jamtara, Khunti, Koderma, Latehar, Pakur, Palamu, Ramgarh, Sahebganj, Seraikela-Kharsawan, Simdega, West Singhbhum (2026-09-26 batch). |
 | West Bengal | 5 unique blog districts + 18 landing-page-only | 23 | Blogs: Kolkata, Darjeeling (Siliguri), Howrah, Paschim Medinipur (Kharagpur), Paschim Bardhaman (Asansol + Durgapur — same district). Landing-page-only: Alipurduar, Bankura, Birbhum, Cooch Behar, Dakshin Dinajpur, Hooghly, Jalpaiguri, Jhargram, Kalimpong, Malda, Murshidabad, Nadia, North 24 Parganas, Purba Bardhaman, Purba Medinipur, Purulia, South 24 Parganas, Uttar Dinajpur (2026-09-28 batch). ✅ **100% covered** (of current 23 districts; 5 more announced in the June 2026 budget remain unnotified). |
-| Punjab | 8 | 23 | Chandigarh, Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda, Mohali, Pathankot |
+| Punjab | 7 unique blog districts + 16 landing-page-only | 23 | Blogs: Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda, Mohali (SAS Nagar), Pathankot (Chandigarh's blog doesn't count — separate UT, not a Punjab district). Landing-page-only: Barnala, Faridkot, Fatehgarh Sahib, Fazilka, Ferozepur, Gurdaspur, Hoshiarpur, Kapurthala, Malerkotla, Mansa, Moga, Rupnagar, Sangrur, Shaheed Bhagat Singh Nagar, Sri Muktsar Sahib, Tarn Taran (2026-09-28 batch). ✅ **100% covered.** |
 | Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal — plus 10 more Haryana districts now have an NCR landing page only (Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram, Faridabad already counted) |
 | Delhi | 11 official districts + 5 commercial sub-areas (landing-page-only) | 11 | ✅ **100% covered (2026-09-28).** Official districts: Central, East, New Delhi, North, North East, North West, Shahdara, South, South East, South West, West - all added with distinct local landmarks from the sub-area pages to avoid overlap. Plus the original 5 commercial sub-areas from the NCR batch: Delhi (city), Dwarka, Rohini, Saket, Lajpat Nagar (+ Indirapuram, technically in Ghaziabad, listed under UP). |
 | Jammu and Kashmir | 5 | 20 | Srinagar, Jammu, Katra, Gulmarg, Pahalgam |
@@ -668,21 +702,20 @@ Sorted by total district count (biggest gaps first).
 
 By absolute number of uncovered districts (blog + landing page combined):
 
-1. **Punjab** — 15 uncovered (8/23 done, blog only)
-2. **Jammu and Kashmir** — 15 uncovered (5/20 done, blog only)
-3. **Manipur** — 11 uncovered (5/16 done, blog only)
-4. **Assam** — 10 uncovered (25/35 done - see **Assam landing page coverage** above)
-5. **Chhattisgarh** — 9 uncovered (24/33 done - see **Chhattisgarh landing page coverage** above)
-6. **Himachal Pradesh** — 8 uncovered (4/12 done, blog only)
-7. **Haryana** — ~7 uncovered (5 blog + 10 NCR landing-page districts of 22)
-8. **Uttarakhand** — 7, **Meghalaya** — 7, **Mizoram** — 6, **Kerala** — 4, **Tripura** — 3, **Puducherry** — 3, **Ladakh** — 2, **Andaman & Nicobar** — 2, **Sikkim** — 1, **DNH & Daman Diu** — 1
+1. **Jammu and Kashmir** — 15 uncovered (5/20 done, blog only)
+2. **Manipur** — 11 uncovered (5/16 done, blog only)
+3. **Assam** — 10 uncovered (25/35 done - see **Assam landing page coverage** above)
+4. **Chhattisgarh** — 9 uncovered (24/33 done - see **Chhattisgarh landing page coverage** above)
+5. **Himachal Pradesh** — 8 uncovered (4/12 done, blog only)
+6. **Haryana** — ~7 uncovered (5 blog + 10 NCR landing-page districts of 22)
+7. **Uttarakhand** — 7, **Meghalaya** — 7, **Mizoram** — 6, **Kerala** — 4, **Tripura** — 3, **Puducherry** — 3, **Ladakh** — 2, **Andaman & Nicobar** — 2, **Sikkim** — 1, **DNH & Daman Diu** — 1
 
 Note: blog-only counts for states not yet given a landing-page batch come
 from this doc's state table and have been stale before (Bihar,
 Jharkhand). Re-verify against `data/blogs.ts` slugs before each batch.
 
 **Fully covered (100% of districts):** Nagaland (16/16), Bihar (38/38),
-Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36), Gujarat (33/33), Uttar Pradesh (75/75), Arunachal Pradesh (26/26), Karnataka (31/31), Delhi (11/11 official districts), Rajasthan (41/41), Andhra Pradesh (26/26), West Bengal (23/23 current districts) — see their respective
+Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36), Gujarat (33/33), Uttar Pradesh (75/75), Arunachal Pradesh (26/26), Karnataka (31/31), Delhi (11/11 official districts), Rajasthan (41/41), Andhra Pradesh (26/26), West Bengal (23/23 current districts), Punjab (23/23) — see their respective
 sections above.
 
 ---
