@@ -3388,6 +3388,118 @@ export const locations: LocationData[] = [
     marketContext: "a North Bengal agricultural trading district headquartered at Raiganj, home to Kulik Bird Sanctuary, one of Asia's largest heronries",
     competitionNote: "Uttar Dinajpur's traders can dominate local search results with almost no organised digital competition in the district yet"
   },
+  {
+    city: "Barnala", citySlug: "barnala", state: "Punjab",
+    localRef1: "Barnala cotton and grain mandi", localRef2: "Bhaini Sahib Namdhari heritage site", localRef3: "Barnala rice mill belt",
+    businessProfile: "cotton and grain traders, rice millers, and agricultural equipment dealers",
+    marketContext: "a Malwa-region agricultural trading district known for its cotton and grain mandi, carved out of Sangrur district in 2006",
+    competitionNote: "Barnala's traders and millers can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Faridkot", citySlug: "faridkot", state: "Punjab",
+    localRef1: "Faridkot Fort and Raj Mahal heritage site", localRef2: "Faridkot grain and cotton mandi", localRef3: "Kotkapura agricultural trading market",
+    businessProfile: "grain and cotton traders, agricultural equipment dealers, and hotels serving Faridkot Fort heritage tourism",
+    marketContext: "home to the Faridkot Fort and Raj Mahal palace, with a genuine grain and cotton trading economy in the Malwa belt",
+    competitionNote: "Faridkot's traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Fatehgarh Sahib", citySlug: "fatehgarh-sahib", state: "Punjab",
+    localRef1: "Fatehgarh Sahib Gurdwara pilgrimage tourism", localRef2: "Sirhind textile and agricultural trading belt", localRef3: "Aam Khas Bagh heritage site",
+    businessProfile: "hotels and tour operators serving Fatehgarh Sahib Gurdwara pilgrimage, and agricultural traders",
+    marketContext: "home to the historic Fatehgarh Sahib Gurdwara, one of Sikhism's most revered pilgrimage sites, and Sirhind's Mughal-era heritage",
+    competitionNote: "Fatehgarh Sahib's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Fazilka", citySlug: "fazilka", state: "Punjab",
+    localRef1: "Fazilka cotton ginning and trading belt", localRef2: "Abohar agricultural mandi", localRef3: "Fazilka grain warehousing corridor",
+    businessProfile: "cotton ginning mill owners, grain traders, and agricultural equipment dealers",
+    marketContext: "a genuine cotton-ginning and grain-trading district in Punjab's southwestern Malwa belt, headquartered near the Sutlej river",
+    competitionNote: "Fazilka's mill owners and traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Ferozepur", citySlug: "ferozepur", state: "Punjab",
+    localRef1: "Ferozepur cotton and grain mandi", localRef2: "Hussainiwala National Martyrs Memorial tourism", localRef3: "Ferozepur agricultural equipment trading market",
+    businessProfile: "cotton and grain traders, agricultural equipment dealers, and hotels serving Hussainiwala memorial tourism",
+    marketContext: "a genuine agricultural trading district on the Sutlej river, with a strong cotton and grain mandi economy",
+    competitionNote: "Ferozepur's traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Gurdaspur", citySlug: "gurdaspur", state: "Punjab",
+    localRef1: "Gurdaspur sports goods manufacturing belt", localRef2: "Dera Baba Nanak pilgrimage tourism", localRef3: "Gurdaspur paper mill and agricultural trading",
+    businessProfile: "sports goods manufacturers, paper mill suppliers, and agricultural traders",
+    marketContext: "a genuine sports goods manufacturing hub feeding the nearby Jalandhar cluster, alongside Dera Baba Nanak's Sikh pilgrimage tourism",
+    competitionNote: "Gurdaspur's manufacturers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Hoshiarpur", citySlug: "hoshiarpur", state: "Punjab",
+    localRef1: "Hoshiarpur wood-carving and furniture manufacturing belt", localRef2: "Takhni-Rehmapur wildlife sanctuary tourism", localRef3: "Hoshiarpur mango orchard trade",
+    businessProfile: "furniture and wood-carving manufacturers, and mango orchard traders and exporters",
+    marketContext: "known nationally for hand-carved wooden furniture and a genuine mango orchard economy in the Shivalik foothills",
+    competitionNote: "Hoshiarpur's manufacturers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Kapurthala", citySlug: "kapurthala", state: "Punjab",
+    localRef1: "Kapurthala Jagatjit Palace heritage tourism", localRef2: "Kapurthala rail coach manufacturing belt", localRef3: "Moorish Mosque heritage site",
+    businessProfile: "rail-coach manufacturing suppliers, and hotels serving Jagatjit Palace heritage tourism",
+    marketContext: "home to the Indian Railways' Rail Coach Factory and the French-inspired Jagatjit Palace, a genuine manufacturing and heritage-tourism mix",
+    competitionNote: "Kapurthala's suppliers and hotels reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Malerkotla", citySlug: "malerkotla", state: "Punjab",
+    localRef1: "Malerkotla scissors and hand-tool manufacturing belt", localRef2: "Haider Sheikh Dargah pilgrimage tourism", localRef3: "Malerkotla embroidery and textile trade",
+    businessProfile: "hand-tool and scissors manufacturers, and textile and embroidery traders",
+    marketContext: "Punjab's newest and only Muslim-majority district, carved out in 2021, known for its scissors and hand-tool manufacturing and the Haider Sheikh Dargah",
+    competitionNote: "Malerkotla's manufacturers and traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Mansa", citySlug: "mansa", state: "Punjab",
+    localRef1: "Mansa cotton and grain mandi", localRef2: "Mansa agricultural equipment trading market", localRef3: "Shri Sakhi Sarwar heritage site",
+    businessProfile: "cotton and grain traders, and agricultural equipment dealers",
+    marketContext: "a genuine cotton-growing and grain-trading district in Punjab's Malwa cotton belt",
+    competitionNote: "Mansa's traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Moga", citySlug: "moga", state: "Punjab",
+    localRef1: "Moga dairy and milk-processing belt", localRef2: "Baghapurana grain mandi", localRef3: "Moga agricultural equipment manufacturing",
+    businessProfile: "dairy and milk-processing plant suppliers, and grain traders",
+    marketContext: "home to some of Punjab's largest dairy and milk-processing plants, alongside a genuine grain-trading agricultural economy",
+    competitionNote: "Moga's suppliers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Rupnagar", citySlug: "rupnagar", state: "Punjab",
+    localRef1: "Ropar Wetland bird sanctuary tourism", localRef2: "Anandpur Sahib pilgrimage tourism corridor", localRef3: "Rupnagar cement and industrial belt",
+    businessProfile: "hotels and tour operators serving Anandpur Sahib pilgrimage tourism, and cement and industrial suppliers",
+    marketContext: "home to the Ropar Wetland and adjoining Anandpur Sahib, one of Sikhism's five Takhts and a major pilgrimage destination",
+    competitionNote: "Rupnagar's hotels and suppliers reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sangrur", citySlug: "sangrur", state: "Punjab",
+    localRef1: "Sangrur cotton and grain trading mandi", localRef2: "Sunam agricultural equipment manufacturing belt", localRef3: "Dirba rice mill corridor",
+    businessProfile: "cotton and grain traders, agricultural equipment manufacturers, and rice millers",
+    marketContext: "a genuine agricultural trading and equipment-manufacturing district at the heart of Punjab's Malwa cotton and paddy belt",
+    competitionNote: "Sangrur's traders and manufacturers reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Shaheed Bhagat Singh Nagar", citySlug: "shaheed-bhagat-singh-nagar", state: "Punjab",
+    localRef1: "Nawanshahr sugar mill and agricultural belt", localRef2: "Khatkar Kalan Bhagat Singh memorial tourism", localRef3: "Banga textile trading market",
+    businessProfile: "sugar mill suppliers, agricultural traders, and hotels serving Khatkar Kalan heritage tourism",
+    marketContext: "headquartered at Nawanshahr, home to Khatkar Kalan, freedom fighter Bhagat Singh's ancestral village and a heritage tourism site",
+    competitionNote: "Shaheed Bhagat Singh Nagar's suppliers and traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Sri Muktsar Sahib", citySlug: "sri-muktsar-sahib", state: "Punjab",
+    localRef1: "Sri Muktsar Sahib Gurdwara pilgrimage tourism", localRef2: "Muktsar cotton and grain mandi", localRef3: "Malout agricultural trading market",
+    businessProfile: "hotels and tour operators serving Sri Muktsar Sahib Gurdwara pilgrimage tourism, and cotton and grain traders",
+    marketContext: "home to the historic Sri Muktsar Sahib Gurdwara, commemorating the 'Forty Immortals' of Sikh history, with a genuine cotton-trading economy",
+    competitionNote: "Sri Muktsar Sahib's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Tarn Taran", citySlug: "tarn-taran", state: "Punjab",
+    localRef1: "Tarn Taran Sahib Gurdwara pilgrimage tourism", localRef2: "Tarn Taran cotton and grain mandi", localRef3: "Khadoor Sahib heritage tourism",
+    businessProfile: "hotels and tour operators serving Tarn Taran Sahib Gurdwara pilgrimage, and cotton and grain traders",
+    marketContext: "home to the Tarn Taran Sahib Gurdwara, the site of Sikhism's largest sarovar, and a genuine agricultural trading economy",
+    competitionNote: "Tarn Taran's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
