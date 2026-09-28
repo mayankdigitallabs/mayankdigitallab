@@ -2765,6 +2765,153 @@ export const locations: LocationData[] = [
     marketContext: "home to Laxmi Nagar, one of Delhi's largest coaching and student markets",
     competitionNote: "East Delhi's coaching institutes and retailers reach far more buyers once they build a credible online presence"
   },
+  {
+    city: "East Kameng", citySlug: "east-kameng", state: "Arunachal Pradesh",
+    localRef1: "Pakke Tiger Reserve tourism belt", localRef2: "Seppa town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Pakke Tiger Reserve wildlife tourism, agricultural traders, and retailers",
+    marketContext: "home to the Pakke Tiger Reserve, a biodiversity hotspot in the Eastern Himalayas",
+    competitionNote: "East Kameng's wildlife-tourism hotels reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Pakke-Kessang", citySlug: "pakke-kessang", state: "Arunachal Pradesh",
+    localRef1: "Pakke Tiger Reserve tourism belt", localRef2: "Kessang town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Pakke Tiger Reserve tourism, agricultural traders, and retailers",
+    marketContext: "a newly formed district sharing the Pakke Tiger Reserve's wildlife tourism circuit",
+    competitionNote: "Pakke-Kessang's tourism businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Papum Pare", citySlug: "papum-pare", state: "Arunachal Pradesh",
+    localRef1: "Naharlagun commercial belt", localRef2: "Doimukh education corridor", localRef3: "Itanagar-adjacent trade market",
+    businessProfile: "retailers and traders serving the Itanagar metro area, education institutes, and hospitality businesses",
+    marketContext: "the district surrounding the state capital Itanagar, anchored by Naharlagun town",
+    competitionNote: "Papum Pare's traders reach new buyers once they build a credible online presence beyond the capital's core market"
+  },
+  {
+    city: "Kurung Kumey", citySlug: "kurung-kumey", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Koloriang town market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural and forest-produce traders, and retailers",
+    marketContext: "a remote central Arunachal district with a genuine agricultural and forest-produce economy",
+    competitionNote: "Kurung Kumey's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Kra Daadi", citySlug: "kra-daadi", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Jamin town market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural traders, forest-produce traders, and retailers",
+    marketContext: "a newly formed district with a local agricultural and forest-produce economy",
+    competitionNote: "Kra Daadi's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Upper Subansiri", citySlug: "upper-subansiri", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Daporijo town market", localRef3: "Tagin handicraft corridor",
+    businessProfile: "Tagin tribal handicraft artisans, agricultural traders, and retailers",
+    marketContext: "home to the Tagin tribal community and a genuine handicraft tradition",
+    competitionNote: "Upper Subansiri's handicraft artisans reach far more national buyers once they build a credible online presence"
+  },
+  {
+    city: "Kamle", citySlug: "kamle", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Raga town market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural traders, forest-produce traders, and retailers",
+    marketContext: "a newly formed district carved from Lower Subansiri, with a local agricultural economy",
+    competitionNote: "Kamle's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "West Siang", citySlug: "west-siang", state: "Arunachal Pradesh",
+    localRef1: "Aalo commercial belt", localRef2: "Kane Wildlife Sanctuary tourism corridor", localRef3: "Adi tribal handicraft market",
+    businessProfile: "hotels serving Kane Wildlife Sanctuary tourism, Adi tribal handicraft artisans, and agricultural traders",
+    marketContext: "home to Aalo town and a strong Adi tribal handicraft tradition",
+    competitionNote: "West Siang's handicraft artisans and hotels reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Siang", citySlug: "siang", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Boleng town market", localRef3: "Adi tribal handicraft corridor",
+    businessProfile: "agricultural traders, tribal handicraft businesses, and retailers",
+    marketContext: "a Siang riverfront district with an Adi tribal handicraft economy",
+    competitionNote: "Siang's traders and handicraft businesses reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Upper Siang", citySlug: "upper-siang", state: "Arunachal Pradesh",
+    localRef1: "Siang riverfront tourism belt", localRef2: "Yingkiong town market", localRef3: "Adi tribal handicraft corridor",
+    businessProfile: "hotels serving Siang river tourism, tribal handicraft businesses, and agricultural traders",
+    marketContext: "home to scenic stretches of the Siang river, a growing adventure tourism destination",
+    competitionNote: "Upper Siang's tourism businesses reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Lower Siang", citySlug: "lower-siang", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Likabali town market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural traders, forest-produce traders, and retailers",
+    marketContext: "a newly formed district with a local agricultural economy",
+    competitionNote: "Lower Siang's traders stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Lepa Rada", citySlug: "lepa-rada", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Basar town market", localRef3: "Adi tribal handicraft corridor",
+    businessProfile: "agricultural traders, tribal handicraft businesses, and retailers",
+    marketContext: "a newly formed district known for its Adi tribal handicraft tradition",
+    competitionNote: "Lepa Rada's handicraft businesses and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Dibang Valley", citySlug: "dibang-valley", state: "Arunachal Pradesh",
+    localRef1: "Mishmi tribal handicraft belt", localRef2: "Anini town market", localRef3: "Dibang Wildlife Sanctuary tourism corridor",
+    businessProfile: "hotels serving Dibang Wildlife Sanctuary tourism, Mishmi tribal handicraft artisans, and retailers",
+    marketContext: "one of India's least populated districts, home to the Dibang Wildlife Sanctuary and the Mishmi tribal community",
+    competitionNote: "Dibang Valley's tourism businesses and artisans reach more travellers and buyers once they build credible online content"
+  },
+  {
+    city: "Lower Dibang Valley", citySlug: "lower-dibang-valley", state: "Arunachal Pradesh",
+    localRef1: "Mehao Wildlife Sanctuary tourism belt", localRef2: "Roing town market", localRef3: "Mishmi tribal handicraft corridor",
+    businessProfile: "hotels serving Mehao Wildlife Sanctuary tourism, Mishmi tribal handicraft artisans, and agricultural traders",
+    marketContext: "home to the Mehao Wildlife Sanctuary and a Mishmi tribal handicraft economy",
+    competitionNote: "Lower Dibang Valley's tourism businesses and artisans reach more buyers and travellers once they build credible online content"
+  },
+  {
+    city: "Anjaw", citySlug: "anjaw", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Hawai town market", localRef3: "Kibithu tourism corridor",
+    businessProfile: "agricultural traders, homestays serving remote tourism, and retailers",
+    marketContext: "one of India's easternmost and most remote districts, with a small tourism and agricultural economy",
+    competitionNote: "Anjaw's traders and homestays stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Lohit", citySlug: "lohit", state: "Arunachal Pradesh",
+    localRef1: "Parshuram Kund pilgrimage belt", localRef2: "Tezu town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Parshuram Kund pilgrimage tourism, agricultural traders, and retailers",
+    marketContext: "home to Parshuram Kund, a significant Hindu pilgrimage site drawing large crowds during Makar Sankranti",
+    competitionNote: "Lohit's pilgrim-hospitality businesses reach more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Namsai", citySlug: "namsai", state: "Arunachal Pradesh",
+    localRef1: "Golden Pagoda heritage belt", localRef2: "Namsai town market", localRef3: "Agricultural trading corridor",
+    businessProfile: "hotels serving Golden Pagoda tourism, agricultural traders, and retailers",
+    marketContext: "home to the Golden Pagoda, a significant Tai Khamti Buddhist monastery and tourism site",
+    competitionNote: "Namsai's heritage-tourism hotels reach more visitors once they build credible, specific online content"
+  },
+  {
+    city: "Changlang", citySlug: "changlang", state: "Arunachal Pradesh",
+    localRef1: "Namdapha National Park tourism belt", localRef2: "Changlang town market", localRef3: "Tea garden corridor",
+    businessProfile: "hotels serving Namdapha National Park wildlife tourism, tea garden ancillary vendors, and agricultural traders",
+    marketContext: "home to Namdapha National Park, one of India's largest protected areas and a biodiversity hotspot",
+    competitionNote: "Changlang's wildlife-tourism hotels reach far more travellers once they build credible, specific online content"
+  },
+  {
+    city: "Tirap", citySlug: "tirap", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Khonsa town market", localRef3: "Tea garden corridor",
+    businessProfile: "agricultural traders, tea garden ancillary vendors, and retailers",
+    marketContext: "a southeastern Arunachal district with a genuine agricultural and tea-growing economy",
+    competitionNote: "Tirap's traders and vendors stand out clearly online given how little local digital competition currently exists"
+  },
+  {
+    city: "Longding", citySlug: "longding", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Longding town market", localRef3: "Wancho tribal handicraft corridor",
+    businessProfile: "agricultural traders, Wancho tribal handicraft businesses, and retailers",
+    marketContext: "home to the Wancho tribal community and a genuine handicraft tradition",
+    competitionNote: "Longding's handicraft businesses and traders reach new buyers once they build a credible online presence"
+  },
+  {
+    city: "Shi Yomi", citySlug: "shi-yomi", state: "Arunachal Pradesh",
+    localRef1: "Agricultural trading belt", localRef2: "Tato town market", localRef3: "Forest produce corridor",
+    businessProfile: "agricultural traders, forest-produce traders, and retailers",
+    marketContext: "a newly formed district with a local agricultural and forest-produce economy",
+    competitionNote: "Shi Yomi's traders stand out clearly online given how little local digital competition currently exists"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
