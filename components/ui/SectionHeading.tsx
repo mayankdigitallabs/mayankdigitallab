@@ -28,11 +28,11 @@ export function SectionHeading({
         <div className="flex items-center gap-3.5">
           <span
             className="text-[11px] font-semibold uppercase tracking-[0.22em]"
-            style={{ color: "#d4820a" }}
+            style={{ color: dark ? "#d4820a" : "#8a5209" }}
           >
             {eyebrow}
           </span>
-          <div className="h-px w-11" style={{ background: "#d4820a" }} />
+          <div className="h-px w-11" style={{ background: dark ? "#d4820a" : "#8a5209" }} />
         </div>
       ) : null}
       <h2

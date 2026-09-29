@@ -167,9 +167,11 @@ export function HomeBannerSlider() {
             {bannerSlides.map((slide, i) => (
               <button
                 key={slide.id} type="button" onClick={() => setCurrent(i)}
-                style={{ height: 8, width: i === current ? 32 : 8, borderRadius: 9999, background: i === current ? "#d4820a" : "rgba(255,255,255,0.30)", border: "none", cursor: "pointer", transition: "all 0.3s", padding: 0 }}
+                style={{ minHeight: 24, minWidth: 24, display: "flex", alignItems: "center", justifyContent: "center", background: "transparent", border: "none", cursor: "pointer", padding: 0 }}
                 aria-label={`Slide ${i + 1}`}
-              />
+              >
+                <span style={{ height: 8, width: i === current ? 32 : 8, borderRadius: 9999, background: i === current ? "#d4820a" : "rgba(255,255,255,0.30)", transition: "all 0.3s", display: "block" }} />
+              </button>
             ))}
             <span style={{ fontFamily: "Inter,sans-serif", fontSize: 11, color: "rgba(255,255,255,0.30)", marginLeft: 8 }}>
               {String(current + 1).padStart(2, "0")} / {String(bannerSlides.length).padStart(2, "0")}

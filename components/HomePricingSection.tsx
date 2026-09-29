@@ -72,7 +72,7 @@ export function HomePricingSection() {
           </div>
 
           {active.note && (
-            <p className="mx-auto mt-8 max-w-2xl text-center text-xs leading-relaxed text-slate-400">
+            <p className="mx-auto mt-8 max-w-2xl text-center text-xs leading-relaxed text-slate-600">
               {active.note}
             </p>
           )}
