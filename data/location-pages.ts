@@ -50,6 +50,146 @@ export const locations: LocationData[] = [
     competitionNote: "Noida's digital landscape grows more competitive every quarter as thousands of new businesses launch online"
   },
   {
+    city: "Sector 18 Noida", citySlug: "sector-18-noida", state: "Uttar Pradesh",
+    localRef1: "Great India Place and DLF Mall of India", localRef2: "Sector 18 market and nightlife strip", localRef3: "Botanical Garden metro corridor",
+    businessProfile: "retail brands, restaurants, and entertainment businesses",
+    marketContext: "Noida's busiest retail and entertainment district, anchored by two of Delhi NCR's largest malls",
+    competitionNote: "Sector 18 businesses face NCR's toughest local competition and need sharp, hyperlocal SEO to stand out"
+  },
+  {
+    city: "Sector 62 Noida", citySlug: "sector-62-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 62 IT park (HCL, Adobe, Ericsson)", localRef2: "Fortis Hospital corridor", localRef3: "Sector 62 metro station",
+    businessProfile: "IT companies, SaaS startups, and corporate service providers",
+    marketContext: "one of Noida's largest IT and corporate office hubs, home to major tech employers",
+    competitionNote: "Sector 62's B2B and tech businesses compete for talent and clients in a dense corporate market"
+  },
+  {
+    city: "Sector 63 Noida", citySlug: "sector-63-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 63 industrial and manufacturing belt", localRef2: "Sector 63 IT/BPO offices", localRef3: "Noida-Greater Noida expressway link road",
+    businessProfile: "manufacturers, industrial suppliers, and IT/BPO companies",
+    marketContext: "a mixed industrial and IT belt with genuine manufacturing and back-office operations",
+    competitionNote: "Sector 63 manufacturers and IT firms reach far more B2B buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sector 132 Noida", citySlug: "sector-132-noida", state: "Uttar Pradesh",
+    localRef1: "Noida Expressway startup and co-working hub", localRef2: "Sector 132 corporate towers", localRef3: "Noida Expressway retail corridor",
+    businessProfile: "startups, co-working spaces, and D2C brands",
+    marketContext: "a fast-growing startup and co-working corridor along the Noida Expressway",
+    competitionNote: "Sector 132's startups compete in one of NCR's most saturated new-business corridors"
+  },
+  {
+    city: "Sector 16 Noida", citySlug: "sector-16-noida", state: "Uttar Pradesh",
+    localRef1: "Film City production houses and TV studios", localRef2: "Sector 16 media and broadcast hub", localRef3: "Sector 16A entertainment zone",
+    businessProfile: "media production houses, TV/OTT studios, and creative agencies",
+    marketContext: "home to Film City, Noida's television and film production hub with major broadcast studios",
+    competitionNote: "Sector 16's media companies reach far more clients and talent once they build credible, specific online content"
+  },
+  {
+    city: "Sector 137 Noida", citySlug: "sector-137-noida", state: "Uttar Pradesh",
+    localRef1: "Amity University campus", localRef2: "Sector 137 residential township", localRef3: "Noida Expressway retail corridor",
+    businessProfile: "coaching institutes, student services, and residential retail businesses",
+    marketContext: "a residential and education hub anchored by Amity University's main campus",
+    competitionNote: "Sector 137 businesses can dominate local student and resident search demand with focused content"
+  },
+  {
+    city: "Sector 150 Noida", citySlug: "sector-150-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 150 golf course and sports city", localRef2: "Premium residential towers", localRef3: "Noida Expressway green corridor",
+    businessProfile: "premium real estate brokers, wellness businesses, and lifestyle brands",
+    marketContext: "Noida's most premium residential and sports-city corridor, home to a golf course and cricket stadium",
+    competitionNote: "Sector 150's premium businesses reach far more high-value buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sector 76 Noida", citySlug: "sector-76-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 76 residential societies", localRef2: "Sector 76 local market", localRef3: "Noida-Greater Noida expressway access",
+    businessProfile: "residential retail businesses, gyms, and local service providers",
+    marketContext: "a dense residential sector with a growing local retail and services economy",
+    competitionNote: "Sector 76 businesses can dominate local search results with focused, specific online content"
+  },
+  {
+    city: "Sector 78 Noida", citySlug: "sector-78-noida", state: "Uttar Pradesh",
+    localRef1: "Mahagun Moderne residential complex", localRef2: "Sector 78 local market", localRef3: "Noida Expressway access corridor",
+    businessProfile: "residential retail businesses, salons, and local service providers",
+    marketContext: "a large residential sector anchored by major housing societies",
+    competitionNote: "Sector 78 businesses reach far more local residents once they build credible, specific online content"
+  },
+  {
+    city: "Sector 50 Noida", citySlug: "sector-50-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 50 market", localRef2: "Sector 50 residential societies", localRef3: "Noida City Centre metro corridor",
+    businessProfile: "local retailers, salons, and residential service businesses",
+    marketContext: "an established residential sector with a busy local market",
+    competitionNote: "Sector 50 businesses can dominate local search results with focused, specific online content"
+  },
+  {
+    city: "Sector 44 Noida", citySlug: "sector-44-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 44 DLF residential belt", localRef2: "Noida Golf Course road", localRef3: "Sector 44 metro corridor",
+    businessProfile: "premium real estate brokers, salons, and lifestyle businesses",
+    marketContext: "one of Noida's more upscale residential sectors along the Golf Course Road",
+    competitionNote: "Sector 44's premium businesses reach far more high-value buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sector 27 Noida", citySlug: "sector-27-noida", state: "Uttar Pradesh",
+    localRef1: "Atta Market commercial hub", localRef2: "Sector 27 retail and food strip", localRef3: "Sector 27 residential belt",
+    businessProfile: "retail shops, restaurants, and local service businesses",
+    marketContext: "home to Atta Market, one of Noida's oldest and busiest local commercial markets",
+    competitionNote: "Atta Market businesses face dense local competition and need sharp, hyperlocal SEO to stand out"
+  },
+  {
+    city: "Sector 15 Noida", citySlug: "sector-15-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 15 old Noida market", localRef2: "Sector 15 residential belt", localRef3: "Sector 15A market corridor",
+    businessProfile: "local retailers and long-established local businesses",
+    marketContext: "one of Noida's oldest developed sectors with an established local market",
+    competitionNote: "Sector 15 businesses can dominate local search results with focused, specific online content"
+  },
+  {
+    city: "Sector 34 Noida", citySlug: "sector-34-noida", state: "Uttar Pradesh",
+    localRef1: "Botanical Garden metro interchange", localRef2: "Sector 34 corporate offices", localRef3: "Sector 34 residential belt",
+    businessProfile: "corporate offices, co-working spaces, and local service businesses",
+    marketContext: "a well-connected corporate hub anchored by the Botanical Garden metro interchange",
+    competitionNote: "Sector 34 businesses reach far more commuting professionals once they build credible, specific online content"
+  },
+  {
+    city: "Sector 143 Noida", citySlug: "sector-143-noida", state: "Uttar Pradesh",
+    localRef1: "Logix City Centre mall", localRef2: "Noida Expressway retail corridor", localRef3: "Sector 143 residential township",
+    businessProfile: "retail brands, restaurants, and residential service businesses",
+    marketContext: "a fast-developing Noida Expressway sector anchored by the Logix City Centre mall",
+    competitionNote: "Sector 143 businesses reach far more local shoppers once they build credible, specific online content"
+  },
+  {
+    city: "Sector 104 Noida", citySlug: "sector-104-noida", state: "Uttar Pradesh",
+    localRef1: "Noida Expressway commercial towers", localRef2: "Sector 104 residential belt", localRef3: "Noida Expressway retail corridor",
+    businessProfile: "corporate offices, D2C brands, and residential retail businesses",
+    marketContext: "a growing commercial and residential corridor along the Noida Expressway",
+    competitionNote: "Sector 104 businesses reach far more B2B and local buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sector 12 Noida", citySlug: "sector-12-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 12 industrial belt (Honda, Escorts)", localRef2: "Sector 12 market", localRef3: "Sector 12-22 industrial corridor",
+    businessProfile: "manufacturers, industrial suppliers, and ancillary parts dealers",
+    marketContext: "one of Noida's oldest industrial belts, home to major manufacturing plants",
+    competitionNote: "Sector 12's manufacturers and suppliers reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Sector 1 Noida", citySlug: "sector-1-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 1 industrial area", localRef2: "Sector 1 manufacturing units", localRef3: "Noida-Delhi border corridor",
+    businessProfile: "manufacturers, industrial suppliers, and wholesale traders",
+    marketContext: "Noida's oldest industrial sector, right at the Delhi border, with a genuine manufacturing economy",
+    competitionNote: "Sector 1's manufacturers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Noida Extension", citySlug: "noida-extension", state: "Uttar Pradesh",
+    localRef1: "Gaur City and Amrapali residential townships", localRef2: "Noida Extension local market corridor", localRef3: "Greater Noida West connectivity belt",
+    businessProfile: "residential retail businesses, real estate brokers, and local service providers",
+    marketContext: "one of NCR's largest new residential townships, home to lakhs of new homebuyers",
+    competitionNote: "Noida Extension businesses reach far more new residents once they build credible, specific online content"
+  },
+  {
+    city: "Sector 71 Noida", citySlug: "sector-71-noida", state: "Uttar Pradesh",
+    localRef1: "Sector 71 residential belt", localRef2: "Sector 71 local market", localRef3: "Noida-Greater Noida expressway corridor",
+    businessProfile: "residential retail businesses and local service providers",
+    marketContext: "a growing residential sector along the Noida-Greater Noida expressway",
+    competitionNote: "Sector 71 businesses can dominate local search results with focused, specific online content"
+  },
+  {
     city: "Faridabad", citySlug: "faridabad", state: "Haryana",
     localRef1: "NIT industrial area", localRef2: "Sector 28 commercial hub", localRef3: "Crown Interiorz Mall business zone",
     businessProfile: "manufacturing firms, local retailers, and service businesses",
@@ -3388,6 +3528,118 @@ export const locations: LocationData[] = [
     marketContext: "a North Bengal agricultural trading district headquartered at Raiganj, home to Kulik Bird Sanctuary, one of Asia's largest heronries",
     competitionNote: "Uttar Dinajpur's traders can dominate local search results with almost no organised digital competition in the district yet"
   },
+  {
+    city: "Barnala", citySlug: "barnala", state: "Punjab",
+    localRef1: "Barnala cotton and grain mandi", localRef2: "Bhaini Sahib Namdhari heritage site", localRef3: "Barnala rice mill belt",
+    businessProfile: "cotton and grain traders, rice millers, and agricultural equipment dealers",
+    marketContext: "a Malwa-region agricultural trading district known for its cotton and grain mandi, carved out of Sangrur district in 2006",
+    competitionNote: "Barnala's traders and millers can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Faridkot", citySlug: "faridkot", state: "Punjab",
+    localRef1: "Faridkot Fort and Raj Mahal heritage site", localRef2: "Faridkot grain and cotton mandi", localRef3: "Kotkapura agricultural trading market",
+    businessProfile: "grain and cotton traders, agricultural equipment dealers, and hotels serving Faridkot Fort heritage tourism",
+    marketContext: "home to the Faridkot Fort and Raj Mahal palace, with a genuine grain and cotton trading economy in the Malwa belt",
+    competitionNote: "Faridkot's traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Fatehgarh Sahib", citySlug: "fatehgarh-sahib", state: "Punjab",
+    localRef1: "Fatehgarh Sahib Gurdwara pilgrimage tourism", localRef2: "Sirhind textile and agricultural trading belt", localRef3: "Aam Khas Bagh heritage site",
+    businessProfile: "hotels and tour operators serving Fatehgarh Sahib Gurdwara pilgrimage, and agricultural traders",
+    marketContext: "home to the historic Fatehgarh Sahib Gurdwara, one of Sikhism's most revered pilgrimage sites, and Sirhind's Mughal-era heritage",
+    competitionNote: "Fatehgarh Sahib's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Fazilka", citySlug: "fazilka", state: "Punjab",
+    localRef1: "Fazilka cotton ginning and trading belt", localRef2: "Abohar agricultural mandi", localRef3: "Fazilka grain warehousing corridor",
+    businessProfile: "cotton ginning mill owners, grain traders, and agricultural equipment dealers",
+    marketContext: "a genuine cotton-ginning and grain-trading district in Punjab's southwestern Malwa belt, headquartered near the Sutlej river",
+    competitionNote: "Fazilka's mill owners and traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Ferozepur", citySlug: "ferozepur", state: "Punjab",
+    localRef1: "Ferozepur cotton and grain mandi", localRef2: "Hussainiwala National Martyrs Memorial tourism", localRef3: "Ferozepur agricultural equipment trading market",
+    businessProfile: "cotton and grain traders, agricultural equipment dealers, and hotels serving Hussainiwala memorial tourism",
+    marketContext: "a genuine agricultural trading district on the Sutlej river, with a strong cotton and grain mandi economy",
+    competitionNote: "Ferozepur's traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Gurdaspur", citySlug: "gurdaspur", state: "Punjab",
+    localRef1: "Gurdaspur sports goods manufacturing belt", localRef2: "Dera Baba Nanak pilgrimage tourism", localRef3: "Gurdaspur paper mill and agricultural trading",
+    businessProfile: "sports goods manufacturers, paper mill suppliers, and agricultural traders",
+    marketContext: "a genuine sports goods manufacturing hub feeding the nearby Jalandhar cluster, alongside Dera Baba Nanak's Sikh pilgrimage tourism",
+    competitionNote: "Gurdaspur's manufacturers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Hoshiarpur", citySlug: "hoshiarpur", state: "Punjab",
+    localRef1: "Hoshiarpur wood-carving and furniture manufacturing belt", localRef2: "Takhni-Rehmapur wildlife sanctuary tourism", localRef3: "Hoshiarpur mango orchard trade",
+    businessProfile: "furniture and wood-carving manufacturers, and mango orchard traders and exporters",
+    marketContext: "known nationally for hand-carved wooden furniture and a genuine mango orchard economy in the Shivalik foothills",
+    competitionNote: "Hoshiarpur's manufacturers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Kapurthala", citySlug: "kapurthala", state: "Punjab",
+    localRef1: "Kapurthala Jagatjit Palace heritage tourism", localRef2: "Kapurthala rail coach manufacturing belt", localRef3: "Moorish Mosque heritage site",
+    businessProfile: "rail-coach manufacturing suppliers, and hotels serving Jagatjit Palace heritage tourism",
+    marketContext: "home to the Indian Railways' Rail Coach Factory and the French-inspired Jagatjit Palace, a genuine manufacturing and heritage-tourism mix",
+    competitionNote: "Kapurthala's suppliers and hotels reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Malerkotla", citySlug: "malerkotla", state: "Punjab",
+    localRef1: "Malerkotla scissors and hand-tool manufacturing belt", localRef2: "Haider Sheikh Dargah pilgrimage tourism", localRef3: "Malerkotla embroidery and textile trade",
+    businessProfile: "hand-tool and scissors manufacturers, and textile and embroidery traders",
+    marketContext: "Punjab's newest and only Muslim-majority district, carved out in 2021, known for its scissors and hand-tool manufacturing and the Haider Sheikh Dargah",
+    competitionNote: "Malerkotla's manufacturers and traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Mansa", citySlug: "mansa", state: "Punjab",
+    localRef1: "Mansa cotton and grain mandi", localRef2: "Mansa agricultural equipment trading market", localRef3: "Shri Sakhi Sarwar heritage site",
+    businessProfile: "cotton and grain traders, and agricultural equipment dealers",
+    marketContext: "a genuine cotton-growing and grain-trading district in Punjab's Malwa cotton belt",
+    competitionNote: "Mansa's traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Moga", citySlug: "moga", state: "Punjab",
+    localRef1: "Moga dairy and milk-processing belt", localRef2: "Baghapurana grain mandi", localRef3: "Moga agricultural equipment manufacturing",
+    businessProfile: "dairy and milk-processing plant suppliers, and grain traders",
+    marketContext: "home to some of Punjab's largest dairy and milk-processing plants, alongside a genuine grain-trading agricultural economy",
+    competitionNote: "Moga's suppliers and traders reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Rupnagar", citySlug: "rupnagar", state: "Punjab",
+    localRef1: "Ropar Wetland bird sanctuary tourism", localRef2: "Anandpur Sahib pilgrimage tourism corridor", localRef3: "Rupnagar cement and industrial belt",
+    businessProfile: "hotels and tour operators serving Anandpur Sahib pilgrimage tourism, and cement and industrial suppliers",
+    marketContext: "home to the Ropar Wetland and adjoining Anandpur Sahib, one of Sikhism's five Takhts and a major pilgrimage destination",
+    competitionNote: "Rupnagar's hotels and suppliers reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Sangrur", citySlug: "sangrur", state: "Punjab",
+    localRef1: "Sangrur cotton and grain trading mandi", localRef2: "Sunam agricultural equipment manufacturing belt", localRef3: "Dirba rice mill corridor",
+    businessProfile: "cotton and grain traders, agricultural equipment manufacturers, and rice millers",
+    marketContext: "a genuine agricultural trading and equipment-manufacturing district at the heart of Punjab's Malwa cotton and paddy belt",
+    competitionNote: "Sangrur's traders and manufacturers reach far more B2B buyers nationally once they build credible, specific online content"
+  },
+  {
+    city: "Shaheed Bhagat Singh Nagar", citySlug: "shaheed-bhagat-singh-nagar", state: "Punjab",
+    localRef1: "Nawanshahr sugar mill and agricultural belt", localRef2: "Khatkar Kalan Bhagat Singh memorial tourism", localRef3: "Banga textile trading market",
+    businessProfile: "sugar mill suppliers, agricultural traders, and hotels serving Khatkar Kalan heritage tourism",
+    marketContext: "headquartered at Nawanshahr, home to Khatkar Kalan, freedom fighter Bhagat Singh's ancestral village and a heritage tourism site",
+    competitionNote: "Shaheed Bhagat Singh Nagar's suppliers and traders reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Sri Muktsar Sahib", citySlug: "sri-muktsar-sahib", state: "Punjab",
+    localRef1: "Sri Muktsar Sahib Gurdwara pilgrimage tourism", localRef2: "Muktsar cotton and grain mandi", localRef3: "Malout agricultural trading market",
+    businessProfile: "hotels and tour operators serving Sri Muktsar Sahib Gurdwara pilgrimage tourism, and cotton and grain traders",
+    marketContext: "home to the historic Sri Muktsar Sahib Gurdwara, commemorating the 'Forty Immortals' of Sikh history, with a genuine cotton-trading economy",
+    competitionNote: "Sri Muktsar Sahib's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Tarn Taran", citySlug: "tarn-taran", state: "Punjab",
+    localRef1: "Tarn Taran Sahib Gurdwara pilgrimage tourism", localRef2: "Tarn Taran cotton and grain mandi", localRef3: "Khadoor Sahib heritage tourism",
+    businessProfile: "hotels and tour operators serving Tarn Taran Sahib Gurdwara pilgrimage, and cotton and grain traders",
+    marketContext: "home to the Tarn Taran Sahib Gurdwara, the site of Sikhism's largest sarovar, and a genuine agricultural trading economy",
+    competitionNote: "Tarn Taran's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
@@ -3402,11 +3654,11 @@ export const locationServices: ServiceData[] = [
   },
   {
     name: "Web Development", shortName: "Web Dev", slug: "web-developer", titleKeyword: "Web Developer",
-    what: "website design and development",
-    benefit: "get a fast, conversion-optimised website that generates leads around the clock",
-    outcome: "a high-performance website that turns visitors into paying customers",
-    approach: "custom website design, mobile-first development, SEO-ready architecture, and speed optimisation",
-    audience: "businesses needing a new website, a redesign, or a full e-commerce store"
+    what: "website design and development on Shopify, WordPress, or custom React/Next.js code",
+    benefit: "get a fast, conversion-optimised website built on the right platform, ranking on Google and showing up in AI answers on ChatGPT, Perplexity, and Google AI Overviews",
+    outcome: "a high-performance website that turns visitors into paying customers and stays visible across traditional search and AI search alike",
+    approach: "custom website design, Shopify and WordPress builds, custom coding in React and Next.js, mobile-first development, and full-spectrum SEO covering technical SEO, on-page SEO, AEO (answer engine optimisation), GEO (generative engine optimisation), and LLM visibility so your site gets cited by AI assistants",
+    audience: "businesses needing a new website, a Shopify or WordPress store, a custom React/Next.js build, a redesign, or a full e-commerce store"
   },
   {
     name: "Digital Marketing", shortName: "Digital Marketing", slug: "digital-marketing", titleKeyword: "Digital Marketing Agency",
@@ -3434,6 +3686,56 @@ export const locationServices: ServiceData[] = [
   },
 ];
 
+// ─── Noida-only expanded services ──────────────────────────────────────────────
+// These 4 extra services generate pages only for Noida-area locations (see
+// NOIDA_AREA_CITY_SLUGS below), not sitewide, to keep the India-wide district
+// rollout at the standard 5 services per city.
+export const noidaExtraServices: ServiceData[] = [
+  {
+    name: "Meta Ads Agency", shortName: "Meta Ads", slug: "meta-ads-agency", titleKeyword: "Meta Ads Agency",
+    what: "Meta Ads management across Facebook and Instagram",
+    benefit: "reach highly targeted audiences and drive sales through Facebook and Instagram ad campaigns",
+    outcome: "cost-efficient leads and sales from precisely targeted Meta Ads campaigns",
+    approach: "audience research, creative ad design, Meta Pixel and Conversions API setup, A/B testing, and continuous optimisation",
+    audience: "D2C brands, e-commerce stores, and local businesses wanting to scale on Facebook and Instagram"
+  },
+  {
+    name: "Marketing Automation", shortName: "Automation", slug: "automation-agency", titleKeyword: "Automation Agency",
+    what: "AI-powered marketing and business automation",
+    benefit: "save hours every week with automated lead follow-up, CRM workflows, and WhatsApp and email sequences",
+    outcome: "an automated system that captures, nurtures, and converts leads without manual work",
+    approach: "n8n and Zapier workflow automation, AI chatbot and CRM integration, WhatsApp automation, and Zoho/Salesforce setup",
+    audience: "businesses drowning in manual follow-ups and repetitive admin work"
+  },
+  {
+    name: "Graphic Design", shortName: "Graphic Design", slug: "graphic-design-agency", titleKeyword: "Graphic Design Agency",
+    what: "graphic design and visual branding, including AI-assisted image graphics",
+    benefit: "get scroll-stopping social creatives, logos, and brand visuals that make your business look credible",
+    outcome: "a consistent, professional visual identity across every platform",
+    approach: "logo and brand identity design, social media creatives, packaging design, and AI-assisted image graphics",
+    audience: "brands that need consistent, professional visuals for ads, social media, and packaging"
+  },
+  {
+    name: "AI Reels & Video Editing", shortName: "AI Reels", slug: "ai-reels-video-editing", titleKeyword: "AI Reels & Video Editing",
+    what: "AI reels, short-form video editing, and content production",
+    benefit: "publish scroll-stopping Instagram and YouTube Shorts reels that build brand reach fast",
+    outcome: "a steady pipeline of high-retention reels and short videos without an in-house video team",
+    approach: "AI-assisted reel generation, short-form video editing, motion graphics, captions, and trend-based content strategy",
+    audience: "brands and creators who need consistent short-form video content but lack an in-house editing team"
+  },
+];
+
+// citySlugs that get the 4 extra Noida-only services on top of the standard 5.
+// Keep in sync with NCR_CITY_SLUGS in app/[location-service]/page.tsx.
+export const NOIDA_AREA_CITY_SLUGS = new Set([
+  "noida", "greater-noida", "noida-extension",
+  "sector-18-noida", "sector-62-noida", "sector-63-noida", "sector-132-noida",
+  "sector-16-noida", "sector-137-noida", "sector-150-noida", "sector-76-noida",
+  "sector-78-noida", "sector-50-noida", "sector-44-noida", "sector-27-noida",
+  "sector-15-noida", "sector-34-noida", "sector-143-noida", "sector-104-noida",
+  "sector-12-noida", "sector-1-noida", "sector-71-noida",
+]);
+
 // ─── Build all page configs ───────────────────────────────────────────────────
 const SITE_URL = "https://www.mayankdigitallabs.in";
 
@@ -3446,30 +3748,43 @@ const DEDICATED_PAGE_SLUGS = new Set([
   "google-ads-gurugram",        // → /google-ads-agency-gurugram
 ]);
 
-export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
-  locationServices.flatMap(svc => {
-    const slug = `${svc.slug}-${loc.citySlug}`;
-    if (DEDICATED_PAGE_SLUGS.has(slug)) return [];
-    return [{
-      slug,
-      metaTitle:   `${svc.titleKeyword} in ${loc.city}`,
-      metaDesc:    buildMetaDesc(loc, svc),
-      h1:          `${svc.titleKeyword} in ${loc.city}`,
-      heroSubtext: `Trusted by ${loc.businessProfile} across ${loc.localRef1} and ${loc.localRef2}. Results-driven ${svc.what} built for ${loc.city}'s competitive market.`,
-      canonicalUrl: `${SITE_URL}/${slug}`,
-      location:    loc,
-      service:     svc,
-    }];
-  })
-);
+function buildPage(loc: LocationData, svc: ServiceData): LocationPageConfig | null {
+  const slug = `${svc.slug}-${loc.citySlug}`;
+  if (DEDICATED_PAGE_SLUGS.has(slug)) return null;
+  return {
+    slug,
+    metaTitle:   `${svc.titleKeyword} in ${loc.city}`,
+    metaDesc:    buildMetaDesc(loc, svc),
+    h1:          `${svc.titleKeyword} in ${loc.city}`,
+    heroSubtext: `Trusted by ${loc.businessProfile} across ${loc.localRef1} and ${loc.localRef2}. Results-driven ${svc.what} built for ${loc.city}'s competitive market.`,
+    canonicalUrl: `${SITE_URL}/${slug}`,
+    location:    loc,
+    service:     svc,
+  };
+}
+
+export const locationPages: LocationPageConfig[] = [
+  ...locations.flatMap(loc =>
+    locationServices.flatMap(svc => buildPage(loc, svc) ?? [])
+  ),
+  ...locations
+    .filter(loc => NOIDA_AREA_CITY_SLUGS.has(loc.citySlug))
+    .flatMap(loc =>
+      noidaExtraServices.flatMap(svc => buildPage(loc, svc) ?? [])
+    ),
+];
 
 function buildMetaDesc(loc: LocationData, svc: ServiceData): string {
   const map: Record<string, string> = {
-    'seo-agency':          `Top SEO agency in ${loc.city} - rank on Google with local SEO, technical SEO & content strategy. Mayank Digital Labs gets you real leads. Free audit.`,
-    'web-developer':       `Web developer in ${loc.city} - fast, mobile-first websites for local businesses. WooCommerce, Shopify & custom builds. Mayank Digital Labs. Free quote.`,
-    'digital-marketing':   `Digital marketing agency in ${loc.city} for SEO, Google Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
-    'google-ads':          `Google Ads agency in ${loc.city} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
-    'social-media-agency': `Social media agency in ${loc.city} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
+    'seo-agency':           `Top SEO agency in ${loc.city} - rank on Google with local SEO, technical SEO, AEO & GEO strategy. Mayank Digital Labs gets you real leads. Free audit.`,
+    'web-developer':        `Website development company in ${loc.city} - Shopify, WordPress & custom React/Next.js sites with full SEO, AEO & GEO built in. Mayank Digital Labs. Free quote.`,
+    'digital-marketing':    `Digital marketing agency in ${loc.city} for SEO, Google Ads, Meta Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
+    'google-ads':           `Google Ads agency in ${loc.city} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
+    'social-media-agency':  `Social media agency in ${loc.city} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
+    'meta-ads-agency':      `Meta Ads agency in ${loc.city} - Facebook & Instagram ad campaigns with precise targeting and real ROAS. Mayank Digital Labs. Free consultation.`,
+    'automation-agency':    `Marketing automation agency in ${loc.city} - n8n, AI chatbots, CRM & WhatsApp automation that saves hours every week. Mayank Digital Labs. Free call.`,
+    'graphic-design-agency':`Graphic design agency in ${loc.city} - logos, social creatives & AI-assisted image graphics for a consistent brand. Mayank Digital Labs. Free quote.`,
+    'ai-reels-video-editing':`AI reels & video editing in ${loc.city} - scroll-stopping Instagram and YouTube Shorts content, edited fast. Mayank Digital Labs. Free consultation.`,
   };
   return map[svc.slug] ?? `Professional ${svc.name} in ${loc.city}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;
 }
