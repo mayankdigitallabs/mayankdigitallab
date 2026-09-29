@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI in ICU: Critical Patient Monitoring",
-  description: "AI systems in the ICU monitor critical patients 24/7, predicting deterioration before it happens. See how algorithms are reducing ICU deaths and nurse workload in 2026.",
+  description: "AI systems in the ICU monitor critical patients 24/7, predicting deterioration before it happens. How algorithms cut ICU deaths and nurse workload in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ai-icu-monitoring-critical-patients-2026",
   },
   openGraph: {
     title: "AI in the ICU: Algorithms Monitoring Critical Patients 24/7",
-    description: "AI systems in the ICU monitor critical patients 24/7, predicting deterioration before it happens. See how algorithms are reducing ICU deaths and nurse workload in 2026.",
+    description: "AI systems in the ICU monitor critical patients 24/7, predicting deterioration before it happens. How algorithms cut ICU deaths and nurse workload in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ai-icu-monitoring-critical-patients-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

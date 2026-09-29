@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Local SEO Checklist Small Business 2026",
+  title: "Local SEO Checklist for SMBs 2026",
   description: "Complete local SEO checklist for small business 2026. 25 actionable steps to rank on Google Maps, get more local customers, and beat competitors - free guide.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/local-seo-checklist-small-business-2026",

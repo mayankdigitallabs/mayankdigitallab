@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "WordPress ERR_CONNECTION_CLOSED Fix 2026",
+  title: "WordPress Connection Closed Fix 2026",
   description: "ERR_CONNECTION_CLOSED on WordPress? Fix 10 causes fast: DNS conflicts, CNAME loops, SSL errors, GoDaddy and Hostinger hosting issues. Step-by-step guide 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/err-connection-closed-wordpress-fix-2026",

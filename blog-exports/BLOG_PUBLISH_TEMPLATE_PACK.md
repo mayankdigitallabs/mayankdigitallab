@@ -52,7 +52,7 @@ Use the commands in `blog-exports/templates/deploy-commands.template.ps1`.
 ## 8) Verify live URL
 
 ```text
-https://mayankdigitallab.vercel.app/blog/<slug>
+https://www.mayankdigitallabs.in/blog/<slug>
 ```
 
 ## Required checklist before deploy

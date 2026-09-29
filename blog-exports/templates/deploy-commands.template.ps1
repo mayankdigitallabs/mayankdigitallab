@@ -14,4 +14,4 @@ npm run build
 npx vercel --prod --yes
 
 # 5) Verify your new blog
-# https://mayankdigitallab.vercel.app/blog/{{SLUG}}
+# https://www.mayankdigitallabs.in/blog/{{SLUG}}

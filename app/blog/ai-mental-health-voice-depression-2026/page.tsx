@@ -4,7 +4,7 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Mental Health Voice Detection",
-  description: "AI can now detect depression, anxiety, and PTSD from voice patterns with up to 80% accuracy. Learn how voice analysis AI is changing mental health screening and why it matters for India.",
+  description: "AI can now detect depression, anxiety, and PTSD from voice patterns with up to 80% accuracy. How voice AI is changing mental health screening in India.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ai-mental-health-voice-depression-2026",
   },

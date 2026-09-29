@@ -8,7 +8,7 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 export function generateMetadata(): Metadata {
   const post = getBlogPostBySlug("wordpress-shopify-future-ai-2026")!;
   return {
-    title: "WordPress & Shopify Future: AI Era 2026",
+    title: "WordPress & Shopify in AI Era 2026",
     description: post.description,
     keywords: post.keywords ?? [],
     authors: [{ name: "Mayank Digital Labs" }],

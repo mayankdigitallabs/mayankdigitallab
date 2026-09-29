@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Robotic Surgery Explained",
-  description: "AI-guided robotic surgery gives surgeons superhuman precision inside the human body. Explore how da Vinci, Hugo, and next-gen AI surgical systems work and what they mean for patients.",
+  description: "AI-guided robotic surgery gives surgeons superhuman precision inside the human body. How da Vinci, Hugo, and next-gen AI surgical systems work for patients.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ai-robotic-surgery-guide-2026",
   },
   openGraph: {
     title: "AI Robotic Surgery: The Surgeon's Hands Guided by Algorithms",
-    description: "AI-guided robotic surgery gives surgeons superhuman precision inside the human body. Explore how da Vinci, Hugo, and next-gen AI surgical systems work and what they mean for patients.",
+    description: "AI-guided robotic surgery gives surgeons superhuman precision inside the human body. How da Vinci, Hugo, and next-gen AI surgical systems work for patients.",
     url: "https://www.mayankdigitallabs.in/blog/ai-robotic-surgery-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

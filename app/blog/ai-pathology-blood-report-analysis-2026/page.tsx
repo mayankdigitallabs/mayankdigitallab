@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Pathology: Robots Reading Blood Reports",
-  description: "AI pathology systems now read blood reports, tissue slides, and lab results faster than human pathologists. Learn how machine learning is transforming diagnostics in 2026.",
+  title: "AI Pathology: Reading Blood Reports",
+  description: "AI pathology systems now read blood reports, tissue slides, and lab results faster than pathologists. How machine learning transforms diagnostics in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/ai-pathology-blood-report-analysis-2026",
   },
   openGraph: {
     title: "AI Pathology: How Robots Are Reading Your Blood Reports",
-    description: "AI pathology systems now read blood reports, tissue slides, and lab results faster than human pathologists. Learn how machine learning is transforming diagnostics in 2026.",
+    description: "AI pathology systems now read blood reports, tissue slides, and lab results faster than pathologists. How machine learning transforms diagnostics in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ai-pathology-blood-report-analysis-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

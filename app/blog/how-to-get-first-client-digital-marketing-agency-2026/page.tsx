@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Get Your First Digital Marketing Client",
+  title: "Get Your First DM Agency Client",
   description:
     "Learn how to get your first client for a digital marketing agency in 2026. Proven strategies, cold outreach tips, and free tools to land clients fast.",
   alternates: {

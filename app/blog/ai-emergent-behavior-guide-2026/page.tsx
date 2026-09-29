@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Emergent Behavior Guide 2026",
-  description: "AI emergent behavior means large models develop skills no one programmed. Learn what emergence is, real examples from GPT-4 and Claude, and why it matters for AI safety.",
+  description: "AI emergent behavior means large models develop skills no one programmed. Real GPT-4 and Claude examples, and why it matters for AI safety in 2026 too.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-emergent-behavior-guide-2026" },
   openGraph: {
     title: "AI Emergent Behavior: When AI Develops Unexpected Abilities",
-    description: "AI emergent behavior means large models develop skills no one programmed. Learn what emergence is, real examples from GPT-4 and Claude, and why it matters for AI safety.",
+    description: "AI emergent behavior means large models develop skills no one programmed. Real GPT-4 and Claude examples, and why it matters for AI safety in 2026 too.",
     url: "https://www.mayankdigitallabs.in/blog/ai-emergent-behavior-guide-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Emergent Behavior: When AI Develops Unexpected Abilities in 2026",
-    description: "AI emergent behavior means large models develop skills no one programmed. Learn what emergence is, real examples from GPT-4 and Claude, and why it matters for AI safety.",
+    description: "AI emergent behavior means large models develop skills no one programmed. Real GPT-4 and Claude examples, and why it matters for AI safety in 2026 too.",
     images: ["https://images.pexels.com/photos/8386445/pexels-photo-8386445.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Zoho CRM Automation Small Business 2026",
+  title: "Zoho CRM Automation for SMBs 2026",
   description: "Zoho CRM automation for small business 2026: set up workflows, auto-follow-ups, and save 10 plus hours per week. Step-by-step guide for absolute beginners.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/zoho-crm-automation-small-business-2026",
