@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
-import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS } from "@/data/location-pages";
+import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS, NOIDA_SECTOR_ONLY_SLUGS } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
 
 // ─── Static params: pre-render all location pages at build time ─────────────────────
@@ -107,11 +107,18 @@ export async function generateMetadata(
   if (!page) return {};
 
   const isNCR = NCR_CITY_SLUGS.has(page.location.citySlug);
+  // Individual Noida sector sub-pages (Sector 18, Sector 62, ...) sit at a very
+  // fine geographic grain with near-identical local context to each other -
+  // kept live for direct/internal traffic but excluded from the index so this
+  // cluster doesn't read as doorway pages to Google.
+  const isNoidaSectorPage = NOIDA_SECTOR_ONLY_SLUGS.has(page.location.citySlug);
 
   return {
     title: page.metaTitle,
     description: page.metaDesc,
-    robots: { index: true, follow: true },
+    robots: isNoidaSectorPage
+      ? { index: false, follow: true }
+      : { index: true, follow: true },
     keywords: [
       `${page.service.titleKeyword} ${page.location.city}`,
       `${page.service.shortName} ${page.location.city}`,
@@ -273,7 +280,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
         <p>SEO takes months. Google Ads gets you leads this week. If your {cityName} business needs buyers <em>now</em>, Google Ads is the fastest path. Businesses in {localRef1} and {localRef2} use it to show up at the top of Google the moment someone searches for their service. We run <strong>Google Ads for {cityName} businesses</strong> that want a clear return on every rupee spent.</p>
         <p>{cityName} is {marketContext}, so search volumes for local services are high. {competitionNote}. We use {cityName} location targeting, ad scheduling for peak hours, and mobile bid settings to get more calls and leads. Most local searches in {localRef1} and {localRef2} come from phones.</p>
         <p>For {businessProfile}, budget waste usually comes from broad match keywords and the wrong radius setting - a campaign built for {localRef1} shouldn't spend the same way as one targeting {localRef3}. We set granular location targeting and negative keywords from day one so your budget only reaches buyers who can actually become customers.</p>
-        <p>You get a monthly report with clicks, cost, and leads. No jargon. We work on your account every week. We can have your ads live in 48 hours.</p>
+        <p>You get a monthly report with clicks, cost, and leads for your {cityName} campaigns. No jargon. We work on your account every week and can have ads live for {businessProfile} within 48 hours.</p>
       </>
     ),
     "social-media-agency": (
@@ -289,7 +296,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
         <p>Facebook and Instagram put your business in front of exactly the people who are likely to buy - if the targeting and creative are right. {cityName} is {marketContext}, and {businessProfile} near {localRef1} and {localRef2} are increasingly won on Meta before a buyer ever searches on Google. We run <strong>Meta Ads for {cityName} businesses</strong> that want real return on every rupee spent.</p>
         <p>We start with your actual buyer profile, not a generic audience preset. We set up Meta Pixel and Conversions API properly from day one so every rupee of spend is tracked back to a real lead or sale - not just a click. {competitionNote}, so campaigns that look good on paper but do not convert get cut fast.</p>
         <p>For {businessProfile}, creative decides most of your result. A carousel that works for a business near {localRef1} often falls flat for one near {localRef3} - so we test multiple ad formats, hooks, and offers before scaling spend on what actually works for your {cityName} audience.</p>
-        <p>You get a monthly report on spend, leads, cost per lead, and ROAS - in plain language. We can have your first Meta Ads campaign live within 48 hours.</p>
+        <p>You get a monthly report on spend, leads, cost per lead, and ROAS for your {cityName} audience - in plain language. We can have your first Meta Ads campaign for {businessProfile} live within 48 hours.</p>
       </>
     ),
     "automation-agency": (
@@ -545,22 +552,22 @@ export default async function LocationServicePage(
               {
                 step: "01",
                 title: "Free Strategy Call",
-                desc: `We start with a 30-minute call to understand your goals, your rivals in ${loc.city}, and what growth looks like for your business. No sales pitch - just a clear picture of what is achievable.`,
+                desc: `We start with a 30-minute call to understand your goals and how ${loc.businessProfile} compete around ${loc.localRef1}. No sales pitch - just a clear picture of what is achievable.`,
               },
               {
                 step: "02",
                 title: "Custom Plan Built for Your Market",
-                desc: `We build a plan around your business - not a template. Your market in ${loc.city} is different from Mumbai or Bangalore. We use local data to find the fastest path to results.`,
+                desc: `We build a plan around your business, not a template. ${loc.city} is ${loc.marketContext}, so we use that local data - not a Mumbai or Bangalore playbook - to find the fastest path to results.`,
               },
               {
                 step: "03",
                 title: "Execution with Weekly Updates",
-                desc: `We get to work and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box - you always know where things stand.`,
+                desc: `We get to work near ${loc.localRef2} and beyond, and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box - you always know where things stand.`,
               },
               {
                 step: "04",
                 title: "Monthly Review and Scale",
-                desc: `Every month we review results, share a clear report, and adjust the plan. When something works well, we do more of it. Your account manager is one message away at all times.`,
+                desc: `Every month we review results against ${loc.city}'s real market - ${loc.competitionNote} - and adjust the plan. When something works, we do more of it. Your account manager is one message away.`,
               },
             ].map(({ step, title, desc }) => (
               <div key={step} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">

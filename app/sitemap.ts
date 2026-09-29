@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllBlogPosts } from "@/data/blogs";
 import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
-import { locationPages } from "@/data/location-pages";
+import { locationPages, NOIDA_SECTOR_ONLY_SLUGS } from "@/data/location-pages";
 
 const staticRoutes: Array<{
   url: string;
@@ -55,12 +55,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const locationEntries = locationPages.map((page) => ({
-    url: `${siteConfig.domain}/${page.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly" as const,
-    priority: 0.8,
-  }));
+  // Noida sector sub-pages are set to noindex in generateMetadata (doorway-page
+  // risk at that geographic grain), so they're excluded here too - listing a
+  // noindex URL in the sitemap is itself a quality signal Google flags.
+  const locationEntries = locationPages
+    .filter((page) => !NOIDA_SECTOR_ONLY_SLUGS.has(page.location.citySlug))
+    .map((page) => ({
+      url: `${siteConfig.domain}/${page.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
 
   return [...staticEntries, ...blogEntries, ...portfolioEntries, ...locationEntries];
 }
