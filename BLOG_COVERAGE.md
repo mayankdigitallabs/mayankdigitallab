@@ -1,6 +1,6 @@
 # City/District Landing Page Coverage Tracker
 
-**Last updated:** 2026-09-29 (Noida hyperlocal sector expansion)
+**Last updated:** 2026-09-29 (9 services now live on every landing page)
 **Purpose:** Tracks which Indian states/UTs and districts have (a) a
 `digital-marketing-agency-[city]-2026` hidden blog (`showInListing: false`
 in `data/blogs.ts`) and/or (b) a conversion-focused landing page (via
@@ -11,15 +11,18 @@ so future sessions don't re-derive this from scratch.
 - **205 unique city blogs** live (out of ~779 official districts
   nationally across 28 states + 8 UTs → **~26% district-level coverage**).
   All 33 states/UTs now have at least 1 city blog. No state/UT is at zero.
-- **2655 landing pages** live via the `[location-service]` template
-  (25 NCR-region cities + 40 Uttar Pradesh cities across two batches +
-  45 Madhya Pradesh districts across two batches + 32 Rajasthan
-  districts across two batches (41/41 fully covered)
-  + 11 Nagaland districts + 29 Bihar districts across two batches + 20
-  Assam districts + 20 Chhattisgarh districts + 15 Jharkhand districts
-  + 27 Tamil Nadu districts + 29 Telangana districts + 25 Odisha districts + 24 Maharashtra districts + 22 Gujarat districts + 20 final Uttar Pradesh districts + 11 Delhi districts + 21 Arunachal Pradesh districts + 21 Karnataka districts + 19 Andhra Pradesh districts + 18 West Bengal districts + 16 Punjab districts + 20 Noida sectors (standard 5 services) + 88 Noida-only extra-service pages (Meta Ads, Automation, Graphic Design, AI Reels/Video Editing across all 22 Noida-tagged locations), up to 5 (9 for Noida-area) services each — see the
-  per-state "landing page coverage" sections below, and the "Noida
-  hyperlocal sector expansion" note below the state table.
+- **4623 landing pages** live via the `[location-service]` template —
+  514 locations x 9 services each (SEO, Web Development, Digital
+  Marketing, Google Ads, Social Media, Meta Ads, Marketing
+  Automation, Graphic Design, AI Reels & Video Editing), minus 3
+  dedicated-page slug exclusions. The 4 newer services (Meta Ads,
+  Automation, Graphic Design, AI Reels) were added Noida-only on
+  2026-09-29, then expanded to every location the same day on
+  client request — see the "Noida hyperlocal sector expansion" and
+  "9 services expanded sitewide" notes below the state table for the
+  history. See the per-state "landing page coverage" sections below
+  for the district-by-district breakdown (still organised around the
+  original 5 services + the district rollout).
 - **Fully covered states (100% of districts):** Nagaland, Bihar,
   Jharkhand, Madhya Pradesh, Tamil Nadu, Telangana, Odisha, Maharashtra, Gujarat, Uttar Pradesh, Arunachal Pradesh, Karnataka. Delhi's 11 official
   revenue districts are also fully covered (see its row in the state table below).
@@ -420,6 +423,43 @@ related links all resolve to real generated files.
 Total: 20 new locations x 5 base services = 100 new pages, plus 22
 Noida-tagged locations x 4 extra services = 88 new pages. **188 new
 pages this batch.** Total landing pages: 2655.
+
+---
+
+## 9 services expanded sitewide (2026-09-29, same day follow-up)
+
+Client came back mid-session: the 4 Noida-only services (Meta Ads,
+Automation, Graphic Design, AI Reels & Video Editing) should show on
+every India-wide landing page, not just Noida's — "pura india wise
+jitna bhi landing page banaye ho sab par ye services show kare".
+
+Merged the former `noidaExtraServices` array into the main
+`locationServices` array (now 9 services) and simplified
+`locationPages` back to a plain full cross-product of every location
+x all 9 services, removing the Noida-only filtering added a few
+hours earlier in this same session. `NOIDA_AREA_CITY_SLUGS` is kept,
+but now only for the "Delhi NCR" region tag in
+`app/[location-service]/page.tsx` — it no longer gates which
+services a location gets. The related-pages data-driven fix from the
+Noida batch needed no further changes, since it derives candidates
+from the actual generated page list either way.
+
+**514 locations x 9 services (minus 3 dedicated-page exclusions) =
+4623 landing pages**, up from 2655. Build verified clean (tsc +
+`next build`) and spot-checked on pages far from Noida (Jhalawar in
+Rajasthan, Vijayanagara in Karnataka, Tarn Taran in Punjab, Chittoor
+in Andhra Pradesh, Didwana-Kuchaman in Rajasthan) — all 4 new
+services generate correctly everywhere, and their related-page links
+resolve to real files (not 404s).
+
+**Note for future sessions:** with 9 services x 514 locations, any
+new state/district batch now generates 9x pages per district instead
+of 5x — budget build time and batch size accordingly. The per-state
+narrative sections below were written when only 5 services existed;
+their "X districts x 5 services = Y pages" math is historically
+accurate for when each batch was done, but every one of those
+districts now also has Meta Ads, Automation, Graphic Design, and AI
+Reels pages live today.
 
 ---
 
