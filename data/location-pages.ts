@@ -4508,18 +4508,6 @@ export const NOIDA_AREA_CITY_SLUGS = new Set([
   "sector-12-noida", "sector-1-noida", "sector-71-noida",
 ]);
 
-// Individual Noida sector sub-pages (excludes the 3 city-level entries above:
-// noida, greater-noida, noida-extension). These share near-identical local
-// context with each other at a very fine geographic grain - doorway-page risk
-// if fully indexed x9 services each. Kept crawlable/linkable for users and
-// internal link equity, but set to noindex,follow in generateMetadata so they
-// don't compete against each other or the city-level Noida pages in search.
-export const NOIDA_SECTOR_ONLY_SLUGS = new Set(
-  [...NOIDA_AREA_CITY_SLUGS].filter(
-    (s) => s !== "noida" && s !== "greater-noida" && s !== "noida-extension"
-  )
-);
-
 // ─── Build all page configs ───────────────────────────────────────────────────
 const SITE_URL = "https://www.mayankdigitallabs.in";
 

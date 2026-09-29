@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
-import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS, NOIDA_SECTOR_ONLY_SLUGS } from "@/data/location-pages";
+import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
 
 // ─── Static params: pre-render all location pages at build time ─────────────────────
@@ -107,18 +107,11 @@ export async function generateMetadata(
   if (!page) return {};
 
   const isNCR = NCR_CITY_SLUGS.has(page.location.citySlug);
-  // Individual Noida sector sub-pages (Sector 18, Sector 62, ...) sit at a very
-  // fine geographic grain with near-identical local context to each other -
-  // kept live for direct/internal traffic but excluded from the index so this
-  // cluster doesn't read as doorway pages to Google.
-  const isNoidaSectorPage = NOIDA_SECTOR_ONLY_SLUGS.has(page.location.citySlug);
 
   return {
     title: page.metaTitle,
     description: page.metaDesc,
-    robots: isNoidaSectorPage
-      ? { index: false, follow: true }
-      : { index: true, follow: true },
+    robots: { index: true, follow: true },
     keywords: [
       `${page.service.titleKeyword} ${page.location.city}`,
       `${page.service.shortName} ${page.location.city}`,
@@ -269,7 +262,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
     ),
     "digital-marketing": (
       <>
-        <p>{cityName} is {marketContext}. {competitionNote}. Random posts and one-off ads do not grow a business. You need a clear plan that puts your brand in front of the right people every week. We are a full-service <strong>digital marketing agency in {cityName}</strong> that builds these plans for {businessProfile}.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}. Random posts and one-off ads do not grow {businessProfile} in {cityName} - you need a clear plan that puts your brand in front of the right people every week. We are a full-service <strong>digital marketing agency in {cityName}</strong> that builds these plans for {businessProfile}.</p>
         <p>We do not use a set template. We look at your current results, study your rivals in {cityName}, and find where your best growth is. A shop near {localRef1} needs a very different plan from a B2B firm in {localRef2}. We build around your goals, your market, and your budget.</p>
         <p>For {businessProfile} specifically, the channel mix matters. Some campaigns lean on SEO and Google Business Profile for steady local search demand near {localRef1}; others need Google Ads or paid social running from day one to compete for buyers around {localRef3}. We decide the right mix from your numbers, not a one-size-fits-all package.</p>
         <p>You get weekly updates, monthly reports, and direct access to your account manager. We track real business results - not just likes and views. Businesses across {localRef3} and beyond have grown with us for years.</p>
@@ -294,7 +287,7 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
     "meta-ads-agency": (
       <>
         <p>Facebook and Instagram put your business in front of exactly the people who are likely to buy - if the targeting and creative are right. {cityName} is {marketContext}, and {businessProfile} near {localRef1} and {localRef2} are increasingly won on Meta before a buyer ever searches on Google. We run <strong>Meta Ads for {cityName} businesses</strong> that want real return on every rupee spent.</p>
-        <p>We start with your actual buyer profile, not a generic audience preset. We set up Meta Pixel and Conversions API properly from day one so every rupee of spend is tracked back to a real lead or sale - not just a click. {competitionNote}, so campaigns that look good on paper but do not convert get cut fast.</p>
+        <p>We start with the actual buyer profile for {businessProfile} near {localRef2}, not a generic audience preset. We set up Meta Pixel and Conversions API properly from day one so every rupee of spend is tracked back to a real lead or sale - not just a click. {competitionNote}, so campaigns that look good on paper but do not convert get cut fast.</p>
         <p>For {businessProfile}, creative decides most of your result. A carousel that works for a business near {localRef1} often falls flat for one near {localRef3} - so we test multiple ad formats, hooks, and offers before scaling spend on what actually works for your {cityName} audience.</p>
         <p>You get a monthly report on spend, leads, cost per lead, and ROAS for your {cityName} audience - in plain language. We can have your first Meta Ads campaign for {businessProfile} live within 48 hours.</p>
       </>
@@ -511,9 +504,32 @@ export default async function LocationServicePage(
       {/* ── MAIN CONTENT ── */}
       <div className="mx-auto max-w-4xl px-6 py-16">
 
+        {/* AEO / AI-answer block - a direct, quotable answer for Google AI Overviews,
+            ChatGPT, Gemini, and Claude, built entirely from this location's real data
+            (not shared boilerplate) so it also adds genuinely unique content per page. */}
+        <div className="mb-10 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
+          <p className="text-base leading-relaxed text-slate-800">
+            <strong>Quick answer:</strong> Mayank Digital Labs provides {svc.name.toLowerCase()} in {loc.city}
+            {" "}for {loc.businessProfile}, with local expertise around {loc.localRef1} and {loc.localRef2}.
+            {" "}{loc.city} is {loc.marketContext}, and plans start from ₹15,000/month with no long-term lock-in.
+          </p>
+        </div>
+
         {/* Body paragraphs */}
-        <div className="prose prose-lg max-w-none mb-14 [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
+        <div className="prose prose-lg max-w-none mb-10 [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
           {getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
+        </div>
+
+        {/* Why this city's businesses work with us - a second, freshly-composed
+            paragraph using all of this location's real local data, distinct from
+            the service paragraphs above, to add further genuine per-page depth. */}
+        <div className="prose prose-lg max-w-none mb-14 [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
+          <h2 className="font-heading text-2xl font-bold text-ink-900 mb-4">Why {loc.city} Businesses Work With Us</h2>
+          <p>
+            {loc.city} is {loc.marketContext}, built around {loc.businessProfile}. {loc.competitionNote}.
+            From {loc.localRef1} to {loc.localRef2}, and around {loc.localRef3}, we build {svc.what} that fits
+            how buyers in {loc.city} actually search and decide - not a template copied across every city we serve.
+          </p>
         </div>
 
         {/* Results strip */}
