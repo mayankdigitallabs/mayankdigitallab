@@ -3684,13 +3684,6 @@ export const locationServices: ServiceData[] = [
     approach: "content strategy, creative design, paid social campaigns, and community management",
     audience: "consumer brands, lifestyle businesses, and B2B companies building social proof"
   },
-];
-
-// ─── Noida-only expanded services ──────────────────────────────────────────────
-// These 4 extra services generate pages only for Noida-area locations (see
-// NOIDA_AREA_CITY_SLUGS below), not sitewide, to keep the India-wide district
-// rollout at the standard 5 services per city.
-export const noidaExtraServices: ServiceData[] = [
   {
     name: "Meta Ads Agency", shortName: "Meta Ads", slug: "meta-ads-agency", titleKeyword: "Meta Ads Agency",
     what: "Meta Ads management across Facebook and Instagram",
@@ -3725,8 +3718,8 @@ export const noidaExtraServices: ServiceData[] = [
   },
 ];
 
-// citySlugs that get the 4 extra Noida-only services on top of the standard 5.
-// Keep in sync with NCR_CITY_SLUGS in app/[location-service]/page.tsx.
+// citySlugs in the Noida micro-market (used only to tag these pages "Delhi NCR"
+// in app/[location-service]/page.tsx - every location gets all 9 services above).
 export const NOIDA_AREA_CITY_SLUGS = new Set([
   "noida", "greater-noida", "noida-extension",
   "sector-18-noida", "sector-62-noida", "sector-63-noida", "sector-132-noida",
@@ -3763,16 +3756,9 @@ function buildPage(loc: LocationData, svc: ServiceData): LocationPageConfig | nu
   };
 }
 
-export const locationPages: LocationPageConfig[] = [
-  ...locations.flatMap(loc =>
-    locationServices.flatMap(svc => buildPage(loc, svc) ?? [])
-  ),
-  ...locations
-    .filter(loc => NOIDA_AREA_CITY_SLUGS.has(loc.citySlug))
-    .flatMap(loc =>
-      noidaExtraServices.flatMap(svc => buildPage(loc, svc) ?? [])
-    ),
-];
+export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
+  locationServices.flatMap(svc => buildPage(loc, svc) ?? [])
+);
 
 function buildMetaDesc(loc: LocationData, svc: ServiceData): string {
   const map: Record<string, string> = {
