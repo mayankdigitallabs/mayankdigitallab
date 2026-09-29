@@ -3640,6 +3640,132 @@ export const locations: LocationData[] = [
     marketContext: "home to the Tarn Taran Sahib Gurdwara, the site of Sikhism's largest sarovar, and a genuine agricultural trading economy",
     competitionNote: "Tarn Taran's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
   },
+  {
+    city: "Samba", citySlug: "samba", state: "Jammu and Kashmir",
+    localRef1: "Samba industrial estate", localRef2: "Purmandal temple heritage tourism", localRef3: "Samba agricultural trading belt",
+    businessProfile: "small manufacturers, industrial suppliers, and agricultural traders",
+    marketContext: "an industrial belt on the Jammu-Pathankot highway with a genuine manufacturing and agricultural economy",
+    competitionNote: "Samba's manufacturers and traders reach far more B2B buyers once they build credible, specific online content"
+  },
+  {
+    city: "Kathua", citySlug: "kathua", state: "Jammu and Kashmir",
+    localRef1: "Kathua industrial estate", localRef2: "Basholi Pahari painting heritage", localRef3: "Kathua rice and wheat trading belt",
+    businessProfile: "small manufacturers, industrial suppliers, and agricultural traders",
+    marketContext: "home to Basholi's centuries-old Pahari miniature painting tradition and a genuine industrial estate",
+    competitionNote: "Kathua's manufacturers and traders can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Udhampur", citySlug: "udhampur", state: "Jammu and Kashmir",
+    localRef1: "Udhampur horticulture and walnut trading belt", localRef2: "Sudh Mahadev tourism corridor", localRef3: "Udhampur market",
+    businessProfile: "horticulture and walnut traders, and hotels serving Sudh Mahadev tourism",
+    marketContext: "a horticulture and walnut-trading district in the Shivalik foothills",
+    competitionNote: "Udhampur's traders and hotels reach far more B2B buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Kishtwar", citySlug: "kishtwar", state: "Jammu and Kashmir",
+    localRef1: "Kishtwar saffron cultivation belt", localRef2: "Kishtwar sapphire mining heritage", localRef3: "Chowgan tourism ground",
+    businessProfile: "saffron growers and traders, and hotels serving Kishtwar's tourism",
+    marketContext: "known nationally for Kishtwar saffron and its historic sapphire mines",
+    competitionNote: "Kishtwar's growers and traders reach far more national buyers once they build credible, specific online content"
+  },
+  {
+    city: "Doda", citySlug: "doda", state: "Jammu and Kashmir",
+    localRef1: "Doda apple and walnut orchard belt", localRef2: "Bhaderwah hill-station tourism", localRef3: "Doda market",
+    businessProfile: "apple and walnut orchard growers, and hotels serving Bhaderwah tourism",
+    marketContext: "home to Bhaderwah, often called 'mini Kashmir,' with a genuine apple and walnut orchard economy",
+    competitionNote: "Doda's growers and hotels reach far more national buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Ramban", citySlug: "ramban", state: "Jammu and Kashmir",
+    localRef1: "Ramban horticulture belt", localRef2: "Baglihar Dam tourism corridor", localRef3: "Ramban market",
+    businessProfile: "horticulture traders and small retailers",
+    marketContext: "a horticulture and trading town along the Jammu-Srinagar national highway",
+    competitionNote: "Ramban's traders can dominate local search results with almost no organised digital competition in the district yet"
+  },
+  {
+    city: "Reasi", citySlug: "reasi", state: "Jammu and Kashmir",
+    localRef1: "Vaishno Devi pilgrimage tourism", localRef2: "Reasi limestone and cement belt", localRef3: "Reasi market",
+    businessProfile: "hotels and tour operators serving Vaishno Devi pilgrimage tourism, and cement and limestone suppliers",
+    marketContext: "home to the Vaishno Devi shrine, one of India's most visited pilgrimage destinations, and a genuine limestone-cement manufacturing belt",
+    competitionNote: "Reasi's hotels and suppliers reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Rajouri", citySlug: "rajouri", state: "Jammu and Kashmir",
+    localRef1: "Rajouri horticulture and walnut belt", localRef2: "Rajouri market", localRef3: "Dhanidhar wildlife sanctuary tourism",
+    businessProfile: "horticulture and walnut traders, and small retailers",
+    marketContext: "a horticulture-trading district in the Pir Panjal foothills",
+    competitionNote: "Rajouri's traders can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Poonch", citySlug: "poonch", state: "Jammu and Kashmir",
+    localRef1: "Poonch Fort heritage tourism", localRef2: "Poonch horticulture belt", localRef3: "Poonch market",
+    businessProfile: "horticulture traders and hotels serving Poonch Fort heritage tourism",
+    marketContext: "home to the historic Poonch Fort and a genuine horticulture-trading economy in the Pir Panjal foothills",
+    competitionNote: "Poonch's traders and hotels reach far more national buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Bandipora", citySlug: "bandipora", state: "Jammu and Kashmir",
+    localRef1: "Wular Lake tourism belt", localRef2: "Bandipora walnut and horticulture trade", localRef3: "Gurez Valley tourism corridor",
+    businessProfile: "hotels and tour operators serving Wular Lake and Gurez Valley tourism, and walnut traders",
+    marketContext: "home to Wular Lake, one of Asia's largest freshwater lakes, and the scenic Gurez Valley",
+    competitionNote: "Bandipora's hotels and traders reach far more national travellers and buyers once they build credible, specific online content"
+  },
+  {
+    city: "Kupwara", citySlug: "kupwara", state: "Jammu and Kashmir",
+    localRef1: "Kupwara walnut and horticulture belt", localRef2: "Lolab Valley tourism", localRef3: "Kupwara market",
+    businessProfile: "walnut and horticulture traders, and hotels serving Lolab Valley tourism",
+    marketContext: "a horticulture-trading district known for the scenic Lolab Valley",
+    competitionNote: "Kupwara's traders and hotels can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Baramulla", citySlug: "baramulla", state: "Jammu and Kashmir",
+    localRef1: "Gulmarg ski resort tourism", localRef2: "Baramulla horticulture belt", localRef3: "Baramulla market",
+    businessProfile: "hotels and tour operators serving Gulmarg tourism, and apple orchard traders",
+    marketContext: "home to Gulmarg, one of India's premier ski resorts and a year-round hill-station destination",
+    competitionNote: "Baramulla's hotels and traders reach far more national and international travellers once they build credible, specific online content"
+  },
+  {
+    city: "Ganderbal", citySlug: "ganderbal", state: "Jammu and Kashmir",
+    localRef1: "Sonamarg tourism belt", localRef2: "Ganderbal horticulture trade", localRef3: "Manasbal Lake tourism",
+    businessProfile: "hotels and tour operators serving Sonamarg tourism, and horticulture traders",
+    marketContext: "gateway to Sonamarg, a major Himalayan tourism destination, and home to Manasbal Lake",
+    competitionNote: "Ganderbal's hotels and traders reach far more national travellers once they build credible, specific online content"
+  },
+  {
+    city: "Budgam", citySlug: "budgam", state: "Jammu and Kashmir",
+    localRef1: "Budgam saffron cultivation belt", localRef2: "Yusmarg tourism corridor", localRef3: "Budgam market",
+    businessProfile: "saffron growers and traders, and hotels serving Yusmarg tourism",
+    marketContext: "part of Kashmir's saffron-growing belt, and home to the meadow destination of Yusmarg",
+    competitionNote: "Budgam's growers and hotels reach far more national buyers and travellers once they build credible, specific online content"
+  },
+  {
+    city: "Pulwama", citySlug: "pulwama", state: "Jammu and Kashmir",
+    localRef1: "Pulwama saffron cultivation belt", localRef2: "Pulwama apple orchard trade", localRef3: "Pulwama market",
+    businessProfile: "saffron growers and apple orchard traders",
+    marketContext: "the heart of Kashmir's saffron-growing belt, alongside a genuine apple orchard economy",
+    competitionNote: "Pulwama's growers and traders reach far more national buyers once they build credible, specific online content"
+  },
+  {
+    city: "Shopian", citySlug: "shopian", state: "Jammu and Kashmir",
+    localRef1: "Shopian apple orchard belt", localRef2: "Shopian market", localRef3: "Aharbal waterfall tourism",
+    businessProfile: "apple orchard growers and traders, and hotels serving Aharbal tourism",
+    marketContext: "known as the 'apple bowl of Kashmir' for its dense apple orchards, alongside the Aharbal waterfall",
+    competitionNote: "Shopian's growers and traders reach far more national buyers once they build credible, specific online content"
+  },
+  {
+    city: "Kulgam", citySlug: "kulgam", state: "Jammu and Kashmir",
+    localRef1: "Kulgam apple and walnut orchard belt", localRef2: "Aharbal-adjacent tourism corridor", localRef3: "Kulgam market",
+    businessProfile: "apple and walnut orchard growers and traders",
+    marketContext: "a genuine apple and walnut orchard economy in south Kashmir",
+    competitionNote: "Kulgam's growers and traders can dominate local search results with almost no organised digital competition currently"
+  },
+  {
+    city: "Anantnag", citySlug: "anantnag", state: "Jammu and Kashmir",
+    localRef1: "Pahalgam tourism belt", localRef2: "Anantnag saffron and apple orchard trade", localRef3: "Verinag spring tourism",
+    businessProfile: "hotels and tour operators serving Pahalgam tourism, and saffron and apple orchard traders",
+    marketContext: "home to Pahalgam, one of Kashmir's most visited tourist destinations, alongside a genuine saffron and apple orchard economy",
+    competitionNote: "Anantnag's hotels and traders reach far more national and international travellers once they build credible, specific online content"
+  },
 ];
 
 // ─── Services ─────────────────────────────────────────────────────────────────
