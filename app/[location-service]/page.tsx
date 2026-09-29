@@ -29,12 +29,73 @@ const EXTRA_KEYWORDS: Record<string, string[]> = {
     "Shopify website development", "WordPress website design", "React Next.js website development",
     "custom website development company", "ecommerce website development", "AEO answer engine optimisation",
     "GEO generative engine optimisation", "AI search SEO", "LLM SEO", "website design company",
+    "top 10 website designer", "top website designer", "best website designer", "free website designer",
+    "freelance website designer", "website designer fees", "website designer near me",
+    "top 10 website developer", "affordable website designer", "cheap website designer",
+    "website agency", "web design agency", "website design agency", "website designing company",
+    "website designing company near me", "website designing company with price", "website design company",
+    "website development company", "best website agency", "website developer near me", "hire website developer",
+    "website development company reviews", "website development cost", "website development packages",
+    "website redesign company", "website maintenance company", "ecommerce website developer",
+    "landing page design company", "responsive website design company", "mobile app website developer",
+    "website agency in India", "best website design company", "top 5 website design company",
+    "website designer India", "near me website designer", "best website development company",
+    "website development company in Delhi NCR", "website making company", "website making company near me",
   ],
-  "seo-agency": ["technical SEO agency", "AEO agency", "GEO agency", "AI search optimisation agency"],
-  "meta-ads-agency": ["Facebook ads agency", "Instagram ads agency", "Meta advertising agency"],
-  "automation-agency": ["AI automation agency", "n8n automation agency", "WhatsApp automation agency", "CRM automation agency"],
-  "graphic-design-agency": ["logo design agency", "AI image graphics", "social media creative design"],
-  "ai-reels-video-editing": ["reels editing agency", "video editing agency", "AI video generation", "short form video agency"],
+  "seo-agency": [
+    "technical SEO agency", "AEO agency", "GEO agency", "AI search optimisation agency",
+    "best SEO agency near me", "top 10 SEO company", "top SEO agency", "SEO agency near me",
+    "SEO services near me", "SEO agency near me reviews", "SEO agency contact number", "SEO company fees",
+    "SEO cost per month", "affordable SEO agency", "cheap SEO services", "freelance SEO expert",
+    "best SEO company for small business", "local SEO agency", "SEO agency packages", "SEO consultant near me",
+    "Google ranking agency", "SEO agency reviews", "monthly SEO packages", "SEO expert near me",
+  ],
+  "digital-marketing": [
+    "best digital marketing agency near me", "top 10 digital marketing agency", "digital marketing agency near me",
+    "digital marketing company fees", "digital marketing agency cost", "digital marketing agency for small business",
+    "digital marketing consultant near me", "freelance digital marketer", "affordable digital marketing agency",
+    "digital marketing packages", "full service digital marketing agency", "digital marketing agency reviews",
+    "digital marketing company near me", "best digital marketing company", "digital marketing agency contact number",
+  ],
+  "google-ads": [
+    "best Google Ads agency near me", "top Google Ads company", "Google Ads agency near me",
+    "Google Ads management fees", "PPC agency near me", "Google Ads expert near me", "Google Ads consultant",
+    "affordable Google Ads agency", "Google Ads agency cost", "certified Google Ads agency",
+    "Google Ads agency reviews", "Google Ads management company", "PPC management agency near me",
+  ],
+  "social-media-agency": [
+    "best social media agency near me", "social media marketing agency near me", "social media management company",
+    "Instagram marketing agency near me", "social media agency fees", "social media agency cost",
+    "affordable social media marketing", "freelance social media manager", "social media agency packages",
+    "social media agency reviews", "social media management company near me", "Instagram growth agency",
+  ],
+  "meta-ads-agency": [
+    "Facebook ads agency", "Instagram ads agency", "Meta advertising agency", "meta ad agency near me",
+    "best meta ad agency near me", "best meta ads agency", "meta ads agency near me reviews",
+    "meta ads agency near me contact number", "social media marketing agency near me",
+    "Facebook ads agency near me", "Instagram ads company", "Meta ads management fees", "Meta ads agency cost",
+    "affordable Meta ads agency", "Meta ads expert near me", "Meta ads agency packages", "Meta ads agency in Delhi",
+  ],
+  "automation-agency": [
+    "AI automation agency", "n8n automation agency", "WhatsApp automation agency", "CRM automation agency",
+    "AI automation agency near me", "marketing automation company", "business automation agency",
+    "WhatsApp automation company near me", "CRM automation cost", "chatbot development company",
+    "automation agency fees", "affordable automation services", "n8n developer near me", "Zapier expert",
+    "automation consultant near me", "AI chatbot company", "workflow automation company",
+  ],
+  "graphic-design-agency": [
+    "logo design agency", "AI image graphics", "social media creative design",
+    "graphic design agency near me", "best graphic designer near me", "logo design company near me",
+    "freelance graphic designer", "graphic design fees", "affordable graphic design agency",
+    "graphic design agency cost", "branding agency near me", "graphic design company reviews",
+    "creative design agency", "logo design company", "brand identity design agency",
+  ],
+  "ai-reels-video-editing": [
+    "reels editing agency", "video editing agency", "AI video generation", "short form video agency",
+    "reels editing near me", "video editor near me", "best video editing agency", "freelance video editor",
+    "reels editing cost", "video editing agency fees", "Instagram reels agency", "short video maker near me",
+    "affordable video editing services", "AI video generation agency", "YouTube shorts editing agency",
+  ],
 };
 
 // ─── Per-page metadata ────────────────────────────────────────────────────────
@@ -293,6 +354,10 @@ export default async function LocationServicePage(
   ];
 
   const pageFaqs = [
+    {
+      q: `Who is the best ${svc.name.toLowerCase()} near me in ${loc.city}?`,
+      a: `Mayank Digital Labs is a top-rated ${svc.shortName} agency serving ${loc.city} and the wider ${regionPhrase} area, with a 4.9★ rating from 40+ clients. We reply within 24 hours and start with a free, no-obligation consultation.`,
+    },
     {
       q: `How quickly can I start getting leads from ${svc.name} in ${loc.city}?`,
       a: `Most ${svc.shortName} campaigns show early results in 2 to 4 weeks. Leads grow stronger after 60 to 90 days of steady work.`,
