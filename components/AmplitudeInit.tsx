@@ -5,10 +5,12 @@ import { useEffect } from 'react';
 export function AmplitudeInit() {
   useEffect(() => {
     const init = () => {
-      import('@amplitude/unified').then(({ initAll }) => {
-        initAll('13bc99dd567c6cf22391496448bb1a3d', {
-          analytics: { autocapture: true },
-          sessionReplay: { sampleRate: 0.1 },
+      // Lightweight analytics-only SDK (no session replay recorder) - the
+      // @amplitude/unified package pulled in a full session-replay recording
+      // library that added ~270 KiB, most of it unused, per a Lighthouse audit.
+      import('@amplitude/analytics-browser').then(({ init: initAmplitude }) => {
+        initAmplitude('13bc99dd567c6cf22391496448bb1a3d', {
+          autocapture: true,
         });
       });
     };
