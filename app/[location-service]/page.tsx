@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
-import { locationPages, getLocationPage, locations, locationServices } from "@/data/location-pages";
+import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
 
 // ─── Static params: pre-render all location pages at build time ─────────────────────
@@ -20,7 +20,22 @@ const NCR_CITY_SLUGS = new Set([
   "muzaffarnagar", "rohtak", "panipat", "karnal", "alwar", "bharatpur",
   "sonipat", "hapur", "bulandshahr", "baghpat", "shamli", "jhajjar",
   "rewari", "palwal", "nuh", "bhiwani", "charkhi-dadri", "mahendragarh",
+  ...NOIDA_AREA_CITY_SLUGS,
 ]);
+
+// ─── Broader keyword coverage per service (so more search queries match) ──────
+const EXTRA_KEYWORDS: Record<string, string[]> = {
+  "web-developer": [
+    "Shopify website development", "WordPress website design", "React Next.js website development",
+    "custom website development company", "ecommerce website development", "AEO answer engine optimisation",
+    "GEO generative engine optimisation", "AI search SEO", "LLM SEO", "website design company",
+  ],
+  "seo-agency": ["technical SEO agency", "AEO agency", "GEO agency", "AI search optimisation agency"],
+  "meta-ads-agency": ["Facebook ads agency", "Instagram ads agency", "Meta advertising agency"],
+  "automation-agency": ["AI automation agency", "n8n automation agency", "WhatsApp automation agency", "CRM automation agency"],
+  "graphic-design-agency": ["logo design agency", "AI image graphics", "social media creative design"],
+  "ai-reels-video-editing": ["reels editing agency", "video editing agency", "AI video generation", "short form video agency"],
+};
 
 // ─── Per-page metadata ────────────────────────────────────────────────────────
 export async function generateMetadata(
@@ -42,6 +57,7 @@ export async function generateMetadata(
       `digital marketing ${page.location.city}`,
       "Mayank Digital Labs",
       isNCR ? `${page.service.name} Delhi NCR` : `${page.service.name} ${page.location.state}`,
+      ...(EXTRA_KEYWORDS[page.service.slug]?.map(k => `${k} ${page.location.city}`) ?? []),
     ],
     alternates: { canonical: page.canonicalUrl },
     openGraph: {
@@ -64,11 +80,15 @@ export async function generateMetadata(
 
 // ─── Service colour accents ───────────────────────────────────────────────────
 const serviceAccents: Record<string, string> = {
-  "seo-agency":          "SEO & Organic Growth",
-  "web-developer":       "Web Design & Development",
-  "digital-marketing":   "Full-Stack Digital Marketing",
-  "google-ads":          "Google Ads / PPC",
-  "social-media-agency": "Social Media Marketing",
+  "seo-agency":            "SEO & Organic Growth",
+  "web-developer":         "Web Design & Development",
+  "digital-marketing":     "Full-Stack Digital Marketing",
+  "google-ads":            "Google Ads / PPC",
+  "social-media-agency":   "Social Media Marketing",
+  "meta-ads-agency":       "Meta Ads / Facebook & Instagram",
+  "automation-agency":     "AI & Marketing Automation",
+  "graphic-design-agency": "Graphic Design & Branding",
+  "ai-reels-video-editing":"AI Reels & Video Editing",
 };
 
 // ─── Service features (6 per service) ────────────────────────────────────────
@@ -82,11 +102,11 @@ const serviceFeatures: Record<string, Array<{ title: string; desc: string }>> = 
     { title: "Link Building",         desc: "Earn high-DA backlinks with white-hat outreach - no black-hat shortcuts." },
   ],
   "web-developer": [
-    { title: "Business Websites",     desc: "Clean, fast sites that build trust and generate enquiries from day one." },
+    { title: "Shopify & WordPress",   desc: "Full Shopify and WordPress builds - stores, business sites, and blogs, done right." },
+    { title: "Custom React & Next.js",desc: "Fully custom-coded sites in React and Next.js for businesses that need more than a template." },
     { title: "E-Commerce Stores",     desc: "WooCommerce and Shopify stores optimised for Indian payment gateways." },
-    { title: "Landing Pages",         desc: "High-converting pages built for your Google Ads and Meta campaigns." },
+    { title: "Technical SEO + AEO/GEO",desc: "Full SEO from launch - technical SEO, on-page SEO, AEO and GEO so AI tools cite you too." },
     { title: "Website Redesigns",     desc: "Modernise your existing site without losing any current SEO equity." },
-    { title: "SEO-Ready Architecture",desc: "Every site is structured for Google from launch - fast, clean, and crawlable." },
     { title: "Maintenance & Support", desc: "Ongoing hosting, security updates, and post-launch technical support." },
   ],
   "digital-marketing": [
@@ -113,15 +133,51 @@ const serviceFeatures: Record<string, Array<{ title: string; desc: string }>> = 
     { title: "Paid Social Campaigns", desc: "Meta Ads reaching your ideal customer profile with proven creative." },
     { title: "Performance Reporting", desc: "Monthly reports on reach, engagement, followers, leads, and sales." },
   ],
+  "meta-ads-agency": [
+    { title: "Audience Research",     desc: "Precise targeting built from your actual buyer profile, not guesswork." },
+    { title: "Creative Ad Design",    desc: "Scroll-stopping static, carousel, and video ad creative that converts." },
+    { title: "Pixel & CAPI Setup",    desc: "Accurate conversion tracking with Meta Pixel and Conversions API." },
+    { title: "Instagram & Facebook Ads", desc: "Campaigns across Feed, Stories, and Reels placements." },
+    { title: "A/B Testing",           desc: "Continuous creative and audience testing to lower your cost per lead." },
+    { title: "ROAS Reporting",        desc: "Clear monthly reports tied to spend, leads, and return on ad spend." },
+  ],
+  "automation-agency": [
+    { title: "n8n & Zapier Workflows",desc: "Custom automation workflows that connect your tools and eliminate manual work." },
+    { title: "AI Chatbots",           desc: "AI-powered chatbots that qualify leads and answer FAQs around the clock." },
+    { title: "CRM Integration",       desc: "Zoho, Salesforce, and HubSpot setup with automated lead routing." },
+    { title: "WhatsApp Automation",   desc: "Automated WhatsApp follow-ups, reminders, and order updates." },
+    { title: "Email Sequences",       desc: "Automated nurture sequences that convert leads without manual effort." },
+    { title: "Reporting Dashboards",  desc: "Automated reports so you see performance without chasing spreadsheets." },
+  ],
+  "graphic-design-agency": [
+    { title: "Logo & Brand Identity", desc: "A distinct visual identity that makes your business instantly recognisable." },
+    { title: "Social Media Creatives",desc: "On-brand posts, carousels, and story templates ready to publish." },
+    { title: "AI Image Graphics",     desc: "AI-assisted image graphics produced fast without losing brand quality." },
+    { title: "Packaging Design",      desc: "Product packaging and label design that stands out on the shelf." },
+    { title: "Print & Digital Collateral", desc: "Brochures, business cards, banners, and presentation decks." },
+    { title: "Brand Guidelines",      desc: "A clear style guide so every future design stays on-brand." },
+  ],
+  "ai-reels-video-editing": [
+    { title: "AI-Assisted Reels",     desc: "AI-generated and AI-edited reels produced faster than manual editing." },
+    { title: "Short-Form Video Editing", desc: "Fast-turnaround editing for Instagram Reels and YouTube Shorts." },
+    { title: "Motion Graphics",       desc: "Animated text, transitions, and overlays that boost watch time." },
+    { title: "Trend-Based Content",   desc: "Reels built around current trends and audio for maximum reach." },
+    { title: "Captions & Subtitles",  desc: "Auto-generated, on-brand captions for silent, mobile-first viewing." },
+    { title: "Content Calendar",      desc: "A steady publishing schedule so your reels post consistently." },
+  ],
 };
 
 // ─── Results per service ──────────────────────────────────────────────────────
 const serviceResults: Record<string, Array<{ metric: string; label: string }>> = {
-  "seo-agency":          [{ metric: "+250%", label: "Organic traffic" }, { metric: "3–6 mo", label: "To page 1" }, { metric: "40+", label: "Happy clients" }, { metric: "4.9★", label: "Rating" }],
-  "web-developer":       [{ metric: "<2s",   label: "Page load" },       { metric: "100%",   label: "Mobile" },    { metric: "3–4wk", label: "Delivery" },   { metric: "4.9★", label: "Rating" }],
-  "digital-marketing":   [{ metric: "+180%", label: "Lead volume" },     { metric: "-40%",   label: "Cost/lead" }, { metric: "40+",   label: "Clients" },    { metric: "4.9★", label: "Rating" }],
-  "google-ads":          [{ metric: "Day 1", label: "Leads start" },     { metric: "3–5×",   label: "ROAS" },      { metric: "-35%",  label: "Avg. CPC" },   { metric: "4.9★", label: "Rating" }],
-  "social-media-agency": [{ metric: "3–5×",  label: "Engagement" },      { metric: "+120%",  label: "Followers" }, { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
+  "seo-agency":            [{ metric: "+250%", label: "Organic traffic" }, { metric: "3–6 mo", label: "To page 1" }, { metric: "40+", label: "Happy clients" }, { metric: "4.9★", label: "Rating" }],
+  "web-developer":         [{ metric: "<2s",   label: "Page load" },       { metric: "100%",   label: "Mobile" },    { metric: "3–4wk", label: "Delivery" },   { metric: "4.9★", label: "Rating" }],
+  "digital-marketing":     [{ metric: "+180%", label: "Lead volume" },     { metric: "-40%",   label: "Cost/lead" }, { metric: "40+",   label: "Clients" },    { metric: "4.9★", label: "Rating" }],
+  "google-ads":            [{ metric: "Day 1", label: "Leads start" },     { metric: "3–5×",   label: "ROAS" },      { metric: "-35%",  label: "Avg. CPC" },   { metric: "4.9★", label: "Rating" }],
+  "social-media-agency":   [{ metric: "3–5×",  label: "Engagement" },      { metric: "+120%",  label: "Followers" }, { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
+  "meta-ads-agency":       [{ metric: "3–5×",  label: "ROAS" },            { metric: "-30%",   label: "Cost/lead" }, { metric: "48hrs", label: "To launch" },  { metric: "4.9★", label: "Rating" }],
+  "automation-agency":     [{ metric: "10+hrs",label: "Saved/week" },      { metric: "24/7",   label: "Lead capture" }, { metric: "2–3wk", label: "Setup time" }, { metric: "4.9★", label: "Rating" }],
+  "graphic-design-agency": [{ metric: "48hrs", label: "Turnaround" },      { metric: "100%",   label: "Brand-fit" },    { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
+  "ai-reels-video-editing":[{ metric: "24–48hrs", label: "Turnaround" },   { metric: "3–5×",   label: "Watch time" },   { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
 };
 
 // ─── Body content ─────────────────────────────────────────────────────────────
@@ -137,10 +193,10 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
     ),
     "web-developer": (
       <>
-        <p>Your website works 24 hours a day. It is your best sales tool. In {cityName}'s {marketContext}, businesses near {localRef1} and {localRef2} win online before rivals get a chance. If your site is slow or old, you lose sales every day. We build <strong>fast, clean websites for {cityName} businesses</strong> that turn visits into leads.</p>
-        <p>Our process is clear. We start with a call to learn your goals. Then we show you designs for your sign-off. Then we build, test on all devices, and launch. Most sites go live in 3 to 4 weeks. Every site is mobile-first, fast, and set up for Google from day one. You also get 30 days of support after launch.</p>
+        <p>Your website works 24 hours a day. It is your best sales tool. In {cityName}'s {marketContext}, businesses near {localRef1} and {localRef2} win online before rivals get a chance. If your site is slow or old, you lose sales every day. We are a <strong>website development company for {cityName} businesses</strong> that builds on Shopify, WordPress, or fully custom React and Next.js code, whichever platform actually fits your business.</p>
+        <p>Our process is clear. We start with a call to learn your goals and pick the right platform - Shopify for a store, WordPress for content-heavy sites, or custom React/Next.js when you need full control and speed. Then we show you designs for your sign-off, build, test on all devices, and launch. Most sites go live in 3 to 4 weeks. Every site ships with full-spectrum SEO built in from day one - technical SEO, on-page SEO, AEO (answer engine optimisation), and GEO (generative engine optimisation) - so you show up on Google and get cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.</p>
         <p>We design the site around who actually buys from you. For {businessProfile}, that usually means a homepage that answers a buyer's first three questions in seconds, clear service pages, and a contact form that is impossible to miss - whether your customer is browsing near {localRef3} or comparing you to a rival across {cityName}.</p>
-        <p>{competitionNote}. A good website is the base for all your digital work. Whether you are near {localRef3} or across {cityName}, let us build yours right.</p>
+        <p>{competitionNote}. A good website is the base for all your digital work - SEO, Google Ads, Meta Ads, and automation all convert better on a site built right. Whether you are near {localRef3} or across {cityName}, let us build yours right.</p>
       </>
     ),
     "digital-marketing": (
@@ -167,6 +223,38 @@ function getBodyParagraphs(slug: string, cityName: string, localRef1: string, lo
         <p>Every client gets one account manager, a monthly content plan for sign-off before posting, and a report tied to real results. New brand near {localRef3} building from scratch, or old brand with a stale feed - we build the social plan that fits your goals and budget.</p>
       </>
     ),
+    "meta-ads-agency": (
+      <>
+        <p>Facebook and Instagram put your business in front of exactly the people who are likely to buy - if the targeting and creative are right. {cityName} is {marketContext}, and {businessProfile} near {localRef1} and {localRef2} are increasingly won on Meta before a buyer ever searches on Google. We run <strong>Meta Ads for {cityName} businesses</strong> that want real return on every rupee spent.</p>
+        <p>We start with your actual buyer profile, not a generic audience preset. We set up Meta Pixel and Conversions API properly from day one so every rupee of spend is tracked back to a real lead or sale - not just a click. {competitionNote}, so campaigns that look good on paper but do not convert get cut fast.</p>
+        <p>For {businessProfile}, creative decides most of your result. A carousel that works for a business near {localRef1} often falls flat for one near {localRef3} - so we test multiple ad formats, hooks, and offers before scaling spend on what actually works for your {cityName} audience.</p>
+        <p>You get a monthly report on spend, leads, cost per lead, and ROAS - in plain language. We can have your first Meta Ads campaign live within 48 hours.</p>
+      </>
+    ),
+    "automation-agency": (
+      <>
+        <p>Every lead you do not follow up with in minutes is a lead you are about to lose to a competitor. {businessProfile} in {cityName} lose hours every week to manual data entry, repeated WhatsApp replies, and follow-ups that fall through the cracks. We build <strong>AI and marketing automation for {cityName} businesses</strong> that removes that manual work entirely.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}, and the businesses that respond to a lead first usually win it. We build automated workflows using n8n and Zapier that connect your website, WhatsApp, CRM, and ad accounts, so a new lead near {localRef1} gets an instant reply and a human follow-up task - automatically, every time.</p>
+        <p>For {businessProfile}, the highest-impact automations are usually lead routing, WhatsApp follow-up sequences, and CRM setup in Zoho or Salesforce. We map your actual workflow first - what happens when a lead comes in near {localRef3} - then automate the repetitive parts and leave the judgment calls to your team.</p>
+        <p>Most automation systems go live in 2 to 3 weeks. You get a dashboard showing exactly what is running and what it is saving you, whether your business operates near {localRef1} or across {cityName}.</p>
+      </>
+    ),
+    "graphic-design-agency": (
+      <>
+        <p>Buyers judge your business by how it looks online before they ever speak to you. {businessProfile} in {cityName} lose credibility fast with inconsistent logos, mismatched colours, and generic stock graphics. We are a <strong>graphic design agency for {cityName} businesses</strong> that builds a visual identity people actually trust.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}, so a scroll-stopping creative near {localRef1} needs to look different from what works near {localRef3} - we design around your actual audience, not a generic template pack.</p>
+        <p>For {businessProfile}, we cover the full visual stack - logo and brand identity, social media creatives, packaging, and print collateral - plus AI-assisted image graphics for when you need high volume fast without losing quality. Every asset follows one brand guideline so your business looks the same whether someone finds you near {localRef2} or on Instagram.</p>
+        <p>Most creative requests turn around in 48 hours. You get a shared brand guideline document so every future design - yours or ours - stays on-brand, across {cityName} and beyond.</p>
+      </>
+    ),
+    "ai-reels-video-editing": (
+      <>
+        <p>Reels are how most people in {cityName} discover new businesses now - not search, not ads, just their Instagram and YouTube feed. {businessProfile} that post reels consistently near {localRef1} and {localRef2} build reach that ads alone cannot buy. We produce <strong>AI reels and short-form video editing for {cityName} businesses</strong> that want to show up in the feed every week.</p>
+        <p>{cityName} is {marketContext}. {competitionNote}, so we use AI-assisted generation and editing to keep your reel output consistent without needing an in-house video team. Every reel gets motion graphics, on-brand captions, and trend-aware audio so it performs, not just publishes.</p>
+        <p>For {businessProfile}, the reels that actually convert usually mix behind-the-scenes content, customer proof, and quick tips relevant to buyers near {localRef3} - we build your content calendar around what your specific {cityName} audience actually watches to the end, not generic viral templates.</p>
+        <p>Most reels turn around in 24 to 48 hours. You get a steady publishing calendar so your feed never goes quiet, whether you are building a following near {localRef1} or across {cityName}.</p>
+      </>
+    ),
   };
   return paragraphs[slug] ?? <p>Professional digital services for businesses in {cityName}. Contact us for a free consultation.</p>;
 }
@@ -187,12 +275,21 @@ export default async function LocationServicePage(
   const isNCR    = NCR_CITY_SLUGS.has(loc.citySlug);
   const regionPhrase = isNCR ? "Delhi NCR" : loc.state;
 
-  // Related pages: 2 same-service different cities + 1 same-city different service
-  const otherCities   = locations.filter(l => l.citySlug !== loc.citySlug).slice(0, 2);
-  const otherService  = locationServices.find(s => s.slug !== svc.slug)!;
-  const relatedPages  = [
-    ...otherCities.map(c => ({ slug: `${svc.slug}-${c.citySlug}`,     label: `${svc.name} in ${c.city}`,     city: c.city })),
-    { slug: `${otherService.slug}-${loc.citySlug}`, label: `${otherService.name} in ${loc.city}`, city: loc.city },
+  // Related pages: 2 same-service different cities + 1 same-city different service.
+  // Derived from locationPages itself (not the raw locations/services lists) so a
+  // Noida-only service (e.g. Meta Ads) never links to a city that doesn't have it.
+  const citiesWithThisService = locationPages
+    .filter(p => p.service.slug === svc.slug && p.location.citySlug !== loc.citySlug)
+    .map(p => p.location)
+    .slice(0, 2);
+  const otherServicePageForCity = locationPages.find(
+    p => p.location.citySlug === loc.citySlug && p.service.slug !== svc.slug
+  );
+  const relatedPages = [
+    ...citiesWithThisService.map(c => ({ slug: `${svc.slug}-${c.citySlug}`, label: `${svc.name} in ${c.city}`, city: c.city })),
+    ...(otherServicePageForCity
+      ? [{ slug: otherServicePageForCity.slug, label: `${otherServicePageForCity.service.name} in ${loc.city}`, city: loc.city }]
+      : []),
   ];
 
   const pageFaqs = [
