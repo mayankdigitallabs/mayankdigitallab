@@ -819,10 +819,10 @@ Sorted by total district count (biggest gaps first).
 | Rajasthan | 12 unique blog districts + 32 landing-page-only | 41 | Blogs: Jodhpur, Kota, Bikaner, Ajmer, Udaipur, Bhilwara, Alwar*, Sikar, Bharatpur*, Pali, Jaipur, Sawai Madhopur* (*also has a landing page). Landing-page-only: Jaisalmer, Chittorgarh, Sawai Madhopur, Barmer, Nagaur, Bundi, Dholpur, Karauli, Dausa, Churu, Jhunjhunu, Sirohi, Banswara, Dungarpur, Pratapgarh, Rajsamand, Jalore, Sri Ganganagar, Hanumangarh, Tonk (2026-09-26 batch) + Beawar, Didwana-Kuchaman, Deeg, Khairthal-Tijara, Kotputli-Behror, Balotra, Phalodi, Baran, Jhalawar, Salumbar (2026-09-28 batch, after Rajasthan's Dec 2024 district count settled at 41). ✅ **100% covered.** |
 | Bihar | 8 blogs + 30 landing-page-only | 38 | ✅ **100% covered.** Blogs: Patna, Gaya, Muzaffarpur, Bhagalpur, Darbhanga, Purnia, Begusarai, Arrah (Bhojpur). Landing-page-only: Aurangabad (`aurangabad-bihar`, added 2026-09-27), Nalanda, Munger, Rohtas, Saran, Vaishali, East Champaran, West Champaran, Madhubani, Samastipur, Katihar, Kishanganj, Saharsa, Supaul, Madhepura, Khagaria, Buxar, Jamui, Banka, Siwan, Sitamarhi, Araria, Arwal, Gopalganj, Jehanabad, Kaimur, Lakhisarai, Nawada, Sheikhpura, Sheohar (two 2026-09-26 batches). |
 | Tamil Nadu | 11 blogs + 27 landing-page-only | 38 | ✅ **100% covered.** Blogs: Chennai, Coimbatore, Madurai, Salem, Trichy, Tirunelveli, Tiruppur, Erode, Vellore, Thanjavur, Hosur (Krishnagiri). Landing-page-only: Ariyalur, Chengalpattu, Cuddalore, Dharmapuri, Dindigul, Kallakurichi, Kancheepuram, Kanyakumari, Karur, Mayiladuthurai, Nagapattinam, Namakkal, Nilgiris, Perambalur, Pudukkottai, Ramanathapuram, Ranipet, Sivaganga, Tenkasi, Theni, Thoothukudi, Tirupathur, Tiruvallur, Tiruvannamalai, Tiruvarur, Viluppuram, Virudhunagar (2026-09-27 batch). |
-| Assam | 5 blogs + 20 landing-page-only | 35 | Blogs: Guwahati, Silchar, Dibrugarh, Jorhat, Tezpur. Landing-page-only: Tinsukia, Nagaon, Golaghat, Sivasagar, Karimganj, Kokrajhar, Dhubri, Barpeta, Nalbari, Goalpara, Bongaigaon, Lakhimpur, Dhemaji, Morigaon, Majuli, Hailakandi, Biswanath, Charaideo, Udalguri, Baksa (2026-09-26 batch). **10 districts still uncovered.** |
+| Assam | 5 blogs + 30 landing-page-only | 35 | ✅ **100% covered.** Blogs: Guwahati, Silchar, Dibrugarh, Jorhat, Tezpur. Landing-page-only: Tinsukia, Nagaon, Golaghat, Sivasagar, Karimganj, Kokrajhar, Dhubri, Barpeta, Nalbari, Goalpara, Bongaigaon, Lakhimpur, Dhemaji, Morigaon, Majuli, Hailakandi, Biswanath, Charaideo, Udalguri, Baksa (2026-09-26 batch) + Kamrup, Darrang, Chirang, Dima Hasao, Hojai, Karbi Anglong, West Karbi Anglong, South Salmara-Mankachar, Bajali, Tamulpur (2026-09-29 gap-closing batch). |
 | Maharashtra | 11 blog districts + 24 landing-page-only | 36 | ✅ **100% covered.** Blogs: Mumbai (also covers Mumbai Suburban), Pune, Nagpur, Nashik, Aurangabad, Solapur, Amravati, Kolhapur, Akola, Dhule, Jalgaon (plus a Navi Mumbai city blog). Landing-page-only: all 24 other districts (2026-09-27 batch, see **Maharashtra landing page coverage**). |
 | Gujarat | 11 blogs + 22 landing-page-only | 33 | ✅ **100% covered.** Blogs: Ahmedabad, Surat, Vadodara, Rajkot, Bhavnagar, Jamnagar, Junagadh, Gandhinagar, Anand, Morbi, Bharuch. Landing-page-only: all 22 other districts (2026-09-27 batch, see **Gujarat landing page coverage**). |
-| Chhattisgarh | 4 unique blog districts + 20 landing-page-only | 33 | Blogs: Raipur, Bilaspur, Durg (Bhilai is the same district), Korba. Landing-page-only: Rajnandgaon, Jagdalpur, Ambikapur, Dhamtari, Mahasamund, Janjgir-Champa, Kabirdham, Korea, Balrampur, Raigarh, Jashpur, Mungeli, Dantewada, Gariaband, Balod, Bemetara, Baloda Bazar, Kanker, Kondagaon, Surajpur (2026-09-26 batch). **9 districts still uncovered.** |
+| Chhattisgarh | 4 unique blog districts + 29 landing-page-only | 33 | ✅ **100% covered.** Blogs: Raipur, Bilaspur, Durg (Bhilai is the same district), Korba. Landing-page-only: Rajnandgaon, Jagdalpur, Ambikapur, Dhamtari, Mahasamund, Janjgir-Champa, Kabirdham, Korea, Balrampur, Raigarh, Jashpur, Mungeli, Dantewada, Gariaband, Balod, Bemetara, Baloda Bazar, Kanker, Kondagaon, Surajpur (2026-09-26 batch) + Bijapur, Narayanpur, Sukma, Gaurela-Pendra-Marwahi, Manendragarh-Chirmiri-Bharatpur, Mohla-Manpur-Ambagarh Chowki, Sarangarh-Bilaigarh, Khairagarh-Chhuikhadan-Gandai, Shakti (2026-09-29 gap-closing batch; Bijapur/Narayanpur/Sukma content kept strictly to forest-produce/agri-trade, no security framing). |
 | Telangana | 4 blogs + 29 landing-page-only | 33 | ✅ **100% covered.** Blogs: Hyderabad, Warangal, Karimnagar, Nizamabad. Landing-page-only: all 29 other districts (2026-09-27 batch, see **Telangana landing page coverage**). |
 | Karnataka | 10 unique blog districts + 21 landing-page-only | 31 | ✅ **100% covered.** Blogs: Bangalore, Mysore, Hubli+Dharwad (same district), Mangalore, Belgaum, Davangere, Bellary, Shimoga, Tumkur, Udupi. Landing-page-only: Bagalkot, Bengaluru Rural, Bidar, Chamarajanagar, Chikkaballapur, Chikkamagaluru, Chitradurga, Gadag, Hassan, Haveri, Kalaburagi, Kodagu, Kolar, Koppal, Mandya, Raichur, Ramanagara, Uttara Kannada, Vijayapura, Yadgir, Vijayanagara (2026-09-28 batch). |
 | Odisha | 5 blogs + 25 landing-page-only | 30 | ✅ **100% covered.** Blogs: Bhubaneswar, Cuttack, Rourkela, Brahmapur, Sambalpur. Landing-page-only: all 25 other districts (2026-09-27 batch, see **Odisha landing page coverage**). |
@@ -831,44 +831,60 @@ Sorted by total district count (biggest gaps first).
 | Jharkhand | 9 blogs + 15 landing-page-only | 24 | ✅ **100% covered.** Blogs: Dhanbad, Hazaribagh, Deoghar, Giridih, Ranchi, Jamshedpur, Bokaro, Gumla, Lohardaga. Landing-page-only: Chatra, Dumka, Garhwa, Godda, Jamtara, Khunti, Koderma, Latehar, Pakur, Palamu, Ramgarh, Sahebganj, Seraikela-Kharsawan, Simdega, West Singhbhum (2026-09-26 batch). |
 | West Bengal | 5 unique blog districts + 18 landing-page-only | 23 | Blogs: Kolkata, Darjeeling (Siliguri), Howrah, Paschim Medinipur (Kharagpur), Paschim Bardhaman (Asansol + Durgapur — same district). Landing-page-only: Alipurduar, Bankura, Birbhum, Cooch Behar, Dakshin Dinajpur, Hooghly, Jalpaiguri, Jhargram, Kalimpong, Malda, Murshidabad, Nadia, North 24 Parganas, Purba Bardhaman, Purba Medinipur, Purulia, South 24 Parganas, Uttar Dinajpur (2026-09-28 batch). ✅ **100% covered** (of current 23 districts; 5 more announced in the June 2026 budget remain unnotified). |
 | Punjab | 7 unique blog districts + 16 landing-page-only | 23 | Blogs: Amritsar, Ludhiana, Jalandhar, Patiala, Bathinda, Mohali (SAS Nagar), Pathankot (Chandigarh's blog doesn't count — separate UT, not a Punjab district). Landing-page-only: Barnala, Faridkot, Fatehgarh Sahib, Fazilka, Ferozepur, Gurdaspur, Hoshiarpur, Kapurthala, Malerkotla, Mansa, Moga, Rupnagar, Sangrur, Shaheed Bhagat Singh Nagar, Sri Muktsar Sahib, Tarn Taran (2026-09-28 batch). ✅ **100% covered.** |
-| Haryana | 5 | 22 | Faridabad, Hisar, Rohtak, Panipat, Karnal — plus 10 more Haryana districts now have an NCR landing page only (Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram, Faridabad already counted) |
+| Haryana | 5 blogs + 21 landing-page-only | 22 | ✅ **100% covered.** Blogs: Faridabad, Hisar, Rohtak, Panipat, Karnal. Landing-page-only: Sonipat, Jhajjar, Rewari, Palwal, Nuh, Bhiwani, Charkhi Dadri, Mahendragarh, Gurugram (NCR batch) + Ambala, Panchkula, Yamunanagar, Kurukshetra, Sirsa, Fatehabad, Jind, Kaithal (2026-09-29 gap-closing batch). |
 | Delhi | 11 official districts + 5 commercial sub-areas (landing-page-only) | 11 | ✅ **100% covered (2026-09-28).** Official districts: Central, East, New Delhi, North, North East, North West, Shahdara, South, South East, South West, West - all added with distinct local landmarks from the sub-area pages to avoid overlap. Plus the original 5 commercial sub-areas from the NCR batch: Delhi (city), Dwarka, Rohini, Saket, Lajpat Nagar (+ Indirapuram, technically in Ghaziabad, listed under UP). |
 | Jammu and Kashmir | 2 unique blog districts + 18 landing-page-only | 20 | Blogs: Srinagar, Jammu (Katra/Gulmarg/Pahalgam blogs are town-level, inside Reasi/Baramulla/Anantnag districts, not district-level coverage on their own — same conflation class as Delhi's sub-areas). Landing-page-only: Samba, Kathua, Udhampur, Kishtwar, Doda, Ramban, Reasi, Rajouri, Poonch, Bandipora, Kupwara, Baramulla, Ganderbal, Budgam, Pulwama, Shopian, Kulgam, Anantnag (2026-09-29 batch). ✅ **100% covered.** |
-| Manipur | 5 | 16 | Imphal, Thoubal, Bishnupur, Kakching, Ukhrul |
+| Manipur | 5 blogs + 13 landing-page-only | 16 | ✅ **100% covered.** Blogs: Imphal, Thoubal, Bishnupur, Kakching, Ukhrul. Landing-page-only: Imphal East, Thoubal, Kakching (also has landing pages with distinct local context), Jiribam, Tengnoupal, Chandel, Churachandpur, Kangpokpi, Senapati, Tamenglong, Noney, Pherzawl, Kamjong (2026-09-29 gap-closing batch; Churachandpur/Kangpokpi/Senapati content kept strictly to agri-trade/handicraft, no ethnic-conflict framing). |
 | Nagaland | 5 blogs + 11 landing-page-only | 16 | ✅ **100% covered.** Blogs: Kohima, Dimapur, Mokokchung, Wokha, Tuensang. Landing-page-only: Zunheboto, Phek, Kiphire, Longleng, Peren, Mon, Noklak, Chumukedima, Niuland, Shamator, Tseminyu (2026-09-26 batch). |
-| Uttarakhand | 6 | 13 | Nainital, Haldwani, Roorkee, Rudrapur, Mussoorie, Almora |
-| Kerala | 10 | 14 | Kochi, Thiruvananthapuram, Kozhikode, Thrissur, Kollam, Alappuzha, Palakkad, Malappuram, Kannur, Kasaragod |
-| Himachal Pradesh | 4 | 12 | Dharamsala, Kullu, Mandi, Solan |
-| Meghalaya | 5 | 12 | Shillong, Tura, Jowai, Nongpoh, Williamnagar |
-| Mizoram | 5 | 11 | Aizawl, Lunglei, Champhai, Kolasib, Serchhip |
-| Ladakh | 5 | 7 | Leh, Kargil, Diskit, Padum, Hanle |
-| Tripura | 5 | 8 | Agartala, Udaipur (Tripura), Dharmanagar, Kailashahar, Belonia |
-| Sikkim | 5 | 6 | Gangtok, Namchi, Pelling, Gyalshing, Mangan |
-| Puducherry | 1 | 4 | Puducherry |
-| Andaman and Nicobar Islands | 1 | 3 | Port Blair |
-| Dadra and Nagar Haveli and Daman and Diu | 2 | 3 | Silvassa, Daman |
-| Goa | 5 | 2 | Panaji, Margao, Mapusa, Vasco da Gama, Ponda |
-| Lakshadweep | 1 | 1 | Kavaratti |
+| Uttarakhand | 6 blogs + 8 landing-page-only | 13 | ✅ **100% covered.** Blogs: Nainital, Haldwani (same district as Nainital), Roorkee (Haridwar), Rudrapur (Udham Singh Nagar), Mussoorie (Dehradun), Almora. Landing-page-only: Uttarkashi, Chamoli, Pauri Garhwal, Rudraprayag, Tehri Garhwal, Pithoragarh, Champawat, Bageshwar (2026-09-29 gap-closing batch). |
+| Kerala | 10 blogs + 4 landing-page-only | 14 | ✅ **100% covered.** Blogs: Kochi, Thiruvananthapuram, Kozhikode, Thrissur, Kollam, Alappuzha, Palakkad, Malappuram, Kannur, Kasaragod. Landing-page-only: Kottayam, Idukki, Pathanamthitta, Wayanad (2026-09-29 gap-closing batch). |
+| Himachal Pradesh | 4 blogs + 8 landing-page-only | 12 | ✅ **100% covered.** Blogs: Dharamsala (Kangra), Kullu, Mandi, Solan. Landing-page-only: Shimla, Kangra, Solan (also has a landing page), Mandi, Una, Bilaspur, Hamirpur, Chamba, Sirmaur, Kinnaur, Lahaul and Spiti (2026-09-29 gap-closing batch). |
+| Meghalaya | 5 blogs + 7 landing-page-only | 12 | ✅ **100% covered.** Blogs: Shillong, Tura, Jowai, Nongpoh, Williamnagar. Landing-page-only: West Khasi Hills, South West Khasi Hills, Eastern West Khasi Hills, East Jaintia Hills, North Garo Hills, South Garo Hills, South West Garo Hills (2026-09-29 gap-closing batch). |
+| Mizoram | 5 blogs + 6 landing-page-only | 11 | ✅ **100% covered.** Blogs: Aizawl, Lunglei, Champhai, Kolasib, Serchhip. Landing-page-only: Saiha, Lawngtlai, Mamit, Khawzawl, Hnahthial, Saitual (2026-09-29 gap-closing batch). |
+| Ladakh | 5 blogs + 2 landing-page-only | 7 | ✅ **100% covered.** Blogs: Leh, Kargil, Diskit (Nubra), Padum (Zanskar), Hanle (Changthang). Landing-page-only: Sham, Drass (2026-09-29 gap-closing batch; Drass content kept strictly to tourism/homestay, no border/security framing). |
+| Tripura | 5 blogs + 3 landing-page-only | 8 | ✅ **100% covered.** Blogs: Agartala (West Tripura), Udaipur (Gomati), Dharmanagar (North Tripura), Kailashahar (Unakoti), Belonia (South Tripura). Landing-page-only: Dhalai, Khowai, Sepahijala (2026-09-29 gap-closing batch). |
+| Sikkim | 5 blogs + 2 landing-page-only | 6 | ✅ **100% covered.** Blogs: Gangtok, Namchi, Pelling (same district as Gyalshing), Gyalshing, Mangan. Landing-page-only: Soreng, Pakyong (2026-09-29 gap-closing batch). |
+| Puducherry | 1 blog + 3 landing-page-only | 4 | ✅ **100% covered.** Blogs: Puducherry. Landing-page-only: Karaikal, Mahe, Yanam (2026-09-29 gap-closing batch). |
+| Andaman and Nicobar Islands | 1 blog + 2 landing-page-only | 3 | ✅ **100% covered.** Blogs: Port Blair (South Andaman). Landing-page-only: North and Middle Andaman, Nicobar (2026-09-29 gap-closing batch). |
+| Dadra and Nagar Haveli and Daman and Diu | 2 blogs + 1 landing-page-only | 3 | ✅ **100% covered.** Blogs: Silvassa, Daman. Landing-page-only: Diu (2026-09-29 gap-closing batch). |
+| Goa | 5 | 2 | ✅ **100% covered** (5 town-level blogs already exceed the 2 official districts). Panaji, Margao, Mapusa, Vasco da Gama, Ponda. |
+| Lakshadweep | 1 | 1 | ✅ **100% covered.** Kavaratti. |
+
+**Every Indian state and UT is now 100% district-covered as of 2026-09-29.**
 
 ---
 
-## Biggest remaining gaps (prioritize here first)
+## Nationwide gap-closing batch (2026-09-29)
 
-By absolute number of uncovered districts (blog + landing page combined):
+Final batch covering the last 15 states/UTs that still had uncovered
+districts: Dadra and Nagar Haveli and Daman and Diu, Sikkim, Andaman and
+Nicobar Islands, Ladakh, Puducherry, Tripura, Kerala, Mizoram, Meghalaya,
+Uttarakhand, Haryana, Himachal Pradesh, Chhattisgarh, Assam, Manipur (in
+that order). 89 new `locations` entries added (532 → 621), all official
+district counts re-verified against current (2025/26) sources before
+building, since several had changed from commonly-cited older figures
+(Rajasthan 41 not 55, Meghalaya's 12th district Eastern West Khasi Hills,
+Ladakh's 7 post-2025 districts, Assam's 4 newest districts Bajali/
+Tamulpur/etc., Chhattisgarh's 5 newest 2022 districts, Manipur's
+post-2016 16-district structure).
 
-1. **Manipur** — 11 uncovered (5/16 done, blog only)
-2. **Assam** — 10 uncovered (25/35 done - see **Assam landing page coverage** above)
-3. **Chhattisgarh** — 9 uncovered (24/33 done - see **Chhattisgarh landing page coverage** above)
-4. **Himachal Pradesh** — 8 uncovered (4/12 done, blog only)
-5. **Haryana** — ~7 uncovered (5 blog + 10 NCR landing-page districts of 22)
-6. **Uttarakhand** — 7, **Meghalaya** — 7, **Mizoram** — 6, **Kerala** — 4, **Tripura** — 3, **Puducherry** — 3, **Ladakh** — 2, **Andaman & Nicobar** — 2, **Sikkim** — 1, **DNH & Daman Diu** — 1
+Sensitive-content rule applied: Chhattisgarh's Bijapur/Narayanpur/Sukma
+(Naxal-affected belt), Manipur's Churachandpur/Kangpokpi/Senapati
+(2023-24 ethnic conflict districts), and Ladakh's Drass (military-
+sensitive border town) all use business/agriculture/tourism-only framing,
+no political/territorial/security content, consistent with how Chhattisgarh's
+Balrampur, Punjab's border districts, and all of J&K were handled earlier.
+
+Total locations: 621. Total landing pages: 621 × 9 services − 3 dedicated-page
+exclusions = 5,586, plus 4 standalone Gurugram/Saket dedicated pages = 5,590
+live URLs once deployed.
 
 Note: blog-only counts for states not yet given a landing-page batch come
 from this doc's state table and have been stale before (Bihar,
 Jharkhand). Re-verify against `data/blogs.ts` slugs before each batch.
 
-**Fully covered (100% of districts):** Nagaland (16/16), Bihar (38/38),
-Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36), Gujarat (33/33), Uttar Pradesh (75/75), Arunachal Pradesh (26/26), Karnataka (31/31), Delhi (11/11 official districts), Rajasthan (41/41), Andhra Pradesh (26/26), West Bengal (23/23 current districts), Punjab (23/23), Jammu and Kashmir (20/20) — see their respective
+**Fully covered (100% of districts) — every state and UT in India:** Nagaland (16/16), Bihar (38/38),
+Jharkhand (24/24), Madhya Pradesh (55/55), Tamil Nadu (38/38), Telangana (33/33), Odisha (30/30), Maharashtra (36/36), Gujarat (33/33), Uttar Pradesh (75/75), Arunachal Pradesh (26/26), Karnataka (31/31), Delhi (11/11 official districts), Rajasthan (41/41), Andhra Pradesh (26/26), West Bengal (23/23 current districts), Punjab (23/23), Jammu and Kashmir (20/20), Assam (35/35), Chhattisgarh (33/33), Haryana (22/22), Manipur (16/16), Uttarakhand (13/13), Kerala (14/14), Himachal Pradesh (12/12), Meghalaya (12/12), Mizoram (11/11), Ladakh (7/7), Tripura (8/8), Sikkim (6/6), Puducherry (4/4), Andaman and Nicobar Islands (3/3), Dadra and Nagar Haveli and Daman and Diu (3/3), Goa (2/2), Lakshadweep (1/1) — see their respective
 sections above.
 
 ---
