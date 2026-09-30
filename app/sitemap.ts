@@ -24,6 +24,7 @@ const staticRoutes: Array<{
   { url: "/gallery",                                       priority: 0.7, changeFrequency: "monthly" },
   { url: "/faqs",                                          priority: 0.6, changeFrequency: "monthly" },
   { url: "/blog",                                          priority: 0.9, changeFrequency: "daily"   },
+  { url: "/locations",                                     priority: 0.8, changeFrequency: "monthly" },
   { url: "/digital-marketing-agency-gurugram",             priority: 0.9, changeFrequency: "monthly" },
   { url: "/digital-marketing-agency-saket",                priority: 0.9, changeFrequency: "monthly" },
   { url: "/seo-agency-gurugram",                           priority: 0.9, changeFrequency: "monthly" },

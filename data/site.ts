@@ -63,6 +63,7 @@ export const footerResources = [
   { label: "Testimonials", href: "/testimonials" },
   { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
+  { label: "Cities We Serve", href: "/locations" },
   { label: "FAQs", href: "/faqs" }
 ];
 
