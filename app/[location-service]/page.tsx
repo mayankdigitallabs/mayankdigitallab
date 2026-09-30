@@ -241,6 +241,153 @@ const serviceResults: Record<string, Array<{ metric: string; label: string }>> =
   "ai-reels-video-editing":[{ metric: "24–48hrs", label: "Turnaround" },   { metric: "3–5×",   label: "Watch time" },   { metric: "40+",   label: "Brands" },     { metric: "4.9★", label: "Rating" }],
 };
 
+// ─── Problem / pain points (4 per service) ────────────────────────────────────
+type ContentItem = { title: string; desc: string };
+type LocInput = { city: string; businessProfile: string; localRef1: string; localRef2: string; localRef3: string; marketContext: string; competitionNote: string };
+
+function getPainPoints(svcSlug: string, loc: LocInput): ContentItem[] {
+  const map: Record<string, ContentItem[]> = {
+    "seo-agency": [
+      { title: "Invisible on Google", desc: `${loc.businessProfile} in ${loc.city} that don't rank on page one lose customers to competitors every day, even with a better product or service.` },
+      { title: "Wrong Keywords, No Leads", desc: `Ranking for the wrong terms means traffic numbers look fine on paper while real enquiries from ${loc.city} stay flat.` },
+      { title: "Slow, Unoptimised Pages", desc: "A slow-loading site quietly kills rankings and conversions before a visitor even reads past your homepage." },
+      { title: "No Local Search Presence", desc: `Without a proper Google Business Profile and local SEO, you disappear from "near me" searches near ${loc.localRef1} even when you're the closest option.` },
+    ],
+    "web-developer": [
+      { title: "Outdated, Slow Website", desc: `An old, slow website quietly turns away ${loc.businessProfile} before they even see what you offer.` },
+      { title: "Wrong Platform Choice", desc: "Shopify, WordPress, or custom code - picking the wrong one wastes budget and locks you into limits you'll outgrow fast." },
+      { title: "No SEO Built In", desc: "A beautiful site that isn't built for search engines or AI answer engines is invisible the moment it launches." },
+      { title: "Poor Mobile Experience", desc: `Most buyers near ${loc.localRef1} browse on mobile first - a site that isn't mobile-optimised loses them before they see your offer.` },
+    ],
+    "digital-marketing": [
+      { title: "Scattered, Disconnected Efforts", desc: `Random posts, one-off ads, and no real plan rarely move the needle for ${loc.businessProfile} in ${loc.city}.` },
+      { title: "No Clear ROI Tracking", desc: "Spending on marketing without knowing which channel actually drives revenue means budget keeps leaking into what doesn't work." },
+      { title: "One-Size-Fits-All Campaigns", desc: `A generic national playbook rarely fits how buyers near ${loc.localRef1} actually search and decide.` },
+      { title: "Inconsistent Lead Flow", desc: "Feast-or-famine lead volume makes it impossible to plan hiring, inventory, or growth with any confidence." },
+    ],
+    "google-ads": [
+      { title: "Wasted Ad Spend", desc: `Broad match keywords and the wrong radius setting burn through budget on clicks that were never going to convert for buyers in ${loc.city}.` },
+      { title: "No Conversion Tracking", desc: "Without proper tracking, you can't tell which keywords actually generate real enquiries versus just traffic." },
+      { title: "Slow Campaign Launches", desc: "Agencies that take weeks to launch cost you leads your competitors are already capturing." },
+      { title: "Generic Ad Copy", desc: `Ads that don't speak to ${loc.businessProfile} specifically earn a low CTR and a high cost per click.` },
+    ],
+    "social-media-agency": [
+      { title: "Inconsistent Posting", desc: `Sporadic posting from ${loc.businessProfile} in ${loc.city} signals an inactive brand and quietly erodes trust with followers.` },
+      { title: "Generic, Untargeted Content", desc: "Content copied from a national template rarely connects with a specific local audience." },
+      { title: "No Engagement Strategy", desc: "Posting without replying, engaging, or building community leaves followers passive instead of paying customers." },
+      { title: "Followers Without Sales", desc: "A growing follower count that never converts to enquiries is a vanity metric, not a business result." },
+    ],
+    "meta-ads-agency": [
+      { title: "Poor Audience Targeting", desc: `Generic audience presets waste spend reaching people near ${loc.localRef1} who were never going to buy from ${loc.businessProfile}.` },
+      { title: "Weak Ad Creative", desc: "Creative that doesn't stop the scroll gets ignored no matter how well the audience is targeted." },
+      { title: "No Pixel or CAPI Setup", desc: "Without accurate tracking, Meta's algorithm can't optimise toward real leads or sales - only clicks." },
+      { title: "Rising Cost Per Lead", desc: "Campaigns left unmanaged after launch drift toward a higher and higher cost per lead over time." },
+    ],
+    "automation-agency": [
+      { title: "Slow Lead Response", desc: `Every lead ${loc.businessProfile} in ${loc.city} doesn't follow up with in minutes is a lead about to go to a faster competitor.` },
+      { title: "Manual, Repetitive Work", desc: "Hours lost every week to manual data entry and repeated WhatsApp replies is time that should go into closing deals." },
+      { title: "Leads Falling Through Cracks", desc: "Without automated routing, follow-ups get missed and warm leads quietly go cold." },
+      { title: "Disconnected Tools", desc: "A website, WhatsApp, CRM, and ad accounts that don't talk to each other create manual work at every handoff." },
+    ],
+    "graphic-design-agency": [
+      { title: "Inconsistent Brand Identity", desc: `${loc.businessProfile} in ${loc.city} lose credibility fast with mismatched logos, colours, and fonts across platforms.` },
+      { title: "Generic Stock Visuals", desc: "Overused stock photography and templates make a business blend in instead of standing out." },
+      { title: "Slow Design Turnaround", desc: "Waiting weeks for a single creative asset stalls campaigns and launches that can't afford to wait." },
+      { title: "No Brand Guidelines", desc: "Without a clear style guide, every new design drifts further from what made the brand recognisable in the first place." },
+    ],
+    "ai-reels-video-editing": [
+      { title: "Inconsistent Reel Output", desc: `${loc.businessProfile} that post reels sporadically lose the reach and trust that consistent weekly content builds near ${loc.localRef1}.` },
+      { title: "Low Watch Time", desc: "Reels without strong hooks, pacing, or captions get scrolled past in the first two seconds." },
+      { title: "No In-House Video Team", desc: "Hiring and managing a full-time video editor is expensive overhead most small businesses can't justify." },
+      { title: "Generic, Untargeted Content", desc: "Reels built around generic trends rather than your actual buyers rarely convert views into enquiries." },
+    ],
+  };
+  return map[svcSlug] ?? [];
+}
+
+// ─── Benefits (4 per service, focused on customer outcomes) ──────────────────
+function getBenefits(svcSlug: string, loc: LocInput): ContentItem[] {
+  const map: Record<string, ContentItem[]> = {
+    "seo-agency": [
+      { title: "More Organic Leads", desc: `Rank for the exact terms ${loc.businessProfile} in ${loc.city} actually search, and stop paying for every single click.` },
+      { title: "Long-Term, Compounding Traffic", desc: "SEO traffic keeps growing month over month instead of stopping the moment you pause spend." },
+      { title: "Dominate Local Search", desc: `Show up first for "near me" and ${loc.city}-specific searches on Google Maps and organic results.` },
+      { title: "Clear Monthly Reporting", desc: "See exactly which keywords are ranking, how much traffic grew, and how many leads came in - no jargon." },
+    ],
+    "web-developer": [
+      { title: "Faster, Higher-Converting Site", desc: "A site built for speed and clarity turns more visitors into enquiries, on every device." },
+      { title: "Right Platform for Your Business", desc: "Shopify, WordPress, or custom React/Next.js - built on whichever platform actually fits how you sell and grow." },
+      { title: "SEO and AEO Built In", desc: "Launch already optimised for Google rankings and for being cited by ChatGPT, Perplexity, and AI Overviews." },
+      { title: "Ongoing Support Included", desc: "Hosting, security updates, and technical support after launch, so your site keeps working while you run your business." },
+    ],
+    "digital-marketing": [
+      { title: "One Connected Growth Plan", desc: `A single strategy across SEO, ads, and social built specifically for ${loc.businessProfile} in ${loc.city} - not disconnected one-off campaigns.` },
+      { title: "Budget Spent Where It Works", desc: "Channel mix decided from your actual numbers, not a one-size-fits-all package sold to every client." },
+      { title: "Predictable Lead Flow", desc: "A steady, planned pipeline of enquiries instead of unpredictable feast-or-famine months." },
+      { title: "Direct Account Manager Access", desc: "Weekly updates and monthly reports from one person who actually knows your business, not a rotating team." },
+    ],
+    "google-ads": [
+      { title: "Leads From Week One", desc: "Google Ads is the fastest path to buyers actively searching for your service right now." },
+      { title: "Every Rupee Tracked", desc: "Granular conversion tracking so you know exactly which keywords generate real enquiries, not just clicks." },
+      { title: "Tighter Targeting, Less Waste", desc: `Location targeting and negative keywords built around ${loc.city}, not a generic national campaign.` },
+      { title: "Continuous Optimisation", desc: "Weekly A/B testing and bid adjustments that steadily lower your cost per lead over time." },
+    ],
+    "social-media-agency": [
+      { title: "Consistent Weekly Presence", desc: `A content calendar built around what ${loc.businessProfile} near ${loc.localRef1} actually respond to, posted every week without fail.` },
+      { title: "Content That Builds Trust", desc: "Scroll-stopping creative and captions that reflect your brand, not a generic template." },
+      { title: "Real Community Engagement", desc: "Active replies and engagement that turn followers into a genuine, paying audience." },
+      { title: "Performance You Can See", desc: "Monthly reports on reach, engagement, followers, and leads - tied to real business results." },
+    ],
+    "meta-ads-agency": [
+      { title: "Precision Audience Targeting", desc: `Campaigns built from your actual buyer profile in ${loc.city}, not a generic Meta audience preset.` },
+      { title: "Creative That Converts", desc: "Multiple ad formats and hooks tested before scaling spend on what actually works for your audience." },
+      { title: "Accurate Conversion Tracking", desc: "Meta Pixel and Conversions API set up properly from day one, so every rupee is tracked back to a real result." },
+      { title: "Campaigns Live in 48 Hours", desc: "Your first Meta Ads campaign launched fast, with clear monthly reporting on spend, leads, and ROAS." },
+    ],
+    "automation-agency": [
+      { title: "Instant Lead Response", desc: `A new lead near ${loc.localRef1} gets an instant reply and a human follow-up task automatically, every time.` },
+      { title: "Hours Saved Every Week", desc: "Automated data entry, WhatsApp follow-ups, and CRM updates free your team to focus on closing deals." },
+      { title: "No Lead Falls Through", desc: "Automated routing means every enquiry gets tracked and followed up, not lost in a crowded inbox." },
+      { title: "Live Performance Dashboard", desc: "See exactly what's running and what it's saving you, without chasing spreadsheets." },
+    ],
+    "graphic-design-agency": [
+      { title: "A Visual Identity People Trust", desc: `A consistent logo, colours, and design system that makes ${loc.businessProfile} in ${loc.city} instantly recognisable.` },
+      { title: "Full Visual Stack Covered", desc: "Logo, social creatives, packaging, and print collateral - all following one brand guideline." },
+      { title: "Fast 48-Hour Turnaround", desc: "Most creative requests turn around within 48 hours, so campaigns never stall waiting on design." },
+      { title: "Brand Guidelines You Keep", desc: "A shared style guide so every future design - yours or ours - stays on-brand." },
+    ],
+    "ai-reels-video-editing": [
+      { title: "Consistent Weekly Reels", desc: `AI-assisted output keeps ${loc.businessProfile} posting every week without needing an in-house video team.` },
+      { title: "Higher Watch Time", desc: "Motion graphics, on-brand captions, and trend-aware audio built to keep viewers watching to the end." },
+      { title: "Content Built to Convert", desc: `A calendar built around what your ${loc.city} audience actually watches, not generic viral templates.` },
+      { title: "Fast 24-48 Hour Turnaround", desc: "New reels delivered fast enough to stay on top of trends while they're still relevant." },
+    ],
+  };
+  return map[svcSlug] ?? [];
+}
+
+// ─── Why Choose Us (4 points, distinct from the Solution paragraphs above) ───
+function getWhyChooseUs(svcSlug: string, loc: LocInput, svcName: string): ContentItem[] {
+  return [
+    {
+      title: `Real Local Market Knowledge`,
+      desc: `${loc.city} is ${loc.marketContext}. We build every ${svcName.toLowerCase()} plan around ${loc.businessProfile} near ${loc.localRef1} and ${loc.localRef2} - not a copy-paste template used across every city we serve.`,
+    },
+    {
+      title: "No Long-Term Lock-In",
+      desc: "We work month to month with no forced annual contracts. Clients stay because results keep improving, not because they're locked in.",
+    },
+    {
+      title: "Direct Access, No Runaround",
+      desc: "You get a real account manager and weekly updates - not a rotating support queue or a one-way monthly PDF report.",
+    },
+    {
+      title: "One Team, Every Channel",
+      desc: `${loc.competitionNote}. We combine SEO, ads, web, and automation into one connected system instead of juggling separate vendors for each.`,
+    },
+  ];
+}
+
 // ─── Body content ─────────────────────────────────────────────────────────────
 function getBodyParagraphs(slug: string, cityName: string, localRef1: string, localRef2: string, localRef3: string, businessProfile: string, marketContext: string, competitionNote: string): React.ReactNode {
   const paragraphs: Record<string, React.ReactNode> = {
@@ -356,31 +503,31 @@ export default async function LocationServicePage(
   const pageFaqs = [
     {
       q: `Who is the best ${svc.name.toLowerCase()} near me in ${loc.city}?`,
-      a: `Mayank Digital Labs is a top-rated ${svc.shortName} agency serving ${loc.city} and the wider ${regionPhrase} area, with a 4.9★ rating from 40+ clients. We reply within 24 hours and start with a free, no-obligation consultation.`,
+      a: `Mayank Digital Labs is a top-rated ${svc.shortName} agency serving ${loc.city} and the wider ${regionPhrase} area, with a 4.9★ rating from 40+ clients across India. We build every plan around ${loc.businessProfile} specifically, not a generic package resold with your city name swapped in. We reply within 24 hours of your enquiry and start every relationship with a free, no-obligation strategy consultation so you know exactly what to expect before committing.`,
     },
     {
       q: `How quickly can I start getting leads from ${svc.name} in ${loc.city}?`,
-      a: `Most ${svc.shortName} campaigns show early results in 2 to 4 weeks. Leads grow stronger after 60 to 90 days of steady work.`,
+      a: `Most ${svc.shortName} campaigns for ${loc.businessProfile} show early results within 2 to 4 weeks of launch, depending on your starting point and how competitive ${loc.city}'s market is for your service. Momentum builds from there - leads typically grow stronger and more consistent after 60 to 90 days of steady, well-executed work, as rankings climb, campaigns get optimised, and your local presence compounds.`,
     },
     {
       q: `Do you provide services only in ${loc.city} or across India?`,
-      a: `We serve businesses across India and worldwide, with local execution playbooks built around ${loc.city} and the wider ${regionPhrase} market.`,
+      a: `We serve businesses across every state in India and worldwide, but we don't run a one-size-fits-all playbook. Each ${loc.city} plan is built around real local context - ${loc.marketContext} - and the specific way buyers near ${loc.localRef1} search and decide. Whether your business is based in ${loc.city} or you're expanding into the wider ${regionPhrase} market, execution stays hyperlocal even though our team works with clients nationwide.`,
     },
     {
       q: `How do I know your ${svc.shortName} strategy is working?`,
-      a: `You get clear reports on rankings, traffic, leads, and lead quality. Each month you get an action plan tied to your goals.`,
+      a: `You get clear, jargon-free reports every month covering rankings, traffic, leads, and lead quality - not just vanity metrics like impressions or likes. Each report comes with a short action plan tied directly to your business goals, so you always know what changed, why, and what we're doing next. Your account manager is available directly for questions, rather than routing you through a support queue.`,
     },
     {
       q: `What is your minimum contract period for ${svc.name} in ${loc.city}?`,
-      a: `We work month to month. No long lock-in contracts. Most clients stay 6 to 12 months because results keep improving each month.`,
+      a: `We work month to month with no forced long-term lock-in contracts, because we'd rather earn your business every month than trap you in a year-long agreement. Most clients choose to stay for 6 to 12 months simply because results keep improving month over month once the initial strategy work is done. You can pause or adjust scope at any time with a conversation, not a penalty clause.`,
     },
     {
       q: `How much does ${svc.name} cost in ${loc.city}?`,
-      a: `Plans start from ₹15,000 per month depending on your goals and scope of work. Book a free call and we will give you a clear quote with no obligation.`,
+      a: `Plans for ${loc.businessProfile} in ${loc.city} start from ₹15,000 per month, with the final scope and price depending on your goals, competition level, and how much work is needed upfront. There's no fixed one-size-fits-all package - book a free strategy call and we'll walk through your specific situation and give you a clear, itemised quote with no pressure or obligation to sign up.`,
     },
     {
-      q: `Can I see examples of your ${svc.shortName} work in ${loc.city}?`,
-      a: `Yes. We share case studies from relevant industries on our first call. We have worked with businesses in real estate, healthcare, retail, and professional services across ${loc.city} and ${regionPhrase}.`,
+      q: `What does your ${svc.shortName} process look like for ${loc.city} businesses?`,
+      a: `We start with a free strategy call to understand your goals and how ${loc.businessProfile} near ${loc.localRef1} compete locally. From there we build a plan specific to ${loc.city}'s market rather than a generic template, execute with weekly updates so you're never in the dark, and review results every month to double down on what's working. The full process and typical timelines are covered in the "How We Work" section above.`,
     },
   ];
 
@@ -501,13 +648,33 @@ export default async function LocationServicePage(
         </div>
       </section>
 
+      {/* ── TRUST / PROOF ── */}
+      <div className="border-b border-slate-200 bg-white py-10">
+        <div className="mx-auto max-w-4xl px-6">
+          <h2 className="font-heading text-lg font-semibold text-ink-900 mb-1">
+            Trusted by {loc.businessProfile} Across {loc.city}
+          </h2>
+          <p className="text-sm text-slate-600 mb-6 max-w-2xl">
+            40+ clients, a 4.9★ average rating, and {loc.city}-specific execution - not a generic national package resold with your city name swapped in.
+          </p>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {results.map(({ metric, label }) => (
+              <div key={label} className="rounded-2xl border border-brand-200/60 bg-gradient-to-br from-brand-50 to-amber-50/40 p-5 text-center">
+                <div className="font-heading text-3xl font-bold text-brand-600">{metric}</div>
+                <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
       {/* ── MAIN CONTENT ── */}
       <div className="mx-auto max-w-4xl px-6 py-16">
 
         {/* AEO / AI-answer block - a direct, quotable answer for Google AI Overviews,
             ChatGPT, Gemini, and Claude, built entirely from this location's real data
             (not shared boilerplate) so it also adds genuinely unique content per page. */}
-        <div className="mb-10 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
+        <div className="mb-14 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
           <p className="text-base leading-relaxed text-slate-800">
             <strong>Quick answer:</strong> Mayank Digital Labs provides {svc.name.toLowerCase()} in {loc.city}
             {" "}for {loc.businessProfile}, with local expertise around {loc.localRef1} and {loc.localRef2}.
@@ -515,54 +682,92 @@ export default async function LocationServicePage(
           </p>
         </div>
 
-        {/* Body paragraphs */}
-        <div className="prose prose-lg max-w-none mb-10 [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
-          {getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
-        </div>
-
-        {/* Why this city's businesses work with us - a second, freshly-composed
-            paragraph using all of this location's real local data, distinct from
-            the service paragraphs above, to add further genuine per-page depth. */}
-        <div className="prose prose-lg max-w-none mb-14 [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
-          <h2 className="font-heading text-2xl font-bold text-ink-900 mb-4">Why {loc.city} Businesses Work With Us</h2>
-          <p>
-            {loc.city} is {loc.marketContext}, built around {loc.businessProfile}. {loc.competitionNote}.
-            From {loc.localRef1} to {loc.localRef2}, and around {loc.localRef3}, we build {svc.what} that fits
-            how buyers in {loc.city} actually search and decide - not a template copied across every city we serve.
-          </p>
-        </div>
-
-        {/* Results strip */}
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 mb-14">
-          {results.map(({ metric, label }) => (
-            <div key={label} className="rounded-2xl border border-brand-200/60 bg-gradient-to-br from-brand-50 to-amber-50/40 p-5 text-center">
-              <div className="font-heading text-3xl font-bold text-brand-600">{metric}</div>
-              <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</div>
-            </div>
-          ))}
-        </div>
-
-        {/* Features grid */}
-        <h2 className="font-heading text-3xl font-bold text-ink-900 mb-8">
-          What Our {svc.name} Includes for {loc.city} Businesses
-        </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mb-14">
-          {features.map(({ title, desc }) => (
-            <div key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-              <div className="mb-2 flex items-center gap-2">
-                <CheckCircle2 className="h-5 w-5 text-brand-600 shrink-0" />
-                <h3 className="font-semibold text-ink-900">{title}</h3>
-              </div>
-              <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
-            </div>
-          ))}
-        </div>
-
-        {/* How We Work */}
+        {/* Problem / pain points */}
         <section className="mb-14">
-          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-8">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
+            Why Most {loc.city} Businesses Struggle Online
+          </h2>
+          <p className="text-slate-600 mb-8 max-w-2xl">
+            {loc.competitionNote}. These are the problems we see most often with {loc.businessProfile} before they start working with us.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {getPainPoints(svc.slug, loc).map(({ title, desc }) => (
+              <div key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Solution - body paragraphs */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-6">
+            Our {svc.name} Solution for {loc.city}
+          </h2>
+          <div className="prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
+            {getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
+          </div>
+        </section>
+
+        {/* Services / what's included */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
+            What Our {svc.name} Includes
+          </h2>
+          <p className="text-slate-600 mb-8 max-w-2xl">
+            Built specifically for {loc.businessProfile} in {loc.city}, not a generic package.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {features.map(({ title, desc }) => (
+              <div key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <div className="mb-2 flex items-center gap-2">
+                  <CheckCircle2 className="h-5 w-5 text-brand-600 shrink-0" />
+                  <h3 className="font-semibold text-ink-900">{title}</h3>
+                </div>
+                <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Mid-page CTA */}
+        <div className="mb-14 flex flex-col items-center gap-4 rounded-2xl border border-brand-200 bg-brand-50/60 p-6 text-center sm:flex-row sm:justify-between sm:text-left">
+          <p className="text-sm font-medium text-ink-900">
+            Ready to grow {loc.businessProfile} in {loc.city}? Let's talk about your goals.
+          </p>
+          <a href={waLink} className="inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-600 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700">
+            <MessageCircle className="h-4 w-4" />
+            Get a Quote
+          </a>
+        </div>
+
+        {/* Benefits */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
+            What You Get
+          </h2>
+          <p className="text-slate-600 mb-8 max-w-2xl">
+            Real outcomes for {loc.businessProfile} in {loc.city}, not vanity metrics.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {getBenefits(svc.slug, loc).map(({ title, desc }) => (
+              <div key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Process / How We Work */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
             How We Work with {loc.city} Businesses
           </h2>
+          <p className="text-slate-600 mb-8 max-w-2xl">
+            A clear, four-step process from first call to monthly results.
+          </p>
           <div className="grid gap-5 sm:grid-cols-2">
             {[
               {
@@ -595,27 +800,26 @@ export default async function LocationServicePage(
           </div>
         </section>
 
-        {/* WhatsApp CTA */}
-        <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-8 text-center mb-14 shadow-xl shadow-brand-600/25">
-          <h2 className="font-heading text-2xl font-bold text-white mb-3">
-            Free {svc.name} Consultation in {loc.city}
+        {/* Why Choose Us */}
+        <section className="mb-14">
+          <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
+            Why {loc.city} Businesses Choose Us
           </h2>
-          <p className="text-brand-100 mb-6">
-            Talk to our {svc.shortName} expert today. No sales pitch - just a clear strategy for your business.
+          <p className="text-slate-600 mb-8 max-w-2xl">
+            Not a template copied across every city we serve - here's what's actually different.
           </p>
-          <a href={waLink}
-            className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-3.5 text-sm font-bold text-brand-700 shadow-lg transition hover:bg-brand-50"
-          >
-            <MessageCircle className="h-5 w-5" />
-            Chat on WhatsApp Now
-          </a>
-          <p className="mt-4 text-xs text-brand-200">
-            Or call: <a href={`tel:${siteConfig.phone}`} className="underline">{siteConfig.phone}</a> · Mon–Sat, 10 AM – 7 PM IST
-          </p>
-        </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {getWhyChooseUs(svc.slug, loc, svc.name).map(({ title, desc }) => (
+              <div key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* Related pages */}
-        <section>
+        <section className="mb-14">
           <h2 className="font-heading text-xl font-semibold text-ink-900 mb-5">{svc.name} in Other Areas Near {loc.city}</h2>
           <div className="grid gap-3 sm:grid-cols-3">
             {relatedPages.map(rel => (
@@ -633,7 +837,7 @@ export default async function LocationServicePage(
         </section>
 
         {/* FAQ section for local intent + rich results */}
-        <section className="mt-14">
+        <section className="mb-14">
           <h2 className="font-heading text-2xl font-semibold text-ink-900 mb-5">
             Frequently Asked Questions
           </h2>
@@ -646,6 +850,25 @@ export default async function LocationServicePage(
             ))}
           </div>
         </section>
+
+        {/* Final CTA */}
+        <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-8 text-center shadow-xl shadow-brand-600/25">
+          <h2 className="font-heading text-2xl font-bold text-white mb-3">
+            Free {svc.name} Consultation in {loc.city}
+          </h2>
+          <p className="text-brand-100 mb-6">
+            Talk to our {svc.shortName} expert today. No sales pitch - just a clear strategy for your business.
+          </p>
+          <a href={waLink}
+            className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-3.5 text-sm font-bold text-brand-700 shadow-lg transition hover:bg-brand-50"
+          >
+            <MessageCircle className="h-5 w-5" />
+            Chat on WhatsApp Now
+          </a>
+          <p className="mt-4 text-xs text-brand-200">
+            Or call: <a href={`tel:${siteConfig.phone}`} className="underline">{siteConfig.phone}</a> · Mon–Sat, 10 AM – 7 PM IST
+          </p>
+        </div>
       </div>
     </>
   );
