@@ -1,5 +1,5 @@
 /**
- * Global Website Development Landing Pages — Data
+ * Global Website Development Landing Pages: Data
  * 5 major countries × 9 major cities = 45 pages.
  * Used by: app/website-development/[country-city]/page.tsx
  */
@@ -10,7 +10,7 @@ export interface GlobalCity {
   countryCode: string; // ISO 3166-1 alpha-2
   city: string;
   citySlug: string;
-  slug: string; // `${countrySlug}-${citySlug}` — used as the route param
+  slug: string; // `${countrySlug}-${citySlug}`, used as the route param
   region: string; // state / province / emirate / nation-region
   metaDesc: string; // 150–158 chars, pre-generated for exact length compliance
   localRef1: string;
@@ -391,7 +391,7 @@ export const globalCities: GlobalCity[] = [
     timezoneNote: "GST (UTC+4)",
   },
 
-  // ─── World Tier 2 — 50 additional countries, 1 major city each ───────────
+  // ─── World Tier 2: 50 additional countries, 1 major city each ───────────
   {
     country: "Germany", countrySlug: "germany", countryCode: "DE",
     city: "Berlin", citySlug: "berlin", slug: "germany-berlin", region: "Berlin", metaDesc: "Website development company for Berlin businesses: fast, SEO-ready sites built to turn visitors into qualified leads. Plans start from USD $300 today.",

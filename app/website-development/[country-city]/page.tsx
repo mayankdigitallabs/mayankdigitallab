@@ -67,7 +67,7 @@ export async function generateMetadata(
 const features = [
   { title: "Shopify & WordPress", desc: "Full Shopify and WordPress builds for stores, business sites, and blogs, done right." },
   { title: "Custom React & Next.js", desc: "Fully custom-coded sites in React and Next.js for businesses that need more than a template." },
-  { title: "B2B, B2C & E-Commerce", desc: "Corporate and agency sites, D2C/e-commerce stores, and SaaS landing pages — every type of website." },
+  { title: "B2B, B2C & E-Commerce", desc: "Corporate and agency sites, D2C/e-commerce stores, and SaaS landing pages: every type of website." },
   { title: "Technical SEO + AEO/GEO", desc: "Full SEO from launch so you rank on Google and get cited by ChatGPT, Perplexity, and AI Overviews." },
   { title: "Website Redesigns", desc: "Modernize your existing site without losing any current SEO equity." },
   { title: "Maintenance & Support", desc: "Ongoing hosting, security updates, and post-launch technical support, across time zones." },
@@ -76,16 +76,16 @@ const features = [
 function getPainPoints(c: GlobalCity) {
   return [
     { title: "Outdated, Slow Website", desc: `An old, slow website quietly turns away ${c.businessProfile} in ${c.city} before they even see what you offer.` },
-    { title: "Wrong Platform Choice", desc: "Shopify, WordPress, or custom code — picking the wrong one wastes budget and locks you into limits you'll outgrow fast." },
+    { title: "Wrong Platform Choice", desc: "Shopify, WordPress, or custom code: picking the wrong one wastes budget and locks you into limits you'll outgrow fast." },
     { title: "No SEO Built In", desc: "A beautiful site that isn't built for search engines or AI answer engines is invisible the moment it launches." },
-    { title: "Poor Mobile Experience", desc: `Most buyers near ${c.localRef1} browse on mobile first — a site that isn't mobile-optimized loses them before they see your offer.` },
+    { title: "Poor Mobile Experience", desc: `Most buyers near ${c.localRef1} browse on mobile first, and a site that isn't mobile-optimized loses them before they see your offer.` },
   ];
 }
 
 function getBenefits(c: GlobalCity) {
   return [
     { title: "Faster, Higher-Converting Site", desc: "A site built for speed and clarity turns more visitors into enquiries, on every device." },
-    { title: "Right Platform for Your Business", desc: "Shopify, WordPress, or custom React/Next.js — built on whichever platform actually fits how you sell and grow." },
+    { title: "Right Platform for Your Business", desc: "Shopify, WordPress, or custom React/Next.js, built on whichever platform actually fits how you sell and grow." },
     { title: "SEO and AEO Built In", desc: "Launch already optimized for Google rankings and for being cited by ChatGPT, Perplexity, and Google AI Overviews." },
     { title: "Remote-Friendly Delivery", desc: `Async communication and clear weekly updates across time zones, so distance from ${c.localRef2} never slows the project down.` },
   ];
@@ -94,10 +94,10 @@ function getBenefits(c: GlobalCity) {
 function getBodyParagraphs(c: GlobalCity) {
   return (
     <>
-      <p>Your website works 24 hours a day — it is your best sales tool. {c.city} is {c.marketContext}, home to {c.businessProfile} who increasingly win customers online before a competitor even gets a chance. If your site is slow or dated, you lose business every day. We are a <strong>website development company serving {c.city} businesses</strong>, building on Shopify, WordPress, or fully custom React and Next.js code — whichever platform actually fits your business.</p>
-      <p>Our process is simple. We start with a call to learn your goals and pick the right platform — Shopify for a store, WordPress for content-heavy sites, or custom React/Next.js when you need full control and speed. Then we share designs for your sign-off, build, test across devices, and launch. Most sites go live in 3 to 4 weeks. Every site ships with SEO built in from day one — technical SEO, on-page SEO, AEO (answer engine optimization), and GEO (generative engine optimization) — so you show up on Google and get cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.</p>
+      <p>Your website works 24 hours a day. It is your best sales tool. {c.city} is {c.marketContext}, home to {c.businessProfile} who increasingly win customers online before a competitor even gets a chance. If your site is slow or dated, you lose business every day. We are a <strong>website development company serving {c.city} businesses</strong>, building on Shopify, WordPress, or fully custom React and Next.js code, whichever platform actually fits your business.</p>
+      <p>Our process is simple. We start with a call to learn your goals and pick the right platform: Shopify for a store, WordPress for content-heavy sites, or custom React/Next.js when you need full control and speed. Then we share designs for your sign-off, build, test across devices, and launch. Most sites go live in 3 to 4 weeks. Every site ships with SEO built in from day one, including technical SEO, on-page SEO, AEO (answer engine optimization), and GEO (generative engine optimization), so you show up on Google and get cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.</p>
       <p>We design around who actually buys from you. For {c.businessProfile} near {c.localRef1} and {c.localRef2}, that usually means a homepage that answers a buyer's first three questions in seconds, clear service or product pages, and a contact or checkout flow that is impossible to miss.</p>
-      <p>We work with clients across {c.timezoneNote.split(" ")[0]} and every other time zone — async updates and a clear weekly summary mean distance never slows your project down. A good website is the base for everything else: SEO, paid ads, and automation all convert better on a site built right. Whether your business is based in {c.city} or you're a {c.country}-based brand expanding online, let's build yours right.</p>
+      <p>We work with clients across {c.timezoneNote.split(" ")[0]} and every other time zone. Async updates and a clear weekly summary mean distance never slows your project down. A good website is the base for everything else: SEO, paid ads, and automation all convert better on a site built right. Whether your business is based in {c.city} or you're a {c.country}-based brand expanding online, let's build yours right.</p>
     </>
   );
 }
@@ -124,7 +124,7 @@ export default async function GlobalWebsiteDevelopmentPage(
   const pageFaqs = [
     {
       q: `Do you build websites for businesses based in ${c.city}?`,
-      a: `Yes. Mayank Digital Labs works with ${c.businessProfile} in ${c.city} and across ${c.country} remotely, with clear async communication, weekly progress updates, and a free strategy call before any commitment. We design around how your local market actually buys — ${c.marketContext} shapes how we approach your site.`,
+      a: `Yes. Mayank Digital Labs works with ${c.businessProfile} in ${c.city} and across ${c.country} remotely, with clear async communication, weekly progress updates, and a free strategy call before any commitment. We design around how your local market actually buys: ${c.marketContext} shapes how we approach your site.`,
     },
     {
       q: `How long does a website project take?`,
@@ -136,7 +136,7 @@ export default async function GlobalWebsiteDevelopmentPage(
     },
     {
       q: `Do you work with clients remotely across time zones?`,
-      a: `Yes. We work with clients across ${c.timezoneNote} and every other time zone, using async updates, recorded loom walkthroughs, and scheduled calls that fit your working hours — distance never slows the project down.`,
+      a: `Yes. We work with clients across ${c.timezoneNote} and every other time zone, using async updates, recorded loom walkthroughs, and scheduled calls that fit your working hours, so distance never slows the project down.`,
     },
     {
       q: `How much does website development cost in ${c.city}?`,
@@ -144,7 +144,7 @@ export default async function GlobalWebsiteDevelopmentPage(
     },
     {
       q: `Can you build B2B, B2C, and e-commerce websites?`,
-      a: `Yes. We build every type of website — B2B corporate and agency sites, B2C and D2C e-commerce stores, SaaS and startup landing pages, portfolios, and lead-gen funnels — for businesses in ${c.city} and worldwide.`,
+      a: `Yes. We build every type of website: B2B corporate and agency sites, B2C and D2C e-commerce stores, SaaS and startup landing pages, portfolios, and lead-gen funnels, for businesses in ${c.city} and worldwide.`,
     },
   ];
 
@@ -211,7 +211,7 @@ export default async function GlobalWebsiteDevelopmentPage(
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-      {/* ── HERO (text/gradient — no stock image) ── */}
+      {/* ── HERO (text/gradient, no stock image) ── */}
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] py-16 text-white sm:py-24">
         <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/25 blur-3xl" />
         <div className="mx-auto max-w-4xl px-6 relative">
@@ -232,7 +232,7 @@ export default async function GlobalWebsiteDevelopmentPage(
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mb-8">
             Trusted by {c.businessProfile} across {c.localRef1} and {c.localRef2}. We build B2B, B2C,
-            and e-commerce websites for {c.city} businesses — delivered remotely, on time.
+            and e-commerce websites for {c.city} businesses, delivered remotely, on time.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -305,7 +305,7 @@ export default async function GlobalWebsiteDevelopmentPage(
             What Our Website Development Includes
           </h2>
           <p className="text-slate-600 mb-8 max-w-2xl">
-            Every type of website, built specifically for {c.businessProfile} — not a generic template.
+            Every type of website, built specifically for {c.businessProfile}, not a generic template.
           </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {features.map(({ title, desc }) => (
@@ -341,6 +341,25 @@ export default async function GlobalWebsiteDevelopmentPage(
                 <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{desc}</p>
               </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Explore related services */}
+        <section className="mb-14">
+          <h2 className="font-heading text-xl font-semibold text-ink-900 mb-5">Pair Your Website With</h2>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {[
+              { label: "All Services", href: "/services" },
+              { label: "Website Pricing Plans", href: "/pricing?category=website-packages" },
+              { label: "AI Agent Automation", href: "/ai-agent-automation-services" },
+            ].map((item) => (
+              <Link key={item.href} href={item.href}
+                className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md"
+              >
+                <span className="text-sm font-semibold text-ink-900 group-hover:text-brand-700">{item.label}</span>
+                <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
+              </Link>
             ))}
           </div>
         </section>
@@ -398,7 +417,7 @@ export default async function GlobalWebsiteDevelopmentPage(
             Free Website Development Consultation in {c.city}
           </h2>
           <p className="text-brand-100 mb-6">
-            Talk to our team today. No sales pitch — just a clear plan for your business.
+            Talk to our team today. No sales pitch, just a clear plan for your business.
           </p>
           <a href={waLink} className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-3.5 text-sm font-bold text-brand-700 shadow-lg transition hover:bg-brand-50">
             <MessageCircle className="h-5 w-5" />
