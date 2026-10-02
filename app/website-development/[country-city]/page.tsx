@@ -36,6 +36,12 @@ export async function generateMetadata(
       `ecommerce website development ${c.city}`,
       `${c.city} web design agency`,
       `website development company ${c.country}`,
+      `B2B website design ${c.city}`,
+      `B2C ecommerce website ${c.city}`,
+      `SaaS landing page design ${c.city}`,
+      `AEO answer engine optimization ${c.city}`,
+      `GEO generative engine optimization ${c.city}`,
+      `AI search optimized website ${c.city}`,
       "Mayank Digital Labs",
     ],
     alternates: { canonical: canonicalUrl },
@@ -146,6 +152,24 @@ export default async function GlobalWebsiteDevelopmentPage(
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebPage",
+        "@id": `${siteConfig.domain}/website-development/${c.slug}#webpage`,
+        url: `${siteConfig.domain}/website-development/${c.slug}`,
+        name: `Website Developer in ${c.city}`,
+        description: c.metaDesc,
+        inLanguage: "en",
+        isPartOf: { "@id": `${siteConfig.domain}/#website` },
+        about: { "@id": `${siteConfig.domain}/#organization` },
+        keywords: [
+          `website development company ${c.city}`,
+          `B2B website design ${c.city}`,
+          `B2C ecommerce website ${c.city}`,
+          `AEO answer engine optimization`,
+          `GEO generative engine optimization`,
+        ],
+        speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".mdl-aeo-answer"] },
+      },
+      {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.domain}/` },
@@ -239,7 +263,7 @@ export default async function GlobalWebsiteDevelopmentPage(
       <div className="mx-auto max-w-4xl px-6 py-16">
 
         {/* AEO answer block */}
-        <div className="mb-14 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
+        <div className="mdl-aeo-answer mb-14 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
           <p className="text-base leading-relaxed text-slate-800">
             <strong>Quick answer:</strong> Mayank Digital Labs builds websites for {c.businessProfile} in {c.city}, {c.country},
             {" "}covering B2B, B2C, e-commerce, and SaaS sites on Shopify, WordPress, or custom React/Next.js.
