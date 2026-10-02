@@ -73,31 +73,80 @@ const features = [
   { title: "Maintenance & Support", desc: "Ongoing hosting, security updates, and post-launch technical support, across time zones." },
 ];
 
+// Deterministic per-city hash so each page lands on a different wording
+// variant instead of only swapping the city name into one fixed template.
+function hashOf(seed: string): number {
+  let h = 0;
+  for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0;
+  return h;
+}
+function pick<T>(variants: T[], c: GlobalCity, tag: string): T {
+  return variants[hashOf(c.slug + tag) % variants.length];
+}
+
 function getPainPoints(c: GlobalCity) {
-  return [
+  const slot1 = [
     { title: "Outdated, Slow Website", desc: `An old, slow website quietly turns away ${c.businessProfile} in ${c.city} before they even see what you offer.` },
-    { title: "Wrong Platform Choice", desc: "Shopify, WordPress, or custom code: picking the wrong one wastes budget and locks you into limits you'll outgrow fast." },
-    { title: "No SEO Built In", desc: "A beautiful site that isn't built for search engines or AI answer engines is invisible the moment it launches." },
-    { title: "Poor Mobile Experience", desc: `Most buyers near ${c.localRef1} browse on mobile first, and a site that isn't mobile-optimized loses them before they see your offer.` },
+    { title: "Slow-Loading Pages", desc: `Every extra second a page takes to load costs you buyers among ${c.businessProfile} in ${c.city} who simply move to a faster competitor.` },
   ];
+  const slot2 = [
+    { title: "Wrong Platform Choice", desc: "Shopify, WordPress, or custom code: picking the wrong one wastes budget and locks you into limits you'll outgrow fast." },
+    { title: "Platform Mismatch", desc: "Choosing a platform that doesn't fit your sales model means paying developers later just to undo the original decision." },
+  ];
+  const slot3 = [
+    { title: "No SEO Built In", desc: "A beautiful site that isn't built for search engines or AI answer engines is invisible the moment it launches." },
+    { title: "Invisible to Search", desc: "Skipping technical SEO at launch means months of lost visibility before anyone even notices the gap." },
+  ];
+  const slot4 = [
+    { title: "Poor Mobile Experience", desc: `Most buyers near ${c.localRef1} browse on mobile first, and a site that isn't mobile-optimized loses them before they see your offer.` },
+    { title: "Clunky on Mobile", desc: `In ${c.region}, most first visits happen on a phone; a layout that only works on desktop quietly bleeds enquiries from ${c.businessProfile}.` },
+  ];
+  return [pick(slot1, c, "pp1"), pick(slot2, c, "pp2"), pick(slot3, c, "pp3"), pick(slot4, c, "pp4")];
 }
 
 function getBenefits(c: GlobalCity) {
-  return [
+  const slot1 = [
     { title: "Faster, Higher-Converting Site", desc: "A site built for speed and clarity turns more visitors into enquiries, on every device." },
-    { title: "Right Platform for Your Business", desc: "Shopify, WordPress, or custom React/Next.js, built on whichever platform actually fits how you sell and grow." },
-    { title: "SEO and AEO Built In", desc: "Launch already optimized for Google rankings and for being cited by ChatGPT, Perplexity, and Google AI Overviews." },
-    { title: "Remote-Friendly Delivery", desc: `Async communication and clear weekly updates across time zones, so distance from ${c.localRef2} never slows the project down.` },
+    { title: "Built to Convert, Not Just Load", desc: "Speed is the floor, not the goal: every page is structured so a visitor finds the next step in seconds." },
   ];
+  const slot2 = [
+    { title: "Right Platform for Your Business", desc: "Shopify, WordPress, or custom React/Next.js, built on whichever platform actually fits how you sell and grow." },
+    { title: "Platform Picked for Your Model", desc: "We match the stack to how you actually sell, store, catalog, or lead-gen, instead of defaulting to one tool for everyone." },
+  ];
+  const slot3 = [
+    { title: "SEO and AEO Built In", desc: "Launch already optimized for Google rankings and for being cited by ChatGPT, Perplexity, and Google AI Overviews." },
+    { title: "Search-Ready From Day One", desc: "Technical SEO, on-page structure, and AEO/GEO signals ship with the site, not as a bolt-on project months later." },
+  ];
+  const slot4 = [
+    { title: "Remote-Friendly Delivery", desc: `Async communication and clear weekly updates across time zones, so distance from ${c.localRef2} never slows the project down.` },
+    { title: "No Time-Zone Friction", desc: `Scheduled calls and recorded walkthroughs keep ${c.timezoneNote} hours and ours in sync without either side losing a week waiting on replies.` },
+  ];
+  return [pick(slot1, c, "bn1"), pick(slot2, c, "bn2"), pick(slot3, c, "bn3"), pick(slot4, c, "bn4")];
 }
 
 function getBodyParagraphs(c: GlobalCity) {
+  const p1 = [
+    <p key="p1a">Your website works 24 hours a day. It is your best sales tool. {c.city} is {c.marketContext}, home to {c.businessProfile} who increasingly win customers online before a competitor even gets a chance. If your site is slow or dated, you lose business every day. We are a <strong>website development company serving {c.city} businesses</strong>, building on Shopify, WordPress, or fully custom React and Next.js code, whichever platform actually fits your business.</p>,
+    <p key="p1b">In {c.region}, {c.businessProfile} increasingly compete online before a buyer ever picks up the phone. {c.city} is {c.marketContext}, which raises the bar for what a first impression has to do. We build <strong>websites for {c.city} businesses</strong> on Shopify, WordPress, or fully custom React and Next.js, whichever stack actually matches how you sell.</p>,
+  ];
+  const p2 = [
+    <p key="p2a">Our process is simple. We start with a call to learn your goals and pick the right platform: Shopify for a store, WordPress for content-heavy sites, or custom React/Next.js when you need full control and speed. Then we share designs for your sign-off, build, test across devices, and launch. Most sites go live in 3 to 4 weeks. Every site ships with SEO built in from day one, including technical SEO, on-page SEO, AEO (answer engine optimization), and GEO (generative engine optimization), so you show up on Google and get cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.</p>,
+    <p key="p2b">The build itself stays straightforward: a discovery call to lock in goals and platform, design sign-off, then build, cross-device testing, and launch, usually inside 3 to 4 weeks. What's different is what ships with it. Technical SEO, on-page structure, and AEO/GEO (answer engine and generative engine optimization) go in from the start, so the site is positioned to rank on Google and get cited by tools like ChatGPT, Perplexity, and Google AI Overviews from day one, not months later.</p>,
+  ];
+  const p3 = [
+    <p key="p3a">We design around who actually buys from you. For {c.businessProfile} near {c.localRef1} and {c.localRef2}, that usually means a homepage that answers a buyer's first three questions in seconds, clear service or product pages, and a contact or checkout flow that is impossible to miss.</p>,
+    <p key="p3b">Design decisions trace back to your actual buyer, not a template. {c.businessProfile} around {c.localRef1} and {c.localRef2} typically need a homepage that answers the first three questions a visitor has within seconds, service or product pages that stay specific, and a contact or checkout path that's never more than one click away.</p>,
+  ];
+  const p4 = [
+    <p key="p4a">We work with clients across {c.timezoneNote.split(" ")[0]} and every other time zone. Async updates and a clear weekly summary mean distance never slows your project down. A good website is the base for everything else: SEO, paid ads, and automation all convert better on a site built right. Whether your business is based in {c.city} or you're a {c.country}-based brand expanding online, let's build yours right.</p>,
+    <p key="p4b">Working across {c.timezoneNote} is routine for us: async updates and a short weekly summary keep the project moving without either side waiting on a live call. A site built right also pays off elsewhere, since SEO, paid ads, and automation all convert better once the foundation is solid. If your business is in {c.city} or anywhere else in {c.country}, that foundation is what we build first.</p>,
+  ];
   return (
     <>
-      <p>Your website works 24 hours a day. It is your best sales tool. {c.city} is {c.marketContext}, home to {c.businessProfile} who increasingly win customers online before a competitor even gets a chance. If your site is slow or dated, you lose business every day. We are a <strong>website development company serving {c.city} businesses</strong>, building on Shopify, WordPress, or fully custom React and Next.js code, whichever platform actually fits your business.</p>
-      <p>Our process is simple. We start with a call to learn your goals and pick the right platform: Shopify for a store, WordPress for content-heavy sites, or custom React/Next.js when you need full control and speed. Then we share designs for your sign-off, build, test across devices, and launch. Most sites go live in 3 to 4 weeks. Every site ships with SEO built in from day one, including technical SEO, on-page SEO, AEO (answer engine optimization), and GEO (generative engine optimization), so you show up on Google and get cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.</p>
-      <p>We design around who actually buys from you. For {c.businessProfile} near {c.localRef1} and {c.localRef2}, that usually means a homepage that answers a buyer's first three questions in seconds, clear service or product pages, and a contact or checkout flow that is impossible to miss.</p>
-      <p>We work with clients across {c.timezoneNote.split(" ")[0]} and every other time zone. Async updates and a clear weekly summary mean distance never slows your project down. A good website is the base for everything else: SEO, paid ads, and automation all convert better on a site built right. Whether your business is based in {c.city} or you're a {c.country}-based brand expanding online, let's build yours right.</p>
+      {pick(p1, c, "bp1")}
+      {pick(p2, c, "bp2")}
+      {pick(p3, c, "bp3")}
+      {pick(p4, c, "bp4")}
     </>
   );
 }
