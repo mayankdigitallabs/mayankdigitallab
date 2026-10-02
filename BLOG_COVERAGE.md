@@ -953,3 +953,123 @@ sections above.
   commercial belt" filler) since that content feeds directly into the
   page body — thin or repetitive `LocationData` produces thin pages
   even with the template fix.
+
+---
+
+## 2026-09-29/30 session: nationwide completion, doorway-page risk, template rebuild
+
+**Coverage: every Indian state and UT is now 100% district-covered.**
+Closed the last 15 states/UTs (Dadra and Nagar Haveli and Daman and Diu,
+Sikkim, Andaman and Nicobar Islands, Ladakh, Puducherry, Tripura, Kerala,
+Mizoram, Meghalaya, Uttarakhand, Haryana, Himachal Pradesh, Chhattisgarh,
+Assam, Manipur) in one batch — 89 new `locations` entries (532 → 621).
+Official district counts re-verified against current sources before
+building (several differ from commonly-cited older figures — see each
+state's row in the table above). Sensitive districts (Chhattisgarh's
+Naxal-affected Bijapur/Narayanpur/Sukma, Manipur's 2023-24 ethnic-conflict
+districts Churachandpur/Kangpokpi/Senapati, Ladakh's border town Drass)
+use business/agriculture/tourism-only framing, same pattern as J&K.
+**Total locations: 621. Total landing pages: 5,586** (621 × 9 services,
+minus 3 dedicated-page exclusions), plus 4 standalone pages = 5,590 live
+page-level URLs, 440 published blogs.
+
+**Doorway-page risk audit and fix (2026-09-29).** User flagged doorway-page
+risk: ~160 Noida sector sub-pages (very fine geographic grain, near-
+identical local context x9 services) and the fact that the shared
+`[location-service]` template repeated large blocks of 100%-identical
+text across all 5,586 pages — most damagingly the "How We Work" 4-step
+block (steps 03/04 had zero location variables at all) and the Google
+Ads / Meta Ads closing paragraphs (zero variables, verbatim on 600+
+pages each). First attempted fix: `noindex` the Noida sector pages +
+exclude from sitemap. **User explicitly rejected this** ("kuch hatana
+nahi, sab pages mein sudhaar karo taaki Google, ChatGPT, Gemini, Claude
+sabko dhyaan mein rakh kar design karo") — don't hide pages, improve
+content instead. Reverted the noindex/sitemap exclusion; every page is
+`index,follow` again. Fixed instead by: rewriting the "How We Work"
+block to weave in real `businessProfile`/`marketContext`/`localRef`/
+`competitionNote` data on every step; fixing the two zero-variable
+closing paragraphs; adding a "Quick answer" AEO block and a "Why {city}
+Businesses Work With Us" paragraph composed fresh from real per-location
+data on every page (not shared boilerplate).
+
+**Site-wide SEO audit (2026-09-29).** Fixed 11 blogs with wrong
+`Organization` author schema (should be `Person` per CRITICAL RULE 6),
+5 blogs with the broken `/logo.svg` publisher path, 11 blog titles over
+the 38-char limit, 11 blog meta descriptions outside 150-158 chars.
+Rewrote the stale `blog-exports/templates/blog-post.template.html`
+authoring template (every new blog gets copied from this file) - it
+baked in the wrong `vercel.app` domain, `Organization` author, the
+"Mayank Digital Lab" typo (missing s), forbidden `<meta>`/canonical
+tags inside the fragment, and a flat JSON-LD `Article` object instead
+of the mandatory `Article`+`BreadcrumbList`+`FAQPage` `@graph`.
+
+**llms.txt was badly stale (2026-09-29).** `public/llms.txt` - the
+site's primary AEO artifact, read directly by ChatGPT/Gemini/Claude/
+Perplexity - still said "Primary Indian Markets: Delhi, Gurugram, Noida,
+Faridabad, Ghaziabad, Greater Noida" with zero mention of the nationwide
+district coverage. Rewrote the Geographic Coverage section to state
+actual coverage and explain the `{service-slug}-{city-slug}` URL pattern;
+added the missing "AI Reels & Video Editing" service entry. **Update
+this file again whenever location coverage changes meaningfully** - it
+does not auto-generate from `data/location-pages.ts`.
+
+**Added `/locations` directory page (2026-09-29).** There was no single
+page linking all 621 covered cities/districts together - only individual
+pages existed. New `app/locations/page.tsx` groups every location by
+state with links to a representative service page per city, `CollectionPage`
+JSON-LD, added to sitemap and linked from the footer ("Cities We Serve").
+
+**Landing page template rebuilt to a full conversion-page structure
+(2026-09-30).** User supplied a detailed landing-page content standard
+(section-by-section word counts: Hero, Trust/Proof, Problem/Pain Points,
+Solution, Services, Benefits, Process, Why Choose Us, Portfolio,
+Testimonials, FAQ, Final CTA). Rebuilt `app/[location-service]/page.tsx`
+to match: added dedicated Trust/Proof section, new Problem/Pain Points
+section (4 per service via `getPainPoints()`), new Benefits section
+(4 per service via `getBenefits()`, distinct from Services/features),
+rebuilt "Why Choose Us" from one paragraph into 4 point-cards via
+`getWhyChooseUs()`, added a mid-page CTA, moved the main CTA to the very
+end of the page (was previously mid-page), expanded FAQ answers from
+~20-30 words to the standard's 50-100 word range. **Deliberately did
+NOT add Portfolio/case-study or Testimonials sections** - no genuine
+per-location data exists for either, and the standard itself says never
+invent fake testimonials or metrics. All new content (pain points,
+benefits, why-choose-us) is built from real per-location fields
+(`businessProfile`, `marketContext`, `localRef1/2/3`, `competitionNote`),
+not generic boilerplate, to keep genuine per-page uniqueness alongside
+the richer structure. Page word count now ~1,900 words (within the
+1,500-2,200 target) on spot-checked pages.
+
+**Bug found and fixed: duplicate meta title/description/H1 (2026-09-30).**
+Three city names exist in more than one state - Pratapgarh (Rajasthan +
+UP), Balrampur (Chhattisgarh + UP), Hamirpur (UP + Himachal Pradesh).
+`buildPage()` in `data/location-pages.ts` only used `loc.city` (never
+`loc.state`) for `metaTitle`/`h1`, so both states' pages for the same
+city+service got an **identical** title tag and H1 (e.g. "SEO Agency in
+Pratapgarh" on two different URLs) - a real duplicate-content signal
+Google Search Console flags, on 27 title/H1 pairs and 27 meta
+descriptions (54 pages total, 9 services × 3 colliding city names × 2
+states each ÷ overlap). Fixed with a `CITY_NAME_COUNTS` map computed
+from the `locations` array at build time; `disambiguatedCityName()`
+appends `, {state}` to the display name only for cities that actually
+collide, leaving all other ~618 cities' titles untouched. Verified all
+5,586 pages now have fully unique `metaTitle`, `metaDesc`, and `h1`.
+**When adding any new location batch, re-run this uniqueness check**
+(`new Set(locationPages.map(p => p.metaTitle)).size === locationPages.length`)
+since India has many repeated district/town names across states.
+
+**Outstanding, not yet done (as of 2026-09-30):**
+- Refresh queue blogs from CLAUDE.md's "Current priority queue" table
+  (notion-complete-guide-2026, best-ide-code-editors-complete-guide-2026,
+  n8n-vs-make-vs-zapier-complete-guide-2026, docker-vs-xampp-vs-laragon-
+  local-dev-2026, how-to-do-affiliate-marketing-with-hostinger-2026) -
+  their `dateModified` in the HTML is still from June/August 2026,
+  suggesting the title/meta rewrite CLAUDE.md calls for was never
+  actually done (or was done without updating the date per the REFRESH
+  RULE). Still needs a real content refresh.
+- GSC indexing requests for the large volume of pages added this
+  session (no GSC connector in this session - manual via Search
+  Console needed).
+- Off-page listings still pending per CLAUDE.md's OFF-PAGE STATUS table
+  (DesignRush, TopDevelopers, AgencySpotter, TradeIndia, MouthShut,
+  YourStory/Inc42 guest posts) - all manual, outside code changes.
