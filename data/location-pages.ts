@@ -4520,14 +4520,29 @@ const DEDICATED_PAGE_SLUGS = new Set([
   "google-ads-gurugram",        // → /google-ads-agency-gurugram
 ]);
 
+// A handful of city names exist in more than one state (Pratapgarh in
+// Rajasthan/UP, Balrampur in Chhattisgarh/UP, Hamirpur in UP/Himachal
+// Pradesh). Without disambiguation, both pages got an identical metaTitle
+// and H1 ("SEO Agency in Pratapgarh" x2), which Google treats as duplicate
+// title tags across two different URLs. Append the state to the display
+// name for just these cities so every title/H1 stays unique.
+const CITY_NAME_COUNTS = new Map<string, number>();
+for (const loc of locations) {
+  CITY_NAME_COUNTS.set(loc.city, (CITY_NAME_COUNTS.get(loc.city) ?? 0) + 1);
+}
+function disambiguatedCityName(loc: LocationData): string {
+  return (CITY_NAME_COUNTS.get(loc.city) ?? 0) > 1 ? `${loc.city}, ${loc.state}` : loc.city;
+}
+
 function buildPage(loc: LocationData, svc: ServiceData): LocationPageConfig | null {
   const slug = `${svc.slug}-${loc.citySlug}`;
   if (DEDICATED_PAGE_SLUGS.has(slug)) return null;
+  const displayCity = disambiguatedCityName(loc);
   return {
     slug,
-    metaTitle:   `${svc.titleKeyword} in ${loc.city}`,
-    metaDesc:    buildMetaDesc(loc, svc),
-    h1:          `${svc.titleKeyword} in ${loc.city}`,
+    metaTitle:   `${svc.titleKeyword} in ${displayCity}`,
+    metaDesc:    buildMetaDesc(loc, svc, displayCity),
+    h1:          `${svc.titleKeyword} in ${displayCity}`,
     heroSubtext: `Trusted by ${loc.businessProfile} across ${loc.localRef1} and ${loc.localRef2}. Results-driven ${svc.what} built for ${loc.city}'s competitive market.`,
     canonicalUrl: `${SITE_URL}/${slug}`,
     location:    loc,
@@ -4539,19 +4554,19 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
   locationServices.flatMap(svc => buildPage(loc, svc) ?? [])
 );
 
-function buildMetaDesc(loc: LocationData, svc: ServiceData): string {
+function buildMetaDesc(loc: LocationData, svc: ServiceData, displayCity: string): string {
   const map: Record<string, string> = {
-    'seo-agency':           `Top SEO agency in ${loc.city} - rank on Google with local SEO, technical SEO, AEO & GEO strategy. Mayank Digital Labs gets you real leads. Free audit.`,
-    'web-developer':        `Website development company in ${loc.city} - Shopify, WordPress & custom React/Next.js sites with full SEO, AEO & GEO built in. Mayank Digital Labs. Free quote.`,
-    'digital-marketing':    `Digital marketing agency in ${loc.city} for SEO, Google Ads, Meta Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
-    'google-ads':           `Google Ads agency in ${loc.city} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
-    'social-media-agency':  `Social media agency in ${loc.city} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
-    'meta-ads-agency':      `Meta Ads agency in ${loc.city} - Facebook & Instagram ad campaigns with precise targeting and real ROAS. Mayank Digital Labs. Free consultation.`,
-    'automation-agency':    `Marketing automation agency in ${loc.city} - n8n, AI chatbots, CRM & WhatsApp automation that saves hours every week. Mayank Digital Labs. Free call.`,
-    'graphic-design-agency':`Graphic design agency in ${loc.city} - logos, social creatives & AI-assisted image graphics for a consistent brand. Mayank Digital Labs. Free quote.`,
-    'ai-reels-video-editing':`AI reels & video editing in ${loc.city} - scroll-stopping Instagram and YouTube Shorts content, edited fast. Mayank Digital Labs. Free consultation.`,
+    'seo-agency':           `Top SEO agency in ${displayCity} - rank on Google with local SEO, technical SEO, AEO & GEO strategy. Mayank Digital Labs gets you real leads. Free audit.`,
+    'web-developer':        `Website development company in ${displayCity} - Shopify, WordPress & custom React/Next.js sites with full SEO, AEO & GEO built in. Mayank Digital Labs. Free quote.`,
+    'digital-marketing':    `Digital marketing agency in ${displayCity} for SEO, Google Ads, Meta Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
+    'google-ads':           `Google Ads agency in ${displayCity} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
+    'social-media-agency':  `Social media agency in ${displayCity} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
+    'meta-ads-agency':      `Meta Ads agency in ${displayCity} - Facebook & Instagram ad campaigns with precise targeting and real ROAS. Mayank Digital Labs. Free consultation.`,
+    'automation-agency':    `Marketing automation agency in ${displayCity} - n8n, AI chatbots, CRM & WhatsApp automation that saves hours every week. Mayank Digital Labs. Free call.`,
+    'graphic-design-agency':`Graphic design agency in ${displayCity} - logos, social creatives & AI-assisted image graphics for a consistent brand. Mayank Digital Labs. Free quote.`,
+    'ai-reels-video-editing':`AI reels & video editing in ${displayCity} - scroll-stopping Instagram and YouTube Shorts content, edited fast. Mayank Digital Labs. Free consultation.`,
   };
-  return map[svc.slug] ?? `Professional ${svc.name} in ${loc.city}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;
+  return map[svc.slug] ?? `Professional ${svc.name} in ${displayCity}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;
 }
 
 /** Quick lookup: find a page by slug */
