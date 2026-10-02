@@ -628,7 +628,7 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Fixed-Price Services"
-            title={<>Get a clear answer. <span style={{ color: "#d4820a" }}>Pay a fixed price.</span></>}
+            title={<>Get a clear answer. <span style={{ color: "#8a5209" }}>Pay a fixed price.</span></>}
             description="No retainers, no vague quotes. Pick a service, pay online, get a concrete deliverable."
           />
           <div className="mt-10 grid gap-6 sm:grid-cols-3">
@@ -765,7 +765,7 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Explore More"
-            title={<>Discover our core <span style={{ color: "#d4820a" }}>growth paths</span></>}
+            title={<>Discover our core <span style={{ color: "#8a5209" }}>growth paths</span></>}
             description="Quick links to commercial pages, pricing guides, and location-specific services."
           />
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">

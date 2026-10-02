@@ -113,7 +113,7 @@ export default function LocationsPage() {
               return (
                 <section key={state} id={state.toLowerCase().replace(/\s+/g, "-")}>
                   <h2 className="font-heading text-xl font-bold text-ink-900 mb-4 border-b border-slate-200 pb-2">
-                    {state} <span className="text-sm font-normal text-slate-400">({cities.length})</span>
+                    {state} <span className="text-sm font-normal text-slate-600">({cities.length})</span>
                   </h2>
                   <div className="flex flex-wrap gap-2">
                     {cities.map((loc) => {

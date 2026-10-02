@@ -827,7 +827,7 @@ export default async function LocationServicePage(
                 className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md"
               >
                 <div>
-                  <p className="text-xs font-mono text-slate-400 mb-1">{rel.city}</p>
+                  <p className="text-xs font-mono text-slate-600 mb-1">{rel.city}</p>
                   <p className="text-sm font-semibold text-ink-900 group-hover:text-brand-700">{rel.label}</p>
                 </div>
                 <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
