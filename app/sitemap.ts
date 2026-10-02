@@ -3,6 +3,7 @@ import { getAllBlogPosts } from "@/data/blogs";
 import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
 import { locationPages } from "@/data/location-pages";
+import { globalCities } from "@/data/global-locations";
 
 const staticRoutes: Array<{
   url: string;
@@ -63,5 +64,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticEntries, ...blogEntries, ...portfolioEntries, ...locationEntries];
+  const globalWebDevEntries = globalCities.map((c) => ({
+    url: `${siteConfig.domain}/website-development/${c.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...staticEntries, ...blogEntries, ...portfolioEntries, ...locationEntries, ...globalWebDevEntries];
 }
