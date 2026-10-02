@@ -280,7 +280,8 @@ export default async function GlobalWebsiteDevelopmentPage(
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${siteConfig.domain}/` },
           { "@type": "ListItem", position: 2, name: "Services", item: `${siteConfig.domain}/services` },
-          { "@type": "ListItem", position: 3, name: `Website Developer in ${c.city}`, item: `${siteConfig.domain}/website-development/${c.slug}` },
+          { "@type": "ListItem", position: 3, name: "Website Development Worldwide", item: `${siteConfig.domain}/website-development` },
+          { "@type": "ListItem", position: 4, name: `Website Developer in ${c.city}`, item: `${siteConfig.domain}/website-development/${c.slug}` },
         ],
       },
       {
@@ -325,6 +326,8 @@ export default async function GlobalWebsiteDevelopmentPage(
             <Link href="/" className="hover:text-brand-300 transition">Home</Link>
             <span>›</span>
             <Link href="/services" className="hover:text-brand-300 transition">Services</Link>
+            <span>›</span>
+            <Link href="/website-development" className="hover:text-brand-300 transition">Worldwide</Link>
             <span>›</span>
             <span className="text-slate-300">{c.city}</span>
           </nav>

@@ -31,6 +31,7 @@ const staticRoutes: Array<{
   { url: "/seo-agency-gurugram",                           priority: 0.9, changeFrequency: "monthly" },
   { url: "/google-ads-agency-gurugram",                    priority: 0.9, changeFrequency: "monthly" },
   { url: "/website-development-company-delhi-ncr",         priority: 0.8, changeFrequency: "monthly" },
+  { url: "/website-development",                           priority: 0.8, changeFrequency: "monthly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

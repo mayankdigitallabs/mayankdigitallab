@@ -201,6 +201,7 @@ export const internalLinkGroups = {
     { label: "UI/UX Design Services", href: "/ui-ux-design-services" },
     { label: "AI Agent Automation Pricing", href: "/pricing?category=ai-agent-automation" },
     { label: "AI Agent Services", href: "/ai-agent-automation-services" },
+    { label: "Website Development Worldwide", href: "/website-development" },
     { label: "AI Chatbot CRM Automation", href: "/ai-chatbot-crm-automation" },
     { label: "AI Lead Follow-Up Automation", href: "/ai-lead-qualification-follow-up-automation" },
     { label: "View Portfolio Case Studies", href: "/portfolio" },
