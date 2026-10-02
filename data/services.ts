@@ -6,7 +6,7 @@ export const services: Service[] = [
     slug: "website-design-development",
     title: "Website Design & Development",
     shortDescription:
-      "High-performance websites built to turn visitors into qualified leads and sales conversations.",
+      "Every type of website built for businesses worldwide: B2B corporate sites, B2C e-commerce stores, SaaS/startup landing pages, portfolios, and booking or lead-gen funnels.",
     outcome: "Faster pages, stronger trust, and better lead conversion rates.",
     icon: "Laptop",
     startingPrice: "USD $300 | INR 24,999",
@@ -14,11 +14,12 @@ export const services: Service[] = [
     inHouseEquivalent: "$8,000/mo developer",
     bgImage: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
     includeList: [
-      "UI/UX wireframes and custom visual design",
+      "B2B corporate, agency, and service-business websites",
+      "B2C e-commerce stores and D2C product catalogs",
+      "SaaS, startup, and app landing pages",
       "Responsive development for desktop, tablet, and mobile",
       "Lead forms, WhatsApp click-to-chat, and CTA mapping",
-      "Core Web Vitals speed optimization",
-      "Basic on-page SEO setup and analytics integration"
+      "Core Web Vitals speed optimization and on-page SEO setup"
     ]
   },
   {
