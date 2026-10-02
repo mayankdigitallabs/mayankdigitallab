@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Razorpay Checkout with Mayank Digital Labs",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "Razorpay Checkout | Mayank Digital Labs",
     description:
       "Pay securely through Razorpay standard checkout. Create orders and verify payments using Razorpay API.",
-    images: ["/og-image.png"],
+    images: ["/opengraph-image"],
   },
 };
 

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Contact Mayank Digital Labs: Book a Free Strategy Call",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Contact Digital Marketing Agency in Gurugram",
     description:
       "Book your free strategy call for SEO, ads, websites, and AI automation with our Gurugram team.",
-    images: ["/og-image.png"],
+    images: ["/opengraph-image"],
   },
 };
 
@@ -79,7 +79,7 @@ const contactLocalBusinessSchema = {
   url: siteConfig.domain,
   telephone: siteConfig.phone,
   email: siteConfig.email,
-  image: `${siteConfig.domain}/og-image.png`,
+  image: `${siteConfig.domain}/opengraph-image`,
   priceRange: "$$",
   currenciesAccepted: "INR, USD",
   openingHoursSpecification: [

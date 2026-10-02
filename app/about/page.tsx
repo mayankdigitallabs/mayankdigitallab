@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "About Mayank Digital Labs: Digital Marketing Agency",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "About Mayank Digital Labs",
     description:
       "7+ years of experience in SEO, web development, Google Ads & AI automation. 40+ clients across 12+ countries.",
-    images: ["/og-image.png"],
+    images: ["/opengraph-image"],
   },
 };
 

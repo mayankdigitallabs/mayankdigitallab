@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Digital Marketing Services by Mayank Digital Labs",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Digital Marketing Services in India | Mayank Digital Labs",
     description:
       "SEO, Google Ads, Meta Ads, websites, and AI automation services for businesses in India and worldwide.",
-    images: ["/og-image.png"],
+    images: ["/opengraph-image"],
   },
 };
 

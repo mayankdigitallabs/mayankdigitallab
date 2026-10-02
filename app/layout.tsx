@@ -90,7 +90,7 @@ const siteSchema = {
         height: 512,
         caption: siteConfig.brandName
       },
-      image: `${siteConfig.domain}/og-image.png`,
+      image: `${siteConfig.domain}/opengraph-image`,
       description:
         "Mayank Digital Labs, founded by Mayank Kumar Prajapati, is a full-service digital marketing and AI agency based in Gurugram, Delhi NCR, India. We serve businesses across India and globally with website development, SEO, Google Ads, Meta Ads, social media marketing, email automation, AI automation, graphic design, and UI/UX design.",
       foundingDate: "2019",
