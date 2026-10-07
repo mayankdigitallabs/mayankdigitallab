@@ -11,6 +11,33 @@ function esc(value: unknown): string {
     .replace(/"/g, "&quot;");
 }
 
+// Backup copy of every lead, stored via Supabase's REST API (no extra dependency).
+// Needs SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY; skipped if either is missing.
+async function saveLead(lead: Record<string, unknown>): Promise<boolean> {
+  const url = process.env.SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) return false;
+  try {
+    const res = await fetch(`${url.replace(/\/$/, "")}/rest/v1/leads`, {
+      method: "POST",
+      headers: {
+        apikey: key,
+        // New sb_secret_ keys go in apikey only; legacy JWT service_role keys also need Bearer.
+        ...(key.startsWith("eyJ") ? { Authorization: `Bearer ${key}` } : {}),
+        "Content-Type": "application/json",
+        Prefer: "return=minimal",
+      },
+      body: JSON.stringify(lead),
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) console.error("[CONTACT] Supabase save failed:", res.status, await res.text());
+    return res.ok;
+  } catch (err) {
+    console.error("[CONTACT] Supabase save error:", err);
+    return false;
+  }
+}
+
 export async function POST(req: NextRequest) {
   const body = await req.json();
 
@@ -21,10 +48,8 @@ export async function POST(req: NextRequest) {
     }
   }
 
-  if (!process.env.GMAIL_USER || !process.env.GMAIL_APP_PASSWORD) {
-    console.error("[CONTACT] Missing GMAIL_USER or GMAIL_APP_PASSWORD env vars");
-    return NextResponse.json({ error: "Email not configured on server." }, { status: 500 });
-  }
+  const emailConfigured = Boolean(process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD);
+  if (!emailConfigured) console.error("[CONTACT] Missing GMAIL_USER or GMAIL_APP_PASSWORD env vars");
 
   const raw = body;
   const fullName = esc(raw.fullName);
@@ -37,7 +62,22 @@ export async function POST(req: NextRequest) {
   const message = esc(raw.message);
   const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
+  // Save first so the lead survives even if the mail provider is down.
+  const saved = await saveLead({
+    full_name: String(raw.fullName ?? ""),
+    business_name: String(raw.businessName ?? ""),
+    email: String(raw.email ?? ""),
+    phone: String(raw.phone ?? ""),
+    website: raw.website ? String(raw.website) : null,
+    budget: String(raw.budget ?? ""),
+    services: Array.isArray(raw.services) ? raw.services.map(String) : raw.services ? [String(raw.services)] : [],
+    message: raw.message ? String(raw.message) : null,
+    source: req.headers.get("referer") ?? null,
+  });
+
+  let emailed = false;
   try {
+    if (!emailConfigured) throw new Error("email not configured");
     const info = await transporter.sendMail({
       from: `"Mayank Digital Labs Website" <${TO}>`,
       to: TO,
@@ -73,11 +113,15 @@ export async function POST(req: NextRequest) {
         </div>
       `,
     });
+    emailed = true;
     console.log(`[CONTACT] Email sent to ${TO} | messageId=${info.messageId} | accepted=${info.accepted?.length ?? 0} | rejected=${info.rejected?.length ?? 0}`);
   } catch (err) {
     console.error("[CONTACT] Email send failed:", err);
     // Last-resort record so a failed send can be recovered from the runtime logs.
-    console.error("[CONTACT] Lead not delivered:", JSON.stringify({ name: raw.fullName, phone: raw.phone, email: raw.email, business: raw.businessName }));
+    if (!saved) console.error("[CONTACT] Lead not delivered:", JSON.stringify({ name: raw.fullName, phone: raw.phone, email: raw.email, business: raw.businessName }));
+  }
+
+  if (!saved && !emailed) {
     return NextResponse.json({ error: "Failed to send. Please try again or contact us directly." }, { status: 500 });
   }
 
