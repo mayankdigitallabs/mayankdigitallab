@@ -3,6 +3,14 @@ import { transporter } from "@/lib/mailer";
 
 const TO = process.env.GMAIL_USER ?? "";
 
+function esc(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 export async function POST(req: NextRequest) {
   const body = await req.json();
 
@@ -18,15 +26,23 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Email not configured on server." }, { status: 500 });
   }
 
-  const { fullName, businessName, email, phone, website, budget, services, message } = body;
+  const raw = body;
+  const fullName = esc(raw.fullName);
+  const businessName = esc(raw.businessName);
+  const email = esc(raw.email);
+  const phone = esc(raw.phone);
+  const website = esc(raw.website);
+  const budget = esc(raw.budget);
+  const services = Array.isArray(raw.services) ? raw.services.map(esc).join(", ") : esc(raw.services);
+  const message = esc(raw.message);
   const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
 
   try {
     const info = await transporter.sendMail({
       from: `"Mayank Digital Labs Website" <${TO}>`,
       to: TO,
-      replyTo: email,
-      subject: `🔔 New Lead: ${fullName} from ${businessName}`,
+      replyTo: String(raw.email),
+      subject: `🔔 New Lead: ${String(raw.fullName).replace(/[\r\n]+/g, " ")} from ${String(raw.businessName).replace(/[\r\n]+/g, " ")}`,
       html: `
         <div style="font-family:sans-serif;max-width:600px;margin:0 auto;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden">
           <div style="background:#1a1208;padding:24px 32px">
@@ -41,7 +57,7 @@ export async function POST(req: NextRequest) {
               <tr><td style="padding:8px 0;color:#64748b">Phone</td><td style="padding:8px 0;color:#1e293b"><a href="tel:${phone}" style="color:#d4820a">${phone}</a></td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Website</td><td style="padding:8px 0;color:#1e293b">${website || "-"}</td></tr>
               <tr><td style="padding:8px 0;color:#64748b">Budget</td><td style="padding:8px 0;color:#1e293b">${budget}</td></tr>
-              <tr><td style="padding:8px 0;color:#64748b">Services</td><td style="padding:8px 0;color:#1e293b">${Array.isArray(services) ? services.join(", ") : services || "-"}</td></tr>
+              <tr><td style="padding:8px 0;color:#64748b">Services</td><td style="padding:8px 0;color:#1e293b">${services || "-"}</td></tr>
             </table>
             ${message ? `
             <div style="margin-top:20px;padding:16px;background:#f8fafc;border-radius:8px;border-left:3px solid #d4820a">
@@ -60,6 +76,8 @@ export async function POST(req: NextRequest) {
     console.log(`[CONTACT] Email sent to ${TO} | messageId=${info.messageId} | accepted=${info.accepted?.length ?? 0} | rejected=${info.rejected?.length ?? 0}`);
   } catch (err) {
     console.error("[CONTACT] Email send failed:", err);
+    // Last-resort record so a failed send can be recovered from the runtime logs.
+    console.error("[CONTACT] Lead not delivered:", JSON.stringify({ name: raw.fullName, phone: raw.phone, email: raw.email, business: raw.businessName }));
     return NextResponse.json({ error: "Failed to send. Please try again or contact us directly." }, { status: 500 });
   }
 

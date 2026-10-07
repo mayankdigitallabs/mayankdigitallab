@@ -44,6 +44,15 @@ export const aiAutomationNavItems: NavItem[] = [
   { label: "AI Pricing Plans", href: "/pricing?category=ai-agent-automation" }
 ];
 
+export const ecommerceNavItems: NavItem[] = [
+  { label: "E-commerce Ecosystem", href: "/ecommerce-ecosystem" },
+  { label: "Amazon", href: "/ecommerce-ecosystem/amazon-account-management" },
+  { label: "Flipkart", href: "/ecommerce-ecosystem/flipkart-seller-account-management" },
+  { label: "Myntra", href: "/ecommerce-ecosystem/myntra-brand-account-management" },
+  { label: "Nike", href: "/ecommerce-ecosystem/nike-partner-program-support" },
+  { label: "Tira", href: "/ecommerce-ecosystem/tira-beauty-seller-onboarding" }
+];
+
 export const pricingNavItems: NavItem[] = [
   { label: "All Pricing", href: "/pricing" },
   { label: "Website Pricing", href: "/pricing?category=website-packages" },
