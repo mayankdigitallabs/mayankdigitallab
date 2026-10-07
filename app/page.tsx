@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { HomeBannerSlider } from "@/components/HomeBannerSlider";
 import { ClientLogoStrip } from "@/components/ClientLogoStrip";
+import { EcommerceEcosystemSection } from "@/components/EcommerceEcosystemSection";
 import { GrowthEngineDiagram } from "@/components/GrowthEngineDiagram";
 import { HomePricingSection } from "@/components/HomePricingSection";
 import { InstagramCarousel } from "@/components/InstagramCarousel";
@@ -450,6 +451,8 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
+
+      <EcommerceEcosystemSection />
 
       {/* ═══════════════════════════════════════════════════════════
           PORTFOLIO

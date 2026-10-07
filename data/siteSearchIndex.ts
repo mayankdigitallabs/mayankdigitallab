@@ -6,6 +6,42 @@ export interface SiteSearchItem {
 }
 
 export const siteSearchIndex: SiteSearchItem[] = [
+  {
+    title: "E-commerce Ecosystem: Marketplace Management",
+    type: "Service",
+    href: "/ecommerce-ecosystem",
+    keywords: ["ecommerce", "marketplace", "amazon", "flipkart", "myntra", "nike", "tira", "seller account management", "account audit"],
+  },
+  {
+    title: "Amazon Account Management Services",
+    type: "Service",
+    href: "/ecommerce-ecosystem/amazon-account-management",
+    keywords: ["amazon", "seller central", "amazon ppc", "brand registry", "a+ content"],
+  },
+  {
+    title: "Flipkart Seller Account Management",
+    type: "Service",
+    href: "/ecommerce-ecosystem/flipkart-seller-account-management",
+    keywords: ["flipkart", "seller hub", "flipkart ads"],
+  },
+  {
+    title: "Myntra Brand Account Management",
+    type: "Service",
+    href: "/ecommerce-ecosystem/myntra-brand-account-management",
+    keywords: ["myntra", "fashion marketplace", "brand onboarding"],
+  },
+  {
+    title: "Nike Partner Program Support",
+    type: "Service",
+    href: "/ecommerce-ecosystem/nike-partner-program-support",
+    keywords: ["nike", "partner program", "sportswear"],
+  },
+  {
+    title: "Tira Beauty Seller Onboarding",
+    type: "Service",
+    href: "/ecommerce-ecosystem/tira-beauty-seller-onboarding",
+    keywords: ["tira", "beauty", "cosmetics marketplace"],
+  },
   // ── Pages ────────────────────────────────────────────────────────────────
   {
     title: "Home",

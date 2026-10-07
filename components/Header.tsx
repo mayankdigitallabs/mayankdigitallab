@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { aiAutomationNavItems, navItems, pricingNavItems, siteConfig } from "@/data/site";
+import { aiAutomationNavItems, ecommerceNavItems, navItems, pricingNavItems, siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
@@ -44,6 +44,8 @@ export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isDesktopPricingOpen, setIsDesktopPricingOpen] = useState(false);
   const [isDesktopAIOpen, setIsDesktopAIOpen] = useState(false);
+  const [isDesktopEcomOpen, setIsDesktopEcomOpen] = useState(false);
+  const [isMobileEcomOpen, setIsMobileEcomOpen] = useState(false);
   const [isMobilePricingOpen, setIsMobilePricingOpen] = useState(false);
   const [isMobileAIOpen, setIsMobileAIOpen] = useState(false);
   const [hasScrolled, setHasScrolled] = useState(false);
@@ -58,6 +60,7 @@ export function Header() {
   };
 
   const isPricingDropdownActive = pricingNavItems.some((item) => isLinkActive(item.href));
+  const isEcomDropdownActive = pathname.startsWith("/ecommerce-ecosystem");
   const isAIDropdownActive = aiAutomationNavItems.some((item) => isLinkActive(item.href));
 
   useEffect(() => {
@@ -287,6 +290,63 @@ export function Header() {
               </div>
             </div>
 
+            <div
+              className={cn("relative", isDesktopEcomOpen && "z-50")}
+              onMouseEnter={() => setIsDesktopEcomOpen(true)}
+              onMouseLeave={() => setIsDesktopEcomOpen(false)}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+                  setIsDesktopEcomOpen(false);
+                }
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => setIsDesktopEcomOpen((prev) => !prev)}
+                className={cn(
+                  "inline-flex items-center gap-1.5 text-sm font-medium transition",
+                  isEcomDropdownActive || isDesktopEcomOpen ? "text-white" : "text-slate-300 hover:text-white"
+                )}
+                aria-haspopup="menu"
+                aria-expanded={isDesktopEcomOpen}
+                aria-label="Open E-commerce menu"
+              >
+                E-commerce
+                <ChevronDown className={cn("h-4 w-4 transition", isDesktopEcomOpen && "rotate-180")} />
+              </button>
+
+              <div
+                className={cn(
+                  "absolute left-1/2 top-full z-50 w-72 -translate-x-1/2 pt-2 transition",
+                  isDesktopEcomOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
+                )}
+              >
+                <div role="menu" className="rounded-2xl border border-slate-700 bg-ink-900/95 p-2 shadow-xl backdrop-blur-md">
+                  <p className="px-2 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.11em] text-slate-400">
+                    Marketplaces
+                  </p>
+                  <div className="grid gap-1">
+                    {ecommerceNavItems.map((item) => (
+                      <Link
+                        key={item.label}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setIsDesktopEcomOpen(false)}
+                        className={cn(
+                          "rounded-xl px-3 py-2.5 text-sm transition",
+                          isLinkActive(item.href)
+                            ? "bg-slate-800 text-white"
+                            : "text-slate-300 hover:bg-slate-800/80 hover:text-white"
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {navItems
               .filter((item) => item.href !== "/" && item.href !== "/services" && item.href !== "/pricing")
               .map((item) => (
@@ -424,6 +484,48 @@ export function Header() {
                             onClick={() => {
                               setIsMenuOpen(false);
                               setIsMobileAIOpen(false);
+                            }}
+                            className={cn(
+                              "rounded-lg px-3 py-2 text-sm transition",
+                              isLinkActive(item.href)
+                                ? "bg-slate-800 text-white"
+                                : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                            )}
+                          >
+                            {item.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-slate-700/80 bg-slate-900/60">
+                  <button
+                    type="button"
+                    onClick={() => setIsMobileEcomOpen((prev) => !prev)}
+                    className={cn(
+                      "flex w-full items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition",
+                      isEcomDropdownActive || isMobileEcomOpen
+                        ? "bg-slate-800 text-white"
+                        : "text-slate-300 hover:bg-slate-800/70 hover:text-white"
+                    )}
+                    aria-expanded={isMobileEcomOpen}
+                    aria-label="Toggle E-commerce links"
+                  >
+                    <span>E-commerce</span>
+                    <ChevronDown className={cn("h-4 w-4 transition", isMobileEcomOpen && "rotate-180")} />
+                  </button>
+                  <div className={cn("grid transition-all", isMobileEcomOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
+                    <div className="overflow-hidden">
+                      <div className="grid gap-1 px-2 pb-2">
+                        {ecommerceNavItems.map((item) => (
+                          <Link
+                            key={item.label}
+                            href={item.href}
+                            onClick={() => {
+                              setIsMenuOpen(false);
+                              setIsMobileEcomOpen(false);
                             }}
                             className={cn(
                               "rounded-lg px-3 py-2 text-sm transition",

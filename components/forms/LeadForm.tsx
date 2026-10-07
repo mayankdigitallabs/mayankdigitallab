@@ -8,12 +8,24 @@ import { cn } from "@/lib/utils";
 
 type LeadFormProps = {
   compact?: boolean;
+  /** Override the selectable chips, e.g. marketplaces on the e-commerce pages. */
+  serviceOptions?: string[];
+  servicesLabel?: string;
+  heading?: string;
+  description?: string;
+  submitLabel?: string;
 };
 
+const defaultServiceOptions = ["Web Dev", "SEO", "Social Media", "Ads", "Email Marketing", "Branding", "Other"];
 
-const serviceOptions = ["Web Dev", "SEO", "Social Media", "Ads", "Email Marketing", "Branding", "Other"];
-
-export function LeadForm({ compact = false }: LeadFormProps) {
+export function LeadForm({
+  compact = false,
+  serviceOptions = defaultServiceOptions,
+  servicesLabel = "Services Interested In",
+  heading = "Tell us about your growth goals",
+  description = "Share your details and we will send a custom growth roadmap within 24 hours.",
+  submitLabel = "Book Free Strategy Call"
+}: LeadFormProps) {
   const router = useRouter();
   const [selectedServices, setSelectedServices] = useState<string[]>([]);
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -53,7 +65,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
     }
 
     if (!selectedServices.length) {
-      nextErrors.services = "Select at least one service.";
+      nextErrors.services = "Select at least one option.";
     }
 
     setErrors(nextErrors);
@@ -107,10 +119,8 @@ export function LeadForm({ compact = false }: LeadFormProps) {
 
   return (
     <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
-      <p className="text-2xl font-semibold text-ink-900">Tell us about your growth goals</p>
-      <p className="mt-2 text-sm leading-relaxed text-slate-600">
-        Share your details and we will send a custom growth roadmap within 24 hours.
-      </p>
+      <p className="text-2xl font-semibold text-ink-900">{heading}</p>
+      <p className="mt-2 text-sm leading-relaxed text-slate-600">{description}</p>
 
       <form ref={formRef} className="mt-6 space-y-5" onSubmit={handleSubmit} noValidate>
         <div className={cn("grid gap-4", compact ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-2")}>
@@ -166,7 +176,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
         </div>
 
         <fieldset>
-          <legend className="mb-2 text-sm font-medium text-slate-700">Services Interested In</legend>
+          <legend className="mb-2 text-sm font-medium text-slate-700">{servicesLabel}</legend>
           <div className="flex flex-wrap gap-2">
             {serviceOptions.map((option) => {
               const checked = selectedServices.includes(option);
@@ -214,7 +224,7 @@ export function LeadForm({ compact = false }: LeadFormProps) {
           disabled={submitting}
           className="inline-flex w-full items-center justify-center rounded-full bg-ink-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-ink-800 disabled:opacity-60 sm:w-auto"
         >
-          {submitting ? "Sending…" : "Book Free Strategy Call"}
+          {submitting ? "Sending…" : submitLabel}
         </button>
 
         {submitted ? (

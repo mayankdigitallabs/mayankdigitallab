@@ -4,6 +4,7 @@ import { projects } from "@/data/projects";
 import { siteConfig } from "@/data/site";
 import { locationPages } from "@/data/location-pages";
 import { globalCities } from "@/data/global-locations";
+import { marketplaces } from "@/data/ecommerce";
 
 const staticRoutes: Array<{
   url: string;
@@ -18,6 +19,7 @@ const staticRoutes: Array<{
   { url: "/ai-agent-automation-services",                  priority: 0.8, changeFrequency: "monthly" },
   { url: "/ai-chatbot-crm-automation",                     priority: 0.8, changeFrequency: "monthly" },
   { url: "/ai-lead-qualification-follow-up-automation",    priority: 0.8, changeFrequency: "monthly" },
+  { url: "/ecommerce-ecosystem",                            priority: 0.8, changeFrequency: "monthly" },
   { url: "/graphic-design-services",                       priority: 0.8, changeFrequency: "monthly" },
   { url: "/ui-ux-design-services",                         priority: 0.8, changeFrequency: "monthly" },
   { url: "/about",                                         priority: 0.7, changeFrequency: "monthly" },
@@ -71,5 +73,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...blogEntries, ...portfolioEntries, ...locationEntries, ...globalWebDevEntries];
+  const marketplaceEntries = marketplaces.map((m) => ({
+    url: `${siteConfig.domain}/ecommerce-ecosystem/${m.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...staticEntries, ...marketplaceEntries, ...blogEntries, ...portfolioEntries, ...locationEntries, ...globalWebDevEntries];
 }
