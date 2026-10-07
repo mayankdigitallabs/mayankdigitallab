@@ -31,6 +31,7 @@ export function LeadForm({
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
 
   const formClass =
@@ -79,8 +80,10 @@ export function LeadForm({
     if (!validate(formData)) return;
 
     setSubmitting(true);
+    setSubmitError("");
+    let ok = false;
     try {
-      await fetch("/api/contact", {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -94,9 +97,20 @@ export function LeadForm({
           message: formData.get("message"),
         }),
       });
+      ok = res.ok;
     } catch {
-      // Network error - submission still logged server-side
+      ok = false;
     }
+
+    if (!ok) {
+      // Keep the visitor's input and tell them, so a failed send is never mistaken for a lead.
+      setSubmitting(false);
+      setSubmitError(
+        `We could not send your details. Please try again, or contact us directly at ${siteConfig.email} or ${siteConfig.phone}.`
+      );
+      return;
+    }
+
     mixpanel.track('lead_form_submitted', {
       services_selected: selectedServices,
       budget: Number(formData.get('budget')) || 0,
@@ -226,6 +240,12 @@ export function LeadForm({
         >
           {submitting ? "Sending…" : submitLabel}
         </button>
+
+        {submitError ? (
+          <p role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">
+            {submitError}
+          </p>
+        ) : null}
 
         {submitted ? (
           <p className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
