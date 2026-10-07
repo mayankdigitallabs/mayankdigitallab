@@ -22,7 +22,8 @@ async function saveLead(lead: Record<string, unknown>): Promise<boolean> {
       method: "POST",
       headers: {
         apikey: key,
-        Authorization: `Bearer ${key}`,
+        // New sb_secret_ keys go in apikey only; legacy JWT service_role keys also need Bearer.
+        ...(key.startsWith("eyJ") ? { Authorization: `Bearer ${key}` } : {}),
         "Content-Type": "application/json",
         Prefer: "return=minimal",
       },
