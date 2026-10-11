@@ -22,7 +22,17 @@ export const metadata: Metadata = {
   }
 };
 
-const liveSites = [
+type LiveSite = {
+  name: string;
+  url?: string;
+  display?: string;
+  image?: string;
+  imageAlt?: string;
+  summary: string;
+  sections: string[];
+};
+
+const liveSites: LiveSite[] = [
   {
     name: "Suchbliss",
     url: "https://suchbliss.com/",
@@ -37,6 +47,20 @@ const liveSites = [
       "Events: a webinar registration page for women 35+",
       "Blogs and FAQs for first-time visitors",
       "Contact: one-tap WhatsApp and email options",
+    ],
+  },
+  {
+    name: "Excellent Students' Academy",
+    summary:
+      "A coaching institute website for Class 1 to 12 in Rohini, North-West Delhi, with its Lucknow branch. It leads with the institute's story and results, and every page pushes towards a free demo class.",
+    sections: [
+      "Home: programs by class, curated courses, faculty and a free demo class call to action",
+      "Programs: Foundation, Middle School, Board Prep, Senior Secondary and Crash Courses, each with an enquire-on-WhatsApp button",
+      "About: the founder's story, four teaching values and a timeline from 2015",
+      "Faculty: a profile for every mentor with subjects, classes and years of experience",
+      "Results published on the site: 500+ students mentored, 84% average board score and 100% pass rate for 2026",
+      "Contact: quick callback form, WhatsApp enquiry form and a card for each branch (Rohini Sector 7, Rohini Sector 15, Lucknow Thakurganj)",
+      "Gallery, study materials, time table, blog and FAQ sections",
     ],
   },
 ];
@@ -76,12 +100,12 @@ export default function PortfolioPage() {
           />
         </Container>
         {liveSites.map((site) => (
-          <article key={site.url} className="mx-auto mt-10 grid max-w-6xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
+          <article key={site.name} className="mx-auto mt-10 grid max-w-6xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" aria-hidden="true" />
                 <h3 className="font-heading text-3xl font-bold text-ink-900">{site.name}</h3>
-                <span className="font-mono text-xs text-slate-500">{site.display}</span>
+                {site.display && <span className="font-mono text-xs text-slate-500">{site.display}</span>}
               </div>
               <p className="mt-4 text-base leading-relaxed text-slate-600">{site.summary}</p>
               <h4 className="mt-6 text-sm font-semibold uppercase tracking-widest text-slate-500">What the site covers</h4>
@@ -93,33 +117,37 @@ export default function PortfolioPage() {
                   </li>
                 ))}
               </ul>
-              <a
-                href={site.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-700"
-              >
-                Visit Live Site
-              </a>
+              {site.url && (
+                <a
+                  href={site.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 inline-flex items-center rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-700"
+                >
+                  Visit Live Site
+                </a>
+              )}
             </div>
 
+            {site.image && (
             <div className="overflow-hidden rounded-3xl border border-slate-300 bg-white shadow-xl">
               <div className="flex items-center gap-1.5 border-b border-slate-200 bg-slate-100 px-4 py-2.5">
                 <span className="h-2.5 w-2.5 rounded-full bg-red-400" aria-hidden="true" />
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-400" aria-hidden="true" />
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />
-                <span className="ml-3 truncate font-mono text-xs text-slate-500">{site.display}</span>
+                <span className="ml-3 truncate font-mono text-xs text-slate-500">{site.display ?? site.name}</span>
               </div>
               <div className="max-h-[720px] overflow-y-auto">
-                <Image src={site.image} alt={site.imageAlt} width={370} height={2000} className="block h-auto w-full" />
+                <Image src={site.image} alt={site.imageAlt ?? site.name} width={370} height={2000} className="block h-auto w-full" />
               </div>
               <p className="border-t border-slate-200 bg-slate-50 px-4 py-2 text-center text-xs text-slate-500">
                 Scroll inside the frame to see the full page
               </p>
             </div>
+            )}
           </article>
         ))}
-        {liveSites.map((site) => (
+        {liveSites.filter((site) => site.url).map((site) => (
           <div key={`${site.url}-live`} className="mt-12 border-y border-slate-200 bg-white">
             <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
               <p className="font-heading text-lg font-bold text-ink-900">Browse the whole live site: {site.name}</p>
