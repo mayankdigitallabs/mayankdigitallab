@@ -4,7 +4,6 @@ import CheckoutClient from "./CheckoutClient";
 
 export const metadata: Metadata = {
   title: "Razorpay Checkout",
-  robots: { index: false, follow: true },
   description:
     "Pay securely through Razorpay standard checkout. Create payment orders, verify signatures, and complete transactions with Razorpay in INR.",
   alternates: { canonical: `${siteConfig.domain}/checkout` },

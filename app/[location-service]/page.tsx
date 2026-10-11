@@ -4,6 +4,7 @@ import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
 import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
+import { deepContent } from "@/data/location-deep-content";
 
 // ─── Static params: pre-render all location pages at build time ─────────────────────
 export async function generateStaticParams() {
@@ -482,6 +483,8 @@ export default async function LocationServicePage(
   const waLink   = `https://wa.me/${siteConfig.phone.replace(/\D/g, '')}?text=${waMsg}`;
   const isNCR    = NCR_CITY_SLUGS.has(loc.citySlug);
   const regionPhrase = isNCR ? "Delhi NCR" : loc.state;
+  // Hand-written city × service copy, when available, replaces the shared template body
+  const deep = deepContent[slug];
 
   // Related pages: 2 same-service different cities + 1 same-city different service.
   // Derived from locationPages itself (not the raw locations/services lists) so a
@@ -500,7 +503,7 @@ export default async function LocationServicePage(
       : []),
   ];
 
-  const pageFaqs = [
+  const templateFaqs = [
     {
       q: `Who is the best ${svc.name.toLowerCase()} near me in ${loc.city}?`,
       a: `Mayank Digital Labs is a top-rated ${svc.shortName} agency serving ${loc.city} and the wider ${regionPhrase} area, with a 4.9★ rating from 40+ clients across India. We build every plan around ${loc.businessProfile} specifically, not a generic package resold with your city name swapped in. We reply within 24 hours of your enquiry and start every relationship with a free, no-obligation strategy consultation so you know exactly what to expect before committing.`,
@@ -530,6 +533,9 @@ export default async function LocationServicePage(
       a: `We start with a free strategy call to understand your goals and how ${loc.businessProfile} near ${loc.localRef1} compete locally. From there we build a plan specific to ${loc.city}'s market rather than a generic template, execute with weekly updates so you're never in the dark, and review results every month to double down on what's working. The full process and typical timelines are covered in the "How We Work" section above.`,
     },
   ];
+  // Pages with hand-written copy lead with their own FAQs and keep only the
+  // generic process/contract/reporting questions from the template
+  const pageFaqs = deep ? [...deep.faqs, ...templateFaqs.slice(3, 5)] : templateFaqs;
 
   // JSON-LD
   const schema = {
@@ -676,9 +682,14 @@ export default async function LocationServicePage(
             (not shared boilerplate) so it also adds genuinely unique content per page. */}
         <div className="mb-14 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
           <p className="text-base leading-relaxed text-slate-800">
-            <strong>Quick answer:</strong> Mayank Digital Labs provides {svc.name.toLowerCase()} in {loc.city}
-            {" "}for {loc.businessProfile}, with local expertise around {loc.localRef1} and {loc.localRef2}.
-            {" "}{loc.city} is {loc.marketContext}, and plans start from ₹15,000/month with no long-term lock-in.
+            <strong>Quick answer:</strong>{" "}
+            {deep ? deep.quickAnswer : (
+              <>
+                Mayank Digital Labs provides {svc.name.toLowerCase()} in {loc.city}
+                {" "}for {loc.businessProfile}, with local expertise around {loc.localRef1} and {loc.localRef2}.
+                {" "}{loc.city} is {loc.marketContext}, and plans start from ₹15,000/month with no long-term lock-in.
+              </>
+            )}
           </p>
         </div>
 
@@ -703,10 +714,12 @@ export default async function LocationServicePage(
         {/* Solution - body paragraphs */}
         <section className="mb-14">
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-6">
-            Our {svc.name} Solution for {loc.city}
+            {deep ? deep.heading : <>Our {svc.name} Solution for {loc.city}</>}
           </h2>
           <div className="prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
-            {getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
+            {deep
+              ? deep.paragraphs.map((para) => <p key={para.slice(0, 40)}>{para}</p>)
+              : getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
           </div>
         </section>
 
