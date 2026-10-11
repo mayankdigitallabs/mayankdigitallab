@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next";
+import Image from "next/image";
 import { ProjectCard } from "@/components/ProjectCard";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { Container } from "@/components/ui/Container";
@@ -22,7 +23,22 @@ export const metadata: Metadata = {
 };
 
 const liveSites = [
-  { name: "Suchbliss", url: "https://suchbliss.com/", display: "suchbliss.com" },
+  {
+    name: "Suchbliss",
+    url: "https://suchbliss.com/",
+    display: "suchbliss.com",
+    image: "/portfolio/suchbliss-full.webp",
+    imageAlt: "Full-page view of the Suchbliss website, a holistic yoga and strength program for women 35 and above",
+    summary:
+      "A holistic yoga and strength program for women 35+, built around the founder's years of expertise. The site walks a visitor from the first promise to a free-trial sign-up.",
+    sections: [
+      "Home: a clear promise, free-trial call to action, founder video and member stories",
+      "Plans: four membership tiers with a free-trial entry point",
+      "Events: a webinar registration page for women 35+",
+      "Blogs and FAQs for first-time visitors",
+      "Contact: one-tap WhatsApp and email options",
+    ],
+  },
 ];
 
 export default function PortfolioPage() {
@@ -56,24 +72,64 @@ export default function PortfolioPage() {
           <SectionHeading
             eyebrow="Live Website"
             title="See it running, not just described"
-            description="Browse a live site from our portfolio right here, or open it in a new tab."
+            description="A full-page view of a live site from our portfolio. Scroll through it here or open the real site."
           />
         </Container>
         {liveSites.map((site) => (
-          <article key={site.url} className="mt-8 border-y border-slate-200 bg-white">
-            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
-              <div className="flex items-center gap-2">
+          <article key={site.url} className="mx-auto mt-10 grid max-w-6xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" aria-hidden="true" />
-                <h3 className="font-heading text-lg font-bold text-ink-900">{site.name}</h3>
+                <h3 className="font-heading text-3xl font-bold text-ink-900">{site.name}</h3>
                 <span className="font-mono text-xs text-slate-500">{site.display}</span>
               </div>
+              <p className="mt-4 text-base leading-relaxed text-slate-600">{site.summary}</p>
+              <h4 className="mt-6 text-sm font-semibold uppercase tracking-widest text-slate-500">What the site covers</h4>
+              <ul className="mt-3 space-y-2 text-sm text-slate-700">
+                {site.sections.map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
               <a
                 href={site.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full bg-brand-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-brand-700"
+                className="mt-8 inline-flex items-center rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-700"
               >
-                Open Full Site in New Tab
+                Visit Live Site
+              </a>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl border border-slate-300 bg-white shadow-xl">
+              <div className="flex items-center gap-1.5 border-b border-slate-200 bg-slate-100 px-4 py-2.5">
+                <span className="h-2.5 w-2.5 rounded-full bg-red-400" aria-hidden="true" />
+                <span className="h-2.5 w-2.5 rounded-full bg-amber-400" aria-hidden="true" />
+                <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />
+                <span className="ml-3 truncate font-mono text-xs text-slate-500">{site.display}</span>
+              </div>
+              <div className="max-h-[720px] overflow-y-auto">
+                <Image src={site.image} alt={site.imageAlt} width={370} height={2000} className="block h-auto w-full" />
+              </div>
+              <p className="border-t border-slate-200 bg-slate-50 px-4 py-2 text-center text-xs text-slate-500">
+                Scroll inside the frame to see the full page
+              </p>
+            </div>
+          </article>
+        ))}
+        {liveSites.map((site) => (
+          <div key={`${site.url}-live`} className="mt-12 border-y border-slate-200 bg-white">
+            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+              <p className="font-heading text-lg font-bold text-ink-900">Browse the whole live site: {site.name}</p>
+              <a
+                href={site.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center rounded-full border border-brand-600 px-5 py-2 text-sm font-semibold text-brand-700 transition hover:bg-brand-50"
+              >
+                Open in New Tab
               </a>
             </div>
             <iframe
@@ -85,9 +141,9 @@ export default function PortfolioPage() {
               className="block h-[90vh] min-h-[720px] w-full border-t border-slate-200 bg-white"
             />
             <p className="mx-auto max-w-7xl px-6 py-3 text-xs text-slate-500">
-              If the site does not appear above, it blocks embedding. Use Open Full Site in New Tab.
+              If the site does not appear above, it blocks embedding. Use Open in New Tab.
             </p>
-          </article>
+          </div>
         ))}
       </section>
 
