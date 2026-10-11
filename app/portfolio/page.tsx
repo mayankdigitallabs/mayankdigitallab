@@ -21,6 +21,10 @@ export const metadata: Metadata = {
   }
 };
 
+const liveSites = [
+  { name: "Suchbliss", url: "https://suchbliss.com/", display: "suchbliss.com" },
+];
+
 export default function PortfolioPage() {
   return (
     <div>
@@ -46,6 +50,46 @@ export default function PortfolioPage() {
           ]} />
         }
       />
+
+      <section className="pt-16 sm:pt-20">
+        <Container>
+          <SectionHeading
+            eyebrow="Live Website"
+            title="See it running, not just described"
+            description="Browse a live site from our portfolio right here, or open it in a new tab."
+          />
+        </Container>
+        {liveSites.map((site) => (
+          <article key={site.url} className="mt-8 border-y border-slate-200 bg-white">
+            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+              <div className="flex items-center gap-2">
+                <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" aria-hidden="true" />
+                <h3 className="font-heading text-lg font-bold text-ink-900">{site.name}</h3>
+                <span className="font-mono text-xs text-slate-500">{site.display}</span>
+              </div>
+              <a
+                href={site.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center rounded-full bg-brand-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-brand-700"
+              >
+                Open Full Site in New Tab
+              </a>
+            </div>
+            <iframe
+              src={site.url}
+              title={`${site.name} full website`}
+              loading="lazy"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+              referrerPolicy="no-referrer"
+              className="block h-[90vh] min-h-[720px] w-full border-t border-slate-200 bg-white"
+            />
+            <p className="mx-auto max-w-7xl px-6 py-3 text-xs text-slate-500">
+              If the site does not appear above, it blocks embedding. Use Open Full Site in New Tab.
+            </p>
+          </article>
+        ))}
+      </section>
 
       <section className="py-16 sm:py-20">
         <Container>
