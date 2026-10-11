@@ -22,13 +22,14 @@ const nextConfig: NextConfig = {
             key: "Content-Security-Policy",
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googletagmanager.com *.google-analytics.com *.amplitude.com *.vercel-insights.com *.vercel-scripts.com",
+              // AdSense (googlesyndication/doubleclick/adtrafficquality) and Razorpay checkout must be allowed or the browser blocks them
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' *.googletagmanager.com *.google-analytics.com *.amplitude.com *.vercel-insights.com *.vercel-scripts.com *.googlesyndication.com *.doubleclick.net *.googleadservices.com *.google.com *.gstatic.com *.adtrafficquality.google checkout.razorpay.com",
               "style-src 'self' 'unsafe-inline' fonts.googleapis.com",
               "font-src 'self' fonts.gstatic.com",
-              "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.gstatic.com *.mayankdigitallabs.in *.cdninstagram.com *.fbcdn.net",
-              "connect-src 'self' *.google-analytics.com *.amplitude.com *.mixpanel.com *.vercel-insights.com wa.me",
+              "img-src 'self' data: blob: *.pexels.com *.unsplash.com *.google.com *.google.co.in *.gstatic.com *.mayankdigitallabs.in *.cdninstagram.com *.fbcdn.net *.googlesyndication.com *.doubleclick.net *.googleadservices.com *.adtrafficquality.google *.razorpay.com",
+              "connect-src 'self' *.google-analytics.com *.amplitude.com *.mixpanel.com *.vercel-insights.com wa.me *.googlesyndication.com *.doubleclick.net *.google.com *.adtrafficquality.google *.razorpay.com",
               "media-src 'self'",
-              "frame-src https://maps.google.com https://www.google.com",
+              "frame-src https://maps.google.com https://www.google.com *.googlesyndication.com *.doubleclick.net *.google.com *.adtrafficquality.google *.razorpay.com",
               "object-src 'none'"
             ].join("; ")
           }
@@ -66,6 +67,12 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         has: [{ type: "host", value: "mayankdigitallabs.in" }],
         destination: "https://www.mayankdigitallabs.in/:path*",
+        permanent: true
+      },
+      // Root-level slug (missing /blog/ prefix) → canonical blog post (fixes GSC 404)
+      {
+        source: "/ai-automation-services-for-small-business-2026",
+        destination: "/blog/ai-automation-services-for-small-business-2026",
         permanent: true
       },
       // Slug alias: missing -vs- before gemini → canonical merged post directly (avoid double-hop)
