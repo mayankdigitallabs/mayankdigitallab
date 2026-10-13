@@ -22,45 +22,66 @@ export const metadata: Metadata = {
   }
 };
 
-type LiveSite = {
+type ShowcaseSite = {
   name: string;
+  category: string;
+  tagline: string;
+  summary: string;
   url?: string;
   display?: string;
   image?: string;
   imageAlt?: string;
-  summary: string;
-  sections: string[];
+  heroLine?: string;
+  heroCta?: string;
+  stats: { value: string; label: string }[];
+  pages: string[];
+  details: string[];
 };
 
-const liveSites: LiveSite[] = [
+const showcaseSites: ShowcaseSite[] = [
   {
     name: "Suchbliss",
+    category: "Wellness · Yoga & Strength",
+    tagline: "Holistic yoga and strength for women 35+",
+    summary:
+      "A membership website for a yoga and strength program built around the founder's years of expertise. It walks a visitor from the first promise to a free-trial sign-up.",
     url: "https://suchbliss.com/",
     display: "suchbliss.com",
     image: "/portfolio/suchbliss-full.webp",
     imageAlt: "Full-page view of the Suchbliss website, a holistic yoga and strength program for women 35 and above",
-    summary:
-      "A holistic yoga and strength program for women 35+, built around the founder's years of expertise. The site walks a visitor from the first promise to a free-trial sign-up.",
-    sections: [
-      "Home: a clear promise, free-trial call to action, founder video and member stories",
-      "Plans: four membership tiers with a free-trial entry point",
-      "Events: a webinar registration page for women 35+",
-      "Blogs and FAQs for first-time visitors",
-      "Contact: one-tap WhatsApp and email options",
+    stats: [
+      { value: "4", label: "Membership plans" },
+      { value: "7 days", label: "Batches a week" },
+      { value: "Free", label: "Trial entry" },
+    ],
+    pages: ["Home", "Plans", "Events", "Blogs", "FAQs", "Contact"],
+    details: [
+      "Home with a clear promise, founder video and member stories",
+      "Plans page with four tiers and a free-trial entry point",
+      "Webinar registration page for women 35+",
+      "One-tap WhatsApp and email contact",
     ],
   },
   {
     name: "Excellent Students' Academy",
+    category: "Education · Coaching Institute",
+    tagline: "Class 1 to 12 coaching in Rohini, Delhi and Lucknow",
     summary:
-      "A coaching institute website for Class 1 to 12 in Rohini, North-West Delhi, with its Lucknow branch. It leads with the institute's story and results, and every page pushes towards a free demo class.",
-    sections: [
-      "Home: programs by class, curated courses, faculty and a free demo class call to action",
-      "Programs: Foundation, Middle School, Board Prep, Senior Secondary and Crash Courses, each with an enquire-on-WhatsApp button",
-      "About: the founder's story, four teaching values and a timeline from 2015",
-      "Faculty: a profile for every mentor with subjects, classes and years of experience",
-      "Results published on the site: 500+ students mentored, 84% average board score and 100% pass rate for 2026",
-      "Contact: quick callback form, WhatsApp enquiry form and a card for each branch (Rohini Sector 7, Rohini Sector 15, Lucknow Thakurganj)",
-      "Gallery, study materials, time table, blog and FAQ sections",
+      "A coaching institute website that leads with the institute's story and results, and pushes every page towards a free demo class.",
+    heroLine: "Eleven years of patient, disciplined coaching in Rohini.",
+    heroCta: "Book a free demo",
+    stats: [
+      { value: "2015", label: "Operating since" },
+      { value: "500+", label: "Students mentored" },
+      { value: "84%", label: "Avg board score, 2026" },
+      { value: "100%", label: "Pass rate, 2026" },
+    ],
+    pages: ["Home", "Programs", "About", "Faculty", "Results", "Gallery", "Time Table", "Blog", "FAQ", "Contact"],
+    details: [
+      "Programs: Foundation, Middle School, Board Prep, Senior Secondary and Crash Courses",
+      "Faculty page with a profile for every mentor",
+      "Contact page with a callback form, WhatsApp enquiry form and a card for each branch",
+      "Three centres: Rohini Sector 7, Rohini Sector 15 and Lucknow Thakurganj",
     ],
   },
 ];
@@ -94,85 +115,110 @@ export default function PortfolioPage() {
       <section className="pt-16 sm:pt-20">
         <Container>
           <SectionHeading
-            eyebrow="Live Website"
-            title="See it running, not just described"
-            description="A full-page view of a live site from our portfolio. Scroll through it here or open the real site."
+            eyebrow="Featured Websites"
+            title="Websites we have built, page by page"
+            description="Two recent builds, with the pages and figures each site shows its own visitors."
           />
-        </Container>
-        {liveSites.map((site) => (
-          <article key={site.name} className="mx-auto mt-10 grid max-w-6xl items-start gap-10 px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" aria-hidden="true" />
-                <h3 className="font-heading text-3xl font-bold text-ink-900">{site.name}</h3>
-                {site.display && <span className="font-mono text-xs text-slate-500">{site.display}</span>}
-              </div>
-              <p className="mt-4 text-base leading-relaxed text-slate-600">{site.summary}</p>
-              <h4 className="mt-6 text-sm font-semibold uppercase tracking-widest text-slate-500">What the site covers</h4>
-              <ul className="mt-3 space-y-2 text-sm text-slate-700">
-                {site.sections.map((item) => (
-                  <li key={item} className="flex gap-2">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600" aria-hidden="true" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-              {site.url && (
-                <a
-                  href={site.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-8 inline-flex items-center rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-700"
-                >
-                  Visit Live Site
-                </a>
-              )}
-            </div>
-
-            {site.image && (
-            <div className="overflow-hidden rounded-3xl border border-slate-300 bg-white shadow-xl">
-              <div className="flex items-center gap-1.5 border-b border-slate-200 bg-slate-100 px-4 py-2.5">
-                <span className="h-2.5 w-2.5 rounded-full bg-red-400" aria-hidden="true" />
-                <span className="h-2.5 w-2.5 rounded-full bg-amber-400" aria-hidden="true" />
-                <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />
-                <span className="ml-3 truncate font-mono text-xs text-slate-500">{site.display ?? site.name}</span>
-              </div>
-              <div className="max-h-[720px] overflow-y-auto">
-                <Image src={site.image} alt={site.imageAlt ?? site.name} width={370} height={2000} className="block h-auto w-full" />
-              </div>
-              <p className="border-t border-slate-200 bg-slate-50 px-4 py-2 text-center text-xs text-slate-500">
-                Scroll inside the frame to see the full page
-              </p>
-            </div>
-            )}
-          </article>
-        ))}
-        {liveSites.filter((site) => site.url).map((site) => (
-          <div key={`${site.url}-live`} className="mt-12 border-y border-slate-200 bg-white">
-            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
-              <p className="font-heading text-lg font-bold text-ink-900">Browse the whole live site: {site.name}</p>
-              <a
-                href={site.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full border border-brand-600 px-5 py-2 text-sm font-semibold text-brand-700 transition hover:bg-brand-50"
+          <div className="grid gap-8 lg:grid-cols-2">
+            {showcaseSites.map((site) => (
+              <article
+                key={site.name}
+                className="flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg shadow-ink-900/5"
               >
-                Open in New Tab
-              </a>
-            </div>
-            <iframe
-              src={site.url}
-              title={`${site.name} full website`}
-              loading="lazy"
-              sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
-              referrerPolicy="no-referrer"
-              className="block h-[90vh] min-h-[720px] w-full border-t border-slate-200 bg-white"
-            />
-            <p className="mx-auto max-w-7xl px-6 py-3 text-xs text-slate-500">
-              If the site does not appear above, it blocks embedding. Use Open in New Tab.
-            </p>
+                <div className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-[#2a1a08] to-ink-900 px-7 pb-7 pt-8 text-white">
+                  <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full blur-3xl" style={{ background: "rgba(212,130,10,0.25)" }} />
+                  <div className="relative">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.2em]" style={{ color: "#d4820a" }}>
+                      {site.category}
+                    </p>
+                    <h3 className="mt-3 font-heading text-3xl font-bold leading-tight">{site.name}</h3>
+                    <p className="mt-2 text-base text-slate-300">{site.tagline}</p>
+                  </div>
+                </div>
+
+                {site.image && (
+                  <div className="border-b border-slate-200 bg-slate-100 p-5">
+                    <div className="mx-auto max-w-[320px] overflow-hidden rounded-2xl border border-slate-300 bg-white shadow-md">
+                      <div className="flex items-center gap-1.5 border-b border-slate-200 bg-slate-50 px-3 py-2">
+                        <span className="h-2 w-2 rounded-full bg-red-400" aria-hidden="true" />
+                        <span className="h-2 w-2 rounded-full bg-amber-400" aria-hidden="true" />
+                        <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
+                        <span className="ml-2 truncate font-mono text-[11px] text-slate-500">{site.display}</span>
+                      </div>
+                      <div className="max-h-[420px] overflow-y-auto">
+                        <Image src={site.image} alt={site.imageAlt ?? site.name} width={370} height={2000} className="block h-auto w-full" />
+                      </div>
+                    </div>
+                    <p className="mt-3 text-center text-xs text-slate-500">Scroll inside the frame to see the full home page</p>
+                  </div>
+                )}
+
+                {!site.image && site.heroLine && (
+                  <div className="border-b border-slate-200 bg-slate-100 p-5">
+                    <div className="mx-auto flex min-h-[360px] max-w-[320px] flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br from-[#0b1f2a] via-[#12303f] to-[#0b1f2a] p-6 text-white shadow-md">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-cyan-300">Hero line from the site</p>
+                      <p className="font-heading text-3xl font-bold leading-tight">{site.heroLine}</p>
+                      <span className="inline-flex w-fit rounded-full bg-red-500 px-4 py-2 text-xs font-semibold">{site.heroCta}</span>
+                    </div>
+                    <p className="mt-3 text-center text-xs text-slate-500">Typeset from the site's own headline. Screenshots can be added once supplied</p>
+                  </div>
+                )}
+
+                <div className="flex flex-1 flex-col p-7">
+                  <p className="text-sm leading-relaxed text-slate-600">{site.summary}</p>
+
+                  <div className={`mt-6 grid gap-3 ${site.stats.length === 4 ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-3"}`}>
+                    {site.stats.map((stat) => (
+                      <div key={stat.label} className="rounded-2xl border border-amber-100 bg-amber-50/60 px-3 py-4 text-center">
+                        <div className="font-heading text-2xl font-bold" style={{ color: "#d4820a" }}>{stat.value}</div>
+                        <div className="mt-1 text-[11px] font-medium leading-tight text-slate-500">{stat.label}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <h4 className="mt-7 text-xs font-semibold uppercase tracking-widest text-slate-500">Pages</h4>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {site.pages.map((page) => (
+                      <span key={page} className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-700">
+                        {page}
+                      </span>
+                    ))}
+                  </div>
+
+                  <ul className="mt-6 space-y-2.5 text-sm text-slate-700">
+                    {site.details.map((item) => (
+                      <li key={item} className="flex gap-2.5">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: "#d4820a" }} aria-hidden="true" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="mt-auto pt-8">
+                    {site.url ? (
+                      <a
+                        href={site.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center rounded-full px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
+                        style={{ background: "linear-gradient(135deg, #d4820a, #b06008)" }}
+                      >
+                        Visit Live Site
+                      </a>
+                    ) : (
+                      <a
+                        href="/contact#lead-form"
+                        className="inline-flex items-center rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-ink-900 transition hover:border-brand-400 hover:text-brand-700"
+                      >
+                        Want a site like this? Get a quote
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </article>
+            ))}
           </div>
-        ))}
+        </Container>
       </section>
 
       <section className="py-16 sm:py-20">
