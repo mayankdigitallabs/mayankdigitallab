@@ -10,10 +10,14 @@ import { siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency Gurugram: PPC 2026",
+  title: "Google Ads & PPC Agency in Gurgaon",
   description:
-    "Google Ads agency in Gurugram for Search, Display & Performance Max. We reduce cost-per-lead and drive more qualified enquiries. Free PPC audit.",
+    "Google Ads and PPC agency in Gurgaon for Search, Display and Performance Max campaigns. We cut cost per lead and grow qualified enquiries. Free PPC audit.",
   keywords: [
+    "google ads agency in gurgaon",
+    "ppc company in gurgaon",
+    "ppc services in india",
+    "pay per click company in india",
     "google ads agency gurugram",
     "google ads management gurgaon",
     "ppc agency gurugram",
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
     canonical: "/google-ads-agency-gurugram"
   },
   openGraph: {
-    title: "Google Ads Agency in Gurugram: PPC Management | Mayank Digital Labs",
+    title: "Google Ads & PPC Agency in Gurgaon | Mayank Digital Labs",
     description:
       "Google Search, Display, and Performance Max ad campaigns for Gurugram businesses. Lowest cost-per-lead, weekly reporting, no hidden fees.",
     url: `${siteConfig.domain}/google-ads-agency-gurugram`,
@@ -145,8 +149,8 @@ export default function GoogleAdsAgencyGurugramPage() {
         image="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1400&q=80"
         imageAlt="Google Ads agency in Gurugram - PPC management and paid search"
         label="GOOGLE ADS · GURUGRAM"
-        heading={<>Google Ads that<br /><span style={{ color: "#d4820a" }}>generate leads,</span><br />not just clicks.</>}
-        subtitle="PPC management, search campaigns, shopping ads, and remarketing - built for businesses in Gurugram and Delhi NCR that need measurable ROI."
+        heading={<>Google Ads agency in Gurgaon<br />that drives<br /><span style={{ color: "#d4820a" }}>leads, not just clicks.</span></>}
+        subtitle="PPC management, search campaigns, shopping ads, and remarketing - built for businesses in Gurgaon (Gurugram) and Delhi NCR that need measurable ROI."
         right={<BannerContactRight />}
       />
 

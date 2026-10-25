@@ -10,11 +10,15 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Website Development Company in Delhi NCR",
+  title: "Website Development Company Delhi NCR",
   description:
-    "Website development company in Delhi NCR. We build high-conversion sites, landing pages & web funnels. Mayank Digital Labs - fast delivery, SEO-ready.",
+    "Website development company in Delhi NCR and Gurgaon. We build fast, SEO-ready business sites, landing pages and e-commerce stores that convert. Get a quote.",
   keywords: [
     "website development company delhi ncr",
+    "website development company in gurgaon",
+    "website designing company in gurgaon",
+    "web design company gurgaon",
+    "ecommerce website development company",
     "website design company delhi",
     "web development company noida",
     "business website development gurugram",
@@ -26,7 +30,7 @@ export const metadata: Metadata = {
     canonical: "/website-development-company-delhi-ncr"
   },
   openGraph: {
-    title: "Website Development Company in Delhi NCR | Mayank Digital Labs",
+    title: "Website Development Company Delhi NCR | Mayank Digital Labs",
     description:
       "Conversion-focused website development for Delhi NCR businesses with SEO-ready architecture and lead capture optimization.",
     url: `${siteConfig.domain}/website-development-company-delhi-ncr`,
@@ -86,8 +90,8 @@ export default function WebsiteDevelopmentCompanyDelhiNCRPage() {
         image="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?auto=format&fit=crop&w=1400&q=80"
         imageAlt="Website development company in Delhi NCR - Mayank Digital Labs"
         label="WEB DEVELOPMENT · DELHI NCR"
-        heading={<>Websites built to<br /><span style={{ color: "#d4820a" }}>rank, convert,</span><br />and grow.</>}
-        subtitle="Next.js, WordPress, and Shopify websites for Delhi NCR businesses - fast, SEO-optimised, and built for conversions."
+        heading={<>Website development<br />company in Delhi NCR<br />that <span style={{ color: "#d4820a" }}>ranks and converts.</span></>}
+        subtitle="Next.js, WordPress, and Shopify websites for Delhi NCR and Gurgaon businesses - fast, SEO-optimised, and built for conversions."
         right={<BannerContactRight />}
       />
 

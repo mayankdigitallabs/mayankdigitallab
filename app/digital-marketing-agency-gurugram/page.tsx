@@ -10,12 +10,17 @@ import { siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency Gurugram",
+  title: "Digital Marketing Agency in Gurgaon",
   description:
-    "Top digital marketing agency in Gurugram for SEO, Google Ads, Meta Ads, website development & AI automation. Mayank Digital Labs. Free strategy call today.",
+    "Digital marketing agency in Gurgaon (Gurugram) for SEO, Google Ads, Meta Ads, websites and AI automation. Local team, weekly reports. Free strategy call.",
   keywords: [
+    "digital marketing agency in gurgaon",
+    "digital marketing company in gurgaon",
+    "best digital marketing agency in gurgaon",
+    "digital marketing services in gurgaon",
     "digital marketing agency gurugram",
-    "digital marketing company gurgaon",
+    "marketing agency in gurgaon",
+    "advertising agency in gurgaon",
     "seo agency gurugram",
     "google ads agency gurugram",
     "social media marketing agency gurugram",
@@ -29,7 +34,7 @@ export const metadata: Metadata = {
     canonical: "/digital-marketing-agency-gurugram"
   },
   openGraph: {
-    title: "Digital Marketing Agency in Gurugram | Mayank Digital Labs",
+    title: "Digital Marketing Agency in Gurgaon | Mayank Digital Labs",
     description:
       "SEO, Google Ads, Meta Ads, website development, and AI automation for Gurugram businesses. Free strategy call: response within 24 hours.",
     url: `${siteConfig.domain}/digital-marketing-agency-gurugram`,
@@ -241,8 +246,8 @@ export default function DigitalMarketingAgencyGurugramPage() {
         image="https://images.pexels.com/photos/10958529/pexels-photo-10958529.jpeg?auto=compress&cs=tinysrgb&w=1400&q=80"
         imageAlt="DLF Square building Gurugram Cyber City - Digital marketing agency in Gurugram"
         label="GURUGRAM · DELHI NCR"
-        heading={<>Digital marketing<br />that drives<br /><span style={{ color: "#d4820a" }}>results.</span></>}
-        subtitle="SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation for businesses in Gurugram and across India."
+        heading={<>Digital marketing agency<br />in Gurgaon that<br /><span style={{ color: "#d4820a" }}>drives results.</span></>}
+        subtitle="SEO, Google Ads, Meta Ads, conversion-optimised websites, and AI automation for businesses in Gurgaon (Gurugram), Delhi NCR and across India."
         right={<BannerContactRight />}
       />
 

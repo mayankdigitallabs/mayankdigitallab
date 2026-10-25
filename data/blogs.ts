@@ -14,7 +14,7 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "digital-marketing-complete-guide-2026",
-    title: "Digital Marketing Complete Guide 2026: Strategy, Channels & Costs",
+    title: "Digital Marketing Complete Guide 2026",
     description: "Digital marketing complete guide 2026: what it is, core channels (SEO, social, ads, email), how to build a strategy, India budgets, and how to measure ROI.",
     date: "2026-07-31",
     category: "Digital Marketing",

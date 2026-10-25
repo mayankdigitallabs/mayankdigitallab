@@ -9,7 +9,7 @@ import { PageBanner, BannerStatsRight } from "@/components/ui/PageBanner";
 export const metadata: Metadata = {
   title: "Cities & Districts We Serve in India",
   description:
-    "Mayank Digital Labs serves businesses across every state and union territory in India - 600+ cities and districts covered for SEO, web development, and digital marketing.",
+    "Mayank Digital Labs serves businesses in 600+ cities and districts across every Indian state and UT with SEO, web development and digital marketing services.",
   alternates: { canonical: "/locations" },
   openGraph: {
     title: "Cities & Districts We Serve in India | Mayank Digital Labs",

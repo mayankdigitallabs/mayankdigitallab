@@ -10,12 +10,16 @@ import { siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
-  title: "SEO Agency Gurugram: Rank #1 on Google",
+  title: "SEO Company in Gurgaon: Rank on Google",
   description:
-    "Top SEO agency in Gurugram - full-service technical SEO, local SEO, content marketing & link building. Get on Google page 1. Mayank Digital Labs. Free audit.",
+    "SEO company in Gurgaon offering technical SEO, local SEO, content and link building to rank Gurugram businesses on Google page 1. Get a free SEO audit today.",
   keywords: [
+    "seo company in gurgaon",
+    "seo agency in gurgaon",
+    "seo services in gurgaon",
+    "seo marketing company gurgaon",
     "seo agency gurugram",
-    "seo company gurgaon",
+    "local seo services",
     "best seo services gurugram",
     "local seo gurugram",
     "technical seo agency gurugram",
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
     canonical: "/seo-agency-gurugram"
   },
   openGraph: {
-    title: "SEO Agency in Gurugram | Rank Higher on Google: Mayank Digital Labs",
+    title: "SEO Company in Gurgaon | Mayank Digital Labs",
     description:
       "Technical SEO, local SEO, content strategy, and link building for Gurugram businesses. Free SEO audit available.",
     url: `${siteConfig.domain}/seo-agency-gurugram`,
@@ -147,7 +151,7 @@ export default function SEOAgencyGurugramPage() {
         image="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1400&q=80"
         imageAlt="SEO agency in Gurugram - rank higher on Google with Mayank Digital Labs"
         label="SEO AGENCY · GURUGRAM"
-        heading={<>Rank higher on<br /><span style={{ color: "#d4820a" }}>Google</span><br />in Gurugram.</>}
+        heading={<>SEO company in Gurgaon<br />that ranks you on<br /><span style={{ color: "#d4820a" }}>Google.</span></>}
         subtitle="Technical SEO, local SEO, content strategy, and link building - everything your site needs to outrank competitors across Delhi NCR and India."
         right={<BannerContactRight />}
       />
