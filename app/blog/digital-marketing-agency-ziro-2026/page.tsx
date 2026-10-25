@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/10346734/pexels-photo-10346734.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Ziro Arunachal Pradesh for Apatani valley tourism music festival and retail businesses" }],
+    images: [{ url: "https://images.pexels.com/photos/6352575/pexels-photo-6352575.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Ziro Arunachal Pradesh for Apatani valley tourism music festival and retail businesses" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Ziro 2026", description: "Digital marketing for Ziro homestays near the Apatani valley, music festival vendors, retailers and hospitals. SEO and Google Ads for 2026 business growth.", images: ["https://images.pexels.com/photos/10346734/pexels-photo-10346734.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Ziro 2026", description: "Digital marketing for Ziro homestays near the Apatani valley, music festival vendors, retailers and hospitals. SEO and Google Ads for 2026 business growth.", images: ["https://images.pexels.com/photos/6352575/pexels-photo-6352575.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {

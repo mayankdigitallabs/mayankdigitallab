@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184375/pexels-photo-3184375.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/39478100/pexels-photo-39478100.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
       alt: "digital marketing agency Indore food brand IT company Super Corridor",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Indore 2026",
     description: "Digital marketing agency in Indore for food brands, auto parts, and IT companies. SEO, Meta Ads, and performance marketing to grow your Indore business.",
-    images: ["https://images.pexels.com/photos/3184375/pexels-photo-3184375.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/39478100/pexels-photo-39478100.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

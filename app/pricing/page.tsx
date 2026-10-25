@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/ui/PageBanner";
 import { pricingSections } from "@/data/pricing";
 import { PricingClient } from "./PricingClient";
+import { defaultOgImage } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Pricing: Websites, SEO, Ads & AI",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/pricing",
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Pricing | Mayank Digital Labs",
     description:
       "Transparent pricing for all digital marketing services. Website, SEO, Ads, AI automation and more.",

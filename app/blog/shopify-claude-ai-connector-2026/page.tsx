@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/35541612/pexels-photo-35541612.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Shopify Claude AI connector - ecommerce store on laptop with AI automation workflow",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Shopify Claude AI connector 2026: connect Anthropic Claude to your store via MCP for product descriptions, customer support and inventory automation.",
     images: [
-      "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/35541612/pexels-photo-35541612.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
     creator: "@mayankdigitallabs",
   },

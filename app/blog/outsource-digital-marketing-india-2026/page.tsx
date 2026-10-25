@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/7414148/pexels-photo-7414148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/7108454/pexels-photo-7108454.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "outsource digital marketing India - team working on strategy",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Find out if outsourcing digital marketing in India is right for your business in 2026. Compare agency costs, freelancer pricing, and in-house team expenses.",
     images: [
-      "https://images.pexels.com/photos/7414148/pexels-photo-7414148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/7108454/pexels-photo-7108454.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

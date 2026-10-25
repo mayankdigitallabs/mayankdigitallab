@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/17023491/pexels-photo-17023491.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Silvassa for industrial manufacturing retail and healthcare businesses" }],
+    images: [{ url: "https://images.pexels.com/photos/31212954/pexels-photo-31212954.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "Digital marketing agency in Silvassa for industrial manufacturing retail and healthcare businesses" }],
   },
-  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Silvassa", description: "Digital marketing for Silvassa manufacturers, retailers, hospitals and coaching institutes near Gujarat and Maharashtra. SEO and Ads to grow in 2026 too.", images: ["https://images.pexels.com/photos/17023491/pexels-photo-17023491.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
+  twitter: { card: "summary_large_image", title: "Digital Marketing Agency Silvassa", description: "Digital marketing for Silvassa manufacturers, retailers, hospitals and coaching institutes near Gujarat and Maharashtra. SEO and Ads to grow in 2026 too.", images: ["https://images.pexels.com/photos/31212954/pexels-photo-31212954.jpeg?auto=compress&cs=tinysrgb&w=1200"] },
 };
 
 export default function BlogPage() {

@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Graphic Design Services Worldwide",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     canonical: "/graphic-design-services"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Graphic Design Services | Mayank Digital Labs",
     description:
       "Build stronger brand recall with identity systems, campaign creatives, and performance-focused design assets.",

@@ -15,7 +15,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -33,6 +33,7 @@ export const metadata: Metadata = {
     canonical: "/ai-agent-automation-services"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "AI Agent Automation Services | Mayank Digital Labs",
     description:
       "Deploy AI agents for lead handling, support, and CRM automation with market-aligned pricing and clear implementation milestones.",

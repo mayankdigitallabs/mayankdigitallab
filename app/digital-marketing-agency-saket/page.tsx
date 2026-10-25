@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     canonical: "/digital-marketing-agency-saket"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Digital Marketing Agency in Saket, South Delhi | Mayank Digital Labs",
     description:
       "SEO, Google Ads, Meta Ads, website development, and AI automation for Saket and South Delhi businesses. Free strategy call: response within 24 hours.",

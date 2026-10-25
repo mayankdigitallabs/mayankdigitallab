@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { testimonials } from "@/data/testimonials";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "/testimonials"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Testimonials | Mayank Digital Labs",
     description: "Real client feedback from growth engagements across websites, SEO, and paid ads.",
     url: `${siteConfig.domain}/testimonials`,

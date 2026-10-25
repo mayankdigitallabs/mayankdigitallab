@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "AI Chatbot & CRM Automation Service",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     canonical: "/ai-chatbot-crm-automation"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "AI Chatbot + CRM Automation | Mayank Digital Labs",
     description:
       "Build chatbot workflows that sync directly with your CRM, automate follow-ups, and improve lead-to-meeting conversion.",

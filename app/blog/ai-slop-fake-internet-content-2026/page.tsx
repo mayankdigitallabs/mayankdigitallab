@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI slop fake internet content" }],
+    images: [{ url: "https://images.pexels.com/photos/5081915/pexels-photo-5081915.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI slop fake internet content" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Slop: The Flood of Fake AI-Generated Content in 2026",
     description: "AI slop is low-quality AI-generated content flooding Google, social media, and the web. Learn what it is, how to spot it, and why it's a growing problem for readers.",
-    images: ["https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/5081915/pexels-photo-5081915.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

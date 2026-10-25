@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     canonical: "https://www.mayankdigitallabs.in/digital-marketing-greater-noida"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Digital Marketing Agency Greater Noida 2026",
     description:
       "Top digital marketing agency in Greater Noida for SEO, Google Ads, Meta Ads, website development and AI automation. Mayank Digital Labs. Free strategy call today.",

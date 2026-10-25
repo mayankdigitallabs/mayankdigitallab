@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "AI Lead Qualification & Follow-Up",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     canonical: "/ai-lead-qualification-follow-up-automation"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "AI Lead Qualification + Follow-Up Automation | Mayank Digital Labs",
     description:
       "Deploy AI systems that score leads, trigger personalized follow-ups, and reduce response lag across your sales funnel.",

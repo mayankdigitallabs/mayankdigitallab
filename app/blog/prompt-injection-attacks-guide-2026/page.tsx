@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "prompt injection attacks 2026 - hacker manipulating AI systems through hidden instructions" }],
+    images: [{ url: "https://images.pexels.com/photos/5380669/pexels-photo-5380669.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "prompt injection attacks 2026 - hacker manipulating AI systems through hidden instructions" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Prompt Injection: New AI Cyber Threat in 2026",
     description: "Hackers hide malicious instructions inside documents and websites, and AI reads and executes the attack. A cyber threat most businesses have never heard of.",
-    images: ["https://images.pexels.com/photos/5935760/pexels-photo-5935760.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/5380669/pexels-photo-5380669.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

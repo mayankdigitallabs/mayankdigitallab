@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3873755/pexels-photo-3873755.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/3735711/pexels-photo-3735711.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
       alt: "AI drug discovery 2026 - AI model finding new medicine molecules",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Drug Discovery 2026: New Medicines in Weeks",
     description: "AI is cutting drug discovery from 10 years to months. AlphaFold, Halicin, and INS018-055 show how AI finds new medicines faster and cheaper than ever.",
-    images: ["https://images.pexels.com/photos/3873755/pexels-photo-3873755.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/3735711/pexels-photo-3735711.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

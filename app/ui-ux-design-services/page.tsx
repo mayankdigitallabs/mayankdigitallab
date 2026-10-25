@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/Container";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "UI/UX Design Services Worldwide",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     canonical: "/ui-ux-design-services"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "UI/UX Design Services | Mayank Digital Labs",
     description:
       "User-focused UI/UX design for better conversion paths, cleaner experiences, and stronger product clarity.",

@@ -489,19 +489,24 @@ export default async function LocationServicePage(
   // Related pages: 2 same-service different cities + 1 same-city different service.
   // Derived from locationPages itself (not the raw locations/services lists) so a
   // Noida-only service (e.g. Meta Ads) never links to a city that doesn't have it.
-  const citiesWithThisService = locationPages
-    .filter(p => p.service.slug === svc.slug && p.location.citySlug !== loc.citySlug)
-    .map(p => p.location)
-    .slice(0, 2);
-  const otherServicePageForCity = locationPages.find(
+  // Link the 3 cities either side of this one (wrapping), not a fixed first-N slice, so
+  // every location page receives inbound links instead of the same 2 cities getting all of them.
+  const sameServicePages = locationPages.filter(p => p.service.slug === svc.slug);
+  const selfIndex = sameServicePages.findIndex(p => p.slug === page.slug);
+  const neighbourOffsets = [1, -1, 2, -2, 3, -3];
+  const citiesWithThisService = [
+    ...new Map(
+      neighbourOffsets
+        .map(o => sameServicePages[(selfIndex + o + sameServicePages.length) % sameServicePages.length])
+        .filter(p => p && p.slug !== page.slug)
+        .map(p => [p.slug, p.location])
+    ).values(),
+  ];
+  const otherServicePagesForCity = locationPages.filter(
     p => p.location.citySlug === loc.citySlug && p.service.slug !== svc.slug
   );
-  const relatedPages = [
-    ...citiesWithThisService.map(c => ({ slug: `${svc.slug}-${c.citySlug}`, label: `${svc.name} in ${c.city}`, city: c.city })),
-    ...(otherServicePageForCity
-      ? [{ slug: otherServicePageForCity.slug, label: `${otherServicePageForCity.service.name} in ${loc.city}`, city: loc.city }]
-      : []),
-  ];
+  const relatedPages = citiesWithThisService.map(c => ({ slug: `${svc.slug}-${c.citySlug}`, label: `${svc.name} in ${c.city}`, city: c.city }));
+  const sameCityPages = otherServicePagesForCity.map(p => ({ slug: p.slug, label: `${p.service.name} in ${loc.city}`, city: loc.city }));
 
   const templateFaqs = [
     {
@@ -847,6 +852,21 @@ export default async function LocationServicePage(
               </Link>
             ))}
           </div>
+          {sameCityPages.length > 0 && (
+            <>
+              <h2 className="font-heading text-xl font-semibold text-ink-900 mt-10 mb-5">Other Services in {loc.city}</h2>
+              <div className="grid gap-3 sm:grid-cols-3">
+                {sameCityPages.map(rel => (
+                  <Link key={rel.slug} href={`/${rel.slug}`}
+                    className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md"
+                  >
+                    <p className="text-sm font-semibold text-ink-900 group-hover:text-brand-700">{rel.label}</p>
+                    <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
+                  </Link>
+                ))}
+              </div>
+            </>
+          )}
         </section>
 
         {/* FAQ section for local intent + rich results */}

@@ -528,7 +528,7 @@ export function ClaudeTokenEstimator() {
             counts vary by language, punctuation, and content type. For
             production use, check the{" "}
             <a
-              href="https://www.anthropic.com/pricing"
+              href="https://claude.com/pricing"
               target="_blank"
               rel="noopener noreferrer"
               style={{ color: COLORS.orange, fontWeight: 600 }}
@@ -614,7 +614,7 @@ export function ClaudeTokenEstimator() {
         >
           Pricing sourced from{" "}
           <a
-            href="https://www.anthropic.com/pricing"
+            href="https://claude.com/pricing"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: COLORS.orange }}

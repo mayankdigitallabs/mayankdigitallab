@@ -557,7 +557,7 @@ const coverImages: Record<string, string> = {
   "digital-marketing-agency-alappuzha-2026":
     "https://images.pexels.com/photos/3184439/pexels-photo-3184439.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-palakkad-2026":
-    "https://images.pexels.com/photos/3184440/pexels-photo-3184440.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5527976/pexels-photo-5527976.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-malappuram-2026":
     "https://images.pexels.com/photos/3184441/pexels-photo-3184441.jpeg?auto=compress&cs=tinysrgb&w=800",
   "digital-marketing-agency-kannur-2026":

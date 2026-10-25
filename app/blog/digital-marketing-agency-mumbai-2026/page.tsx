@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3052363/pexels-photo-3052363.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/9169886/pexels-photo-9169886.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "digital marketing agency Mumbai — FMCG and D2C brands city campaign",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing agency in Mumbai for FMCG, D2C brands, real estate, and fintech. SEO, Meta Ads, and Google Ads to grow your Mumbai business in 2026.",
     images: [
-      "https://images.pexels.com/photos/3052363/pexels-photo-3052363.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/9169886/pexels-photo-9169886.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

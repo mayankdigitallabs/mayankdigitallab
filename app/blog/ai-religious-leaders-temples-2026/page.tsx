@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     siteName: "Mayank Digital Labs",
     type: "article",
     locale: "en_US",
-    images: [{ url: "https://images.pexels.com/photos/2873387/pexels-photo-2873387.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI religious leaders temples" }],
+    images: [{ url: "https://images.pexels.com/photos/30563026/pexels-photo-30563026.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI religious leaders temples" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Religious Leaders and Temples: Robot Priests in 2026",
     description: "AI-powered robot priests, virtual saints, and temple chatbots are changing religion in 2026. Learn real examples from India and Japan, and the ethical debates.",
-    images: ["https://images.pexels.com/photos/2873387/pexels-photo-2873387.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/30563026/pexels-photo-30563026.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

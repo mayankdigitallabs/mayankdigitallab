@@ -16,7 +16,7 @@ import {
   processSteps,
   reportMetrics
 } from "@/data/ecommerce";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 type PageProps = { params: Promise<{ marketplace: string }> };
 
@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: m.metaDescription,
     alternates: { canonical: url },
     openGraph: {
+      images: [defaultOgImage],
       title: `${m.h1} in India`,
       description: m.metaDescription,
       url,

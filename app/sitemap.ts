@@ -5,6 +5,7 @@ import { siteConfig } from "@/data/site";
 import { locationPages } from "@/data/location-pages";
 import { globalCities } from "@/data/global-locations";
 import { marketplaces } from "@/data/ecommerce";
+import { industries } from "@/data/industries";
 
 const staticRoutes: Array<{
   url: string;
@@ -34,6 +35,8 @@ const staticRoutes: Array<{
   { url: "/google-ads-agency-gurugram",                    priority: 0.9, changeFrequency: "monthly" },
   { url: "/website-development-company-delhi-ncr",         priority: 0.8, changeFrequency: "monthly" },
   { url: "/website-development",                           priority: 0.8, changeFrequency: "monthly" },
+  { url: "/industries",                                    priority: 0.8, changeFrequency: "monthly" },
+  ...industries.map(({ slug }) => ({ url: `/${slug}`, priority: 0.8, changeFrequency: "monthly" as const })),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/3184411/pexels-photo-3184411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/33250485/pexels-photo-33250485.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
-        alt: "digital marketing agency Shimoga, timber coffee Shivamogga Karnataka",
+        alt: "digital marketing agency Shimoga, plantation landscape Shivamogga Karnataka",
       },
     ],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Digital marketing for Shimoga timber, coffee, cardamom and paper mill businesses. SEO, Google Ads and social media marketing for Shivamogga companies in 2026.",
     images: [
-      "https://images.pexels.com/photos/3184411/pexels-photo-3184411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/33250485/pexels-photo-33250485.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

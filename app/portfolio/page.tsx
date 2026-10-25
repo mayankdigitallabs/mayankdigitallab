@@ -5,7 +5,7 @@ import { PageBanner, BannerContactRight, BannerStatsRight } from "@/components/u
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { projects } from "@/data/projects";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Portfolio | Digital Marketing Results",
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "/portfolio"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Portfolio | Mayank Digital Labs",
     description: "Case studies with measurable outcomes across websites, SEO, and paid media.",
     url: `${siteConfig.domain}/portfolio`,

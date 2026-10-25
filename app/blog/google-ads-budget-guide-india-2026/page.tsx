@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        url: "https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200",
         width: 1200,
         height: 630,
         alt: "Google Ads budget guide India - analytics dashboard on laptop",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Plan your Google Ads budget for India in 2026. See minimum spends per industry, average CPCs, and a formula to calculate your exact monthly ad budget.",
     images: [
-      "https://images.pexels.com/photos/669336/pexels-photo-669336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],
   },
 };

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { locations, locationPages } from "@/data/location-pages";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PageBanner, BannerStatsRight } from "@/components/ui/PageBanner";
@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     "Mayank Digital Labs serves businesses across every state and union territory in India - 600+ cities and districts covered for SEO, web development, and digital marketing.",
   alternates: { canonical: "/locations" },
   openGraph: {
+    images: [defaultOgImage],
     title: "Cities & Districts We Serve in India | Mayank Digital Labs",
     description:
       "Browse every city and district across India where Mayank Digital Labs delivers SEO, web development, and digital marketing services.",
@@ -52,6 +53,7 @@ function representativeSlugFor(citySlug: string): string | null {
 // by the [location-service] template) - link those directly instead.
 const DEDICATED_ROUTES: Record<string, string> = {
   gurugram: "digital-marketing-agency-gurugram",
+  saket: "digital-marketing-agency-saket",
 };
 
 export default function LocationsPage() {

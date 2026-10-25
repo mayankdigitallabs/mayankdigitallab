@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "en_US",
     images: [{
-      url: "https://images.pexels.com/photos/3184363/pexels-photo-3184363.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      url: "https://images.pexels.com/photos/29224559/pexels-photo-29224559.jpeg?auto=compress&cs=tinysrgb&w=1200",
       width: 1200,
       height: 630,
       alt: "digital marketing agency Faridabad NCR industrial manufacturing Haryana",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Faridabad 2026 - NCR Industrial Hub",
     description: "Digital marketing agency in Faridabad for auto parts manufacturing, NCR industrial exports, and real estate. SEO and Google Ads for Faridabad businesses 2026.",
-    images: ["https://images.pexels.com/photos/3184363/pexels-photo-3184363.jpeg?auto=compress&cs=tinysrgb&w=1200"],
+    images: ["https://images.pexels.com/photos/29224559/pexels-photo-29224559.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };
 

@@ -3,7 +3,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { homeFaqs } from "@/data/faqs";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "/faqs"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "FAQs | Mayank Digital Labs",
     description: "Answers to common questions on process, pricing, timelines, and support.",
     url: `${siteConfig.domain}/faqs`,

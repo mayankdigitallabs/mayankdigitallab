@@ -28,6 +28,14 @@ export const siteConfig = {
   trustPoints: ["No spam", "Response within 24 hours", "100% confidential strategy call"]
 };
 
+// Pages that set their own `openGraph` lose the root opengraph-image, so they reference it explicitly.
+export const defaultOgImage = {
+  url: "/opengraph-image",
+  width: 1200,
+  height: 630,
+  alt: "Mayank Digital Labs - Website Development, SEO & AI Automation Agency in Gurugram, India"
+};
+
 export const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
@@ -73,6 +81,7 @@ export const footerResources = [
   { label: "Audits & Quick Services", href: "/audits" },
   { label: "Blog", href: "/blog" },
   { label: "Cities We Serve", href: "/locations" },
+  { label: "Industries We Serve", href: "/industries" },
   { label: "FAQs", href: "/faqs" }
 ];
 

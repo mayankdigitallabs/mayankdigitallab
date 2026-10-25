@@ -2,7 +2,7 @@
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "/gallery"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Gallery | Mayank Digital Labs",
     description: "Creative assets, ad snapshots, and brand visuals built for growth-focused brands.",
     url: `${siteConfig.domain}/gallery`,

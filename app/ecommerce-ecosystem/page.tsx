@@ -18,7 +18,7 @@ import {
   reportMetrics,
   servicePackages
 } from "@/data/ecommerce";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 const url = `${siteConfig.domain}/ecommerce-ecosystem`;
 const description =
@@ -36,6 +36,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: url },
   openGraph: {
+    images: [defaultOgImage],
     title: "E-commerce Marketplace Management in India",
     description,
     url,

@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Website Development Company in Delhi NCR",
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     canonical: "/website-development-company-delhi-ncr"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Website Development Company in Delhi NCR | Mayank Digital Labs",
     description:
       "Conversion-focused website development for Delhi NCR businesses with SEO-ready architecture and lead capture optimization.",

@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { PrimaryLink } from "@/components/ui/PrimaryLink";
 import { FAQItem } from "@/lib/types";
-import { siteConfig } from "@/data/site";
+import { defaultOgImage, siteConfig } from "@/data/site";
 import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     canonical: "/google-ads-agency-gurugram"
   },
   openGraph: {
+    images: [defaultOgImage],
     title: "Google Ads Agency in Gurugram: PPC Management | Mayank Digital Labs",
     description:
       "Google Search, Display, and Performance Max ad campaigns for Gurugram businesses. Lowest cost-per-lead, weekly reporting, no hidden fees.",

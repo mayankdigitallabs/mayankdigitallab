@@ -6,6 +6,7 @@ import type { BlogPost } from "@/data/blogs";
 import { getBlogPostBySlug, getAllBlogPosts } from "@/data/blogs";
 import { siteConfig } from "@/data/site";
 import { BlogPostLayout } from "@/components/BlogPostLayout";
+import { getCoverImage } from "@/lib/coverImages";
 
 type BlogPageParams = {
   slug: string;
@@ -21,6 +22,14 @@ export async function generateMetadata({ params }: { params: Promise<BlogPagePar
       description: "The requested blog post could not be found.",
     };
   }
+
+  // Share the post's own hero image; fall back to the cover registry if the HTML has none.
+  let ogImage = getCoverImage(post.slug, 1200);
+  try {
+    const html = fs.readFileSync(path.join(process.cwd(), "data", `${post.slug}.html`), "utf8");
+    const hero = html.match(/https:\/\/images\.pexels\.com\/photos\/\d+\/[^"'\s?]+\.jpe?g/);
+    if (hero) ogImage = `${hero[0]}?auto=compress&cs=tinysrgb&w=1200`;
+  } catch {}
 
   return {
     title: post.title,
@@ -39,13 +48,15 @@ export async function generateMetadata({ params }: { params: Promise<BlogPagePar
       title: post.title,
       description: post.description,
       url: `${siteConfig.domain}/blog/${post.slug}`,
-      siteName: "Mayank Digital Labs"
+      siteName: "Mayank Digital Labs",
+      images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }]
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      creator: "@mayankdigitallab"
+      creator: "@mayankdigitallab",
+      images: [ogImage]
     }
   };
 }
