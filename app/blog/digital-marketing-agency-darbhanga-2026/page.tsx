@@ -4,12 +4,12 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Darbhanga 2026",
-  description: "Digital marketing for Darbhanga Mithila painting artists, AIIMS-linked healthcare, coaching institutes and SMBs. SEO and Google Ads to grow your business in 2026.",
+  description: "Digital marketing for Darbhanga's Mithila painting artists, healthcare, coaching institutes and SMBs. SEO and Google Ads to grow your business in 2026.",
   keywords: ["digital marketing agency Darbhanga", "Mithila painting marketing", "SEO Darbhanga", "AIIMS Darbhanga healthcare marketing", "Darbhanga coaching SEO"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-darbhanga-2026" },
   openGraph: {
     title: "Digital Marketing Agency in Darbhanga 2026: Mithila Painting and Education SEO",
-    description: "Digital marketing for Darbhanga Mithila painting artists, AIIMS-linked healthcare, coaching institutes and SMBs. SEO and Google Ads to grow your business in 2026.",
+    description: "Digital marketing for Darbhanga's Mithila painting artists, healthcare, coaching institutes and SMBs. SEO and Google Ads to grow your business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-darbhanga-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

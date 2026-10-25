@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Micro-SaaS Built by AI 2026",
   description:
-    "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, tools used, and business models that work now.",
+    "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, the tools used and business models that work.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/micro-saas-ai-solo-builder-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Micro-SaaS Built by AI Solo Developers 2026",
     description:
-      "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, tools used, and business models that work now.",
+      "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, the tools used and business models that work.",
     url: "https://www.mayankdigitallabs.in/blog/micro-saas-ai-solo-builder-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Micro-SaaS Built by AI Solo Developers 2026",
     description:
-      "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, tools used, and business models that work now.",
+      "Solo developers are building profitable micro-SaaS with AI coding tools in 2026. Real examples, revenue numbers, the tools used and business models that work.",
     images: [
       "https://images.pexels.com/photos/3182810/pexels-photo-3182810.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

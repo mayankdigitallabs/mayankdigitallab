@@ -21,7 +21,7 @@ import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/u
 export const metadata: Metadata = {
   title: "AI Agent Automation Services Worldwide",
   description:
-    "AI agent automation for global businesses. Lead capture, CRM updates, support flows, and follow-up automation. Transparent pricing included.",
+    "AI agent automation services for growing businesses: lead capture, CRM updates, support flows and follow-ups that run 24/7. Clear scope, transparent pricing.",
   keywords: [
     "ai agent automation services",
     "ai automation agency pricing",
@@ -212,7 +212,7 @@ export default function AIAgentAutomationServicesPage() {
         image="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1400&q=80"
         imageAlt="AI agent automation services - build AI agents that scale your business"
         label="AI AUTOMATION"
-        heading={<>AI agents that<br /><span style={{ color: "#d4820a" }}>scale your</span><br />business.</>}
+        heading={<>AI agent automation<br /><span style={{ color: "#d4820a" }}>services that scale</span><br />your business.</>}
         subtitle="We design and deploy AI agents for businesses that need faster response times, cleaner CRM data, and better conversion from every inbound lead."
         right={<BannerContactRight />}
       />

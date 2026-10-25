@@ -13,7 +13,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Graphic Design Services Worldwide",
   description:
-    "Graphic design services for global brands: identity systems, social media creatives, campaign visuals, and ad design with transparent pricing.",
+    "Graphic design services for growing brands: identity systems, social media creatives, campaign visuals and ad design, with a clear scope and fair pricing.",
   keywords: [
     "graphic design services",
     "brand identity design agency",
@@ -201,7 +201,7 @@ export default function GraphicDesignServicesPage() {
         image="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80"
         imageAlt="Graphic design services - Mayank Digital Labs branding and visual design"
         label="GRAPHIC DESIGN"
-        heading={<>Designs that make<br />brands <span style={{ color: "#d4820a" }}>unforgettable.</span></>}
+        heading={<>Graphic design services<br />that make brands<br /><span style={{ color: "#d4820a" }}>unforgettable.</span></>}
         subtitle="Brand identities, social media creatives, ad banners, and presentation design that communicate your value clearly."
         right={<BannerContactRight />}
       />

@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Blood Bank Management Guide",
-  description: "AI blood bank systems predict demand, prevent wastage, and match donors to patients faster. Learn how predictive algorithms are transforming blood supply management.",
+  description: "AI blood bank systems predict demand, prevent wastage and match donors to patients faster. See how predictive algorithms are changing blood supply in 2026.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-blood-bank-management-2026" },
   openGraph: {
     title: "AI Blood Bank Management: Zero Wastage with Predictive Algorithms",
-    description: "AI blood bank systems predict demand, prevent wastage, and match donors to patients faster. Learn how predictive algorithms are transforming blood supply management.",
+    description: "AI blood bank systems predict demand, prevent wastage and match donors to patients faster. See how predictive algorithms are changing blood supply in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ai-blood-bank-management-2026",
     siteName: "Mayank Digital Labs", type: "article", locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI blood bank management system" }],

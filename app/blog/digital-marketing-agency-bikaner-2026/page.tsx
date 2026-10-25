@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Bikaner 2026",
   description:
-    "Digital marketing agency in Bikaner for Bikaner bhujia brands, camel wool textiles, and salt production. SEO and Google Ads to grow your Bikaner business in 2026.",
+    "Digital marketing agency in Bikaner for bhujia brands, camel wool textiles and salt producers. SEO and Google Ads to grow your Bikaner business in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bikaner-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Bikaner 2026 - Bhujia and Tourism",
     description:
-      "Digital marketing agency in Bikaner for Bikaner bhujia brands, camel wool textiles, and salt production. SEO and Google Ads to grow your Bikaner business in 2026.",
+      "Digital marketing agency in Bikaner for bhujia brands, camel wool textiles and salt producers. SEO and Google Ads to grow your Bikaner business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-bikaner-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Bikaner 2026 - Bhujia and Tourism",
     description:
-      "Digital marketing agency in Bikaner for Bikaner bhujia brands, camel wool textiles, and salt production. SEO and Google Ads to grow your Bikaner business in 2026.",
+      "Digital marketing agency in Bikaner for bhujia brands, camel wool textiles and salt producers. SEO and Google Ads to grow your Bikaner business in 2026.",
     images: [
       "https://images.pexels.com/photos/9965706/pexels-photo-9965706.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

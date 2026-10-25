@@ -3,14 +3,14 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Top Digital Marketing Agencies 2026",
-  description: "Compare the top 10 digital marketing agencies in Gurugram 2026. Services, pricing, and who each agency is best for - find the right fit for your business.",
+  title: "Best Digital Marketing Agency Gurgaon",
+  description: "Compare the 10 best digital marketing agencies in Gurgaon (Gurugram) for 2026: services, pricing and who each one suits, so you can pick the right fit.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/top-digital-marketing-agencies-gurugram-2026",
   },
   openGraph: {
-    title: "Top 10 Digital Marketing Agencies Gurugram 2026",
-    description: "Compare the top 10 digital marketing agencies in Gurugram 2026. Services, pricing, and who each agency is best for - find the right fit for your business.",
+    title: "Top 10 Digital Marketing Agencies Gurgaon 2026",
+    description: "Compare the 10 best digital marketing agencies in Gurgaon (Gurugram) for 2026: services, pricing and who each one suits, so you can pick the right fit.",
     url: "https://www.mayankdigitallabs.in/blog/top-digital-marketing-agencies-gurugram-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Top 10 Digital Marketing Agencies Gurugram 2026",
+    title: "Top 10 Digital Marketing Agencies Gurgaon 2026",
     description: "Compare the top 10 digital marketing agencies in Gurugram 2026. Find the right fit for your business.",
     images: ["https://images.pexels.com/photos/31786661/pexels-photo-31786661.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },

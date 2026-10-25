@@ -129,7 +129,7 @@ export default function ServicesPage() {
         image="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1400&q=80"
         imageAlt="Mayank Digital Labs services - SEO, Google Ads, web development, AI automation"
         label="OUR SERVICES"
-        heading={<>Growth systems that<br /><span style={{ color: "#d4820a" }}>actually convert.</span></>}
+        heading={<>Digital marketing services<br />in India that<br /><span style={{ color: "#d4820a" }}>actually convert.</span></>}
         subtitle="Websites, SEO, paid ads, AI automation, email, and design — engineered to generate leads, revenue, and brand authority for businesses worldwide."
         cta={
           <div className="flex flex-wrap gap-4">

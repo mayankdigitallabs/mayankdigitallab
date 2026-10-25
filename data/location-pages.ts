@@ -4554,19 +4554,37 @@ export const locationPages: LocationPageConfig[] = locations.flatMap(loc =>
   locationServices.flatMap(svc => buildPage(loc, svc) ?? [])
 );
 
+// Builds a 150-158 char description for every city, whatever the city name length.
+// Each service has a lead sentence plus optional extras; the first combination that
+// lands inside 150-158 chars wins. Rule: CLAUDE.md META DESCRIPTION RULES.
 function buildMetaDesc(loc: LocationData, svc: ServiceData, displayCity: string): string {
-  const map: Record<string, string> = {
-    'seo-agency':           `Top SEO agency in ${displayCity} - rank on Google with local SEO, technical SEO, AEO & GEO strategy. Mayank Digital Labs gets you real leads. Free audit.`,
-    'web-developer':        `Website development company in ${displayCity} - Shopify, WordPress & custom React/Next.js sites with full SEO, AEO & GEO built in. Mayank Digital Labs. Free quote.`,
-    'digital-marketing':    `Digital marketing agency in ${displayCity} for SEO, Google Ads, Meta Ads & social media. We grow local businesses with real results. Mayank Digital Labs. Free call.`,
-    'google-ads':           `Google Ads agency in ${displayCity} - PPC campaigns that bring real leads. Expert setup, bid management & reporting. Mayank Digital Labs. Free consultation.`,
-    'social-media-agency':  `Social media agency in ${displayCity} for Instagram, Facebook & LinkedIn marketing. Grow your brand, engagement & leads. Mayank Digital Labs. Free call.`,
-    'meta-ads-agency':      `Meta Ads agency in ${displayCity} - Facebook & Instagram ad campaigns with precise targeting and real ROAS. Mayank Digital Labs. Free consultation.`,
-    'automation-agency':    `Marketing automation agency in ${displayCity} - n8n, AI chatbots, CRM & WhatsApp automation that saves hours every week. Mayank Digital Labs. Free call.`,
-    'graphic-design-agency':`Graphic design agency in ${displayCity} - logos, social creatives & AI-assisted image graphics for a consistent brand. Mayank Digital Labs. Free quote.`,
-    'ai-reels-video-editing':`AI reels & video editing in ${displayCity} - scroll-stopping Instagram and YouTube Shorts content, edited fast. Mayank Digital Labs. Free consultation.`,
+  const c = displayCity;
+  const lead: Record<string, string> = {
+    'seo-agency':             `SEO agency in ${c} for local SEO, technical SEO, AEO and GEO that gets your business ranked on Google and cited in AI answers.`,
+    'web-developer':          `Website development company in ${c} building Shopify, WordPress and custom Next.js sites with SEO, AEO and GEO built in.`,
+    'digital-marketing':      `Digital marketing agency in ${c} for SEO, Google Ads, Meta Ads and social media that turns local searches into real leads.`,
+    'google-ads':             `Google Ads agency in ${c} running PPC campaigns that bring qualified leads, with expert setup, bid management and clear reports.`,
+    'social-media-agency':    `Social media agency in ${c} for Instagram, Facebook and LinkedIn marketing that grows your brand, engagement and leads.`,
+    'meta-ads-agency':        `Meta Ads agency in ${c} running Facebook and Instagram campaigns with precise targeting, tested creatives and real ROAS.`,
+    'automation-agency':      `Marketing automation agency in ${c} for n8n, AI chatbots, CRM and WhatsApp automation that saves your team hours each week.`,
+    'graphic-design-agency':  `Graphic design agency in ${c} for logos, social creatives and AI-assisted graphics that keep your brand consistent everywhere.`,
+    'ai-reels-video-editing': `AI reels and video editing in ${c}: scroll-stopping Instagram Reels and YouTube Shorts, edited fast for steady reach.`,
   };
-  return map[svc.slug] ?? `Professional ${svc.name} in ${displayCity}. Serving ${loc.businessProfile} across ${loc.localRef1}. Book a free consultation with Mayank Digital Labs.`;
+  const base = lead[svc.slug] ?? `${svc.name} in ${c} for ${loc.businessProfile} across ${loc.localRef1}.`;
+  const extras = [
+    " Book a free strategy call today.", " Get a free consultation today.", " Book a free call today.",
+    " Free consultation.", " Get a free quote.", " Free strategy call.", " Free call.", " Call us today.",
+    " Free consultation today.", " Talk to us today.", " Book today.", " Get started.", " Free audit.", " Free quote.",
+  ];
+  const fits = (s: string) => s.length >= 150 && s.length <= 158;
+  if (fits(base)) return base;
+  if (base.length >= 144 && base.length < 150) return base.replace(/\.$/, ". Free.");
+  for (const e of extras) if (fits(base + e)) return base + e;
+  for (const a of extras) for (const b of extras) if (a !== b && fits(base + a + b)) return base + a + b;
+  // Long city names: drop the trailing clause after the last comma-free break
+  const short = base.replace(/ (that|with|for) [^.]*\.$/, ".");
+  for (const e of ["", ...extras]) if (fits(short + e)) return short + e;
+  return base.length > 158 ? base.slice(0, 155).replace(/\s+\S*$/, "") + "." : base;
 }
 
 /** Quick lookup: find a page by slug */

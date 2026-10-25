@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Best VS Code Extensions 2026",
   description:
-    "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers, themes. A vetted shortlist developers actually keep installed daily.",
+    "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers and themes. A vetted shortlist developers actually keep installed.",
   keywords: [
     "best vs code extensions 2026",
     "vs code extensions developers",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best VS Code Extensions for 2026",
     description:
-      "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers, themes. A vetted shortlist developers actually keep installed daily.",
+      "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers and themes. A vetted shortlist developers actually keep installed.",
     url: "https://www.mayankdigitallabs.in/blog/best-vs-code-extensions-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best VS Code Extensions for 2026",
-    description: "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers, themes. A vetted shortlist developers actually keep installed daily.",
+    description: "The best VS Code extensions for 2026: Copilot, Error Lens, GitLens, formatters, debuggers and themes. A vetted shortlist developers actually keep installed.",
     images: ["https://images.pexels.com/photos/6804080/pexels-photo-6804080.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

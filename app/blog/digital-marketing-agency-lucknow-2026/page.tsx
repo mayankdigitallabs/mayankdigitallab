@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Lucknow 2026",
-  description: "Top digital marketing agency in Lucknow for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Lucknow businesses dominate Google 2026.",
+  description: "Digital marketing agency in Lucknow for SEO, Google Ads, website design and AI automation. Mayank Digital Labs helps Lucknow businesses win on Google in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-lucknow-2026",
   },
   openGraph: {
     title: "Digital Marketing Agency in Lucknow 2026",
-    description: "Top digital marketing agency in Lucknow for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Lucknow businesses dominate Google 2026.",
+    description: "Digital marketing agency in Lucknow for SEO, Google Ads, website design and AI automation. Mayank Digital Labs helps Lucknow businesses win on Google in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-lucknow-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Lucknow 2026",
-    description: "Top digital marketing agency in Lucknow for SEO, Google Ads, website design & AI automation. Mayank Digital Labs helps Lucknow businesses dominate Google 2026.",
+    description: "Digital marketing agency in Lucknow for SEO, Google Ads, website design and AI automation. Mayank Digital Labs helps Lucknow businesses win on Google in 2026.",
     images: ["https://images.pexels.com/photos/20795049/pexels-photo-20795049.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

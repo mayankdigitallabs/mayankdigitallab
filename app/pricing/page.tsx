@@ -7,7 +7,7 @@ import { PricingClient } from "./PricingClient";
 export const metadata: Metadata = {
   title: "Pricing: Websites, SEO, Ads & AI",
   description:
-    "Transparent pricing for websites, SEO, Google Ads, Meta Ads, social media & AI automation. Clear deliverables, fixed scope, no hidden fees.",
+    "Transparent pricing for websites, SEO, Google Ads, Meta Ads, social media and AI automation in India. Clear deliverables, fixed scope and no hidden fees.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/pricing",
   },

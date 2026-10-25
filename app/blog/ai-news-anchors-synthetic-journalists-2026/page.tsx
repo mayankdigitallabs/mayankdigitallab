@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI News Anchors: Synthetic Journalists",
-  description: "AI news anchors are fully synthetic journalists reading news 24/7 in multiple languages. How Indian TV channels like Aaj Tak and Odisha TV are using AI anchors.",
+  description: "AI news anchors are synthetic journalists reading news 24/7 in many languages. See how Indian TV channels like Aaj Tak and Odisha TV are using AI anchors.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-news-anchors-synthetic-journalists-2026" },
   openGraph: {
     title: "AI News Anchors on Indian TV: Who Is Sana?",
-    description: "AI news anchors are fully synthetic journalists reading news 24/7 in multiple languages. How Indian TV channels like Aaj Tak and Odisha TV are using AI anchors.",
+    description: "AI news anchors are synthetic journalists reading news 24/7 in many languages. See how Indian TV channels like Aaj Tak and Odisha TV are using AI anchors.",
     url: "https://www.mayankdigitallabs.in/blog/ai-news-anchors-synthetic-journalists-2026",
     siteName: "Mayank Digital Labs", type: "article", locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/10464787/pexels-photo-10464787.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI news anchor synthetic journalist Indian TV" }],

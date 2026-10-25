@@ -240,7 +240,7 @@ export default function DigitalMarketingFaridabadPage() {
         label="FARIDABAD · DELHI NCR"
         heading={
           <>
-            Faridabad digital marketing
+            Digital marketing agency in Faridabad
             <br />
             for the city
             <br />

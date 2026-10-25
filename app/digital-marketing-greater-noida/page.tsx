@@ -10,9 +10,9 @@ import { siteConfig } from "@/data/site";
 import { PageBanner, BannerContactRight } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Greater Noida",
+  title: "Digital Marketing Agency Greater Noida",
   description:
-    "Top digital marketing agency in Greater Noida for SEO, Google Ads, Meta Ads, website development and AI automation. Mayank Digital Labs. Free strategy call today.",
+    "Digital marketing agency in Greater Noida for SEO, Google Ads, Meta Ads, website development and AI automation. Local NCR team. Book a free strategy call.",
   keywords: [
     "digital marketing agency greater noida",
     "digital marketing company greater noida",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Greater Noida 2026",
     description:
-      "Top digital marketing agency in Greater Noida for SEO, Google Ads, Meta Ads, website development and AI automation. Mayank Digital Labs. Free strategy call today.",
+      "Digital marketing agency in Greater Noida for SEO, Google Ads, Meta Ads, website development and AI automation. Local NCR team. Book a free strategy call.",
     url: `${siteConfig.domain}/digital-marketing-greater-noida`,
     siteName: "Mayank Digital Labs",
     type: "website",
@@ -247,7 +247,7 @@ export default function DigitalMarketingGreaterNoidaPage() {
         label="GREATER NOIDA · DELHI NCR"
         heading={
           <>
-            Greater Noida digital marketing
+            Digital marketing agency in Greater Noida
             <br />
             for the city
             <br />

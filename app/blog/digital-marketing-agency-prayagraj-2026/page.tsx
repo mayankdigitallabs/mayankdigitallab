@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Prayagraj 2026",
-  description: "Digital marketing agency in Prayagraj (Allahabad). SEO, Google Ads, website design for local businesses. Rank higher in Prayagraj searches in 2026.",
+  description: "Digital marketing agency in Prayagraj (Allahabad) offering SEO, Google Ads and website design for local businesses. Rank higher in Prayagraj searches in 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-prayagraj-2026",
   },
   openGraph: {
     title: "Digital Marketing Agency in Prayagraj 2026",
-    description: "Digital marketing agency in Prayagraj (Allahabad). SEO, Google Ads, website design for local businesses. Rank higher in Prayagraj searches in 2026.",
+    description: "Digital marketing agency in Prayagraj (Allahabad) offering SEO, Google Ads and website design for local businesses. Rank higher in Prayagraj searches in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-prayagraj-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Prayagraj 2026",
-    description: "Digital marketing agency in Prayagraj (Allahabad). SEO, Google Ads, website design for local businesses. Rank higher in Prayagraj searches in 2026.",
+    description: "Digital marketing agency in Prayagraj (Allahabad) offering SEO, Google Ads and website design for local businesses. Rank higher in Prayagraj searches in 2026.",
     images: ["https://images.pexels.com/photos/30218192/pexels-photo-30218192.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

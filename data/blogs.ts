@@ -3923,8 +3923,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "brain-computer-interface-neuralink-2026",
-    title: "Brain-Computer Interfaces in 2026: Neuralink Human Trials and What BCIs Can Do",
-    description: "Brain-computer interfaces like Neuralink have reached human trials in 2026. Learn what BCIs can do for paralysis patients, future possibilities, and ethical concerns.",
+    title: "Brain-Computer Interfaces 2026",
+    description: "Brain-computer interfaces like Neuralink reached human trials in 2026. What BCIs can do for paralysis patients, what comes next, and the ethical concerns.",
     date: "2026-05-27",
     category: "AI",
     readTime: "7 min read",

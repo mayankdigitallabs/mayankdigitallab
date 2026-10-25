@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "AI Automation SMB India 2026",
   description:
-    "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoice automation. 12 real use cases with costs and ROI breakdown.",
+    "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoicing. 12 real use cases with costs and an ROI breakdown.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/ai-automation-small-business-india-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI Automation for Small Businesses in India 2026",
     description:
-      "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoice automation. 12 real use cases with costs and ROI breakdown.",
+      "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoicing. 12 real use cases with costs and an ROI breakdown.",
     url: "https://www.mayankdigitallabs.in/blog/ai-automation-small-business-india-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Automation for Small Businesses in India 2026",
     description:
-      "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoice automation. 12 real use cases with costs and ROI breakdown.",
+      "AI automation for small businesses in India 2026: WhatsApp bots, CRM sync, lead follow-up and invoicing. 12 real use cases with costs and an ROI breakdown.",
     images: [
       "https://images.pexels.com/photos/8386429/pexels-photo-8386429.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

@@ -3,9 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Social Media Marketing Agency Gurugram",
+  title: "Social Media Marketing Agency Gurgaon",
   description:
-    "Looking for a social media marketing agency in Gurugram? Learn how Instagram and LinkedIn strategies build brand authority and generate real leads in 2026.",
+    "Looking for a social media marketing agency in Gurgaon (Gurugram)? See how Instagram and LinkedIn strategies build brand authority and real leads in 2026.",
   keywords: [
     "social media marketing agency gurugram",
     "instagram marketing gurugram",
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Social Media Marketing in Gurugram: Instagram & LinkedIn",
+      "Social Media Marketing in Gurgaon: Instagram & LinkedIn",
     description:
-      "Looking for a social media marketing agency in Gurugram? Learn how Instagram and LinkedIn strategies build brand authority and generate real leads in 2026.",
+      "Looking for a social media marketing agency in Gurgaon (Gurugram)? See how Instagram and LinkedIn strategies build brand authority and real leads in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/social-media-marketing-agency-gurugram-guide",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Social Media Marketing Agency Gurugram 2026",
+    title: "Social Media Marketing Agency Gurgaon 2026",
     description:
-      "Looking for a social media marketing agency in Gurugram? Learn how Instagram and LinkedIn strategies build brand authority and generate real leads in 2026.",
+      "Looking for a social media marketing agency in Gurgaon (Gurugram)? See how Instagram and LinkedIn strategies build brand authority and real leads in 2026.",
     images: [
       "https://images.pexels.com/photos/15406294/pexels-photo-15406294.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

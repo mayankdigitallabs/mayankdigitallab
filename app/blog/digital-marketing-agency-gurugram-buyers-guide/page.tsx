@@ -3,9 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Agency Gurugram",
+  title: "Hiring a Gurgaon Agency: Buyer's Guide",
   description:
-    "Looking for a digital marketing agency in Gurugram? This complete buyer's guide covers what to look for, what to pay, and how to measure real results in 2026.",
+    "Hiring a digital marketing agency in Gurgaon (Gurugram)? This 2026 buyer's guide covers what to look for, what to pay and how to measure real results.",
   keywords: [
     "digital marketing agency gurugram",
     "digital marketing company gurugram",
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Digital Marketing Agency in Gurugram: Complete 2026 Buyer's Guide",
+      "Digital Marketing Agency in Gurgaon: Complete 2026 Buyer's Guide",
     description:
-      "Looking for a digital marketing agency in Gurugram? This complete buyer's guide covers what to look for, what to pay, and how to measure real results in 2026.",
+      "Hiring a digital marketing agency in Gurgaon (Gurugram)? This 2026 buyer's guide covers what to look for, what to pay and how to measure real results.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-gurugram-buyers-guide",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Gurugram: 2026 Buyer's Guide",
+    title: "Digital Marketing Agency in Gurgaon: 2026 Buyer's Guide",
     description:
-      "Looking for a digital marketing agency in Gurugram? This complete buyer's guide covers what to look for, what to pay, and how to measure real results in 2026.",
+      "Hiring a digital marketing agency in Gurgaon (Gurugram)? This 2026 buyer's guide covers what to look for, what to pay and how to measure real results.",
     images: [
       "https://images.pexels.com/photos/6476258/pexels-photo-6476258.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

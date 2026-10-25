@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Best AI Tools for Digital Marketing",
   description:
-    "Best AI tools for digital marketing in 2026: SEO, content, ads, social, analytics. A working marketer's list with what each tool does and what it costs in INR.",
+    "Best AI tools for digital marketing in 2026 across SEO, content, ads, social and analytics. A working marketer's list with what each does and its INR cost.",
   keywords: [
     "best ai tools for digital marketing 2026",
     "ai marketing tools india",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/best-ai-tools-digital-marketing-2026" },
   openGraph: {
     title: "Best AI Tools for Digital Marketing 2026",
-    description: "Best AI tools for digital marketing in 2026: SEO, content, ads, social, analytics. A working marketer's list with what each tool does and what it costs in INR.",
+    description: "Best AI tools for digital marketing in 2026 across SEO, content, ads, social and analytics. A working marketer's list with what each does and its INR cost.",
     url: "https://www.mayankdigitallabs.in/blog/best-ai-tools-digital-marketing-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best AI Tools for Digital Marketing 2026",
-    description: "Best AI tools for digital marketing in 2026: SEO, content, ads, social, analytics. A working marketer's list with what each tool does and what it costs in INR.",
+    description: "Best AI tools for digital marketing in 2026 across SEO, content, ads, social and analytics. A working marketer's list with what each does and its INR cost.",
     images: ["https://images.pexels.com/photos/97080/pexels-photo-97080.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

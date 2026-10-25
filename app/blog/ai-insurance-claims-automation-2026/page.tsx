@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Insurance Claims Automation Guide",
-  description: "AI insurance claims processing reduces settlement from weeks to minutes. How Indian insurers use AI to verify, assess damage, detect fraud, and pay claims faster.",
+  description: "AI insurance claims processing cuts settlement from weeks to minutes. How Indian insurers use AI to verify claims, assess damage, catch fraud and pay faster.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-insurance-claims-automation-2026" },
   openGraph: {
     title: "AI Insurance Claims: Weeks to Minutes in India",
-    description: "AI insurance claims processing reduces settlement from weeks to minutes. How Indian insurers use AI to verify, assess damage, detect fraud, and pay claims faster.",
+    description: "AI insurance claims processing cuts settlement from weeks to minutes. How Indian insurers use AI to verify claims, assess damage, catch fraud and pay faster.",
     url: "https://www.mayankdigitallabs.in/blog/ai-insurance-claims-automation-2026",
     siteName: "Mayank Digital Labs", type: "article", locale: "en_US",
     images: [{ url: "https://images.pexels.com/photos/3760102/pexels-photo-3760102.jpeg?auto=compress&cs=tinysrgb&w=1200", width: 1200, height: 630, alt: "AI insurance claims processing India settlement" }],

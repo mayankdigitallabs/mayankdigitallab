@@ -3,9 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "SEO Agency in Gurugram",
+  title: "SEO Agency in Gurgaon: How to Choose",
   description:
-    "Looking for an SEO agency in Gurugram? This guide covers what real SEO includes, how long it takes, costs, and what separates good agencies from bad ones.",
+    "Looking for an SEO agency in Gurgaon (Gurugram)? Learn what real SEO includes, how long it takes, what it costs and how to spot a good agency in 2026.",
   keywords: [
     "seo agency gurugram",
     "seo company gurugram",
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
       "https://www.mayankdigitallabs.in/blog/seo-agency-gurugram-guide",
   },
   openGraph: {
-    title: "SEO Agency in Gurugram: How to Pick the Right One",
+    title: "SEO Agency in Gurgaon: How to Pick the Right One",
     description:
-      "Looking for an SEO agency in Gurugram? This guide covers what real SEO includes, how long it takes, costs, and what separates good agencies from bad ones.",
+      "Looking for an SEO agency in Gurgaon (Gurugram)? Learn what real SEO includes, how long it takes, what it costs and how to spot a good agency in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/seo-agency-gurugram-guide",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Agency in Gurugram 2026",
+    title: "SEO Agency in Gurgaon 2026",
     description:
-      "Looking for an SEO agency in Gurugram? This guide covers what real SEO includes, how long it takes, costs, and what separates good agencies from bad ones.",
+      "Looking for an SEO agency in Gurgaon (Gurugram)? Learn what real SEO includes, how long it takes, what it costs and how to spot a good agency in 2026.",
     images: [
       "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Vibe Code Shopify & WordPress 2026",
   description:
-    "Vibe coding guide for Shopify & WordPress 2026: Claude Code, Cursor, Bolt, MCP, APIs, headless setups. Every connection method, costs in INR, and when to hire help.",
+    "Vibe coding for Shopify and WordPress in 2026: Claude Code, Cursor, Bolt, MCP, APIs and headless setups. Every method, costs in INR, and when to hire help.",
   keywords: [
     "vibe coding shopify",
     "vibe coding wordpress",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Vibe Coding for Shopify & WordPress 2026: Every Way to Connect AI",
     description:
-      "Vibe coding guide for Shopify & WordPress 2026: Claude Code, Cursor, Bolt, MCP, APIs, headless setups. Every connection method, costs in INR, and when to hire help.",
+      "Vibe coding for Shopify and WordPress in 2026: Claude Code, Cursor, Bolt, MCP, APIs and headless setups. Every method, costs in INR, and when to hire help.",
     url: "https://www.mayankdigitallabs.in/blog/vibe-coding-shopify-wordpress-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Vibe Coding for Shopify & WordPress 2026: Every Way to Connect AI",
     description:
-      "Vibe coding guide for Shopify & WordPress 2026: Claude Code, Cursor, Bolt, MCP, APIs, headless setups. Every connection method, costs in INR, and when to hire help.",
+      "Vibe coding for Shopify and WordPress in 2026: Claude Code, Cursor, Bolt, MCP, APIs and headless setups. Every method, costs in INR, and when to hire help.",
     images: [
       "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

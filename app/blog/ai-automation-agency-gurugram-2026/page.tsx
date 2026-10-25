@@ -3,17 +3,17 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "AI Automation Agency Gurugram 2026",
+  title: "AI Automation Agency Gurgaon 2026",
   description:
-    "AI automation agency in Gurugram for n8n, WhatsApp bots, ChatGPT, and AI agents. Automate lead follow-up, CRM, and workflows. Save 10+ hours weekly in 2026.",
+    "AI automation agency in Gurgaon (Gurugram) for n8n, WhatsApp bots, ChatGPT and AI agents. Automate lead follow-up, CRM and workflows. Save 10+ hours a week.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/ai-automation-agency-gurugram-2026",
   },
   openGraph: {
-    title: "AI Automation Agency Gurugram 2026 - n8n & WhatsApp Bots",
+    title: "AI Automation Agency Gurgaon 2026 - n8n & WhatsApp Bots",
     description:
-      "AI automation agency in Gurugram for n8n, WhatsApp bots, ChatGPT, and AI agents. Automate lead follow-up, CRM, and workflows. Save 10+ hours weekly in 2026.",
+      "AI automation agency in Gurgaon (Gurugram) for n8n, WhatsApp bots, ChatGPT and AI agents. Automate lead follow-up, CRM and workflows. Save 10+ hours a week.",
     url: "https://www.mayankdigitallabs.in/blog/ai-automation-agency-gurugram-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Automation Agency Gurugram 2026 - n8n & WhatsApp Bots",
+    title: "AI Automation Agency Gurgaon 2026 - n8n & WhatsApp Bots",
     description:
       "AI automation agency in Gurugram for n8n, WhatsApp bots, and AI agents. Mayank Digital Labs.",
     images: [

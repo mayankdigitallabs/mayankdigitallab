@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Hyderabad 2026",
   description:
-    "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
+    "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies and jewellery exporters. SEO and Google Ads to grow your Hyderabad brand.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-hyderabad-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Hyderabad 2026 - IT & Pharma",
     description:
-      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
+      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies and jewellery exporters. SEO and Google Ads to grow your Hyderabad brand.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-hyderabad-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Hyderabad 2026 - IT & Pharma",
     description:
-      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies, and jewelry exporters. SEO and Google Ads to grow your Hyderabad brand in 2026.",
+      "Digital marketing agency in Hyderabad for HITEC City IT firms, pharma companies and jewellery exporters. SEO and Google Ads to grow your Hyderabad brand.",
     images: [
       "https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

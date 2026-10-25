@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "WordPress vs Shopify vs Custom 2026",
   description:
-    "WordPress, Shopify, custom code compared for Indian businesses. INR + USD costs, B2B vs B2C, hidden fees, decision framework, real examples. Pick the right platform.",
+    "WordPress vs Shopify vs custom code for Indian businesses: INR and USD costs, B2B vs B2C fit, hidden fees and a decision framework to pick the right platform.",
   keywords: [
     "wordpress vs shopify india",
     "wordpress vs custom website",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "WordPress vs Shopify vs Custom Code 2026: India Pricing Guide",
     description:
-      "WordPress, Shopify, custom code compared for Indian businesses. INR + USD costs, B2B vs B2C, hidden fees, decision framework, real examples. Pick the right platform.",
+      "WordPress vs Shopify vs custom code for Indian businesses: INR and USD costs, B2B vs B2C fit, hidden fees and a decision framework to pick the right platform.",
     url: "https://www.mayankdigitallabs.in/blog/wordpress-vs-shopify-vs-custom-code-india-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "WordPress vs Shopify vs Custom Code 2026: India Pricing Guide",
     description:
-      "WordPress, Shopify, custom code compared for Indian businesses. INR + USD costs, B2B vs B2C, hidden fees, decision framework, real examples. Pick the right platform.",
+      "WordPress vs Shopify vs custom code for Indian businesses: INR and USD costs, B2B vs B2C fit, hidden fees and a decision framework to pick the right platform.",
     images: [
       "https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

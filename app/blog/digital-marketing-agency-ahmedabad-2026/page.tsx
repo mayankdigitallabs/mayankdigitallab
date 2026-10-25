@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Ahmedabad 2026",
   description:
-    "Digital marketing agency in Ahmedabad for diamond traders, textile exporters, and pharma companies. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
+    "Digital marketing agency in Ahmedabad for diamond traders, textile exporters and pharma firms. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-ahmedabad-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency Ahmedabad 2026 - Diamonds & Trade",
     description:
-      "Digital marketing agency in Ahmedabad for diamond traders, textile exporters, and pharma companies. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
+      "Digital marketing agency in Ahmedabad for diamond traders, textile exporters and pharma firms. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-ahmedabad-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency Ahmedabad 2026 - Diamonds & Trade",
     description:
-      "Digital marketing agency in Ahmedabad for diamond traders, textile exporters, and pharma companies. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
+      "Digital marketing agency in Ahmedabad for diamond traders, textile exporters and pharma firms. B2B SEO and Google Ads to grow your Ahmedabad business in 2026.",
     images: [
       "https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

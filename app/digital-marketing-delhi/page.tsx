@@ -240,7 +240,7 @@ export default function DigitalMarketingDelhiPage() {
         label="DELHI · DELHI NCR"
         heading={
           <>
-            Delhi digital marketing
+            Digital marketing agency in Delhi
             <br />
             that generates
             <br />

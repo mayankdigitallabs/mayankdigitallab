@@ -5,7 +5,7 @@ import { PageBanner } from "@/components/ui/PageBanner";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Read the terms and conditions governing Mayank Digital Labs digital marketing, SEO, web development, and AI automation services. Updated June 2026.",
+  description: "Read the terms and conditions that govern Mayank Digital Labs services: digital marketing, SEO, web development and AI automation. Last updated June 2026.",
   alternates: {
     canonical: `${siteConfig.domain}/terms`,
   },

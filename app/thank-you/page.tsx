@@ -25,7 +25,7 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "Thank You",
   description:
-    "Thanks for reaching out to Mayank Digital Labs. We've received your message and will respond within 24 hours.",
+    "Thanks for contacting Mayank Digital Labs. We have received your message and will reply within 24 hours with next steps for your SEO, ads or website project.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/thank-you",
   },

@@ -110,7 +110,8 @@ export async function generateMetadata(
   const isNCR = NCR_CITY_SLUGS.has(page.location.citySlug);
 
   return {
-    title: page.metaTitle,
+    // Layout appends " | Mayank Digital Labs" (22 chars); skip it when that would pass 60.
+    title: page.metaTitle.length > 38 ? { absolute: page.metaTitle } : page.metaTitle,
     description: page.metaDesc,
     robots: { index: true, follow: true },
     keywords: [

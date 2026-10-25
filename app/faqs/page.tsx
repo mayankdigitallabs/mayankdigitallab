@@ -8,7 +8,7 @@ import { PageBanner, BannerStatsRight, BannerContactRight } from "@/components/u
 
 export const metadata: Metadata = {
   title: "FAQs | Digital Marketing & SEO",
-  description: "Common questions answered: SEO, Google Ads, web development, AI automation, pricing, timelines, and delivery. Mayank Digital Labs - ask us anything.",
+  description: "Answers to common questions on SEO, Google Ads, web development, AI automation, pricing, timelines and delivery at Mayank Digital Labs. Ask us anything.",
   alternates: {
     canonical: "/faqs"
   },

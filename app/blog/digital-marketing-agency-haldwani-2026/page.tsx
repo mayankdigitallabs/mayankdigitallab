@@ -4,12 +4,12 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Haldwani 2026",
-  description: "Digital marketing for Haldwani retailers, coaching institutes, healthcare and Kumaon-gateway trade businesses. SEO and Google Ads for 2026 growth.",
+  description: "Digital marketing for Haldwani retailers, coaching institutes, clinics and Kumaon-gateway traders. SEO and Google Ads plans to grow your business in 2026.",
   keywords: ["digital marketing agency Haldwani", "SEO Haldwani", "Kumaon trade Haldwani", "Haldwani coaching marketing", "Google Ads Uttarakhand"],
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-haldwani-2026" },
   openGraph: {
     title: "Digital Marketing Agency in Haldwani 2026: Kumaon Gateway and Trade SEO",
-    description: "Digital marketing for Haldwani retailers, coaching institutes, healthcare and Kumaon-gateway trade businesses. SEO and Google Ads for 2026 growth.",
+    description: "Digital marketing for Haldwani retailers, coaching institutes, clinics and Kumaon-gateway traders. SEO and Google Ads plans to grow your business in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-haldwani-2026",
     siteName: "Mayank Digital Labs",
     type: "article",

@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Tokens Explained 2026",
-  description: "AI tokens control how LLMs read and charge for text. Learn what tokens are, how tokenization works, token limits per model, and 6 ways to cut your AI API costs.",
+  description: "AI tokens decide how LLMs read and charge for text. Learn what tokens are, how tokenization works, limits per model, and 6 ways to cut your AI API costs.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-tokens-explained-2026" },
   openGraph: {
     title: "AI Tokens Explained: What They Are and Why They Cost Money",
-    description: "AI tokens control how LLMs read and charge for text. Learn what tokens are, how tokenization works, token limits per model, and 6 ways to cut your AI API costs.",
+    description: "AI tokens decide how LLMs read and charge for text. Learn what tokens are, how tokenization works, limits per model, and 6 ways to cut your AI API costs.",
     url: "https://www.mayankdigitallabs.in/blog/ai-tokens-explained-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Tokens Explained: What They Are and Why They Cost Money in 2026",
-    description: "AI tokens control how LLMs read and charge for text. Learn what tokens are, how tokenization works, token limits per model, and 6 ways to cut your AI API costs.",
+    description: "AI tokens decide how LLMs read and charge for text. Learn what tokens are, how tokenization works, limits per model, and 6 ways to cut your AI API costs.",
     images: ["https://images.pexels.com/photos/730557/pexels-photo-730557.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

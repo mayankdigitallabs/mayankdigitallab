@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Shopify Claude AI Connector 2026",
   description:
-    "Shopify Claude AI connector 2026: connect Anthropic Claude to your store via MCP for product descriptions, customer support and inventory automation.",
+    "Shopify Claude AI connector 2026: connect Anthropic Claude to your store through MCP for product descriptions, customer support and inventory automation.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/shopify-claude-ai-connector-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Shopify Claude AI Connector: Setup Guide 2026",
     description:
-      "Shopify Claude AI connector 2026: connect Anthropic Claude to your store via MCP for product descriptions, customer support and inventory automation.",
+      "Shopify Claude AI connector 2026: connect Anthropic Claude to your store through MCP for product descriptions, customer support and inventory automation.",
     url: "https://www.mayankdigitallabs.in/blog/shopify-claude-ai-connector-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shopify Claude AI Connector: Setup Guide 2026",
     description:
-      "Shopify Claude AI connector 2026: connect Anthropic Claude to your store via MCP for product descriptions, customer support and inventory automation.",
+      "Shopify Claude AI connector 2026: connect Anthropic Claude to your store through MCP for product descriptions, customer support and inventory automation.",
     images: [
       "https://images.pexels.com/photos/5650215/pexels-photo-5650215.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

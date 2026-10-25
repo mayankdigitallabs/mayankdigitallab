@@ -97,11 +97,11 @@ export default function EcommerceEcosystemPage() {
         label="E-COMMERCE ECOSYSTEM"
         heading={
           <>
-            We run your brand
+            Marketplace account management
             <br />
-            <span style={{ color: "#d4820a" }}>across every major</span>
+            <span style={{ color: "#d4820a" }}>for Amazon, Flipkart</span>
             <br />
-            marketplace.
+            and Myntra.
           </>
         }
         subtitle="E-commerce marketplace management is one team handling your listings, ads, inventory and account health on Amazon, Flipkart, Myntra and more, with one dashboard and one monthly report."

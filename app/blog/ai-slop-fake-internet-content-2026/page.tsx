@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Slop: Fake Internet Content 2026",
-  description: "AI slop is low-quality AI-generated content flooding Google, social media, and the web. Learn what it is, how to spot it, and why it's a growing problem for readers.",
+  description: "AI slop is low-quality AI-generated content flooding Google, social media and the web. What it is, how to spot it, and why it is a growing problem in 2026.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-slop-fake-internet-content-2026" },
   openGraph: {
     title: "AI Slop: The Flood of Fake AI Content Ruining the Internet",
-    description: "AI slop is low-quality AI-generated content flooding Google, social media, and the web. Learn what it is, how to spot it, and why it's a growing problem for readers.",
+    description: "AI slop is low-quality AI-generated content flooding Google, social media and the web. What it is, how to spot it, and why it is a growing problem in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/ai-slop-fake-internet-content-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Slop: The Flood of Fake AI-Generated Content in 2026",
-    description: "AI slop is low-quality AI-generated content flooding Google, social media, and the web. Learn what it is, how to spot it, and why it's a growing problem for readers.",
+    description: "AI slop is low-quality AI-generated content flooding Google, social media and the web. What it is, how to spot it, and why it is a growing problem in 2026.",
     images: ["https://images.pexels.com/photos/5585956/pexels-photo-5585956.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

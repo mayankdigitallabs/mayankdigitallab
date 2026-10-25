@@ -4,13 +4,13 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Lohardaga 2026",
-  description: "Digital marketing agency serving Lohardaga businesses. SEO, website design & Google Ads to help small businesses in Lohardaga grow online in 2026.",
+  description: "Digital marketing agency for Lohardaga businesses: SEO, website design and Google Ads that help local shops, clinics and schools grow online through 2026.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-lohardaga-2026",
   },
   openGraph: {
     title: "Digital Marketing Agency in Lohardaga 2026",
-    description: "Digital marketing agency serving Lohardaga businesses. SEO, website design & Google Ads to help small businesses in Lohardaga grow online in 2026.",
+    description: "Digital marketing agency for Lohardaga businesses: SEO, website design and Google Ads that help local shops, clinics and schools grow online through 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-lohardaga-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Lohardaga 2026",
-    description: "Digital marketing agency serving Lohardaga businesses. SEO, website design & Google Ads to help small businesses in Lohardaga grow online in 2026.",
+    description: "Digital marketing agency for Lohardaga businesses: SEO, website design and Google Ads that help local shops, clinics and schools grow online through 2026.",
     images: ["https://images.pexels.com/photos/3182748/pexels-photo-3182748.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

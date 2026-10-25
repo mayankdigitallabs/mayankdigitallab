@@ -3,17 +3,17 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Website Cost Gurugram 2025",
+  title: "Website Cost in Gurgaon 2025",
   description:
-    "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites: no fluff, just honest numbers.",
+    "How much does a website cost in Gurgaon (Gurugram)? Real price breakdowns for basic, business and eCommerce websites, with honest numbers and no fluff.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/website-cost-gurugram-2025",
   },
   openGraph: {
-    title: "Website Cost in Gurugram 2025: Real Price Breakdown",
+    title: "Website Cost in Gurgaon 2025: Real Price Breakdown",
     description:
-      "How much does a website cost in Gurugram in 2025? Get real price breakdowns for basic, business, and eCommerce websites: no fluff, just honest numbers.",
+      "How much does a website cost in Gurgaon (Gurugram)? Real price breakdowns for basic, business and eCommerce websites, with honest numbers and no fluff.",
     url: "https://www.mayankdigitallabs.in/blog/website-cost-gurugram-2025",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Cost in Gurugram 2025: Real Price Breakdown",
+    title: "Website Cost in Gurgaon 2025: Real Price Breakdown",
     description:
       "How much does a website cost in Gurugram in 2025? Honest price breakdowns: basic to eCommerce.",
     images: [

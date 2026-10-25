@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI Religious Leaders Temples 2026",
-  description: "AI-powered robot priests, virtual saints, and temple chatbots are changing religion in 2026. Learn real examples from India and Japan, and the ethical debates.",
+  description: "AI robot priests, virtual saints and temple chatbots are changing religion in 2026. Real examples from India and Japan, plus the ethical debate around them.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-religious-leaders-temples-2026" },
   openGraph: {
     title: "AI Religious Leaders and Temples: Robot Priests in 2026",
-    description: "AI-powered robot priests, virtual saints, and temple chatbots are changing religion in 2026. Learn real examples from India and Japan, and the ethical debates.",
+    description: "AI robot priests, virtual saints and temple chatbots are changing religion in 2026. Real examples from India and Japan, plus the ethical debate around them.",
     url: "https://www.mayankdigitallabs.in/blog/ai-religious-leaders-temples-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Religious Leaders and Temples: Robot Priests in 2026",
-    description: "AI-powered robot priests, virtual saints, and temple chatbots are changing religion in 2026. Learn real examples from India and Japan, and the ethical debates.",
+    description: "AI robot priests, virtual saints and temple chatbots are changing religion in 2026. Real examples from India and Japan, plus the ethical debate around them.",
     images: ["https://images.pexels.com/photos/2873387/pexels-photo-2873387.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

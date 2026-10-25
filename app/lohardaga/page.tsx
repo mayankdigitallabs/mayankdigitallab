@@ -3,9 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Services in Lohardaga - Mayank Digital Labs",
+  title: "Digital Marketing Agency Lohardaga",
   description:
-    "Digital marketing agency serving Lohardaga businesses. SEO, Google Ads, website design & WhatsApp automation. Grow your Lohardaga business online. Free consultation!",
+    "Digital marketing agency for Lohardaga businesses: SEO, Google Ads, website design and WhatsApp automation to grow online. Book a free consultation today.",
   alternates: {
     canonical: "https://www.mayankdigitallabs.in/lohardaga",
   },

@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Digital Marketing Agency Manali 2026",
   description:
-    "Digital marketing for hotels, adventure tour operators & local businesses in Manali. SEO & Google Ads to attract tourists from across India and abroad in 2026.",
+    "Digital marketing for Manali hotels, adventure tour operators and local shops. SEO and Google Ads that bring tourists from across India and abroad in 2026.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-manali-2026",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing Agency in Manali 2026",
     description:
-      "Digital marketing for hotels, adventure tour operators & local businesses in Manali. SEO & Google Ads to attract tourists from across India and abroad in 2026.",
+      "Digital marketing for Manali hotels, adventure tour operators and local shops. SEO and Google Ads that bring tourists from across India and abroad in 2026.",
     url: "https://www.mayankdigitallabs.in/blog/digital-marketing-agency-manali-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Manali 2026",
     description:
-      "Digital marketing for hotels, adventure tour operators & local businesses in Manali. SEO & Google Ads to attract tourists from across India and abroad in 2026.",
+      "Digital marketing for Manali hotels, adventure tour operators and local shops. SEO and Google Ads that bring tourists from across India and abroad in 2026.",
     images: [
       "https://images.pexels.com/photos/31776512/pexels-photo-31776512.jpeg?auto=compress&cs=tinysrgb&w=1200",
     ],

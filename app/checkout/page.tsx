@@ -5,7 +5,7 @@ import CheckoutClient from "./CheckoutClient";
 export const metadata: Metadata = {
   title: "Razorpay Checkout",
   description:
-    "Pay securely through Razorpay standard checkout. Create payment orders, verify signatures, and complete transactions with Razorpay in INR.",
+    "Pay Mayank Digital Labs securely through Razorpay checkout. Create your payment order, verify it and complete the transaction in INR in a few simple steps.",
   alternates: { canonical: `${siteConfig.domain}/checkout` },
   openGraph: {
     title: "Razorpay Checkout | Mayank Digital Labs",

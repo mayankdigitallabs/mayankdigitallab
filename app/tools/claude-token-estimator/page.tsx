@@ -2,9 +2,9 @@
 import { ClaudeTokenEstimator } from "./ClaudeTokenEstimator";
 
 export const metadata: Metadata = {
-  title: "Claude Token Estimator | Free Tool | Mayank Digital Lab",
+  title: "Claude Token Estimator: Free Tool",
   description:
-    "Paste any text and instantly estimate token count and API cost for Claude Haiku, Sonnet, and Opus models. Free tool by Mayank Digital Lab.",
+    "Paste any text to estimate token count and API cost for Claude Haiku, Sonnet and Opus models instantly. A free Claude token calculator by Mayank Digital Labs.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/tools/claude-token-estimator",

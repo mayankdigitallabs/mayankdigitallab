@@ -4,11 +4,11 @@ import path from "node:path";
 
 export const metadata: Metadata = {
   title: "AI in Indian Courts 2026",
-  description: "AI is transforming Indian courts with SUPACE, LIMBS, and legal research tools. Learn how AI helps access to justice, its limitations, and what it means for lawyers.",
+  description: "AI is changing Indian courts with SUPACE, LIMBS and legal research tools. How AI improves access to justice, where it falls short, and what lawyers must know.",
   alternates: { canonical: "https://www.mayankdigitallabs.in/blog/ai-in-indian-courts-2026" },
   openGraph: {
     title: "AI in Indian Courts: SUPACE, LIMBS & Legal AI Tools in 2026",
-    description: "AI is transforming Indian courts with SUPACE, LIMBS, and legal research tools. Learn how AI helps access to justice, its limitations, and what it means for lawyers.",
+    description: "AI is changing Indian courts with SUPACE, LIMBS and legal research tools. How AI improves access to justice, where it falls short, and what lawyers must know.",
     url: "https://www.mayankdigitallabs.in/blog/ai-in-indian-courts-2026",
     siteName: "Mayank Digital Labs",
     type: "article",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI in Indian Courts: SUPACE, LIMBS & Legal AI in 2026",
-    description: "AI is transforming Indian courts with SUPACE, LIMBS, and legal research tools. Learn how AI helps access to justice, its limitations, and what it means for lawyers.",
+    description: "AI is changing Indian courts with SUPACE, LIMBS and legal research tools. How AI improves access to justice, where it falls short, and what lawyers must know.",
     images: ["https://images.pexels.com/photos/5669604/pexels-photo-5669604.jpeg?auto=compress&cs=tinysrgb&w=1200"],
   },
 };

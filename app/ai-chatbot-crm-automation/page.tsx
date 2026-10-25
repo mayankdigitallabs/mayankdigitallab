@@ -13,7 +13,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "AI Chatbot & CRM Automation Service",
   description:
-    "AI chatbot & CRM automation for businesses worldwide. Automate lead capture, CRM updates, appointment booking, and follow-up. Transparent pricing.",
+    "AI chatbot and CRM automation for businesses in India and abroad. Automate lead capture, CRM updates, appointment booking and follow-ups. See pricing inside.",
   keywords: [
     "ai chatbot crm automation",
     "chatbot crm integration services",

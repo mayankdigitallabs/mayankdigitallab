@@ -201,7 +201,7 @@ export default function UIUXDesignServicesPage() {
         image="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1400&q=80"
         imageAlt="UI UX design services - Mayank Digital Labs user experience design"
         label="UI/UX DESIGN"
-        heading={<>User experiences<br />that <span style={{ color: "#d4820a" }}>convert</span><br />visitors.</>}
+        heading={<>UI/UX design services<br />that <span style={{ color: "#d4820a" }}>convert</span><br />visitors.</>}
         subtitle="Research-backed interface design, wireframes, and prototypes that make your product intuitive and your users happy."
         right={<BannerContactRight />}
       />

@@ -5,7 +5,7 @@ import path from "node:path";
 export const metadata: Metadata = {
   title: "Best AI Tools for Developers 2026",
   description:
-    "Best AI tools for developers in 2026: compare GitHub Copilot, Cursor, Tabnine, and more. Practical guide to choose the right coding assistant for your workflow.",
+    "Best AI tools for developers in 2026: GitHub Copilot, Cursor, Tabnine and more compared. A practical guide to pick the right coding assistant for your work.",
   alternates: {
     canonical:
       "https://www.mayankdigitallabs.in/blog/best-ai-tools-for-developers-2026",
