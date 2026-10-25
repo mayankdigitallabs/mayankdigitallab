@@ -10,7 +10,7 @@ import { FAQItem } from "@/lib/types";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Website Development Company Delhi NCR",
+  title: "Website Design & Development Delhi NCR",
   description:
     "Website development company in Delhi NCR and Gurgaon. We build fast, SEO-ready business sites, landing pages and e-commerce stores that convert. Get a quote.",
   keywords: [

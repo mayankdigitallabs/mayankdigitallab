@@ -16,6 +16,20 @@ export async function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
 }
 
+// 150-158 char description: result first, then services, then a short tail if room.
+function caseStudyDescription(project: (typeof projects)[number]): string {
+  const base = `${project.name} (${project.industry}) case study: ${project.result}`;
+  const withServices = `${base} Services: ${project.services.join(", ")}.`;
+  const tails = [" See the strategy, timeline and results.", " See the strategy and results.", " See how we did it.", " Full breakdown inside.", " Full case study.", " Read more.", ""];
+  for (const start of [withServices, base]) {
+    for (const tail of tails) {
+      const s = start + tail;
+      if (s.length >= 150 && s.length <= 158) return s;
+    }
+  }
+  return withServices.length <= 158 ? withServices : base;
+}
+
 export async function generateMetadata({ params }: ProjectDetailPageProps): Promise<Metadata> {
   const { slug } = await params;
   const project = projects.find((item) => item.slug === slug);
@@ -28,13 +42,13 @@ export async function generateMetadata({ params }: ProjectDetailPageProps): Prom
 
   return {
     title: `${project.name} Case Study`,
-    description: `${project.name} (${project.industry}) case study: ${project.result}`,
+    description: caseStudyDescription(project),
     alternates: {
       canonical: `/portfolio/${project.slug}`
     },
     openGraph: {
       title: `${project.name} Case Study | Mayank Digital Labs`,
-      description: `${project.name} (${project.industry}) case study: ${project.result}`,
+      description: caseStudyDescription(project),
       url: `${siteConfig.domain}/portfolio/${project.slug}`,
       type: "article",
       images: [

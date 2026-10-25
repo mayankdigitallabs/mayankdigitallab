@@ -241,7 +241,8 @@ export default function GoogleAdsAgencyGurugramPage() {
             {[
               { label: "Digital Marketing Agency Gurugram", href: "/digital-marketing-agency-gurugram" },
               { label: "SEO Agency Gurugram", href: "/seo-agency-gurugram" },
-              { label: "AI Agent Automation Services", href: "/ai-agent-automation-services" },
+              { label: "PPC Company in India", href: "/ppc-company-india" },
+              { label: "Performance Marketing Agency India", href: "/performance-marketing-agency-india" },
               { label: "View Google Ads Pricing", href: "/pricing?category=ads-management" },
               { label: "Complete SEO Guide 2026", href: "/blog/complete-seo-guide-2026" },
               { label: "Book Free Strategy Call", href: "/contact#lead-form" }

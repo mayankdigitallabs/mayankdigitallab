@@ -32,6 +32,8 @@ const staticRoutes: Array<{
   { url: "/digital-marketing-agency-saket",                priority: 0.9, changeFrequency: "monthly" },
   { url: "/seo-agency-gurugram",                           priority: 0.9, changeFrequency: "monthly" },
   { url: "/google-ads-agency-gurugram",                    priority: 0.9, changeFrequency: "monthly" },
+  { url: "/ppc-company-india",                             priority: 0.9, changeFrequency: "monthly" },
+  { url: "/performance-marketing-agency-india",            priority: 0.9, changeFrequency: "monthly" },
   { url: "/website-development-company-delhi-ncr",         priority: 0.8, changeFrequency: "monthly" },
   { url: "/website-development",                           priority: 0.8, changeFrequency: "monthly" },
 ];
