@@ -4,7 +4,7 @@ import { notFound }    from "next/navigation";
 import { CheckCircle2, MessageCircle, Phone, ArrowRight, Star } from "lucide-react";
 import { locationPages, getLocationPage, NOIDA_AREA_CITY_SLUGS } from "@/data/location-pages";
 import { siteConfig }  from "@/data/site";
-import { deepContent } from "@/data/location-deep-content";
+import { getDeepContent, pexelsUrl } from "@/lib/locationDeep";
 
 // ─── Static params: pre-render all location pages at build time ─────────────────────
 export async function generateStaticParams() {
@@ -108,10 +108,15 @@ export async function generateMetadata(
   if (!page) return {};
 
   const isNCR = NCR_CITY_SLUGS.has(page.location.citySlug);
+  const deep = getDeepContent(page.location.citySlug, page.service.slug);
+  const description = deep?.metaDescription ?? page.metaDesc;
+  const ogImage = deep?.image
+    ? { url: pexelsUrl(deep.image.pexelsId), width: 1200, height: 630, alt: deep.image.alt }
+    : { url: "/opengraph-image", width: 1200, height: 630, alt: page.metaTitle };
 
   return {
     title: page.metaTitle,
-    description: page.metaDesc,
+    description,
     robots: { index: true, follow: true },
     keywords: [
       `${page.service.titleKeyword} ${page.location.city}`,
@@ -124,18 +129,18 @@ export async function generateMetadata(
     alternates: { canonical: page.canonicalUrl },
     openGraph: {
       title:       page.metaTitle,
-      description: page.metaDesc,
+      description,
       url:         page.canonicalUrl,
       siteName:    "Mayank Digital Labs",
       type:        "website",
       locale:      "en_IN",
-      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: page.metaTitle }],
+      images: [ogImage],
     },
     twitter: {
       card:        "summary_large_image",
       title:       page.metaTitle,
-      description: page.metaDesc,
-      images:      ["/opengraph-image"],
+      description,
+      images:      [ogImage.url],
     },
   };
 }
@@ -484,7 +489,7 @@ export default async function LocationServicePage(
   const isNCR    = NCR_CITY_SLUGS.has(loc.citySlug);
   const regionPhrase = isNCR ? "Delhi NCR" : loc.state;
   // Hand-written city × service copy, when available, replaces the shared template body
-  const deep = deepContent[slug];
+  const deep = getDeepContent(loc.citySlug, svc.slug);
 
   // Related pages: 2 same-service different cities + 1 same-city different service.
   // Derived from locationPages itself (not the raw locations/services lists) so a
@@ -721,6 +726,21 @@ export default async function LocationServicePage(
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-6">
             {deep ? deep.heading : <>Our {svc.name} Solution for {loc.city}</>}
           </h2>
+          {deep?.image && (
+            <figure className="mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={pexelsUrl(deep.image.pexelsId)}
+                alt={deep.image.alt}
+                width={1200}
+                height={630}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+                style={{ aspectRatio: "40 / 21" }}
+              />
+              <figcaption className="px-5 py-3 text-sm text-slate-600">{deep.image.caption}</figcaption>
+            </figure>
+          )}
           <div className="prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
             {deep
               ? deep.paragraphs.map((para) => <p key={para.slice(0, 40)}>{para}</p>)
