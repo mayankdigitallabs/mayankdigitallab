@@ -66,10 +66,10 @@ const servicesOffered = [
     href: "/google-ads-agency-gurugram"
   },
   {
-    title: "Meta Ads (Facebook & Instagram)",
+    title: "Advertising (Meta, YouTube & LinkedIn)",
     description:
-      "Reach your ideal customer in Gurugram and beyond with targeted Facebook and Instagram ad campaigns focused on lead generation and conversion.",
-    href: "/services#performance-ads"
+      "Reach your ideal customer in Gurgaon and beyond with Facebook, Instagram, YouTube and LinkedIn ad campaigns, with creatives made in-house and focused on leads.",
+    href: "/advertising-agency-gurgaon"
   },
   {
     title: "Website Development",

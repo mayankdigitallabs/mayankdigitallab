@@ -48,6 +48,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Unpublished duplicates of the Claude vs ChatGPT vs Gemini comparison: send any old links to the live post
+      { source: "/blog/chatgpt-vs-claude-vs-gemini-comparison-2026", destination: "/blog/claude-vs-chatgpt-vs-gemini-2026", permanent: true },
+      { source: "/blog/claude-vs-chatgpt-vs-gemini-comparison-2026", destination: "/blog/claude-vs-chatgpt-vs-gemini-2026", permanent: true },
       // Redirect double-www typo → canonical
       {
         source: "/:path*",
