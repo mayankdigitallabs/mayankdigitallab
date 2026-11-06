@@ -609,6 +609,22 @@ export default async function LocationServicePage(
     ],
   };
 
+  const faqBlock = (
+        <section className="mb-14">
+          <h2 className="font-heading text-2xl font-semibold text-ink-900 mb-5">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-4">
+            {pageFaqs.map((item) => (
+              <div key={item.q} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="font-semibold text-ink-900 mb-2">{item.q}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+  );
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
@@ -617,7 +633,8 @@ export default async function LocationServicePage(
       <section className="relative overflow-hidden bg-gradient-to-br from-ink-900 via-ink-900 to-[#1a1208] py-16 text-white sm:py-24">
         <div className="pointer-events-none absolute inset-0 bg-hero-grid opacity-60" />
         <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-brand-600/25 blur-3xl" />
-        <div className="mx-auto max-w-4xl px-6 relative">
+        <div className={`mx-auto px-6 relative ${deep?.image ? "max-w-6xl grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]" : "max-w-4xl"}`}>
+          <div>
           {/* Breadcrumb */}
           <nav className="mb-6 flex items-center gap-2 text-xs text-slate-400 font-mono" aria-label="Breadcrumb">
             <Link href="/" className="hover:text-brand-300 transition">Home</Link>
@@ -661,10 +678,30 @@ export default async function LocationServicePage(
               </span>
             ))}
           </div>
+          </div>
+          {deep?.image && (
+            <figure className="relative">
+              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-brand-500/40 to-amber-400/20 blur-2xl" />
+              <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-ink-900 shadow-2xl">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={pexelsUrl(deep.image.pexelsId)}
+                  alt={deep.image.alt}
+                  width={1200}
+                  height={900}
+                  fetchPriority="high"
+                  className="h-auto w-full object-cover"
+                  style={{ aspectRatio: "4 / 3" }}
+                />
+                <figcaption className="border-t border-white/10 bg-ink-900/90 px-5 py-3 text-sm text-slate-300">{deep.image.caption}</figcaption>
+              </div>
+            </figure>
+          )}
         </div>
       </section>
 
       {/* ── TRUST / PROOF ── */}
+      {!deep && (
       <div className="border-b border-slate-200 bg-white py-10">
         <div className="mx-auto max-w-4xl px-6">
           <h2 className="font-heading text-lg font-semibold text-ink-900 mb-1">
@@ -683,6 +720,7 @@ export default async function LocationServicePage(
           </div>
         </div>
       </div>
+      )}
 
       {/* ── MAIN CONTENT ── */}
       <div className="mx-auto max-w-4xl px-6 py-16">
@@ -703,7 +741,8 @@ export default async function LocationServicePage(
           </p>
         </div>
 
-        {/* Problem / pain points */}
+        {/* Problem / pain points (template pages only) */}
+        {!deep && (
         <section className="mb-14">
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
             Why Most {loc.city} Businesses Struggle Online
@@ -720,33 +759,22 @@ export default async function LocationServicePage(
             ))}
           </div>
         </section>
+        )}
 
         {/* Solution - body paragraphs */}
         <section className="mb-14">
+          {deep && <div className="mb-2 text-xs font-bold uppercase tracking-widest text-brand-600">Local insight · {loc.city}</div>}
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-6">
             {deep ? deep.heading : <>Our {svc.name} Solution for {loc.city}</>}
           </h2>
-          {deep?.image && (
-            <figure className="mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={pexelsUrl(deep.image.pexelsId)}
-                alt={deep.image.alt}
-                width={1200}
-                height={630}
-                loading="lazy"
-                className="h-auto w-full object-cover"
-                style={{ aspectRatio: "40 / 21" }}
-              />
-              <figcaption className="px-5 py-3 text-sm text-slate-600">{deep.image.caption}</figcaption>
-            </figure>
-          )}
-          <div className="prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
+          <div className={`prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed ${deep ? "border-l-4 border-brand-500 pl-6" : ""}`}>
             {deep
               ? deep.paragraphs.map((para) => <p key={para.slice(0, 40)}>{para}</p>)
               : getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
           </div>
         </section>
+
+        {deep && faqBlock}
 
         {/* Services / what's included */}
         <section className="mb-14">
@@ -780,7 +808,8 @@ export default async function LocationServicePage(
           </a>
         </div>
 
-        {/* Benefits */}
+        {/* Benefits (template pages only) */}
+        {!deep && (
         <section className="mb-14">
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
             What You Get
@@ -797,6 +826,7 @@ export default async function LocationServicePage(
             ))}
           </div>
         </section>
+        )}
 
         {/* Process / How We Work */}
         <section className="mb-14">
@@ -838,7 +868,8 @@ export default async function LocationServicePage(
           </div>
         </section>
 
-        {/* Why Choose Us */}
+        {/* Why Choose Us (template pages only) */}
+        {!deep && (
         <section className="mb-14">
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-3">
             Why {loc.city} Businesses Choose Us
@@ -855,6 +886,7 @@ export default async function LocationServicePage(
             ))}
           </div>
         </section>
+        )}
 
         {/* Related pages */}
         <section className="mb-14">
@@ -889,20 +921,7 @@ export default async function LocationServicePage(
           )}
         </section>
 
-        {/* FAQ section for local intent + rich results */}
-        <section className="mb-14">
-          <h2 className="font-heading text-2xl font-semibold text-ink-900 mb-5">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-4">
-            {pageFaqs.map((item) => (
-              <div key={item.q} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-semibold text-ink-900 mb-2">{item.q}</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+        {!deep && faqBlock}
 
         {/* Final CTA */}
         <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-8 text-center shadow-xl shadow-brand-600/25">
