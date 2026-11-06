@@ -28,6 +28,9 @@ for (const file of files) {
     } else err(where, "missing metaDescription");
     if (d.paragraphs?.length !== 3) err(where, `has ${d.paragraphs?.length} paragraphs (needs 3)`);
     if (d.faqs?.length !== 3) err(where, `has ${d.faqs?.length} faqs (needs 3)`);
+    if (d.highlights && d.highlights.length !== 4) err(where, `has ${d.highlights.length} highlights (needs 4)`);
+    if (d.includes && d.includes.length !== 6) err(where, `has ${d.includes.length} includes (needs 6)`);
+    if (d.process && d.process.length !== 4) err(where, `has ${d.process.length} process steps (needs 4)`);
     if (!d.image) err(where, "no image yet");
     else if (!d.image.alt || !d.image.caption) err(where, "image needs alt and caption");
   }

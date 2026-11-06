@@ -28,6 +28,10 @@ export interface DeepContent {
   paragraphs:  string[];
   faqs:        Array<{ q: string; a: string }>;
   image?:      DeepImage;
+  /** Optional richer blocks. When present they replace the shared template text. */
+  highlights?: Array<{ label: string; text: string }>;   // exactly 4
+  includes?:   Array<{ title: string; desc: string }>;   // exactly 6
+  process?:    Array<{ title: string; desc: string }>;   // exactly 4
 }
 
 const DIR = path.join(process.cwd(), "data", "location-deep");

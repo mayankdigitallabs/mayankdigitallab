@@ -753,6 +753,19 @@ export default async function LocationServicePage(
       </div>
       )}
 
+      {deep?.highlights && (
+        <div className="border-b border-slate-200 bg-white">
+          <div className="mx-auto grid max-w-6xl gap-px bg-slate-200 sm:grid-cols-2 lg:grid-cols-4">
+            {deep.highlights.map(({ label, text }) => (
+              <div key={label} className="bg-white px-6 py-6">
+                <div className="mb-1 text-xs font-bold uppercase tracking-widest text-brand-600">{label}</div>
+                <p className="text-sm leading-relaxed text-slate-700">{text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
       {deep && (
         <section className="relative bg-gradient-to-b from-brand-50/70 to-white py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-6">
@@ -787,7 +800,7 @@ export default async function LocationServicePage(
               <p className="mt-3 text-slate-600">Built for {loc.businessProfile} in {loc.city}, not a generic package.</p>
             </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {features.map(({ title, desc }) => (
+              {(deep.includes ?? features).map(({ title, desc }) => (
                 <div key={title} className="rounded-2xl border border-slate-200 bg-slate-50/60 p-6 transition hover:border-brand-300 hover:bg-white hover:shadow-md">
                   <CheckCircle2 className="mb-3 h-6 w-6 text-brand-600" />
                   <h3 className="mb-2 font-semibold text-ink-900">{title}</h3>
@@ -808,7 +821,7 @@ export default async function LocationServicePage(
               <p className="mt-3 text-slate-300">A clear, four-step process from first call to monthly results.</p>
             </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {processSteps.map(({ step, title, desc }) => (
+              {(deep.process ? deep.process.map((x, i) => ({ step: String(i + 1).padStart(2, "0"), ...x })) : processSteps).map(({ step, title, desc }) => (
                 <div key={step} className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur">
                   <div className="mb-4 font-heading text-3xl font-bold text-brand-300">{step}</div>
                   <h3 className="mb-2 font-semibold">{title}</h3>
