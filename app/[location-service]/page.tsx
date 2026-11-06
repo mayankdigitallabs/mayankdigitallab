@@ -609,6 +609,29 @@ export default async function LocationServicePage(
     ],
   };
 
+  const processSteps = [
+              {
+                step: "01",
+                title: "Free Strategy Call",
+                desc: `We start with a 30-minute call to understand your goals and how ${loc.businessProfile} compete around ${loc.localRef1}. No sales pitch - just a clear picture of what is achievable.`,
+              },
+              {
+                step: "02",
+                title: "Custom Plan Built for Your Market",
+                desc: `We build a plan around your business, not a template. ${loc.city} is ${loc.marketContext}, so we use that local data - not a Mumbai or Bangalore playbook - to find the fastest path to results.`,
+              },
+              {
+                step: "03",
+                title: "Execution with Weekly Updates",
+                desc: `We get to work near ${loc.localRef2} and beyond, and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box - you always know where things stand.`,
+              },
+              {
+                step: "04",
+                title: "Monthly Review and Scale",
+                desc: `Every month we review results against ${loc.city}'s real market - ${loc.competitionNote} - and adjust the plan. When something works, we do more of it. Your account manager is one message away.`,
+              },
+            ];
+
   const faqBlock = (
         <section className="mb-14">
           <h2 className="font-heading text-2xl font-semibold text-ink-900 mb-5">
@@ -753,6 +776,122 @@ export default async function LocationServicePage(
       )}
 
       {/* ── MAIN CONTENT ── */}
+      {deep ? (
+      <>
+        {/* What's included */}
+        <section className="bg-white py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <div className="mb-10 max-w-2xl">
+              <div className="mb-3 text-xs font-bold uppercase tracking-widest text-brand-600">What you get</div>
+              <h2 className="font-heading text-3xl font-bold text-ink-900 sm:text-4xl">What our {svc.name} includes</h2>
+              <p className="mt-3 text-slate-600">Built for {loc.businessProfile} in {loc.city}, not a generic package.</p>
+            </div>
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {features.map(({ title, desc }) => (
+                <div key={title} className="rounded-2xl border border-slate-200 bg-slate-50/60 p-6 transition hover:border-brand-300 hover:bg-white hover:shadow-md">
+                  <CheckCircle2 className="mb-3 h-6 w-6 text-brand-600" />
+                  <h3 className="mb-2 font-semibold text-ink-900">{title}</h3>
+                  <p className="text-sm leading-relaxed text-slate-600">{desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* How we work */}
+        <section className="relative overflow-hidden bg-ink-900 py-16 text-white sm:py-20">
+          <div className="pointer-events-none absolute inset-0 bg-hero-grid opacity-40" />
+          <div className="relative mx-auto max-w-6xl px-6">
+            <div className="mb-10 max-w-2xl">
+              <div className="mb-3 text-xs font-bold uppercase tracking-widest text-brand-300">Process</div>
+              <h2 className="font-heading text-3xl font-bold sm:text-4xl">How we work with {loc.city} businesses</h2>
+              <p className="mt-3 text-slate-300">A clear, four-step process from first call to monthly results.</p>
+            </div>
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {processSteps.map(({ step, title, desc }) => (
+                <div key={step} className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+                  <div className="mb-4 font-heading text-3xl font-bold text-brand-300">{step}</div>
+                  <h3 className="mb-2 font-semibold">{title}</h3>
+                  <p className="text-sm leading-relaxed text-slate-300">{desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="bg-gradient-to-b from-brand-50/60 to-white py-16 sm:py-20">
+          <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-[0.8fr_1.2fr]">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <div className="mb-3 text-xs font-bold uppercase tracking-widest text-brand-600">FAQ</div>
+              <h2 className="font-heading text-3xl font-bold text-ink-900 sm:text-4xl">Questions {loc.city} businesses ask</h2>
+              <p className="mt-3 text-slate-600">Short answers about {svc.name} in {loc.city}. Need something specific? Message us.</p>
+              <a href={waLink} className="mt-6 inline-flex items-center gap-2 rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700">
+                <MessageCircle className="h-4 w-4" />
+                Ask on WhatsApp
+              </a>
+            </div>
+            <div className="space-y-4">
+              {pageFaqs.map((item, i) => (
+                <details key={item.q} open={i === 0} className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm open:border-brand-300 open:shadow-md">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink-900">
+                    {item.q}
+                    <span className="text-xl text-brand-600 transition group-open:rotate-45">+</span>
+                  </summary>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Explore */}
+        <section className="bg-white py-16">
+          <div className="mx-auto max-w-6xl px-6">
+            <h2 className="mb-5 font-heading text-xl font-semibold text-ink-900">{svc.name} in other areas near {loc.city}</h2>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedPages.map(rel => (
+                <Link key={rel.slug} href={`/${rel.slug}`} className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md">
+                  <div>
+                    <p className="mb-1 text-xs font-mono text-slate-600">{rel.city}</p>
+                    <p className="text-sm font-semibold text-ink-900 group-hover:text-brand-700">{rel.label}</p>
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
+                </Link>
+              ))}
+            </div>
+            {sameCityPages.length > 0 && (
+              <>
+                <h2 className="mb-5 mt-10 font-heading text-xl font-semibold text-ink-900">Other services in {loc.city}</h2>
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                  {sameCityPages.map(rel => (
+                    <Link key={rel.slug} href={`/${rel.slug}`} className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-300 hover:shadow-md">
+                      <p className="text-sm font-semibold text-ink-900 group-hover:text-brand-700">{rel.label}</p>
+                      <ArrowRight className="h-4 w-4 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
+                    </Link>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+        </section>
+
+        {/* Final CTA */}
+        <section className="bg-gradient-to-br from-brand-600 to-brand-700 py-16 text-center">
+          <div className="mx-auto max-w-3xl px-6">
+            <h2 className="font-heading text-3xl font-bold text-white">Free {svc.name} consultation in {loc.city}</h2>
+            <p className="mb-8 mt-3 text-brand-100">Talk to our {svc.shortName} expert today. No sales pitch, just a clear plan for your business.</p>
+            <a href={waLink} className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-3.5 text-sm font-bold text-brand-700 shadow-lg transition hover:bg-brand-50">
+              <MessageCircle className="h-5 w-5" />
+              Chat on WhatsApp now
+            </a>
+            <p className="mt-4 text-xs text-brand-200">
+              Or call: <a href={`tel:${siteConfig.phone}`} className="underline">{siteConfig.phone}</a> · Mon to Sat, 10 AM to 7 PM IST
+            </p>
+          </div>
+        </section>
+      </>
+      ) : (
       <div className="mx-auto max-w-4xl px-6 py-16">
 
         {/* AEO / AI-answer block - a direct, quotable answer for Google AI Overviews,
@@ -868,28 +1007,7 @@ export default async function LocationServicePage(
             A clear, four-step process from first call to monthly results.
           </p>
           <div className="grid gap-5 sm:grid-cols-2">
-            {[
-              {
-                step: "01",
-                title: "Free Strategy Call",
-                desc: `We start with a 30-minute call to understand your goals and how ${loc.businessProfile} compete around ${loc.localRef1}. No sales pitch - just a clear picture of what is achievable.`,
-              },
-              {
-                step: "02",
-                title: "Custom Plan Built for Your Market",
-                desc: `We build a plan around your business, not a template. ${loc.city} is ${loc.marketContext}, so we use that local data - not a Mumbai or Bangalore playbook - to find the fastest path to results.`,
-              },
-              {
-                step: "03",
-                title: "Execution with Weekly Updates",
-                desc: `We get to work near ${loc.localRef2} and beyond, and keep you in the loop. You get a weekly summary of what was done and what comes next. No black box - you always know where things stand.`,
-              },
-              {
-                step: "04",
-                title: "Monthly Review and Scale",
-                desc: `Every month we review results against ${loc.city}'s real market - ${loc.competitionNote} - and adjust the plan. When something works, we do more of it. Your account manager is one message away.`,
-              },
-            ].map(({ step, title, desc }) => (
+            {processSteps.map(({ step, title, desc }) => (
               <div key={step} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                 <div className="mb-3 font-mono text-xs font-bold tracking-widest text-brand-600">{step}</div>
                 <h3 className="font-semibold text-ink-900 mb-2">{title}</h3>
@@ -973,6 +1091,7 @@ export default async function LocationServicePage(
           </p>
         </div>
       </div>
+      )}
     </>
   );
 }
