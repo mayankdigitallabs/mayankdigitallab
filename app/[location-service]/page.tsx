@@ -615,7 +615,15 @@ export default async function LocationServicePage(
             Frequently Asked Questions
           </h2>
           <div className="space-y-4">
-            {pageFaqs.map((item) => (
+            {deep ? pageFaqs.map((item, i) => (
+              <details key={item.q} open={i === 0} className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm open:border-brand-300 open:shadow-md">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink-900">
+                  {item.q}
+                  <span className="text-xl text-brand-600 transition group-open:rotate-45">+</span>
+                </summary>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.a}</p>
+              </details>
+            )) : pageFaqs.map((item) => (
               <div key={item.q} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                 <h3 className="font-semibold text-ink-900 mb-2">{item.q}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{item.a}</p>
@@ -722,16 +730,39 @@ export default async function LocationServicePage(
       </div>
       )}
 
+      {deep && (
+        <section className="relative bg-gradient-to-b from-brand-50/70 to-white py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <div className="mx-auto mb-12 max-w-3xl text-center">
+              <div className="mb-3 text-xs font-bold uppercase tracking-widest text-brand-600">Local insight · {loc.city}</div>
+              <h2 className="font-heading text-3xl font-bold leading-tight text-ink-900 sm:text-4xl">{deep.heading}</h2>
+              <p className="mx-auto mt-5 rounded-2xl border border-brand-100 bg-white px-6 py-4 text-left text-base leading-relaxed text-slate-700 shadow-sm">
+                <strong className="text-ink-900">Quick answer:</strong> {deep.quickAnswer}
+              </p>
+            </div>
+            <div className="grid gap-6 lg:grid-cols-3">
+              {deep.paragraphs.map((para, i) => (
+                <article key={para.slice(0, 40)} className="relative rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                  <span className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 font-heading text-sm font-bold text-white">{String(i + 1).padStart(2, "0")}</span>
+                  <p className="leading-relaxed text-slate-700">{para}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* ── MAIN CONTENT ── */}
       <div className="mx-auto max-w-4xl px-6 py-16">
 
         {/* AEO / AI-answer block - a direct, quotable answer for Google AI Overviews,
             ChatGPT, Gemini, and Claude, built entirely from this location's real data
             (not shared boilerplate) so it also adds genuinely unique content per page. */}
+        {!deep && (
         <div className="mb-14 rounded-2xl border-l-4 border-brand-500 bg-brand-50/60 p-5">
           <p className="text-base leading-relaxed text-slate-800">
             <strong>Quick answer:</strong>{" "}
-            {deep ? deep.quickAnswer : (
+            {(
               <>
                 Mayank Digital Labs provides {svc.name.toLowerCase()} in {loc.city}
                 {" "}for {loc.businessProfile}, with local expertise around {loc.localRef1} and {loc.localRef2}.
@@ -740,6 +771,7 @@ export default async function LocationServicePage(
             )}
           </p>
         </div>
+        )}
 
         {/* Problem / pain points (template pages only) */}
         {!deep && (
@@ -762,17 +794,16 @@ export default async function LocationServicePage(
         )}
 
         {/* Solution - body paragraphs */}
+        {!deep && (
         <section className="mb-14">
-          {deep && <div className="mb-2 text-xs font-bold uppercase tracking-widest text-brand-600">Local insight · {loc.city}</div>}
           <h2 className="font-heading text-3xl font-bold text-ink-900 mb-6">
-            {deep ? deep.heading : <>Our {svc.name} Solution for {loc.city}</>}
+            Our {svc.name} Solution for {loc.city}
           </h2>
-          <div className={`prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed ${deep ? "border-l-4 border-brand-500 pl-6" : ""}`}>
-            {deep
-              ? deep.paragraphs.map((para) => <p key={para.slice(0, 40)}>{para}</p>)
-              : getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
+          <div className="prose prose-lg max-w-none [&_strong]:text-ink-900 [&_p]:text-slate-700 [&_p]:leading-relaxed">
+            {getBodyParagraphs(svc.slug, loc.city, loc.localRef1, loc.localRef2, loc.localRef3, loc.businessProfile, loc.marketContext, loc.competitionNote)}
           </div>
         </section>
+        )}
 
         {deep && faqBlock}
 
